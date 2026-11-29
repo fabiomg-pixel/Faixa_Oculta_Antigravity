@@ -121544,7 +121544,11 @@
             ]
           }
         ]
-      }
+      },
+      "audio": "audios/boletim_2026-11-29-noite.mp3",
+      "audio_duracao": "38:17",
+      "audio_tamanho": 13786992,
+      "audio_titulo": "Boletim em Áudio · 29 de novembro de 2026, edição da noite"
     }
   },
   "cine_edicoes": {
