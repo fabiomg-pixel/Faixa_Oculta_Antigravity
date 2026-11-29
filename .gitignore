@@ -11,5 +11,6 @@ data/agenda_vids_nov.json
 jornais/
 *.tmp
 *.part*.mp3
+*.aiff
 faixa_oculta_*.zip
 

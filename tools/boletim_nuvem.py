@@ -284,7 +284,7 @@ def _buscar_feed_rss(canal_e_url, agora_utc):
     saida = []
     try:
         req = request.Request(feed_url, headers=HEADERS)
-        with request.urlopen(req, timeout=6, context=CTX) as resp:
+        with request.urlopen(req, timeout=20, context=CTX) as resp:
             conteudo = resp.read()
             if conteudo[:2] == b"\x1f\x8b" or "gzip" in str(resp.headers.get("Content-Encoding", "")).lower():
                 try:

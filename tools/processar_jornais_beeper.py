@@ -904,7 +904,7 @@ def publicar_revistas_semana(digest_resultado):
     os.makedirs(capas_dir, exist_ok=True)
 
     hoje = datetime.now().date()
-    dias_ate_sabado = (5 - hoje.weekday()) % 7
+    dias_ate_sabado = -1 if hoje.weekday() == 6 else (5 - hoje.weekday()) % 7
     sabado_iso = (hoje + timedelta(days=dias_ate_sabado)).strftime("%Y-%m-%d")
 
     try:

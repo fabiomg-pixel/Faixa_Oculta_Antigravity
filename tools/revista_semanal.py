@@ -54,8 +54,8 @@ def url_chave(u):
 def calcular_janela_semana_atual():
     """Retorna (inicio_iso, fim_iso) da semana corrente encerrada no sábado."""
     hoje = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3))).date()
-    # Se for quinta (3), sexta (4) ou sábado (5), o fim da semana é o sábado desta semana
-    dias_ate_sabado = (5 - hoje.weekday()) % 7
+    # Se for quinta (3), sexta (4) ou sábado (5), o fim da semana é o sábado desta semana; no domingo (6), o sábado da edição é ontem (-1)
+    dias_ate_sabado = -1 if hoje.weekday() == 6 else (5 - hoje.weekday()) % 7
     sabado = hoje + datetime.timedelta(days=dias_ate_sabado)
     domingo = sabado - datetime.timedelta(days=6)
     return domingo.strftime("%Y-%m-%d"), sabado.strftime("%Y-%m-%d")
