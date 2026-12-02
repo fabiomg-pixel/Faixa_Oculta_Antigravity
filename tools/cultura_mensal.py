@@ -10,9 +10,16 @@ Produz a edição integral de:
 """
 
 import os
+import re
 import sys
 import json
 import datetime
+
+MESES_PT = {
+    1: "Janeiro", 2: "Fevereiro", 3: "Março", 4: "Abril",
+    5: "Maio", 6: "Junho", 7: "Julho", 8: "Agosto",
+    9: "Setembro", 10: "Outubro", 11: "Novembro", 12: "Dezembro",
+}
 
 SKELETON_HEAD = """<!doctype html>
 <html lang="pt-BR">
@@ -985,26 +992,43 @@ def main():
         except ImportError:
             from coletor_cultural_v2 import compilar_pacote_cultural_v2
         pacote = compilar_pacote_cultural_v2(mes_iso, baixar_capas=True)
+        mes_nome = f"{MESES_PT.get(agora.month, mes_iso)} de {agora.year}"
+        num_musica = len(db.get("edicoes", {})) + 1
+        num_cine = len(db.get("cine_edicoes", {})) + 1
+        num_livros = len(db.get("livro_edicoes", {})) + 1
         ed_base = db.get("edicoes", {}).get("2026-11", {})
         cine_base = db.get("cine_edicoes", {}).get("2026-11", {})
         livro_base = db.get("livro_edicoes", {}).get("2026-11", {})
+
         db.setdefault("edicoes", {})[mes_iso] = {
-            **ed_base,
+            "id": mes_iso,
+            "numero": num_musica,
+            "mes": mes_nome,
             "data": f"{mes_iso}-01",
-            "numero": int(ed_base.get("numero", 2)) + 1,
-            "titulo": f"Edição Mensal · {mes_iso}",
+            "titulo": f"Edição Mensal · {mes_nome}",
+            "manchete": f"Radar Musical · {mes_nome}",
+            "editorial": f"Curadoria musical independente de {mes_nome}, reunindo novos lançamentos, descobertas e cena brasileira.",
+            "layout": ed_base.get("layout", []),
         }
         db.setdefault("cine_edicoes", {})[mes_iso] = {
-            **cine_base,
+            "id": mes_iso,
+            "numero": num_cine,
+            "mes": mes_nome,
             "data": f"{mes_iso}-01",
-            "numero": int(cine_base.get("numero", 2)) + 1,
-            "titulo": f"Cinema do Mês · {mes_iso}",
+            "titulo": f"Cinema do Mês · {mes_nome}",
+            "manchete": f"Radar de Cinema · {mes_nome}",
+            "editorial": f"Estreias em sala, festivais e achados em streaming curados para {mes_nome}.",
+            "layout": cine_base.get("layout", []),
         }
         db.setdefault("livro_edicoes", {})[mes_iso] = {
-            **livro_base,
+            "id": mes_iso,
+            "numero": num_livros,
+            "mes": mes_nome,
             "data": f"{mes_iso}-01",
-            "numero": int(livro_base.get("numero", 2)) + 1,
-            "titulo": f"Livros do Mês · {mes_iso}",
+            "titulo": f"Livros do Mês · {mes_nome}",
+            "manchete": f"Radar Literário · {mes_nome}",
+            "editorial": f"Lançamentos, ficção contemporânea e ensaios selecionados para {mes_nome}.",
+            "layout": livro_base.get("layout", []),
         }
         for m in pacote.get("musica", []):
             slug = re.sub(r"[^a-z0-9]+", "-", f"{m.get('artista','')}-{m.get('album','')}".lower()).strip("-")[:48]
@@ -1018,7 +1042,13 @@ def main():
             slug = re.sub(r"[^a-z0-9]+", "-", l.get("titulo", "").lower()).strip("-")[:48]
             l["edicao"] = mes_iso
             db.setdefault("livro_itens", {})[f"{mes_iso}--{slug}"] = l
-        if pacote.get("agenda", {}).get("eventos"):
+        agenda_existente = db.get("agenda", {}).get("atual", {}).get("eventos", [])
+        tem_agenda_mes_detalhada = any(
+            str(ev.get("inicio", "")).startswith(mes_iso)
+            and any(d.get("artistas") for d in (ev.get("destaques") or []))
+            for ev in agenda_existente
+        )
+        if not tem_agenda_mes_detalhada and pacote.get("agenda", {}).get("eventos"):
             db.setdefault("agenda", {}).setdefault("atual", {})["eventos"] = pacote["agenda"]["eventos"]
         with open(revista_path, "w", encoding="utf-8") as f:
             json.dump(db, f, ensure_ascii=False, indent=2)

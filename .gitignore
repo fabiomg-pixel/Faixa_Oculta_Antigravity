@@ -8,6 +8,7 @@ __pycache__/
 data/beeper_digest_*.json
 data/cache_traducoes.json
 data/agenda_vids_nov.json
+data/insumos_agente_*.json
 jornais/
 *.tmp
 *.part*.mp3

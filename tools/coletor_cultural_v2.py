@@ -97,6 +97,8 @@ def log(msg):
 
 
 def obter_chave_gemini():
+    if os.environ.get("FAIXA_SEM_API_EXTERNA", "").strip().lower() in ("1", "true", "sim"):
+        return None
     if os.environ.get("GEMINI_API_KEY"):
         return os.environ["GEMINI_API_KEY"].strip()
     for p in [os.path.expanduser("~/.faixaoculta/.env"), os.path.expanduser("~/.env"), os.path.join(ROOT_DIR, ".env")]:
@@ -952,7 +954,8 @@ def descobrir_pequenas_casas_rio_v2(contexto_agenda_extraido=""):
     except ImportError:
         import gemini_client as _gc
 
-    if contexto_agenda_extraido and _gc.obter_api_key() and not _gc.todas_chaves_esgotadas():
+    sem_api_ext = os.environ.get("FAIXA_SEM_API_EXTERNA", "").strip().lower() in ("1", "true", "sim")
+    if not sem_api_ext and contexto_agenda_extraido and _gc.obter_api_key() and not _gc.todas_chaves_esgotadas():
         prompt = (
             "Com base nos eventos culturais coletados hoje no Rio de Janeiro:\n"
             f"{contexto_agenda_extraido[:3500]}\n"
