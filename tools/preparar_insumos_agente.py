@@ -70,8 +70,9 @@ def checar_status():
     doc_id, turno, agora = obter_turno_brt()
     mes_iso = agora.strftime("%Y-%m")
     dia_path = os.path.join(BASE_DIR, "data", "dias", f"{doc_id}.json")
+    revista_path = os.path.join(BASE_DIR, "data", "revista.json")
     precisa = False
-    motivo = "Edição já publicada e curada pelo Antigravity."
+    motivo = "Edição já publicada e validada."
 
     if not os.path.exists(dia_path):
         precisa = True
@@ -82,20 +83,34 @@ def checar_status():
                 d = json.load(f)
             notas = d.get("notas") or []
             jornais = (d.get("jornais") or {}).get("manchetes") or []
-            data_j = (d.get("jornais") or {}).get("data_edicao")
             modelo = d.get("curadoria_modelo") or ""
-            if len(notas) < 20:
+
+            import validar_edicao
+
+            aprovado_dia, erros_dia, _, stats_dia = validar_edicao.validar_banco(
+                caminho_json=revista_path,
+                dia_alvo=doc_id,
+                validar_shards=True,
+            )
+            ed_inspecionadas = stats_dia.get("edicoes_diarias_inspecionadas") or []
+
+            if doc_id not in ed_inspecionadas:
                 precisa = True
-                motivo = f"Edição {doc_id} tem apenas {len(notas)} notas (< 20)."
-            elif len(jornais) < 8 or data_j != doc_id[:10]:
+                motivo = f"Edição {doc_id} ainda não foi gravada em data/revista.json."
+            elif not (8 <= len(notas) <= 12):
                 precisa = True
-                motivo = f"Jornais de {doc_id} incompletos ({len(jornais)}) ou data {data_j} != {doc_id[:10]}."
-            elif "antigravity" not in modelo.lower():
+                motivo = f"Edição {doc_id} tem {len(notas)} notas (esperado 8 a 12 blocos densos)."
+            elif len(jornais) < 6:
                 precisa = True
-                motivo = f"Edição {doc_id} ainda não passou por curadoria nativa do Antigravity (modelo={modelo or 'fallback'})."
+                motivo = f"Jornais de {doc_id} incompletos ({len(jornais)} < 6)."
+            elif not aprovado_dia:
+                precisa = True
+                motivo = f"Edição {doc_id} reprovou no Quality Gate: {erros_dia[0] if erros_dia else 'falha desconhecida'}"
+            else:
+                motivo = f"Edição {doc_id} já publicada e validada ({modelo or 'padrão denso'})."
         except Exception as e:
             precisa = True
-            motivo = f"Erro ao ler {dia_path}: {e}"
+            motivo = f"Erro ao validar {dia_path}: {e}"
 
     precisa_cultura, motivo_cultura = _avaliar_cultura_mensal(mes_iso)
     if precisa_cultura:

@@ -154,14 +154,15 @@ def compactar_hoje_para_boot(dia_id, dia_obj):
     d["_boot_compact"] = True
 
     for n in d.get("notas", []):
-        # Manter texto, como_noticiaram e analise visíveis no primeiro render; texto_completo integral hidrata do shard em seguida
+        # Manter campos visíveis nos cards iniciais; texto_completo e fontes integrais hidratam do shard em seguida
         if n.get("como_noticiaram"):
             n.pop("resumo_visoes", None)
-        tc_n = n.get("texto_completo") or []
-        if len(tc_n) > 1:
-            n["texto_completo"] = [tc_n[0]]
+        n.pop("resumo", None)
+        n.pop("pontos", None)
+        n.pop("texto_completo", None)
         n.pop("aprofundamento", None)
         for f in n.get("fontes", []):
+            f.pop("titulo", None)
             f.pop("texto_integral", None)
             f.pop("pontos", None)
             f.pop("citacao", None)
@@ -172,24 +173,23 @@ def compactar_hoje_para_boot(dia_id, dia_obj):
         for m in j.get("manchetes", []):
             m.pop("colunistas", None)
             m.pop("panorama_critico", None)
-            for rep in m.get("reportagens", []):
-                rep.pop("pontos", None)
-                rep.pop("lide", None)
-                rep.pop("texto", None)
-                ti = rep.get("texto_integral") or []
-                if len(ti) >= 1:
-                    rep["texto_integral"] = [ti[0][:65]]
-            if isinstance(m.get("editorial"), dict):
-                ed_t = m["editorial"].get("texto") or []
-                if len(ed_t) > 1:
-                    m["editorial"]["texto"] = [ed_t[0][:160]]
+            m.pop("editorial", None)
+            m.pop("resumo_edicao", None)
+            reps_compactas = []
+            for idx_r, rep in enumerate(m.get("reportagens", [])):
+                # Preserva stub de 1 elemento <=145 chars para manter hidratação automática em abrirJornalCompleto()
+                if idx_r < 3:
+                    reps_compactas.append({
+                        "caderno": rep.get("caderno", ""),
+                        "titulo": rep.get("titulo", ""),
+                        "texto_integral": [""],
+                    })
+                else:
+                    reps_compactas.append({"texto_integral": [""]})
+            m["reportagens"] = reps_compactas
         for dst in j.get("destaques", []):
             dst.pop("texto_completo", None)
-        for l_it in j.get("leitura", []):
-            l_it.pop("pontos", None)
-            ti = l_it.get("texto_integral") or []
-            if len(ti) >= 1:
-                l_it["texto_integral"] = [ti[0][:140]]
+        j["leitura"] = []
 
     return d
 
@@ -518,13 +518,22 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
     hoje_inicial = compactar_hoje_para_boot(id_recente, dias[id_recente]) if id_recente else {}
     agenda_boot = compactar_agenda_para_boot(db.get("agenda", {}))
 
+    dias_index_boot = []
+    for idx_d, d_meta in enumerate(reversed(dias_index)):
+        item_b = {k: v for k, v in d_meta.items() if k != "shard"}
+        if idx_d >= 3:
+            tit_d = str(item_b.get("titulo") or "")
+            if len(tit_d) > 72:
+                item_b["titulo"] = tit_d[:69] + "..."
+        dias_index_boot.append(item_b)
+
     agora_iso = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3))).isoformat()
     boot_obj = {
         "versao": "2.1",
         "versao_dados": versao_dados,
         "gerado_em": agora_iso,
         "hoje_id": id_recente,
-        "dias_index": list(reversed(dias_index)),
+        "dias_index": dias_index_boot,
         "semanas_index": list(reversed(semanas_index)),
         "edicoes_index": {k: list(reversed(v)) for k, v in edicoes_index.items()},
         "hoje_inicial": hoje_inicial,
@@ -565,18 +574,14 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
     if tamanho_boot > 148 * 1024 and isinstance(boot_obj.get("dias_index"), list):
         for idx_d, d_meta in enumerate(boot_obj["dias_index"]):
             if idx_d >= 10:
-                tit_d = str(d_meta.get("titulo") or "")
-                if len(tit_d) > 96:
-                    d_meta["titulo"] = tit_d[:93] + "..."
+                d_meta.pop("titulo", None)
         with open(boot_path, "w", encoding="utf-8") as f:
             json.dump(boot_obj, f, ensure_ascii=False, separators=(",", ":"))
         tamanho_boot = os.path.getsize(boot_path)
 
-    if tamanho_boot > 148 * 1024 and isinstance(boot_obj["hoje_inicial"].get("notas"), list):
-        for n in boot_obj["hoje_inicial"]["notas"]:
-            tc = n.get("texto_completo")
-            if isinstance(tc, list) and tc:
-                n["texto_completo"] = [str(tc[0])[:220]]
+    if tamanho_boot > 148 * 1024 and isinstance(boot_obj["hoje_inicial"].get("jornais"), dict):
+        for dst in boot_obj["hoje_inicial"]["jornais"].get("destaques", []):
+            dst.pop("por_que_importa", None)
         with open(boot_path, "w", encoding="utf-8") as f:
             json.dump(boot_obj, f, ensure_ascii=False, separators=(",", ":"))
         tamanho_boot = os.path.getsize(boot_path)
