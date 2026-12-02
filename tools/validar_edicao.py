@@ -104,7 +104,9 @@ def _url_profunda(u):
 
 def _txt(v):
     if isinstance(v, list):
-        return " ".join(str(x) for x in v)
+        return " ".join(_txt(x) for x in v)
+    if isinstance(v, dict):  # ex.: editorial {"titulo", "texto": [...]}
+        return " ".join(_txt(x) for x in v.values())
     return str(v or "")
 
 

@@ -22,8 +22,8 @@ ROOT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 CAPAS_DIR = os.path.join(ROOT_DIR, "capas")
 AUDIOS_DIR = os.path.join(ROOT_DIR, "audios")
 REVISTA_JSON = os.path.join(ROOT_DIR, "data", "revista.json")
-DRIVE_ARCHIVE = os.environ.get("FAIXA_PDF_ARCHIVE_DIR") or os.path.expanduser(
-    "~/Library/CloudStorage/GoogleDrive-fabiomg@biof.ufrj.br/Meu Drive/Faixa Oculta PDFs"
+DRIVE_ARCHIVE = os.environ.get("FAIXA_PDF_ARCHIVE_DIR") or os.path.normpath(
+    os.path.join(ROOT_DIR, "..", "..", "Faixa Oculta PDFs")
 )
 
 SAFE_CAPA_RE = re.compile(r"^capas/[0-9a-f]{32}\.jpg$")

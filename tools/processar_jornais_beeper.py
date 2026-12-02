@@ -33,9 +33,11 @@ DB_PATH = os.path.join(BEEPER_DIR, "index.db")
 MEDIA_DIR = os.path.join(BEEPER_DIR, "media", "local.beeper.com")
 TOKEN_FILE = os.path.expanduser("~/.beeper_token.json")
 BEEPER_BASE_URL = "http://localhost:23373"
-PDF_ARCHIVE_DIR = os.environ.get("FAIXA_PDF_ARCHIVE_DIR") or os.path.expanduser(
-    "~/Library/CloudStorage/GoogleDrive-fabiomg@biof.ufrj.br/Meu Drive/Faixa Oculta PDFs"
+# O projeto fica em "Meu Drive/Antigravity/Radar Cultural"; os PDFs, em "Meu Drive/Faixa Oculta PDFs".
+PDF_ARCHIVE_DIR = os.environ.get("FAIXA_PDF_ARCHIVE_DIR") or os.path.join(
+    os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "..", "Faixa Oculta PDFs"
 )
+PDF_ARCHIVE_DIR = os.path.normpath(PDF_ARCHIVE_DIR)
 
 
 def obter_url_pdf_drive(caminho_drive, aguardar_s=5):
