@@ -90,9 +90,14 @@ def _coletar_capas_e_pdfs(obj, caminho="", capas=None, pdfs=None):
                 v_str = v.strip()
                 if k in ("capa", "imagem", "foto") and v_str and not v_str.startswith("http"):
                     capas.append((v_str, sub_path))
-                if k in ("url_pdf", "jornal_pdf_nome") or (
-                    re.search(r"\.pdf(\b|$|\?)", v_str, re.I)
-                    and (not v_str.startswith("http") or "jornais/" in v_str.lower() or caminho.startswith("dias."))
+                if k == "jornal_pdf_nome" or (
+                    k == "url_pdf"
+                    and v_str
+                    and not re.match(r"^https://drive\.google\.com/(?:file/d/|open\?id=)[A-Za-z0-9_\-]+", v_str)
+                ) or (
+                    k != "url_pdf"
+                    and re.search(r"\.pdf(\b|$|\?)", v_str, re.I)
+                    and (not v_str.startswith("http") or "jornais/" in v_str.lower())
                 ):
                     pdfs.append((v_str, sub_path))
             else:
@@ -160,7 +165,14 @@ def validar_banco(caminho_json="data/revista.json", dia_alvo=None, validar_shard
             aprof = json.dumps(n.get("aprofundamento") or {}, ensure_ascii=False)
             bloco_texto = " ".join([tit, rv, aprof] + (tc if isinstance(tc, list) else [str(tc)]))
 
-            # Check 3: Zero frases de boilerplate
+            # Check 3b: Anatomia analítica multi-fonte (como_noticiaram e analise epistêmica) na edição mais recente
+            if d_id == edicao_recente_id:
+                cn_txt = (n.get("como_noticiaram") or n.get("resumo_visoes") or "").strip()
+                an_txt = (n.get("analise") or "").strip()
+                if len(cn_txt) < 40:
+                    notas_com_boilerplate.append(f"Nota #{idx+1} ({tit[:40]}...): 'como_noticiaram' ausente ou raso")
+                if len(an_txt) < 40:
+                    notas_com_boilerplate.append(f"Nota #{idx+1} ({tit[:40]}...): 'analise' epistêmica ausente ou rasa")
             for frase_proibida in FRASES_BOILERPLATE_PROIBIDAS:
                 if frase_proibida in bloco_texto:
                     notas_com_boilerplate.append(f"Nota #{idx+1} ({tit[:45]}...): contém '{frase_proibida}'")
@@ -253,29 +265,43 @@ def validar_banco(caminho_json="data/revista.json", dia_alvo=None, validar_shard
             if not os.path.exists(shard_p):
                 avisos.append(f"Shard v2 ainda não gerado para {d_id} ({shard_p}). Execute tools/particionar_dados_v2.py.")
 
-    # 7. Validação estrita dos Jornais do Dia no Modo Leitor (texto_integral, pontos e tradução)
+    # 7. Validação estrita dos Jornais do Dia no Modo Leitor (texto_integral, pontos, tradução e link Drive PDF)
     for d_id in edicoes_para_validar:
-        manchetes = dias[d_id].get("jornais", {}).get("manchetes", [])
+        j_blk = dias[d_id].get("jornais", {})
+        manchetes = j_blk.get("manchetes", [])
         if not manchetes:
             erros.append(f"[{d_id}] Bloco 'jornais.manchetes' está vazio — PDFs dos jornais não foram publicados.")
             continue
         problemas_j = []
+        com_pdf = 0
         for m in manchetes:
             j_nome = m.get("jornal", "?")
+            if str(m.get("url_pdf") or "").startswith("https://drive.google.com/"):
+                com_pdf += 1
             reps = m.get("reportagens") or []
             if not reps:
                 problemas_j.append(f"{j_nome}: sem reportagens")
                 continue
             for r_i, r in enumerate(reps):
                 _validar_reportagem_leitor(r, f"{j_nome} rep#{r_i+1}", problemas_j)
+        if d_id == edicao_recente_id and com_pdf < max(1, len(manchetes) - 2):
+            problemas_j.append(f"Apenas {com_pdf}/{len(manchetes)} jornais possuem botão url_pdf do Google Drive")
         if problemas_j:
             erros.append(f"[{d_id}] Falhas em jornais no Modo Leitor ({len(problemas_j)}):\n    - " + "\n    - ".join(problemas_j[:8]))
 
-    # 8. Validação estrita das Revistas Semanais (Semana mais recente)
+    # 8. Validação estrita das Revistas Semanais e Temas da Semana (Semana mais recente)
     semanas = db.get("semanas", {})
     if semanas:
         sem_recente = sorted(semanas.keys())[-1]
-        pubs_rev = semanas[sem_recente].get("revistas", {}).get("publicacoes", [])
+        sem_obj = semanas[sem_recente]
+        for t_i, tm in enumerate(sem_obj.get("temas") or []):
+            if isinstance(tm.get("o_que_falta"), dict) or "{'contexto':" in str(tm.get("o_que_falta") or ""):
+                erros.append(f"[Semana {sem_recente}] Tema #{t_i+1}: 'o_que_falta' contém objeto cru não formatado.")
+            for cb in tm.get("cobertura") or []:
+                if (cb.get("fonte") or "").strip() == "Imprensa":
+                    erros.append(f"[Semana {sem_recente}] Tema #{t_i+1}: cobertura com fonte genérica 'Imprensa' em vez do nome real do veículo.")
+                    break
+        pubs_rev = sem_obj.get("revistas", {}).get("publicacoes", [])
         estatisticas["semana_recente_inspecionada"] = f"{sem_recente} ({len(pubs_rev)} revistas)"
         if not pubs_rev:
             erros.append(f"[Semana {sem_recente}] Bloco 'revistas.publicacoes' está vazio.")

@@ -85,34 +85,40 @@ def gerar_edicao_semanal_dinamica(db, inicio_iso, fim_iso):
         vistas.add(tit)
         if len(temas) >= 8:
             break
-        paras = n.get("texto_completo") or [n.get("resumo", "")]
+        paras = n.get("texto_completo") or [n.get("texto") or n.get("resumo", "")]
         fontes_orig = n.get("fontes", [])
         cobertura = []
         for f in fontes_orig:
-            nome_f = f.get("veiculo") or f.get("nome") or "Imprensa"
+            nome_f = f.get("fonte") or f.get("veiculo") or f.get("nome") or "Veículo"
             cobertura.append({
                 "fonte": nome_f,
-                "perfil": "Cobertura Analítica e Institucional",
-                "enfoque": n.get("resumo_visoes") or n.get("resumo", ""),
-                "url": f.get("url", "")
+                "perfil": f.get("perfil") or "Cobertura Analítica e Institucional",
+                "enfoque": f.get("enfoque") or n.get("como_noticiaram") or n.get("resumo_visoes") or "",
+                "url": f.get("url", ""),
+                "titulo": f.get("titulo") or tit,
+                "texto_integral": f.get("texto_integral") or paras,
+                "pontos": f.get("pontos") or [],
             })
+        aprof_raw = n.get("aprofundamento")
+        if isinstance(aprof_raw, dict):
+            falta_str = " ".join(str(x).strip() for x in [aprof_raw.get("o_que_observar"), aprof_raw.get("contexto")] if x).strip()
+        else:
+            falta_str = str(aprof_raw or "").strip()
+        if not falta_str:
+            falta_str = "A cobertura diária concentrou-se no embate imediato, deixando em aberto o detalhamento documental e os efeitos estruturais de médio prazo."
         temas.append({
             "id": f"sem-{fim_iso}-t{len(temas)+1}",
-            "editoria": n.get("categoria", "Política & Economia"),
+            "editoria": n.get("editoria") or n.get("categoria", "Política & Economia"),
             "titulo": tit,
-            "linha_fina": n.get("resumo", ""),
-            "resumo": paras if isinstance(paras, list) else [ str(paras) ],
+            "linha_fina": n.get("texto") or n.get("resumo", ""),
+            "resumo": paras if isinstance(paras, list) else [str(paras)],
             "por_que_importa": n.get("por_que_importa") or n.get("resumo_visoes") or "",
-            "vieses": n.get("resumo_visoes") or "Divergência entre a leitura fiscalista de mercado e a ênfase social e institucional das bancadas e cortes superiores.",
-            "o_que_falta": n.get("aprofundamento") or "A cobertura diária concentrou-se no embate imediato, deixando em segundo plano os efeitos estruturais de médio prazo.",
+            "vieses": n.get("como_noticiaram") or n.get("resumo_visoes") or "Divergência entre a leitura fiscalista de mercado e a ênfase social e institucional das bancadas e cortes superiores.",
+            "o_que_falta": falta_str,
             "perguntas": [
-                "Quais serão os desdobramentos nas votações do Congresso e decisões das cortes na próxima semana?"
+                str(aprof_raw.get("o_que_observar")) if isinstance(aprof_raw, dict) and aprof_raw.get("o_que_observar") else "Quais serão os desdobramentos nas votações do Congresso e decisões das cortes na próxima semana?"
             ],
-            "aprofundar": {
-                "o_que_esta_em_jogo": n.get("aprofundamento") or paras[-1],
-                "pontos_chave": [n.get("resumo", "")],
-                "contexto_historico": ""
-            },
+            "aprofundar": [],
             "cobertura": cobertura
         })
 

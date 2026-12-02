@@ -18400,10 +18400,7 @@
           ],
           "por_que_importa": "Desfecho da conversa no Alvorada define o grau de confiança do mercado na condução fiscal do quarto mandato e o ritmo de descompressão dos juros futuros.",
           "vieses": "Valor Econômico aponta que aliados próximos de Lula veem Trabuco inclinado a aceitar após encaminhar sua sucessão no Bradesco; O Globo destaca que o mercado de ações acelerou para alta de 5% após as 17h, embora parte do governo mantenha ceticismo sobre o sim; Poder360 e Folha registram a expectativa pela resposta direta no Alvorada.",
-          "o_que_falta": {
-            "contexto": "A cotação do dólar havia superado R$ 6,00 na segunda-feira diante de temores fiscais, antes de recuar com a sinalização de nova PEC de ajuste e o nome de Trabuco.",
-            "o_que_observar": "Confirmação oficial da resposta de Trabuco e detalhamento do novo pacote de contenção de despesas obrigatórias a ser enviado ao Congresso."
-          },
+          "o_que_falta": "A cotação do dólar havia superado R$ 6,00 na segunda-feira diante de temores fiscais, antes de recuar com a sinalização de nova PEC de ajuste e o nome de Trabuco. O que observar: Confirmação oficial da resposta de Trabuco e detalhamento do novo pacote de contenção de despesas obrigatórias a ser enviado ao Congresso.",
           "perguntas": [
             "Quais serão os desdobramentos nas votações do Congresso e decisões das cortes na próxima semana?"
           ],
@@ -18419,28 +18416,36 @@
           },
           "cobertura": [
             {
-              "fonte": "Imprensa",
-              "perfil": "Cobertura Analítica e Institucional",
+              "fonte": "O Globo",
+              "perfil": "Jornal de referência, centro-direita",
               "enfoque": "Valor Econômico aponta que aliados próximos de Lula veem Trabuco inclinado a aceitar após encaminhar sua sucessão no Bradesco; O Globo destaca que o mercado de ações acelerou para alta de 5% após as 17h, embora parte do governo mantenha ceticismo sobre o sim; Poder360 e Folha registram a expectativa pela resposta direta no Alvorada.",
-              "url": "https://oglobo.globo.com/economia/noticia/2026/11/26/trabuco-chega-ao-alvorada-para-falar-com-lula-apos-convite-para-a-fazenda.ghtml"
+              "url": "https://oglobo.globo.com/economia/noticia/2026/11/26/trabuco-chega-ao-alvorada-para-falar-com-lula-apos-convite-para-a-fazenda.ghtml",
+              "titulo": "Trabuco vai ao Alvorada responder convite de Lula para a Fazenda; Bolsa dispara 5% e dólar recua a R$ 5,74 — O Globo",
+              "pontos": []
             },
             {
-              "fonte": "Imprensa",
-              "perfil": "Cobertura Analítica e Institucional",
+              "fonte": "Valor Econômico",
+              "perfil": "Jornal de economia e finanças, centro",
               "enfoque": "Valor Econômico aponta que aliados próximos de Lula veem Trabuco inclinado a aceitar após encaminhar sua sucessão no Bradesco; O Globo destaca que o mercado de ações acelerou para alta de 5% após as 17h, embora parte do governo mantenha ceticismo sobre o sim; Poder360 e Folha registram a expectativa pela resposta direta no Alvorada.",
-              "url": "https://valor.globo.com/politica/noticia/2026/11/26/trabuco-chega-em-brasilia-e-deve-se-reunir-com-lula-dizem-fontes.ghtml"
+              "url": "https://valor.globo.com/politica/noticia/2026/11/26/trabuco-chega-em-brasilia-e-deve-se-reunir-com-lula-dizem-fontes.ghtml",
+              "titulo": "Trabuco vai ao Alvorada responder convite de Lula para a Fazenda; Bolsa dispara 5% e dólar recua a R$ 5,74 — Valor Econômico",
+              "pontos": []
             },
             {
-              "fonte": "Imprensa",
-              "perfil": "Cobertura Analítica e Institucional",
+              "fonte": "Poder360",
+              "perfil": "Jornalismo político independente",
               "enfoque": "Valor Econômico aponta que aliados próximos de Lula veem Trabuco inclinado a aceitar após encaminhar sua sucessão no Bradesco; O Globo destaca que o mercado de ações acelerou para alta de 5% após as 17h, embora parte do governo mantenha ceticismo sobre o sim; Poder360 e Folha registram a expectativa pela resposta direta no Alvorada.",
-              "url": "https://www.poder360.com.br/poder-governo/cotado-para-a-fazenda-trabuco-se-reune-com-lula-no-alvorada/"
+              "url": "https://www.poder360.com.br/poder-governo/cotado-para-a-fazenda-trabuco-se-reune-com-lula-no-alvorada/",
+              "titulo": "Trabuco vai ao Alvorada responder convite de Lula para a Fazenda; Bolsa dispara 5% e dólar recua a R$ 5,74 — Poder360",
+              "pontos": []
             },
             {
-              "fonte": "Imprensa",
-              "perfil": "Cobertura Analítica e Institucional",
+              "fonte": "Folha de S.Paulo",
+              "perfil": "Jornal de referência, centro",
               "enfoque": "Valor Econômico aponta que aliados próximos de Lula veem Trabuco inclinado a aceitar após encaminhar sua sucessão no Bradesco; O Globo destaca que o mercado de ações acelerou para alta de 5% após as 17h, embora parte do governo mantenha ceticismo sobre o sim; Poder360 e Folha registram a expectativa pela resposta direta no Alvorada.",
-              "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/trabuco-vai-ao-alvorada-para-se-reunir-com-lula.shtml"
+              "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/trabuco-vai-ao-alvorada-para-se-reunir-com-lula.shtml",
+              "titulo": "Trabuco vai ao Alvorada responder convite de Lula para a Fazenda; Bolsa dispara 5% e dólar recua a R$ 5,74 — Folha de S.Paulo",
+              "pontos": []
             }
           ]
         },
@@ -18457,10 +18462,7 @@
           ],
           "por_que_importa": "Equacionamento da dívida mineira sob as regras do Propag evita litígios federativos bilionários e testa a relação do Planalto com governadores eleitos de perfil conservador.",
           "vieses": "Agência Brasil destaca a exigência do ministro Dario Durigan de que qualquer proposta respeite os marcos legais e fiscais do Propag; Brasil de Fato enfatiza as críticas de Cleitinho à postura de Romeu Zema de recorrer a liminares para suspender pagamentos e o convite para a posse no Vale do Jequitinhonha.",
-          "o_que_falta": {
-            "contexto": "Minas Gerais responde por uma das maiores fatias da dívida dos estados com a União, cuja renegociação travada há anos motivou sucessivas ações no STF.",
-            "o_que_observar": "Avaliação dos técnicos do Tesouro Nacional sobre os ativos e metas de investimento técnico que Minas oferecerá como contrapartida no Propag."
-          },
+          "o_que_falta": "Minas Gerais responde por uma das maiores fatias da dívida dos estados com a União, cuja renegociação travada há anos motivou sucessivas ações no STF. O que observar: Avaliação dos técnicos do Tesouro Nacional sobre os ativos e metas de investimento técnico que Minas oferecerá como contrapartida no Propag.",
           "perguntas": [
             "Quais serão os desdobramentos nas votações do Congresso e decisões das cortes na próxima semana?"
           ],
@@ -18476,16 +18478,20 @@
           },
           "cobertura": [
             {
-              "fonte": "Imprensa",
-              "perfil": "Cobertura Analítica e Institucional",
+              "fonte": "Agência Brasil",
+              "perfil": "Agência pública nacional",
               "enfoque": "Agência Brasil destaca a exigência do ministro Dario Durigan de que qualquer proposta respeite os marcos legais e fiscais do Propag; Brasil de Fato enfatiza as críticas de Cleitinho à postura de Romeu Zema de recorrer a liminares para suspender pagamentos e o convite para a posse no Vale do Jequitinhonha.",
-              "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-e-cleitinho-debatem-negociacao-de-divida-de-minas-gerais"
+              "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-e-cleitinho-debatem-negociacao-de-divida-de-minas-gerais",
+              "titulo": "Lula e Cleitinho negociam solução de R$ 180 bilhões para dívida de Minas Gerais no âmbito do Propag — Agência Brasil",
+              "pontos": []
             },
             {
-              "fonte": "Imprensa",
-              "perfil": "Cobertura Analítica e Institucional",
+              "fonte": "Brasil de Fato",
+              "perfil": "Jornalismo independente, esquerda",
               "enfoque": "Agência Brasil destaca a exigência do ministro Dario Durigan de que qualquer proposta respeite os marcos legais e fiscais do Propag; Brasil de Fato enfatiza as críticas de Cleitinho à postura de Romeu Zema de recorrer a liminares para suspender pagamentos e o convite para a posse no Vale do Jequitinhonha.",
-              "url": "https://www.brasildefato.com.br/2026/11/26/cleitinho-convida-lula-para-posse-no-vale-do-jequitinhonha-e-critica-calote-de-zema-na-divida-de-mg/"
+              "url": "https://www.brasildefato.com.br/2026/11/26/cleitinho-convida-lula-para-posse-no-vale-do-jequitinhonha-e-critica-calote-de-zema-na-divida-de-mg/",
+              "titulo": "Lula e Cleitinho negociam solução de R$ 180 bilhões para dívida de Minas Gerais no âmbito do Propag — Brasil de Fato",
+              "pontos": []
             }
           ]
         },
@@ -18502,10 +18508,7 @@
           ],
           "por_que_importa": "Desbloqueio parcial alivia a liquidez imediata do Banco de Brasília enquanto o governo federal, o Banco Central e o DF avaliam saída estrutural para o rombo de R$ 8,8 bilhões.",
           "vieses": "Folha de S.Paulo detalha a manifestação técnica enviada pela EFB Regimes Especiais ao presidente do STF, Edson Fachin, distinguindo créditos incontroversos de fluxos disputados como os do Credcesta; o Banco Central tem agora dois dias para se pronunciar.",
-          "o_que_falta": {
-            "contexto": "O BRB acumulou crise aguda de liquidez após adquirir R$ 12,2 bilhões em carteiras suspeitas do Master, tendo sua negociação de ações suspensa pela CVM nesta semana.",
-            "o_que_observar": "Manifestação do Banco Central ao STF no prazo de 48 horas e decisão final do Planalto sobre a modelagem de socorro ou federalização do BRB."
-          },
+          "o_que_falta": "O BRB acumulou crise aguda de liquidez após adquirir R$ 12,2 bilhões em carteiras suspeitas do Master, tendo sua negociação de ações suspensa pela CVM nesta semana. O que observar: Manifestação do Banco Central ao STF no prazo de 48 horas e decisão final do Planalto sobre a modelagem de socorro ou federalização do BRB.",
           "perguntas": [
             "Quais serão os desdobramentos nas votações do Congresso e decisões das cortes na próxima semana?"
           ],
@@ -18521,10 +18524,12 @@
           },
           "cobertura": [
             {
-              "fonte": "Imprensa",
-              "perfil": "Cobertura Analítica e Institucional",
+              "fonte": "Folha de S.Paulo",
+              "perfil": "Jornal de referência, centro",
               "enfoque": "Folha de S.Paulo detalha a manifestação técnica enviada pela EFB Regimes Especiais ao presidente do STF, Edson Fachin, distinguindo créditos incontroversos de fluxos disputados como os do Credcesta; o Banco Central tem agora dois dias para se pronunciar.",
-              "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/liquidante-do-master-diz-a-stf-nao-se-opor-a-desbloqueio-de-r-316-milhoes-ao-brb.shtml"
+              "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/liquidante-do-master-diz-a-stf-nao-se-opor-a-desbloqueio-de-r-316-milhoes-ao-brb.shtml",
+              "titulo": "Liquidante do Banco Master diz ao STF não se opor ao desbloqueio de R$ 316 milhões para o BRB — Folha de S.Paulo",
+              "pontos": []
             }
           ]
         },
@@ -18541,10 +18546,7 @@
           ],
           "por_que_importa": "Freio prudencial busca conter a bola de neve do endividamento familiar na modalidade de juros mais cara do varejo bancário, com impacto direto sobre consumo e inadimplência.",
           "vieses": "g1 repercute o balanço apresentado pelo diretor de Regulação do Banco Central, Gilneu Vivan, destacando os critérios objetivos de corte gradual de limite após três faturas parciais em seis meses e o foco em evitar que o cartão substitua linhas de crédito mais baratas.",
-          "o_que_falta": {
-            "contexto": "Mesmo após o teto legal que limitou os juros totais do rotativo a 100% do principal em 2024, o atraso recorrente no cartão segue entre os principais motores da inadimplência doméstica.",
-            "o_que_observar": "Adaptação dos algoritmos de concessão de limite dos grandes bancos e fintechs até a entrada em vigor da resolução em julho de 2027."
-          },
+          "o_que_falta": "Mesmo após o teto legal que limitou os juros totais do rotativo a 100% do principal em 2024, o atraso recorrente no cartão segue entre os principais motores da inadimplência doméstica. O que observar: Adaptação dos algoritmos de concessão de limite dos grandes bancos e fintechs até a entrada em vigor da resolução em julho de 2027.",
           "perguntas": [
             "Quais serão os desdobramentos nas votações do Congresso e decisões das cortes na próxima semana?"
           ],
@@ -18560,10 +18562,12 @@
           },
           "cobertura": [
             {
-              "fonte": "Imprensa",
-              "perfil": "Cobertura Analítica e Institucional",
+              "fonte": "g1",
+              "perfil": "Portal nacional de notícias, centro",
               "enfoque": "g1 repercute o balanço apresentado pelo diretor de Regulação do Banco Central, Gilneu Vivan, destacando os critérios objetivos de corte gradual de limite após três faturas parciais em seis meses e o foco em evitar que o cartão substitua linhas de crédito mais baratas.",
-              "url": "https://g1.globo.com/economia/noticia/2026/11/26/ate-20-milhoes-de-pessoas-podem-ter-limite-do-cartao-de-credito-reduzido-para-conter-endividamento-diz-banco-central.ghtml"
+              "url": "https://g1.globo.com/economia/noticia/2026/11/26/ate-20-milhoes-de-pessoas-podem-ter-limite-do-cartao-de-credito-reduzido-para-conter-endividamento-diz-banco-central.ghtml",
+              "titulo": "Até 20 milhões de clientes podem ter limite de cartão reduzido por regra do BC contra uso do rotativo — g1",
+              "pontos": []
             }
           ]
         },
@@ -18580,10 +18584,7 @@
           ],
           "por_que_importa": "Injeção de liquidez subsidiada via fundo setorial fortalece a malha aérea doméstica e cria demanda interna para a Embraer no momento em que os EUA ameaçam taxar a fabricante.",
           "vieses": "Valor Econômico destaca as condições financeiras do contrato — prazo até julho de 2031 e custo de 5,6% ao ano — e a declaração do presidente do BNDES, Aloizio Mercadante, ressaltando a operação futura de aeronaves fabricadas no Brasil pela companhia.",
-          "o_que_falta": {
-            "contexto": "O setor aéreo brasileiro tem operado com margens comprimidas pelo câmbio volátil e pelo custo do combustível, mantendo dependência de linhas públicas de alongamento de dívida.",
-            "o_que_observar": "Novos desembolsos do FNAC para concorrentes domésticas e cronograma de incorporação de jatos regionais da Embraer na malha nacional."
-          },
+          "o_que_falta": "O setor aéreo brasileiro tem operado com margens comprimidas pelo câmbio volátil e pelo custo do combustível, mantendo dependência de linhas públicas de alongamento de dívida. O que observar: Novos desembolsos do FNAC para concorrentes domésticas e cronograma de incorporação de jatos regionais da Embraer na malha nacional.",
           "perguntas": [
             "Quais serão os desdobramentos nas votações do Congresso e decisões das cortes na próxima semana?"
           ],
@@ -18599,10 +18600,12 @@
           },
           "cobertura": [
             {
-              "fonte": "Imprensa",
-              "perfil": "Cobertura Analítica e Institucional",
+              "fonte": "Valor Econômico",
+              "perfil": "Jornal de economia e finanças, centro",
               "enfoque": "Valor Econômico destaca as condições financeiras do contrato — prazo até julho de 2031 e custo de 5,6% ao ano — e a declaração do presidente do BNDES, Aloizio Mercadante, ressaltando a operação futura de aeronaves fabricadas no Brasil pela companhia.",
-              "url": "https://valor.globo.com/empresas/noticia/2026/11/26/bndes-desembolsa-r-26-bilhes-para-capital-de-giro-da-latam.ghtml"
+              "url": "https://valor.globo.com/empresas/noticia/2026/11/26/bndes-desembolsa-r-26-bilhes-para-capital-de-giro-da-latam.ghtml",
+              "titulo": "BNDES desembolsa R$ 2,644 bilhões do FNAC para capital de giro da Latam com juros de 5,6% ao ano — Valor Econômico",
+              "pontos": []
             }
           ]
         },
@@ -18619,10 +18622,7 @@
           ],
           "por_que_importa": "Episódio abre conflito inédito sobre o exercício remoto do mandato e o poder orçamentário de parlamentar que deixou o país após determinação judicial de entrega de passaporte.",
           "vieses": "Poder360 detalha o recibo emitido em 19 de novembro na CMO mostrando que 86,5% dos R$ 79,4 milhões foram direcionados ao Rio de Janeiro; O Globo registra a representação da deputada Fernanda Melchionna ao relator-geral Eduardo Braga pedindo a anulação das 14 emendas.",
-          "o_que_falta": {
-            "contexto": "A indicação de emendas não assegura empenho automático pelo Executivo, mas fixa dotações que podem se tornar impositivas caso incorporadas à Lei Orçamentária Anual.",
-            "o_que_observar": "Parecer do relator Eduardo Braga na CMO e eventual provocação à Mesa do Senado ou ao STF sobre o exercício remoto do mandato de Flávio Bolsonaro."
-          },
+          "o_que_falta": "A indicação de emendas não assegura empenho automático pelo Executivo, mas fixa dotações que podem se tornar impositivas caso incorporadas à Lei Orçamentária Anual. O que observar: Parecer do relator Eduardo Braga na CMO e eventual provocação à Mesa do Senado ou ao STF sobre o exercício remoto do mandato de Flávio Bolsonaro.",
           "perguntas": [
             "Quais serão os desdobramentos nas votações do Congresso e decisões das cortes na próxima semana?"
           ],
@@ -18638,16 +18638,20 @@
           },
           "cobertura": [
             {
-              "fonte": "Imprensa",
-              "perfil": "Cobertura Analítica e Institucional",
+              "fonte": "Poder360",
+              "perfil": "Jornalismo político independente",
               "enfoque": "Poder360 detalha o recibo emitido em 19 de novembro na CMO mostrando que 86,5% dos R$ 79,4 milhões foram direcionados ao Rio de Janeiro; O Globo registra a representação da deputada Fernanda Melchionna ao relator-geral Eduardo Braga pedindo a anulação das 14 emendas.",
-              "url": "https://www.poder360.com.br/poder-congresso/nos-eua-flavio-indica-r-79-mi-em-emendas-para-2027/"
+              "url": "https://www.poder360.com.br/poder-congresso/nos-eua-flavio-indica-r-79-mi-em-emendas-para-2027/",
+              "titulo": "Nos EUA contra ordem do STF, Flávio Bolsonaro indica R$ 79,4 milhões em emendas para 2027 e oposição pede bloqueio — Poder360",
+              "pontos": []
             },
             {
-              "fonte": "Imprensa",
-              "perfil": "Cobertura Analítica e Institucional",
+              "fonte": "O Globo",
+              "perfil": "Jornal de referência, centro-direita",
               "enfoque": "Poder360 detalha o recibo emitido em 19 de novembro na CMO mostrando que 86,5% dos R$ 79,4 milhões foram direcionados ao Rio de Janeiro; O Globo registra a representação da deputada Fernanda Melchionna ao relator-geral Eduardo Braga pedindo a anulação das 14 emendas.",
-              "url": "https://oglobo.globo.com/blogs/bela-megale/post/2026/11/deputada-pede-bloqueio-de-r-79-milhoes-em-emendas-de-flavio-bolsonaro-e-alega-fuga-aos-eua.ghtml"
+              "url": "https://oglobo.globo.com/blogs/bela-megale/post/2026/11/deputada-pede-bloqueio-de-r-79-milhoes-em-emendas-de-flavio-bolsonaro-e-alega-fuga-aos-eua.ghtml",
+              "titulo": "Nos EUA contra ordem do STF, Flávio Bolsonaro indica R$ 79,4 milhões em emendas para 2027 e oposição pede bloqueio — O Globo",
+              "pontos": []
             }
           ]
         },
@@ -18664,10 +18668,7 @@
           ],
           "por_que_importa": "Decisão consolida a estrutura nacional de combate ao crime organizado dentro do MPF e delimita fronteiras institucionais entre procuradores e delegados federais.",
           "vieses": "ConJur detalha o voto unânime liderado por Alexandre de Moraes na sessão virtual do STF, explicando por que a Resolução 243/2025 do CSMPF não cria novas atribuições penais nem subordina a Polícia Federal.",
-          "o_que_falta": {
-            "contexto": "A disputa de atribuições investigativas entre delegados de polícia e integrantes do Ministério Público ganhou novo fôlego após a aprovação da PEC da Segurança Pública.",
-            "o_que_observar": "Regulamentação da cooperação prática entre o Gaeco Nacional, os Gaecos estaduais e as forças federais na aplicação da nova PEC."
-          },
+          "o_que_falta": "A disputa de atribuições investigativas entre delegados de polícia e integrantes do Ministério Público ganhou novo fôlego após a aprovação da PEC da Segurança Pública. O que observar: Regulamentação da cooperação prática entre o Gaeco Nacional, os Gaecos estaduais e as forças federais na aplicação da nova PEC.",
           "perguntas": [
             "Quais serão os desdobramentos nas votações do Congresso e decisões das cortes na próxima semana?"
           ],
@@ -18683,10 +18684,12 @@
           },
           "cobertura": [
             {
-              "fonte": "Imprensa",
-              "perfil": "Cobertura Analítica e Institucional",
+              "fonte": "ConJur",
+              "perfil": "Jornalismo jurídico especializado",
               "enfoque": "ConJur detalha o voto unânime liderado por Alexandre de Moraes na sessão virtual do STF, explicando por que a Resolução 243/2025 do CSMPF não cria novas atribuições penais nem subordina a Polícia Federal.",
-              "url": "https://conjur.com.br/2026-nov-26/stf-reconhece-validade-de-resolucao-que-criou-gaeco-nacional/"
+              "url": "https://conjur.com.br/2026-nov-26/stf-reconhece-validade-de-resolucao-que-criou-gaeco-nacional/",
+              "titulo": "Por unanimidade, STF valida criação do Gaeco Nacional pelo Ministério Público Federal — ConJur",
+              "pontos": []
             }
           ]
         },
@@ -18703,10 +18706,7 @@
           ],
           "por_que_importa": "Decisão devolve ao Executivo e ao Congresso o ônus político e fiscal de bancar benefícios extrateto do Judiciário e do Ministério Público diante do aperto nas contas públicas.",
           "vieses": "ConJur relata o despacho de Alexandre de Moraes negando o pedido do Ministério Público da União (que estima necessidade de R$ 324 milhões, ante R$ 208,9 milhões do Judiciário) e contextualiza o teto de 35% para indenizações fixado pelo Supremo em março.",
-          "o_que_falta": {
-            "contexto": "O corte de supersalários e verbas indenizatórias fora do teto constitucional voltou ao centro das discussões em Brasília como moeda política para equilibrar o novo pacote fiscal.",
-            "o_que_observar": "Inclusão ou não da limitação rigorosa de penduricalhos no texto da nova PEC de contenção de despesas obrigatórias do Executivo."
-          },
+          "o_que_falta": "O corte de supersalários e verbas indenizatórias fora do teto constitucional voltou ao centro das discussões em Brasília como moeda política para equilibrar o novo pacote fiscal. O que observar: Inclusão ou não da limitação rigorosa de penduricalhos no texto da nova PEC de contenção de despesas obrigatórias do Executivo.",
           "perguntas": [
             "Quais serão os desdobramentos nas votações do Congresso e decisões das cortes na próxima semana?"
           ],
@@ -18722,10 +18722,12 @@
           },
           "cobertura": [
             {
-              "fonte": "Imprensa",
-              "perfil": "Cobertura Analítica e Institucional",
+              "fonte": "ConJur",
+              "perfil": "Jornalismo jurídico especializado",
               "enfoque": "ConJur relata o despacho de Alexandre de Moraes negando o pedido do Ministério Público da União (que estima necessidade de R$ 324 milhões, ante R$ 208,9 milhões do Judiciário) e contextualiza o teto de 35% para indenizações fixado pelo Supremo em março.",
-              "url": "https://conjur.com.br/2026-nov-26/alexandre-rejeita-indicar-recursos-para-pagar-penduricalhos-do-mpu/"
+              "url": "https://conjur.com.br/2026-nov-26/alexandre-rejeita-indicar-recursos-para-pagar-penduricalhos-do-mpu/",
+              "titulo": "Moraes rejeita apontar fonte de custeio para R$ 533 milhões em penduricalhos do MPU e do Judiciário — ConJur",
+              "pontos": []
             }
           ]
         }
@@ -126535,7 +126537,8 @@
                   "Edson Fachin afirma que o plenário do STF definirá ainda neste ano a relatoria definitiva das investigações sobre o Banco Master."
                 ]
               }
-            ]
+            ],
+            "url_pdf": "https://drive.google.com/file/d/1uU8yubye28BuQKBogRn7cdn_qrzrNoDg/view"
           },
           {
             "jornal": "O Estado de S. Paulo",
@@ -126656,7 +126659,8 @@
                   "Capital paulista teve 57 homicídios dolosos em outubro, mais que o dobro do registrado no mesmo mês de 2025."
                 ]
               }
-            ]
+            ],
+            "url_pdf": "https://drive.google.com/file/d/1f1CorrE_KBPwAyuYsuvzxgTnPhWlczyc/view"
           },
           {
             "jornal": "O Globo",
@@ -126777,7 +126781,8 @@
                   "Estudos conjuntos da OpenAI e do MIT apontam que bots afetivos ampliam isolamento e dependência após alívio inicial."
                 ]
               }
-            ]
+            ],
+            "url_pdf": "https://drive.google.com/file/d/1fv_DAlUcOscGlAiMjOrB_U89UM3koBE0/view"
           },
           {
             "jornal": "Valor Econômico",
@@ -126898,7 +126903,8 @@
                   "Espanha abre calendário eleitoral europeu que levará França, Itália e Polônia às urnas nos próximos 12 meses."
                 ]
               }
-            ]
+            ],
+            "url_pdf": "https://drive.google.com/file/d/1NaynhFYPuqxhFsX6cw7MdBGyRdAJ27ls/view"
           },
           {
             "jornal": "Financial Times",
@@ -127019,7 +127025,8 @@
                   "Panamá une-se a EUA e Arábia Saudita contra cobrança obrigatória de carbono na Organização Marítima Internacional."
                 ]
               }
-            ]
+            ],
+            "url_pdf": "https://drive.google.com/file/d/1kGnKHtWvZH8UL2cZh6EJZ6NF44L72o0u/view"
           },
           {
             "jornal": "The Washington Post",
@@ -127140,7 +127147,8 @@
                   "Familiares de vítimas em Manila acompanham declaração de inocência de Rodrigo Duterte no início do processo em Haia."
                 ]
               }
-            ]
+            ],
+            "url_pdf": "https://drive.google.com/file/d/1dpB-AUm8opnA7VzepeOX1wNjdVVr-Cu2/view"
           },
           {
             "jornal": "The Guardian",
@@ -127261,7 +127269,8 @@
                   "Aliança empresarial se organiza para blindar proteções do Equality Act de 2010 contra ameaças eleitorais da direita."
                 ]
               }
-            ]
+            ],
+            "url_pdf": "https://drive.google.com/file/d/1p75Kt4m3HjHPGbZ1P3gmM4rL0psbysEK/view"
           },
           {
             "jornal": "The Times UK",
@@ -127382,7 +127391,8 @@
                   "Justiça britânica remeteu a Old Bailey processo de homicídio envolvendo adolescente estudante de 16 anos em East Ham."
                 ]
               }
-            ]
+            ],
+            "url_pdf": "https://drive.google.com/file/d/1bhxY6VtrU7CINgBd0VSX_FOrCRRBu8Qe/view"
           },
           {
             "jornal": "The New York Times",
@@ -127519,7 +127529,8 @@
                   "Especialistas na África do Sul avaliam que Washington passou a filtrar sinais de radicalismo após já ter acolhido mais de 17 mil pessoas."
                 ]
               }
-            ]
+            ],
+            "url_pdf": "https://drive.google.com/file/d/1V62Xeu_MNySevfUvCvyM22AUsJV-cegt/view"
           },
           {
             "jornal": "Le Monde",
@@ -127640,7 +127651,8 @@
                   "Energia limpa abundante e clima frio colocam países nórdicos em posição estratégica para hospedar computação de IA."
                 ]
               }
-            ]
+            ],
+            "url_pdf": "https://drive.google.com/file/d/10vK-5BbE7HOtXdxXv35I7UlH2HC2mIfZ/view"
           }
         ],
         "leitura": [
@@ -127803,7 +127815,8 @@
               "pontos": [
                 "Banqueiro sustentou que compromisso com metas fiscais busca estabilizar a dívida sem sacrificar a rede de proteção social.",
                 "CEO do Itaú alertou que 2027 ainda deve ter crescimento moderado e inflação pressionada, exigindo execução firme."
-              ]
+              ],
+              "acesso": "Acesso parcial / cadastro gratuito."
             },
             {
               "fonte": "Valor Econômico",
@@ -127818,7 +127831,8 @@
               "pontos": [
                 "Investidores deslocam atenção do nome de Trabuco para a composição do segundo escalão da Fazenda e medidas estruturais.",
                 "Choque geopolítico no petróleo e juros americanos pressionam ativos brasileiros no encerramento do pregão."
-              ]
+              ],
+              "acesso": "Acesso restrito a assinantes."
             },
             {
               "fonte": "g1",
@@ -127833,7 +127847,8 @@
               "pontos": [
                 "Mercado de trabalho aquecido nos EUA reforça apostas de juros mais altos pelo Federal Reserve e fortalece o dólar.",
                 "Bolsa brasileira corrige parte da valorização recente enquanto agentes digerem os nove minutos de discurso na Febraban."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             },
             {
               "fonte": "BBC News Brasil",
@@ -127848,9 +127863,12 @@
               "pontos": [
                 "Histórico de 2015 mostra que sinalização de credibilidade ao mercado precisa de respaldo político contínuo no Planalto.",
                 "Brasil de Fato acrescenta que Trabuco procurou tranquilizar a base ao vincular ajuste fiscal à redução da desigualdade."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             }
-          ]
+          ],
+          "como_noticiaram": "JOTA publica a cobertura minuto a minuto do almoço da Febraban com falas de Trabuco e do CEO do Itaú, Milton Maluhy; Valor Econômico analisa por que o rali da véspera perdeu tração diante do petróleo Brent acima de US$ 94 e dos Treasuries; g1 foca no fechamento (dólar a R$ 5,5865 e Ibovespa aos 175 mil pontos); BBC News Brasil contrasta a nomeação com a passagem curta de Joaquim Levy em 2015.",
+          "analise": "Fato: Trabuco falou por 9m57s na Febraban defendendo controle de gastos sem cortes sociais e elogiando a equipe atual (Haddad, Durigan, Moretti e Galípolo), mas o dólar fechou em alta e a Bolsa recuou 1,86%. Bastidor/Opinião: Banqueiros celebraram a escolha como sinal de previsibilidade, embora Milton Maluhy tenha projetado PIB moderado em 2027. Defesa/Lacuna: O futuro ministro ainda não anunciou secretários nem medidas fiscais concretas para conter despesas obrigatórias."
         },
         {
           "id": "2026-12-01-noite--nac--boulos-deixa-psol-filia-pt-secretaria-geral",
@@ -127886,7 +127904,8 @@
               "pontos": [
                 "Antecipação da troca partidária preserva Secretaria-Geral dentro da cota do PT no próximo mandato.",
                 "Para tentar reter Érika Hilton, direção psolista discute projetá-la para a disputa municipal paulistana de 2028."
-              ]
+              ],
+              "acesso": "Acesso restrito a assinantes."
             },
             {
               "fonte": "Folha de S.Paulo",
@@ -127901,7 +127920,8 @@
               "pontos": [
                 "Movimento foi acertado previamente com o presidente nacional do PT, Edinho Silva, em Brasília.",
                 "Anúncio oficial ocorre em reunião de aproximação com a bancada petista na Câmara dos Deputados."
-              ]
+              ],
+              "acesso": "Acesso restrito a assinantes."
             },
             {
               "fonte": "g1",
@@ -127916,9 +127936,12 @@
               "pontos": [
                 "Deputados Rick Azevedo, Luciene Cavalcante, Érika Hilton e Ediane Maria também analisam a mudança para o PT.",
                 "Direção psolista destaca votação superior a 5 milhões de votos em outubro para defender autonomia da legenda."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             }
-          ]
+          ],
+          "como_noticiaram": "Valor Econômico detalha a engenharia palaciana com Lula e Edinho Silva para preservar a Secretaria-Geral na cota petista e projetar Boulos para 2030; Folha de S.Paulo registra a formalização da saída junto à bancada; g1 traz entrevista de Paula Coradi confirmando a saída sem litígio judicial de mandatos e a ofensiva do PSOL para reter Érika Hilton com oferta de candidatura em SP em 2028.",
+          "analise": "Fato: Guilherme Boulos e a deputada eleita Natália Boulos deixam o PSOL rumo ao PT, e a direção psolista declarou que não acionará o TSE por infidelidade partidária. Bastidor/Opinião: A movimentação alimenta disputas internas no PT por espaço ministerial na SRI e Secom e testa o futuro partidário de outros quatro deputados. Lacuna: Érika Hilton ainda não oficializou se permanecerá no PSOL ou seguirá o grupo."
         },
         {
           "id": "2026-12-01-noite--nac--master-pf-grupo-armado-augusto-lima-pgr",
@@ -127954,7 +127977,8 @@
               "pontos": [
                 "Comparação da PF aproxima atuação de Lima ao esquema atribuído a Daniel Vorcaro e Felipe Mourão, o Sicário.",
                 "Ordem de prisão assinada por Edson Fachin aguarda análise colegiada dos demais ministros no plenário virtual."
-              ]
+              ],
+              "acesso": "Acesso restrito a assinantes."
             },
             {
               "fonte": "JOTA",
@@ -127969,9 +127993,12 @@
               "pontos": [
                 "Quatro documentos com indícios de atuação ilícita já foram repassados por Edson Fachin à Procuradoria-Geral da República.",
                 "Gonet exige revisão ampla incluindo áudios e dados cruzados de toda a Operação Compliance Zero."
-              ]
+              ],
+              "acesso": "Acesso parcial / cadastro gratuito."
             }
-          ]
+          ],
+          "como_noticiaram": "Folha de S.Paulo revela o relatório da Polícia Federal enviado a Edson Fachin descrevendo suposta estrutura armada de PMs ligada a Augusto Lima; JOTA traz em primeira mão a manifestação do procurador-geral Paulo Gonet cobrando à PF áudios, contexto e fatos públicos omitidos dos dossiês que citam quatro ministros do STF.",
+          "analise": "Fato: Augusto Lima está preso preventivamente na Papuda por ordem de Fachin e a PGR exigiu formalmente complementação probatória dos relatórios sobre ministros do Supremo. Bastidor/Opinião: Gonet criticou omissões metodológicas da PF envolvendo episódios públicos como contratos de R$ 131 milhões com escritório ligado a familiares de magistrado. Defesa: Os advogados de Lima negam existência de milícia privada e classificam o relatório policial como ilações."
         },
         {
           "id": "2026-12-01-noite--nac--senado-lei-estatais-pl-disputa-camara-motta",
@@ -128007,7 +128034,8 @@
               "pontos": [
                 "Texto aprovado na Câmara em 2022 aguardava momento político favorável no Senado para voltar à pauta.",
                 "Alteração atende tanto a demandas do Centrão quanto à necessidade governista de ampliar espaços de negociação."
-              ]
+              ],
+              "acesso": "Acesso restrito a assinantes."
             },
             {
               "fonte": "O Globo",
@@ -128022,7 +128050,8 @@
               "pontos": [
                 "Clarissa Tércio aparece como plano B preferido pela ala ideológica do PL se Lupion recuar da disputa interna.",
                 "Grupo fixou a última semana de dezembro como prazo limite para fechar o nome de oposição a Motta."
-              ]
+              ],
+              "acesso": "Acesso restrito a assinantes."
             },
             {
               "fonte": "Metrópoles",
@@ -128037,9 +128066,12 @@
               "pontos": [
                 "Declaração sela o distanciamento imediato entre a base governista e a presidência nacional do PL.",
                 "Planalto volta esforços para recompor base parlamentar diretamente com partidos do centro político."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             }
-          ]
+          ],
+          "como_noticiaram": "Nexo Jornal destrincha os dispositivos do PL 2.896/2022 que reduzem a quarentena da Lei das Estatais às vésperas da troca de diretoria em agências reguladoras; O Globo revela as articulações de Sóstenes Cavalcante para lançar Pedro Lupion ou Clarissa Tércio contra Hugo Motta; Metrópoles repercute a resposta irônica de Randolfe Rodrigues às ameaças de obstrução de Valdemar Costa Neto.",
+          "analise": "Fato: O PL 2.896/2022 já passou pela Câmara em 2022 e depende apenas de votação no Senado para flexibilizar indicações políticas em estatais e agências reguladoras a partir de 2027. Bastidor/Opinião: A oposição tenta desgastar Hugo Motta buscando candidatura alternativa do Centrão, enquanto o Planalto descarta qualquer negociação envolvendo anistia do 8 de janeiro. Lacuna: Ainda não há requerimento de urgência protocolado nem data definida no plenário do Senado."
         },
         {
           "id": "2026-12-01-noite--nac--seguranca-tcu-alto-risco-pec-pf-sul-americana",
@@ -128075,7 +128107,8 @@
               "pontos": [
                 "Ausência de dados integrados prejudica ações coordenadas de enfrentamento ao crime organizado em nível nacional.",
                 "Governo federal desembolsou cerca de R$ 18,1 bilhões do total nacional registrado pelo Anuário em 2025."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             },
             {
               "fonte": "Poder360",
@@ -128090,7 +128123,8 @@
               "pontos": [
                 "Desmembramento do Ministério da Justiça consolida nova estrutura ministerial para atuação federal contra facções.",
                 "Promulgação ocorre exatamente dois dias após o anúncio oficial do vice-presidente para o cargo."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             },
             {
               "fonte": "g1",
@@ -128105,7 +128139,8 @@
               "pontos": [
                 "Acordo envolve Brasil, Argentina, Bolívia, Chile, Colômbia, Equador, Guiana, Paraguai, Peru, Suriname, Uruguai e Venezuela.",
                 "Sede funcionará no escritório regional da Interpol na capital argentina."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             },
             {
               "fonte": "Metrópoles",
@@ -128120,9 +128155,12 @@
               "pontos": [
                 "Ação visa cobertura obrigatória de abordagens, buscas pessoais, prisões e emprego da força.",
                 "Câmara de São Paulo já aprovou em primeiro turno mudança na Lei Orgânica ampliando o perfil policial da guarda."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             }
-          ]
+          ],
+          "como_noticiaram": "g1 revela o relatório do TCU incluindo a Política Nacional de Segurança Pública na Lista de Alto Risco (R$ 163,1 bi/ano e falhas estaduais no Sinesp) e registra a assinatura da força-tarefa sul-americana pela PF na Interpol; Poder360 informa a convocação de Davi Alcolumbre para promulgar a PEC 142/2026 na quinta-feira; Metrópoles acompanha ação do MPSP cobrando câmeras corporais na GCM paulistana.",
+          "analise": "Fato: O TCU apontou apagão de dados estaduais e fragilidade no Fundo Nacional de Segurança, exatamente na semana em que o Congresso promulga a PEC 142/2026 criando a pasta assumida por Geraldo Alckmin. Bastidor/Opinião: A força-tarefa sul-americana de 12 países busca responder à transnacionalização de facções antes mesmo da estruturação do novo ministério. Defesa/Lacuna: Governos estaduais e a Prefeitura de SP ainda não apresentaram cronograma vinculante de integração de boletins e câmeras."
         },
         {
           "id": "2026-12-01-noite--nac--energia-edp-leilao-baterias-industria-gas",
@@ -128158,7 +128196,8 @@
               "pontos": [
                 "Desistência retira cerca de 700 MW de projetos previamente habilitados pela companhia portuguesa.",
                 "Consulta pública da Aneel com duas alternativas de rateio segue aberta sem decisão definitiva."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             },
             {
               "fonte": "Poder360",
@@ -128173,9 +128212,12 @@
               "pontos": [
                 "Agentes alegam ainda não terem recebido sequer a definição de suas metas individuais relativas a 2026.",
                 "Entidades condicionam revisões futuras ao monitoramento da Mesa do Biometano coordenada pelo MME."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             }
-          ]
+          ],
+          "como_noticiaram": "Poder360 publica apuração dupla: primeiro detalha a retirada de 700 MW da EDP dos leilões de baterias dos dias 2 e 4 de dezembro devido ao impasse sobre o rateio de encargos entre geradores e consumidores; em seguida repercute a carta de oito associações lideradas pelo IBP ao CNPE rejeitando dobrar a meta de biometano para 1% do gás natural em 2027.",
+          "analise": "Fato: A EDP desistiu oficialmente do certame de armazenamento às vésperas da realização, e entidades como IBP, Abrace e Abividro pedem manutenção da meta de 0,5% no gás natural. Bastidor/Opinião: O setor industrial argumenta que a plataforma oficial de certificados de garantia de origem sequer entrou em operação e que o aumento elevaria custos da siderurgia e química. Lacuna: Falta definição da Câmara sobre o PL 3.716/2026 e deliberação final do CNPE."
         },
         {
           "id": "2026-12-01-noite--nac--mineracao-vale-day-ny-rio-tinto-litio",
@@ -128211,7 +128253,8 @@
               "pontos": [
                 "Mineradora afirma não ter interesse em desfazer-se de ativos nem em realizar IPO de sua divisão de metais básicos agora.",
                 "Produção prevista de cobre sobe para faixa entre 385 mil e 405 mil toneladas já no próximo ano."
-              ]
+              ],
+              "acesso": "Acesso restrito a assinantes."
             },
             {
               "fonte": "Folha de S.Paulo",
@@ -128226,9 +128269,12 @@
               "pontos": [
                 "Aporte de US$ 700 milhões amplia a capacidade da mina Fénix dentro do pacote global de US$ 10 bilhões no setor.",
                 "Setor acompanha oscilações de preço diante da entrada simultânea de novos projetos e mudanças tecnológicas."
-              ]
+              ],
+              "acesso": "Acesso restrito a assinantes."
             }
-          ]
+          ],
+          "como_noticiaram": "Valor Econômico cobre o Vale Day em Nova York destacando o discurso do CEO Gustavo Pimenta de disciplina de capital, corte de US$ 1 bilhão em custos e aposta no cobre até 2040 além da demanda chinesa; Folha de S.Paulo publica reportagem do Financial Times direto do Salar del Hombre Muerto mostrando a meta da Rio Tinto de atingir 200 mil toneladas de lítio até 2028 na América do Sul.",
+          "analise": "Fato: A Vale descartou IPO ou venda de ativos relevantes e reafirmou a meta de chegar a 1 milhão de toneladas de cobre em 2040; a Rio Tinto acelera expansão sul-americana após comprar a Arcadium Lithium. Bastidor/Opinião: A estratégia reflete a corrida ocidental por minerais críticos de transição energética fora da concentração chinesa de refino e diante de travas ambientais na Europa. Lacuna: A viabilidade de retorno segue sensível à oscilação dos preços internacionais de minério de ferro e lítio."
         },
         {
           "id": "2026-12-01-noite--nac--ia-openai-avaliacao-anthropic-criptografia",
@@ -128264,7 +128310,8 @@
               "pontos": [
                 "Abertura de capital da Anthropic superou US$ 100 bilhões mesmo concluída abaixo da expectativa inicial de preço.",
                 "Investidor com participação nas duas empresas apontou a OpenAI como a maior perdedora do movimento."
-              ]
+              ],
+              "acesso": "Acesso restrito a assinantes."
             },
             {
               "fonte": "BBC News Brasil",
@@ -128279,9 +128326,12 @@
               "pontos": [
                 "Protocolos testados protegem desde transferências financeiras até despachos diplomáticos contra futura quebra quântica.",
                 "Avaliação interna integra protocolos de mitigação de riscos antes de liberações de capacidade em modelos de fronteira."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             }
-          ]
+          ],
+          "como_noticiaram": "Folha de S.Paulo traduz apuração do Financial Times revelando que o IPO de US$ 100 bilhões da Anthropic derrubou o apetite de investidores pela rodada de US$ 20 bilhões da OpenAI; BBC News Brasil detalha a pesquisa da própria Anthropic mostrando fragilidade teórica do Claude sobre padrões pós-quânticos ML-KEM e ML-DSA, ouvindo o criptógrafo Chris Peikert para dimensionar o risco real.",
+          "analise": "Fato: A Anthropic abriu capital em novembro captando mais de US$ 100 bilhões, enquanto a OpenAI enfrenta ceticismo de fundos em captação menor; paralelamente, pesquisadores da Anthropic apontaram vulnerabilidade matemática teórica em padrões pós-quânticos. Bastidor/Opinião: Especialistas independentes enfatizam que o algoritmo teórico é lento demais para ameaçar redes bancárias hoje, mas exige revisão preventiva pelo NIST. Lacuna: OpenAI ainda não fechou os termos finais de sua nova rodada."
         },
         {
           "id": "2026-12-01-noite--nac--justica-stf-ricardo-salles-tse-violencia-mulher",
@@ -128317,7 +128367,8 @@
               "pontos": [
                 "Acusações abrangem contrabando, corrupção passiva, prevaricação, advocacia administrativa e organização criminosa.",
                 "Nomeação por Tarcísio de Freitas coloca réu do Supremo à frente da pasta estadual de Justiça e Cidadania."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             },
             {
               "fonte": "ConJur",
@@ -128332,59 +128383,50 @@
               "pontos": [
                 "Corte eleitoral pediu mudança expressa da legislação antes do pleito municipal de 2028.",
                 "Debate opõe proteção integral à mulher e reserva legal na restrição de direitos políticos."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             }
-          ]
+          ],
+          "como_noticiaram": "CartaCapital destaca o desgaste institucional da indicação de Ricardo Salles à Secretaria de Justiça paulista enquanto tramita ação penal da Operação Akuanduba no STF; ConJur analisa tecnicamente a decisão unânime do TSE que estendeu a Lei da Inelegibilidade a condenação por violência doméstica e alerta para eventual invasão de competência legislativa.",
+          "analise": "Fato: Ricardo Salles é réu no STF por crimes ambientais e assumirá a pasta da Justiça de Tarcísio de Freitas; no TSE, o plenário aplicou inelegibilidade por violência contra a mulher e apelou ao Congresso para atualizar a LC 64/1990. Bastidor/Opinião: Juristas no ConJur veem ativismo judicial benéfico na proteção às vítimas, mas temem insegurança jurídica sem lei expressa. Defesa: Aliados de Salles sustentam presunção de inocência e ausência de condenação."
         },
         {
-          "id": "2026-12-01-noite--nac--stj-multa-mcdonalds-consumidor-sac-procon",
+          "id": "2026-12-01-noite--nac--firjan-el-nino-pib-perda-estados",
           "escopo": "nacional",
           "pais": "Brasil",
-          "chapeu": "Mídia Nacional · Direito do Consumidor e STJ",
-          "editoria": "Sociedade & Justiça",
-          "titulo": "STJ mantém multa de R$ 3,19 milhões ao McDonald's por publicidade infantil e julgará exigência de tentativa prévia em SAC",
-          "texto": "4ª Turma reforma decisão do TJSP e valida autuação do Procon-SP baseada na Resolução 163 do Conanda; na próxima semana, Corte Especial decide em recurso repetitivo se consumidor precisa esgotar canais extrajudiciais.",
-          "por_que_importa": "As duas decisões redesenham o equilíbrio regulatório entre grandes fornecedores, órgãos de defesa do consumidor e o acesso direto da população ao Poder Judiciário.",
-          "resumo_visoes": "JOTA destaca a reversão no STJ que responsabilizou a rede Arcos Dourados pela associação de brinquedos colecionáveis do McLanche Feliz ao público infantil, afastando a tese do TJSP de culpa exclusiva das famílias; ConJur detalha a ofensiva jurídica no Tema Repetitivo 1.396 em Minas Gerais e os argumentos constitucionais contra exigir prova de reclamação prévia no SAC ou Procon antes de processar empresas.",
+          "chapeu": "Mídia Nacional · Economia e Clima",
+          "editoria": "Economia",
+          "titulo": "Estudo da Firjan estima que El Niño pode cortar até 1,1% do PIB e gerar perda de R$ 143 bilhões",
+          "texto": "Levantamento econômico sobre as 27 unidades da federação aponta impacto concentrado na agropecuária, na geração de energia e na logística da Amazônia, com Mato Grosso sob risco de recuo de 6,4% no produto estadual.",
+          "por_que_importa": "O choque climático adiciona pressão sobre safra, tarifas de energia elétrica e metas fiscais de 2027 caso o poder público não antecipe investimentos em resiliência e logística.",
+          "como_noticiaram": "Agência Brasil abre com o impacto agregado de R$ 143 bilhões (1,1% do PIB) apurado pela Firjan nos 27 estados, detalhando o peso de 0,82 ponto percentual das lavouras e 0,15 ponto na energia; O Estado de S. Paulo cruza o risco climático com os quase 20 mil focos de incêndio na Amazônia sob efeito do El Niño e a cobrança do STF sobre o plano federal de prevenção.",
+          "resumo_visoes": "Agência Brasil destaca a modelagem setorial da Firjan (lavouras, energia, pecuária e Zona Franca de Manaus) e a vulnerabilidade extrema de Centro-Oeste e Norte; O Estado de S. Paulo enquadra o fenômeno pela ótica ambiental e judicial diante do aumento das queimadas amazônicas.",
+          "analise": "Fato: A simulação da Firjan projeta perda máxima de R$ 143 bilhões no PIB, liderada por Mato Grosso (-6,4%), Piauí (-5,2%) e Maranhão (-3,4%), sem incluir custos de enchentes, incêndios ou saúde pública. Bastidor/Opinião: Entidades empresariais usam a estimativa para cobrar desburocratização de seguros rurais e infraestrutura hídrica. Lacuna: O modelo não precifica o efeito secundário na inflação de alimentos (IPCA) nem na arrecadação estadual de ICMS.",
           "texto_completo": [
-            "Em julgamento marcante para a regulação publicitária no país, a 4ª Turma do Superior Tribunal de Justiça (STJ) reformou acórdão do Tribunal de Justiça de São Paulo (TJSP) e restabeleceu a multa administrativa de R$ 3.192.300,00 aplicada pelo Procon-SP à Arcos Dourados, operadora do McDonald's no Brasil, por publicidade abusiva voltada a crianças. Conforme relata o JOTA, a maioria do colegiado acompanhou o relator Luís Carlos Gambogi — ficando vencido apenas o ministro João Otávio de Noronha.",
-            "Instaurada em 2010 a partir de campanhas do McLanche Feliz, a penalidade havia sido anulada em 2015 pelo tribunal paulista sob o argumento de que caberia exclusivamente aos pais educar os filhos contra apelos consumistas. Na tribuna do STJ, porém, a Procuradoria do Estado de São Paulo, o Instituto Alana e o Ministério Público Federal sustentaram que as peças usavam brinquedos colecionáveis para associar produtos de baixo valor nutricional à diversão e ao pertencimento, violando a Resolução 163/2014 do Conanda mesmo quando os itens podiam ser comprados separadamente.",
-            "Paralelamente à proteção infantil, o STJ se prepara para definir na próxima semana um precedente capaz de afetar milhões de ações cíveis no país. Conforme analisa o ConJur, a Corte Especial julgará o Tema Repetitivo 1.396 (REsp 2.209.304/MG, relatado por Ricardo Villas Bôas Cueva) para fixar se o consumidor precisa comprovar tentativa extrajudicial prévia de solução — junto ao SAC, Procon ou plataforma consumidor.gov.br — antes de ajuizar ação contra empresas.",
-            "A controvérsia teve origem em incidente do TJMG (IRDR nº 91) que passou a extinguir processos sem prova de reclamação anterior, levando o Ministério Público mineiro a recorrer por violação à garantia constitucional de acesso à Justiça. Juristas apontam que exigir o filtro administrativo criaria requisito não previsto em lei federal e contrariaria a própria teoria do desvio produtivo consolidada no STJ."
+            "Um estudo técnico divulgado nesta terça-feira pela Federação das Indústrias do Estado do Rio de Janeiro (Firjan) estima que o atual ciclo do fenômeno climático El Niño pode subtrair até 1,1% do Produto Interno Bruto (PIB) brasileiro, o equivalente a uma perda econômica de R$ 143 bilhões. Segundo a Agência Brasil, a modelagem contempla as 27 unidades federativas e avalia riscos associados a chuvas intensas e concentradas no Sul, elevação acentuada das temperaturas e estiagens severas no Norte e Centro-Oeste.",
+            "Na decomposição setorial do choque, as lavouras respondem pela maior fatia da retração projetada, com impacto de 0,82 ponto percentual sobre o PIB nacional, seguidas pelo setor de energia elétrica (0,15 ponto), pela pecuária e pesca (0,12 ponto) e pelos gargalos logísticos sobre os rios da Amazônia e a Zona Franca de Manaus (0,04 ponto). A Firjan ressalva que o cálculo é conservador porque exclui prejuízos diretos com enchentes urbanas, incêndios florestais e sobrecarga sobre o sistema público de saúde.",
+            "O recorte regional evidencia forte assimetria federativa: o Centro-Oeste aparece como a região mais exposta, com risco de queda de até 2,5% do PIB regional, seguido pelo Nordeste (-2%), Norte (-1,7%), Sudeste (-0,7%) e Sul (-0,5%). Individualmente, Mato Grosso lidera a vulnerabilidade devido ao peso de soja e milho na economia local, com retração estimada de 6,4%, à frente de Piauí (-5,2%), Maranhão (-3,4%), Amazonas (-3%) e Tocantins (-3%).",
+            "As projeções dialogam com o alerta ambiental registrado por O Estado de S. Paulo, segundo o qual a Amazônia já soma quase 20 mil focos de calor neste ciclo sob influência do El Niño, levando o Supremo Tribunal Federal a intimar a União sobre a execução de planos preventivos. Para a indústria fluminense, os números reforçam a urgência de antecipar protocolos de defesa civil, reservação hídrica e mitigação logística antes do pico de estiagem e safra."
           ],
           "aprofundamento": {
-            "contexto": "O julgamento do Tema 1.396 já havia motivado a suspensão nacional de processos semelhantes desde outubro de 2025 e audiências públicas realizadas pelo tribunal em maio de 2026.",
-            "o_que_observar": "Publicação do acórdão integral da 4ª Turma no caso McDonald's e o placar da Corte Especial sobre o Tema Repetitivo 1.396 na próxima semana."
+            "contexto": "Em ciclos anteriores severos do El Niño, o Brasil enfrentou estiagem histórica na calha do rio Negro em Manaus e quebras de safra no Cerrado, pressionando preços internos de alimentos e bandeiras tarifárias de energia.",
+            "o_que_observar": "Revisões do boletim de safra da Conab, evolução dos níveis dos reservatórios hidrelétricos e eventual liberação de crédito extraordinário ou subvenção ao seguro rural no Orçamento de 2027."
           },
           "fontes": [
             {
-              "fonte": "JOTA",
-              "perfil": "Cobertura jurídica especializada",
-              "enfoque": "Voto da 4ª Turma do STJ validando a multa do Procon-SP e afastando tese da culpa exclusiva familiar",
-              "url": "https://www.jota.info/justica/stj-mantem-multa-milionaria-ao-mcdonalds-por-publicidade-abusiva-voltada-a-criancas",
-              "titulo": "STJ mantém multa milionária ao McDonald’s por publicidade abusiva voltada a crianças",
+              "fonte": "Agência Brasil / EBC",
+              "perfil": "Agência pública nacional",
+              "acesso": "Texto completo aberto.",
+              "enfoque": "Detalhamento dos R$ 143 bilhões em perdas potenciais, decomposição por setores e ranking dos estados mais vulneráveis segundo a Firjan",
+              "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/estudo-da-firjan-estima-que-el-nino-pode-reduzir-pib-em-11",
+              "titulo": "Estudo da Firjan estima que El Niño pode reduzir PIB em 1,1%",
               "texto_integral": [
-                "O JOTA narra o embate na tribuna entre os advogados da Arcos Dourados — apoiados por entidades de restaurantes e radiodifusão — e os defensores do Procon-SP e do Instituto Alana.",
-                "Para o Ministério Público Federal, não é razoável exigir das crianças a distinção entre o brinquedo e o alimento nem transferir integralmente às famílias o dever estatal de proteção previsto em lei."
+                "A Federação das Indústrias do Estado do Rio de Janeiro (Firjan) calculou que o fenômeno El Niño pode reduzir o Produto Interno Bruto brasileiro em até 1,1%, representando R$ 143 bilhões em perdas econômicas ao longo das 27 unidades federativas.",
+                "Do recuo estimado, 0,82 ponto percentual decorre de perdas em lavouras, 0,15 ponto do setor energético, 0,12 ponto da pecuária e pesca e 0,04 ponto dos reflexos sobre a Zona Franca de Manaus e a navegação nos rios amazônicos, deixando de fora enchentes, incêndios e saúde. Mato Grosso (-6,4%), Piauí (-5,2%) e Maranhão (-3,4%) concentram os maiores riscos relativos."
               ],
               "pontos": [
-                "Decisão valida aplicação prática da Resolução 163/2014 do Conanda sobre publicidade direcionada a crianças.",
-                "Multa de R$ 3,19 milhões origina-se de processo administrativo aberto pelo órgão paulista em 2010."
-              ]
-            },
-            {
-              "fonte": "ConJur",
-              "perfil": "Portal jurídico especializado",
-              "enfoque": "Impacto do Tema Repetitivo 1.396 sobre o interesse de agir em demandas consumeristas",
-              "url": "https://conjur.com.br/2026-dez-01/tentativa-extrajudicial-previa-junto-ao-sac-do-fornecedor-e-ao-procon/",
-              "titulo": "Tentativa extrajudicial prévia junto ao SAC do fornecedor e ao Procon",
-              "texto_integral": [
-                "O artigo jurídico examina o recurso originado em Minas Gerais que pretende submeter ações de consumo à demonstração prévia de tentativa de acordo em canais do fornecedor ou órgãos públicos.",
-                "Segundo a análise, condições da ação são matéria de processo civil privativa da União e não podem repetir o precedente previdenciário do Tema 350 do STF."
-              ],
-              "pontos": [
-                "Corte Especial do STJ julga na próxima semana tese vinculante que orientará juízes em todo o Brasil.",
-                "Jurisprudência anterior do tribunal reconhece como dano o tempo perdido pelo cliente em atendimentos ineficientes."
+                "Centro-Oeste lidera risco regional (-2,5% do PIB), seguido por Nordeste (-2%) e Norte (-1,7%).",
+                "Estudo não inclui enchentes, queimadas nem gastos adicionais de saúde pública."
               ]
             }
           ]
@@ -128423,7 +128465,8 @@
               "pontos": [
                 "Primeiro Fórum Empresarial Mercosul–UE reúne 900 participantes em Punta del Este antes da reunião presidencial.",
                 "Alemanha alerta que fornecedores europeus enfrentam competição aguda de preços e financiamento chineses."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             },
             {
               "fonte": "Poder360",
@@ -128438,7 +128481,8 @@
               "pontos": [
                 "Promotores apuram uso de dinheiro em espécie sem registro bancário na construção e reforma de imóveis do casal.",
                 "Santiago Peña enfrenta acusações de corrupção passiva agravada, associação criminosa e lavagem de dinheiro."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             },
             {
               "fonte": "CartaCapital",
@@ -128453,9 +128497,12 @@
               "pontos": [
                 "Crise bancária deflagrou ruptura política inédita no Partido Colorado com destituição presidencial em novembro.",
                 "Recuperação integral dos depósitos remanescentes segue condicionada ao avanço dos processos judiciais."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             }
-          ]
+          ],
+          "como_noticiaram": "DW Brasil apresenta dados concretos da agência alemã GTAI sobre o avanço comercial pós-acordo Mercosul–UE e o atrito entre Brasil e Argentina às vésperas da cúpula de Montevidéu; Poder360 e CartaCapital concentram-se na prisão de Leticia Ocampos, ex-primeira-dama paraguaia, no escândalo do Ueno Bank que atingiu 1,8 milhão de depositantes e já levou o ex-presidente Santiago Peña à prisão.",
+          "analise": "Fato: A cúpula de sexta-feira (4) em Montevidéu transfere a presidência do Mercosul do Uruguai para a Argentina; em Assunção, Leticia Ocampos foi presa sob suspeita de lavagem de dinheiro ligada ao Ueno Bank. Bastidor/Opinião: Diplomatas temem que o alinhamento bilateral de Javier Milei com Washington trave novas negociações do bloco. Defesa: A defesa da ex-primeira-dama paraguaia presta esclarecimentos nesta quarta à promotora Silvia González."
         },
         {
           "id": "2026-12-01-noite--int--espanha-feijoo-vitoria-vox-montero",
@@ -128492,7 +128539,8 @@
               "pontos": [
                 "Conservadores precisam do apoio ou abstenção do Vox para alcançar maioria no Parlamento espanhol.",
                 "Discurso de vitória busca equilibrar firmeza na agenda conservadora com previsibilidade econômica para investidores."
-              ]
+              ],
+              "acesso": "Acesso restrito a assinantes."
             },
             {
               "fonte": "BBC World News",
@@ -128507,7 +128555,8 @@
               "pontos": [
                 "Aliança nacional representaria o primeiro papel da extrema direita em um governo espanhol desde 1975.",
                 "PP já mantém acordos regionais com o partido de Abascal em quatro comunidades autônomas."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             },
             {
               "fonte": "Le Monde",
@@ -128522,9 +128571,12 @@
               "pontos": [
                 "Anúncio de saída da política marca o fim do ciclo inaugurado pelo movimento dos Indignados em Madri.",
                 "Desaparecimento eleitoral do Podemos facilitou a vantagem conservadora em múltiplos distritos espanhóis."
-              ]
+              ],
+              "acesso": "Acesso restrito a assinantes."
             }
-          ]
+          ],
+          "como_noticiaram": "Financial Times abre com a promessa de Alberto Núñez Feijóo de encerrar os 'anos sombrios' de Pedro Sánchez e endurecer a política migratória; BBC World News sublinha os limites constitucionais e europeus traçados pelo PP frente às exigências de deportação do Vox; Le Monde foca no colapso da esquerda radical com a renúncia de Irene Montero após o Podemos cair abaixo de 1%.",
+          "analise": "Fato: O PP venceu as legislativas espanholas atingindo 72% das cadeiras necessárias para maioria absoluta e abriu conversas preliminares com o Vox de Santiago Abascal; Irene Montero deixou a política e Sánchez deixará a liderança do PSOE. Bastidor/Opinião: Uma coalizão formal traria a ultradireita ao governo nacional espanhol pela primeira vez desde 1975. Lacuna: Falta definir se o Vox exigirá ministérios ou aceitará apoio parlamentar externo."
         },
         {
           "id": "2026-12-01-noite--int--eua-treasuries-5-por-cento-blackrock-ia",
@@ -128561,7 +128613,8 @@
               "pontos": [
                 "Rendimento da T-note de dois anos saltou na sessão diante da resiliência do mercado de trabalho nos EUA.",
                 "Expectativa de novos aumentos de juros pelo banco central americano encarece o crédito corporativo e soberano."
-              ]
+              ],
+              "acesso": "Acesso restrito a assinantes."
             },
             {
               "fonte": "Financial Times",
@@ -128576,9 +128629,12 @@
               "pontos": [
                 "Reversão ocorre em meio à forte volatilidade que atingiu ações de semicondutores e computação em nuvem em novembro.",
                 "Gestora aposta que ganhos de produtividade com IA superam parcialmente o efeito de juros mais elevados."
-              ]
+              ],
+              "acesso": "Acesso restrito a assinantes."
             }
-          ]
+          ],
+          "como_noticiaram": "Financial Times combina dois sinais opostos de Nova York: de um lado, a alta de 0,11 ponto percentual nos juros dos Treasuries de dois anos após dados fortes de atividade e emprego nos EUA; de outro, a revisão da BlackRock voltando a recomendar compra em ações ligadas à adoção corporativa de inteligência artificial.",
+          "analise": "Fato: O rendimento dos títulos americanos de dois anos atingiu o maior patamar em duas semanas, empurrando mercados emergentes como o Brasil para a defensiva, enquanto a BlackRock reverteu o rebaixamento feito em outubro sobre ações dos EUA. Bastidor/Opinião: Estrategistas da gestora veem a correção recente de tecnologia como ponto de entrada sustentado por lucros reais de IA. Lacuna: A trajetória dos juros de 10 anos perto de 5% dependerá da próxima reunião do Federal Reserve."
         },
         {
           "id": "2026-12-01-noite--int--eua-china-nvidia-jensen-huang-congresso",
@@ -128615,7 +128671,8 @@
               "pontos": [
                 "Executivo reassumiu recentemente a liderança da empresa após crise gerada pela revelação do caso extraconjugal.",
                 "Governo chinês nega qualquer operação de espionagem contra a fabricante americana de semicondutores."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             },
             {
               "fonte": "The Guardian",
@@ -128630,9 +128687,12 @@
               "pontos": [
                 "Washington cita ameaça direta à propriedade intelectual e a deslocamentos de funcionários estrangeiros e locais na China.",
                 "Departamento de Comércio ampliou recentemente restrições ao acesso remoto a servidores de IA por entidades chinesas."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             }
-          ]
+          ],
+          "como_noticiaram": "BBC World News detalha a declaração de defesa de Jensen Huang antes da audiência reservada em duas comissões do Capitólio negando repasse de segredos à suposta espiã chinesa; The Guardian revela o alerta severo e simultâneo de três ministérios do governo Trump às empresas americanas na China sobre risco de confisco e proibição de saída de executivos.",
+          "analise": "Fato: Jensen Huang depôs a portas fechadas no Congresso dos EUA dias após reassumir o comando da Nvidia com respaldo de Trump; simultaneamente, Departamento de Estado, Comércio e Segurança Interna emitiram alerta oficial contra operações na China. Bastidor/Opinião: O episódio evidencia fricção entre a agenda comercial de Trump antes da reunião com Xi Jinping na Flórida e a ala de segurança nacional em Washington. Defesa: Huang sustenta que a venda de chips à cliente Megaspeed seguiu as normas então vigentes."
         },
         {
           "id": "2026-12-01-noite--int--mauritania-naufragio-224-migrantes-canarias",
@@ -128669,9 +128729,12 @@
               "pontos": [
                 "Outros dois naufrágios já haviam matado dezenas de viajantes no litoral do Senegal apenas no mês passado.",
                 "Mais de 8.200 pessoas desembarcaram nas Ilhas Canárias nos doze primeiros dias de novembro segundo a ONU."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             }
-          ]
+          ],
+          "como_noticiaram": "BBC World News baseia a apuração em entrevista direta com a autoridade municipal de Bargny (Senegal), Babacar Seck, confirmando os 224 mortos e 171 sobreviventes, e cruza o episódio com estatísticas recentes do ACNUR sobre a triplicação dos desembarques na rota atlântica para as Ilhas Canárias.",
+          "analise": "Fato: A embarcação partiu da costa senegalesa com 395 pessoas e naufragou próxima a Nouadhibou, na Mauritânia, deixando ao menos 224 mortos confirmados. Bastidor/Opinião: Organizações humanitárias atribuem a escalada letal no Atlântico ao fechamento de rotas terrestres e à ausência de corredores seguros de migração, enquanto o tema alimentou a vitória conservadora na Espanha. Lacuna: Operações costeiras ainda buscam eventuais desaparecidos e investigam os atravessadores responsáveis."
         },
         {
           "id": "2026-12-01-noite--int--india-reforma-parlamento-cota-feminina",
@@ -128708,7 +128771,8 @@
               "pontos": [
                 "Cota feminina de um terço ganha cronograma acelerado dentro do pacote aprovado na Câmara Baixa.",
                 "Aprovação abre caminho para o debate decisivo na Câmara Alta em Nova Délhi."
-              ]
+              ],
+              "acesso": "Acesso restrito a assinantes."
             },
             {
               "fonte": "BBC World News",
@@ -128723,60 +128787,67 @@
               "pontos": [
                 "Capacidade da Câmara Baixa poderá saltar dos atuais 543 deputados para até 850 cadeiras.",
                 "Ministro do Interior Amit Shah refutou acusações de bloqueio ao deslocamento de parlamentares contrários ao texto."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             }
-          ]
+          ],
+          "como_noticiaram": "The New York Times analisa o peso histórico da maior reforma institucional da Índia desde 1971 (expansão para até 850 cadeiras e cota de um terço para mulheres); BBC World News registra o placar de 363 a 166 na Câmara Baixa e o embate ríspido entre Rahul Gandhi e o governo sobre um deputado oposicionista supostamente impedido de voar para votar.",
+          "analise": "Fato: A maioria de dois terços na Câmara Baixa aprovou os três projetos de Narendra Modi que redistribuem distritos eleitorais e instituem cota feminina de 33%. Bastidor/Opinião: Estados do sul indiano, menos populosos e com maior renda, temem perder representação proporcional frente aos estados populosos do norte. Defesa: O Ministério do Interior negou qualquer obstrução ao embarque do parlamentar opositor em Maharashtra."
         },
         {
-          "id": "2026-12-01-noite--int--franca-condenacao-emilie-konig-estado-islamico",
+          "id": "2026-12-01-noite--int--israel-eisenkot-bennett-coalizao-netanyahu",
           "escopo": "internacional",
-          "pais": "França",
-          "chapeu": "Mídia Internacional Traduzida · Justiça e Contraterrorismo",
+          "pais": "Israel",
+          "chapeu": "Mídia Internacional Traduzida · Oriente Médio",
           "editoria": "Internacional",
-          "titulo": "Justiça francesa condena propagandista do Estado Islâmico Émilie König a 16 anos de prisão",
-          "titulo_original": "French ISIS Propagandist Sentenced to 16 Years in Prison",
-          "texto": "Corte especial antiterrorista de Paris considera francesa de 41 anos culpada de conspiração terrorista por atuar como recrutadora e difusora de execuções na Síria antes de ser repatriada em 2022.",
-          "por_que_importa": "A pena severa estabelece marco judicial na França para o julgamento de cidadãs europeias repatriadas dos campos sírios após o colapso territorial do grupo extremista.",
-          "resumo_visoes": "The New York Times registra a sentença de 16 anos proferida contra Émilie König por conspiração voltada ao preparo de atos terroristas após mais de uma década desde sua ida ao Estado Islâmico; BBC World News detalha o julgamento no tribunal especial de Paris, incluindo a admissão de culpa da ré e a avaliação da promotoria sobre seu papel central de recrutamento digital.",
+          "titulo": "Israel: Gadi Eisenkot e Naftali Bennett selam acordo de coalizão para tirar Netanyahu do poder",
+          "titulo_original": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+          "texto": "Pacto entre os partidos Yashar e Beyahad abre caminho para formação de governo minoritário nos próximos dias após eleições de outubro, enquanto primeiro-ministro interino tenta pressionar por novos ataques contra o Irã.",
+          "por_que_importa": "A troca de comando em Jerusalém pode encerrar o mais longo ciclo político de Benjamin Netanyahu e redefinir a estratégia militar de Israel diante do Irã, de Gaza e da Casa Branca.",
+          "como_noticiaram": "The New York Times destaca o anúncio de Gadi Eisenkot de que já reúne os acordos necessários para formar novo governo e conecta a corrida política à disputa de última hora com Benjamin Netanyahu sobre eventuais novos ataques ao Irã; El País detalha a engenharia parlamentar — quatro partidos judeus somando 48 das 120 cadeiras da Knesset, dependendo de apoio externo ultraortodoxo e árabe — e informa que Eisenkot já conversou pela primeira vez com Donald Trump.",
+          "resumo_visoes": "The New York Times enfatiza a janela crítica de dias para a transição e o risco de escalada militar contra Teerã antes da posse; El País foca na fragilidade aritmética do futuro gabinete minoritário de 48 deputados, na inclusão de Avigdor Lieberman e na guinada pragmática de Naftali Bennett.",
+          "analise": "Fato: O partido Yashar (Eisenkot) fechou pacto com o Beyahad (Bennett), juntando-se a outros dois partidos de oposição para somar 48 assentos na Knesset, cinco a menos que o bloco de Netanyahu após o pleito de outubro, exigindo apoio de parlamentares ultraortodoxos e ao menos uma legenda árabe. Bastidor/Opinião: Segundo o NYT, Netanyahu tenta forçar uma ofensiva contra o Irã antes de perder o cargo, enquanto Trump e Eisenkot já abriram canal direto. Defesa/Lacuna: Netanyahu não abriu mão de tentar travar a votação no plenário e ainda não está claro se os partidos árabes e ultraortodoxos sustentarão o Executivo minoritário após a posse.",
           "texto_completo": [
-            "Um tribunal penal especial de Paris condenou a cidadã francesa Émilie König, de 41 anos, a 16 anos de prisão pelo crime de conspiração terrorista criminosa em razão de seu papel como uma das principais propagandistas e recrutadoras do Estado Islâmico (EI). A sentença, divulgada entre segunda e terça-feira na capital francesa, encerra um dos processos mais emblemáticos envolvendo cidadãs europeias que viajaram para zonas de guerra no Oriente Médio na última década.",
-            "Segundo o The New York Times e a BBC World News, König deixou a França em 2013 rumo à Síria após se converter ao islamismo na adolescência, abandonando dois filhos no país e casando-se posteriormente com quatro militantes diferentes do grupo extremista, com quem teve outros três filhos. Especialmente entre 2013 e 2014, ela manteve presença intensa nas redes sociais exibindo armamentos, exaltando atentados e difundindo vídeos de decapitações produzidos pelo Estado Islâmico.",
-            "Durante a audiência em Paris, os procuradores descreveram König como 'recrutadora, casamenteira, influenciadora e propagandista zelosa' da organização terrorista, ressaltando seu peso na atração de outros jovens francófonos ao califado autoproclamado. A defesa havia pedido clemência aos magistrados sob o argumento de que a mãe de cinco filhos estaria desradicalizada desde sua repatriação do campo curdo de al-Roj, no norte da Síria, em 2022, período em que permaneceu sob custódia.",
-            "Apesar de a ré ter admitido durante o julgamento que fora 'uma terrorista' no passado, o colegiado de juízes rejeitou o pedido de redução mais branda da pena e destacou na sentença a necessidade de sancionar a gravidade concreta de sua atuação prolongada na propaganda armada do grupo."
+            "Os líderes oposicionistas Gadi Eisenkot (partido Yashar) e Naftali Bennett (Beyahad) selaram nesta terça-feira um acordo de coalizão decisivo que abre caminho para a formação de um novo governo em Israel sem o primeiro-ministro Benjamin Netanyahu. Segundo o The New York Times e o El País, a votação de confiança na Knesset e a transição de poder podem ocorrer já nos próximos dias, encerrando o impasse parlamentar aberto pelas eleições legislativas de outubro.",
+            "Conforme detalha o jornal espanhol El País, o bloco liderado por Eisenkot — que já havia fechado entendimentos com outros dois partidos oposicionistas, incluindo o do veterano direitista Avigdor Lieberman — soma 48 das 120 cadeiras do Parlamento, cinco a menos que a atual base de Netanyahu com siglas ultraortodoxas e ultranacionalistas. Como Netanyahu perdeu a maioria absoluta em outubro e não consegue montar novo gabinete, Eisenkot busca viabilizar um Executivo minoritário com apoio parlamentar externo de uma legenda ultraortodoxa e ao menos um partido árabe antes do prazo de domingo.",
+            "Naftali Bennett, ex-chefe de gabinete de Netanyahu que governou brevemente Israel há cinco anos, resistia a integrar o gabinete minoritário por preferir um governo de unidade nacional com o Likud, mas cedeu para destravar a saída do atual premiê. Vazamentos publicados pela imprensa israelense apontam Lieberman como cotado para o Ministério da Defesa e confirmam que o provável próximo primeiro-ministro já manteve seu primeiro contato telefônico com o presidente americano Donald Trump.",
+            "Em reportagem paralela, o The New York Times adverte que a transição corre contra o relógio geopolítico: enquanto Eisenkot acelera a troca de comando em Jerusalém, Netanyahu pressiona setores militares e aliados por novos ataques contra o Irã antes de deixar o posto. A queda do premiê israelense alteraria imediatamente o cálculo estratégico de Washington e das potências europeias no Oriente Médio."
           ],
           "aprofundamento": {
-            "contexto": "A França foi um dos países europeus mais atingidos pela partida de nacionais para a Síria e pelo subsequente ciclo de atentados em Paris e Nice, adotando processos centralizados em cortes antiterroristas após repatriações.",
-            "o_que_observar": "Eventual recurso da defesa de König e o impacto da dosimetria de 16 anos sobre outros julgamentos pendentes de repatriadas de al-Roj."
+            "contexto": "As eleições de outubro deixaram a Knesset fragmentada, retirando de Netanyahu a maioria de 61 assentos, mas também sem maioria automática para a oposição tradicional sem o voto de partidos árabes ou ultraortodoxos.",
+            "o_que_observar": "Votação de investidura na Knesset até o início da próxima semana, eventual reação de Netanyahu no gabinete de segurança quanto ao Irã e termos exatos da abstenção ou apoio externo das bancadas árabes."
           },
           "fontes": [
             {
               "fonte": "The New York Times",
-              "perfil": "Diário americano de referência",
-              "enfoque": "Condenação de 16 anos em Paris por conspiração para preparo de atos terroristas",
-              "url": "https://www.nytimes.com/2026/12/01/world/europe/france-emilie-konig-isis.html",
-              "titulo": "Propagandista francesa do Estado Islâmico é condenada a 16 anos de prisão",
+              "perfil": "Diário americano de referência, centro-esquerda",
+              "acesso": "Acesso restrito a assinantes.",
+              "enfoque": "Anúncio de Eisenkot sobre acordos de coalizão, prazo de dias para a troca de governo e disputa simultânea com Netanyahu em torno de novos ataques ao Irã",
+              "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+              "titulo": "Eisenkot de Israel se prepara para formar novo governo sem Netanyahu",
               "texto_integral": [
-                "O New York Times informa que Émilie König, que deixou a França há mais de uma década para integrar o Estado Islâmico, foi considerada culpada em Paris por conspiração terrorista.",
-                "A decisão judicial reforça a linha rigorosa dos tribunais franceses diante de integrantes que exerceram funções de mobilização internacional do grupo."
+                "Gadi Eisenkot anunciou nesta terça-feira ter fechado os acordos de coalizão com partidos contrários ao primeiro-ministro Benjamin Netanyahu, indicando que a votação parlamentar e a transição de governo podem ocorrer em questão de dias.",
+                "Em análise complementar, o The New York Times relata que a aceleração do pacto oposicionista ocorre enquanto Netanyahu tenta articular apoio para novos ataques contra o Irã antes de eventual saída do poder."
               ],
               "pontos": [
-                "Tribunal considerou provada a participação ativa de König no aparato de comunicação e recrutamento extremista.",
-                "Condenação de 16 anos responde às diretrizes penais aplicadas pela corte antiterrorista parisiense."
+                "Votação de confiança na Knesset pode ocorrer em poucos dias.",
+                "Disputa interna contrapõe transição imediata e pressão de Netanyahu por ataque ao Irã."
               ]
             },
             {
-              "fonte": "BBC World News",
-              "perfil": "Emissora pública britânica",
-              "enfoque": "Detalhes do julgamento, repatriação do campo de al-Roj em 2022 e argumentação do colegiado",
-              "url": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss",
-              "titulo": "Mãe francesa é condenada a 16 anos por papel como propagandista do Estado Islâmico",
+              "fonte": "El País",
+              "perfil": "Diário espanhol de referência, centro-esquerda",
+              "acesso": "Acesso parcial / cadastro gratuito.",
+              "enfoque": "Aritmética de 48 cadeiras na Knesset, negociação com partidos árabes e ultraortodoxos, papel de Avigdor Lieberman e primeiro telefonema de Eisenkot com Trump",
+              "url": "https://elpais.com/internacional/2026-12-01/eisenkot-y-bennett-anuncian-un-acuerdo-de-coalicion-para-formar-gobierno-en-israel.html",
+              "titulo": "Eisenkot sela acordo-chave para tirar Netanyahu do governo em Israel",
               "texto_integral": [
-                "A BBC descreve o relato dos procuradores sobre a atuação de König entre 2013 e 2014 publicando imagens com armas e vídeos de execuções para atrair recrutas ao Estado Islâmico.",
-                "Embora sua defesa tenha alegado desradicalização desde o retorno da Síria em 2022, os juízes afirmaram ser indispensável punir a gravidade da conduta."
+                "O acordo entre o partido Yashar, de Gadi Eisenkot, e o Beyahad, de Naftali Bennett, completa a frente das quatro legendas judaicas de oposição que somam 48 deputados dos 120 da Knesset, viabilizando um governo minoritário com sustentação de uma legenda ultraortodoxa e pelo menos uma árabe.",
+                "Segundo o El País, Bennett preferia inicialmente um governo de unidade nacional com o Likud, mas aceitou o pacto após a recusa dos aliados de Netanyahu em ceder, enquanto o provável novo premiê realizou sua primeira conversa com Donald Trump."
               ],
               "pontos": [
-                "Ré admitiu diante dos juízes franceses seu passado terrorista durante a permanência na Síria.",
-                "Acusação apontou seu papel múltiplo como influenciadora e articuladora de casamentos dentro da organização."
+                "Quatro partidos oposicionistas somam 48 cadeiras e dependem de apoio externo árabe e ultraortodoxo.",
+                "Avigdor Lieberman é cotado para a Defesa no novo gabinete."
               ]
             }
           ]
@@ -128816,60 +128887,99 @@
               "pontos": [
                 "Designação formal ocorre semanas antes da edição de janeiro do encontro anual de Davos.",
                 "Decisão encerra especulações sobre o retorno de Lagarde à política eleitoral doméstica na França."
-              ]
+              ],
+              "acesso": "Acesso restrito a assinantes."
             }
-          ]
+          ],
+          "como_noticiaram": "Le Monde destaca que a iminente eleição de Christine Lagarde para presidir o Fórum Econômico Mundial em Davos na sexta-feira (4) encerra praticamente qualquer especulação sobre uma candidatura sua ao Eliseu em 2027; a cobertura brasileira repercute despachos internacionais confirmando a votação iminente no conselho suíço.",
+          "analise": "Fato: O conselho do Fórum de Davos vota nesta sexta-feira (4) a indicação da atual presidente do Banco Central Europeu para comandar a entidade na Suíça. Bastidor/Opinião: A decisão retira do tabuleiro eleitoral francês de 2027 uma das figuras centrais do campo moderado às vésperas do fim da era Macron e antecipa a disputa europeia pela sucessão no BCE. Lacuna: A formalização depende ainda da reunião do conselho e do anúncio sobre a transição de mandato no BCE."
         },
         {
-          "id": "2026-12-01-noite--int--libano-franca-bassam-al-hassan-armas-quimicas",
+          "id": "2026-12-01-noite--int--eua-morre-warren-buffett-96-anos-berkshire",
           "escopo": "internacional",
-          "pais": "Líbano & França",
-          "chapeu": "Mídia Internacional Traduzida · Justiça Internacional",
-          "editoria": "Internacional",
-          "titulo": "Líbano entregará à França ex-general sírio Bassam Al-Hassan, acusado de envolvimento em ataques com armas químicas",
-          "titulo_original": "Le Liban va livrer à la France l’ancien général syrien Bassam Al-Hassan, accusé d’être impliqué dans des attaques chimiques",
-          "texto": "Detido na semana passada em Beirute após fugir da queda do regime de Bashar al-Assad, ex-comandante responde na Justiça francesa desde novembro de 2023 por cumplicidade em crimes de guerra e contra a humanidade.",
-          "por_que_importa": "A cooperação judicial entre Beirute e Paris marca passo raro na responsabilização penal efetiva da alta cúpula militar do antigo regime sírio fora do Oriente Médio.",
-          "resumo_visoes": "Le Monde revela que o Líbano vai extraditar para a França o ex-general sírio Bassam Al-Hassan, processado em Paris desde 2023 ao lado de Bashar al-Assad por crimes de guerra envolvendo armas químicas; The New York Times acrescenta que o militar havia fugido da Síria após o colapso do regime Assad e também está ligado ao desaparecimento de um jornalista americano em 2012.",
+          "pais": "Estados Unidos",
+          "chapeu": "Mídia Internacional Traduzida · Finanças Globais",
+          "editoria": "Economia",
+          "titulo": "Morre Warren Buffett aos 96 anos, o 'Oráculo de Omaha' que moldou o capitalismo financeiro moderno",
+          "titulo_original": "Warren Buffett: Oracle of Omaha dies",
+          "texto": "Berkshire Hathaway anuncia morte tranquila do investidor e filantropo quase um ano após sua aposentadoria do cargo de CEO; sucessor Greg Abel e empresários globais, incluindo brasileiros como Jorge Paulo Lemann, lamentam o fim de uma era.",
+          "por_que_importa": "Desaparece a figura mais influente do investimento em valor (value investing) no último século, cuja filosofia de governança e alocação de capital serviu de referência a fundos, bancos e grandes grupos industriais do mundo inteiro.",
+          "como_noticiaram": "Deutsche Welle traça o perfil biográfico desde a infância em Omaha e os princípios de investir apenas em negócios compreensíveis; Financial Times sublinha o impacto histórico na cultura corporativa americana e nos mercados globais; g1 e Folha de S.Paulo reproduzem a carta de despedida do sucessor Greg Abel e as homenagens de Bill Gates e Tim Cook, enquanto o Valor Econômico registra a repercussão entre empresários brasileiros como Jorge Paulo Lemann.",
+          "resumo_visoes": "Deutsche Welle e BBC destacam os hábitos modestos e a longevidade de seis décadas na Fortune 500; Financial Times e Folha enfatizam o legado institucional e o peso simbólico do 'Oráculo de Omaha' em Wall Street; g1 e Valor concentram-se na transição consolidada para Greg Abel e nas reações do empresariado.",
+          "analise": "Fato: A Berkshire Hathaway comunicou nesta terça-feira (1º) que Warren Buffett morreu 'em paz' aos 96 anos; ele havia se aposentado do comando executivo no fim de 2025, após mais de seis décadas transformando uma antiga fábrica têxtil em conglomerado de 367 mil funcionários. Bastidor/Opinião: Executivos e investidores de várias gerações destacam que sua transição para Greg Abel — ao seu lado há 27 anos — já estava pacificada, evitando choque de sucessão. Lacuna: Resta acompanhar o cronograma de liquidação filantrópica de sua participação remanescente junto às fundações familiares e à Fundação Gates.",
           "texto_completo": [
-            "As autoridades do Líbano decidiram entregar à Justiça da França o ex-general sírio Bassam Al-Hassan, preso na semana passada em Beirute após fugir da Síria com o colapso do regime de Bashar al-Assad. Segundo revelou nesta terça-feira o jornal francês Le Monde, o militar é processado pela Justiça de Paris desde novembro de 2023 — ao lado de outros ex-dirigentes de Damasco, incluindo o próprio Assad — por cumplicidade em crimes de guerra e crimes contra a humanidade ligados ao emprego de armas químicas durante o conflito sírio.",
-            "De acordo com o The New York Times, a detenção em território libanês representa uma das capturas de mais alto perfil de quadros militares do antigo regime desde a queda de Damasco. Além dos bombardeios químicos ocorridos há mais de uma década sob apuração de juízes franceses de instrução especializada, Bassam Al-Hassan também foi vinculado por investigadores ao desaparecimento de um jornalista norte-americano na Síria em 2012.",
-            "Os processos abertos em Paris apoiam-se no princípio de jurisdição universal e na presença de vítimas e denunciantes com nacionalidade ou residência na França, permitindo a emissão de mandados internacionais de prisão contra responsáveis pelos ataques de gás sarin e cloro na região de Ghouta e em outras localidades sírias.",
-            "A confirmação da entrega à França ilustra o esforço diplomático e judicial de governos europeus e do novo equilíbrio político em Beirute para evitar que ex-comandantes das forças de segurança sírias encontrem refúgio definitivo em países vizinhos após o esfacelamento da antiga estrutura de poder em Damasco."
+            "O megainvestidor e filantropo americano Warren Buffett morreu nesta terça-feira (1º), aos 96 anos, informou em comunicado oficial a Berkshire Hathaway, conglomerado do qual era presidente emérito após ter deixado o cargo de diretor-executivo no fim de 2025. Segundo a nota divulgada pela companhia, o empresário conhecido mundialmente como o 'Oráculo de Omaha' morreu 'em paz', encerrando mais de seis décadas de protagonismo ininterrupto nos mercados financeiros globais.",
+            "Nascido em 30 de agosto de 1930 em Omaha, no estado de Nebraska, Buffett transformou na década de 1960 uma fabricante têxtil em dificuldades em uma das maiores holdings do planeta — hoje com mais de 367 mil funcionários em subsidiárias que vão de seguros e ferrovias a energia e bens de consumo. Conforme recordam a Deutsche Welle e a BBC News Brasil, sua filosofia de 'investimento em valor', herdada de Benjamin Graham e lapidada com o sócio Charlie Munger, privilegiou participações de longo prazo em empresas sólidas como Coca-Cola, American Express, The Washington Post e Apple, sempre aliada a hábitos pessoais notavelmente modestos.",
+            "Atual CEO da Berkshire Hathaway e sucessor de Buffett após trabalhar 27 anos a seu lado, Greg Abel divulgou nesta noite uma carta de despedida aos acionistas e funcionários. 'A história registrará Warren como o maior investidor de todos os tempos. Aqueles que o conheceram, pessoalmente ou por meio de suas cartas, se lembrarão de algo mais raro: um homem que nunca deixou de aprender e de ensinar', escreveu Abel, ressaltando o papel pedagógico das célebres assembleias anuais em Omaha.",
+            "A morte provocou reação imediata entre líderes empresariais e investidores em todo o mundo, relatada por Financial Times, Folha de S.Paulo e Valor Econômico. Bill Gates, Tim Cook e executivos brasileiros como Jorge Paulo Lemann — amigo próximo e parceiro em grandes aquisições globais — prestaram homenagem ao legado de Buffett, que também se comprometeu a destinar quase toda sua fortuna pessoal à filantropia."
           ],
           "aprofundamento": {
-            "contexto": "Em 2023 e 2024, magistrados franceses haviam expedido mandados de captura contra altos comandantes do aparato militar sírio pelo uso de armamento químico proibido contra populações civis.",
-            "o_que_observar": "Data de transferência de Al-Hassan de Beirute para Paris, formalização do indiciamento diante dos juízes franceses e eventuais pedidos paralelos de colaboração dos Estados Unidos."
+            "contexto": "Buffett assumiu a liderança executiva mais longeva da história da lista Fortune 500 e preparou por anos uma sucessão descentralizada na Berkshire Hathaway sob comando operacional de Greg Abel.",
+            "o_que_observar": "Comportamento das ações da Berkshire Hathaway na abertura de Nova York nesta quarta-feira (2) e detalhamento das disposições testamentárias voltadas à doação de suas ações classe A."
           },
           "fontes": [
             {
-              "fonte": "Le Monde",
-              "perfil": "Diário de referência francês",
-              "enfoque": "Decisão de extradição pelo Líbano e processo de novembro de 2023 na França por armas químicas",
-              "url": "https://www.lemonde.fr/international/article/2026/12/01/le-liban-va-livrer-a-la-france-l-ancien-general-syrien-bassam-al-hassan-accuse-d-etre-implique-dans-des-attaques-chimiques_6817274_3210.html",
-              "titulo": "Líbano vai entregar à França o ex-general sírio Bassam Al-Hassan, acusado de envolvimento em ataques químicos",
+              "fonte": "Deutsche Welle",
+              "perfil": "Emissora pública alemã, centro",
+              "acesso": "Texto completo aberto.",
+              "enfoque": "Trajetória biográfica do 'Oráculo de Omaha', infância empreendedora em Nebraska e transformação da Berkshire Hathaway ao longo de seis décadas",
+              "url": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-top-1022-xml-mrss",
+              "titulo": "Warren Buffett: Oráculo de Omaha morre aos 96 anos",
               "texto_integral": [
-                "O Le Monde informa que Al-Hassan foi detido na última semana na capital libanesa e será transferido às autoridades francesas no âmbito da ação penal aberta há três anos em Paris.",
-                "A investigação abrange cúmplices de alto escalão de Bashar al-Assad acusados de crimes contra a humanidade e de guerra."
+                "Warren Buffett, nascido em Omaha em 1930, revelou tino comercial ainda na infância e assumiu na vida adulta a então decadente fábrica têxtil Berkshire Hathaway, convertendo-a em veículo de investimentos de alcance global.",
+                "Fiel à regra de só investir em negócios cujo funcionamento compreendia integralmente, consolidou participações históricas no Washington Post, Coca-Cola, American Express e Gillette até sua aposentadoria da presidência executiva no fim de 2025."
               ],
               "pontos": [
-                "Militar responde na França desde novembro de 2023 por ataques químicos perpetrados na guerra civil síria.",
-                "Captura ocorreu em Beirute quase um ano após a fuga da antiga cúpula de segurança de Damasco."
+                "Em seis décadas, transformou empresa têxtil em conglomerado global da Fortune 500.",
+                "Manteve estilo de vida modesto e filosofia de investimento de longo prazo."
               ]
             },
             {
-              "fonte": "The New York Times",
-              "perfil": "Diário americano de referência",
-              "enfoque": "Fuga da Síria após queda do regime Assad e ligação com desaparecimento de jornalista americano",
-              "url": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
-              "titulo": "Líbano prende ex-general sírio acusado de ataques com armas químicas",
+              "fonte": "Financial Times",
+              "perfil": "Imprensa financeira britânica, centro",
+              "acesso": "Acesso restrito a assinantes.",
+              "enfoque": "Impacto institucional da morte de Buffett sobre Wall Street, a cultura de acionistas e o futuro da Berkshire Hathaway sob Greg Abel",
+              "url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
+              "titulo": "Warren Buffett, lendário investidor americano, morre aos 96 anos",
               "texto_integral": [
-                "O New York Times aponta que Bassam Al-Hassan deixou a Síria após a derrocada do governo de Bashar al-Assad, refugiando-se no vizinho Líbano antes de ser localizado e preso.",
-                "Além do processo químico conduzido em Paris, o ex-general foi associado ao sequestro e desaparecimento de um jornalista dos Estados Unidos em 2012."
+                "O Financial Times destaca que a morte de Warren Buffett encerra uma era singular nos mercados dos Estados Unidos, marcada por sua autoridade moral sobre a governança corporativa e sua capacidade de atrair dezenas de milhares de investidores às reuniões anuais em Omaha.",
+                "O jornal observa que o conglomerado entra nesta nova etapa com sucessão já consolidada em torno de Greg Abel e sólida reserva de caixa."
               ],
               "pontos": [
-                "Caso mobiliza simultaneamente interesses da Justiça europeia e de investigações de Washington.",
-                "Prisão em Beirute encerra meses de paradeiro incerto de um dos principais assessores militares do antigo regime."
+                "Morte encerra era histórica da Berkshire Hathaway e do value investing.",
+                "Transição executiva para Greg Abel já havia sido implementada no fim de 2025."
+              ]
+            },
+            {
+              "fonte": "g1",
+              "perfil": "Portal nacional de notícias, centro",
+              "acesso": "Texto completo aberto.",
+              "enfoque": "Íntegra dos principais trechos da carta de despedida divulgada pelo CEO sucessor Greg Abel",
+              "url": "https://g1.globo.com/economia/noticia/2026/12/01/veja-a-carta-do-ceo-da-berkshire-hathaway-sobre-a-morte-de-warren-buffett.ghtml",
+              "titulo": "'Um homem que nunca deixou de aprender e de ensinar': sucessor de Warren Buffett divulga carta de despedida",
+              "texto_integral": [
+                "O presidente da Berkshire Hathaway, Greg Abel, publicou carta homenageando o mentor após trabalhar 27 anos ao seu lado, definindo Warren Buffett como 'o maior investidor de todos os tempos' e destacando sua vocação didática.",
+                "O comunicado oficial da companhia confirmou que o presidente emérito faleceu em paz nesta terça-feira aos 96 anos."
+              ],
+              "pontos": [
+                "Carta de Greg Abel enfatiza cartas anuais aos acionistas e vocação de ensino.",
+                "Sucessor trabalhou por 27 anos ao lado do fundador."
+              ]
+            },
+            {
+              "fonte": "BBC News Brasil",
+              "perfil": "Emissora pública internacional em português, centro",
+              "acesso": "Texto completo aberto.",
+              "enfoque": "Dimensão de suas empresas com mais de 367 mil funcionários e o contraste entre sua fortuna bilionária e hábitos austeros",
+              "url": "https://www.bbc.com/portuguese/articles/cr1ew469x1pyo?at_medium=RSS&at_campaign=rss",
+              "titulo": "Warren Buffett, 'sábio' dos investimentos e magnata de hábitos modestos, morre aos 96 anos",
+              "texto_integral": [
+                "A BBC News Brasil ressalta que o conglomerado Berkshire Hathaway e suas subsidiárias empregam mais de 367 mil trabalhadores em diversos setores ao redor do planeta.",
+                "A reportagem rememora o recorde de Buffett como o diretor-executivo mais longevo de uma empresa da lista Fortune 500 e sua rotina simples em Omaha."
+              ],
+              "pontos": [
+                "Conglomerado reúne mais de 367 mil funcionários ao redor do mundo.",
+                "Recordista de longevidade no comando de uma companhia da Fortune 500."
               ]
             }
           ]
@@ -128909,9 +129019,12 @@
               "pontos": [
                 "Êxodo recente retirou aproximadamente um quarto de toda a população do território venezuelano.",
                 "Líder oposicionista coloca estabilidade monetária e geração de empregos no centro do projeto pós-Maduro."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             }
-          ]
+          ],
+          "como_noticiaram": "The Guardian acompanha em Caracas o primeiro grande comício universitário de María Corina Machado desde seu retorno do exílio no Panamá em outubro, detalhando a convocação aos 8 milhões de venezuelanos no exterior e as promessas de estabilização econômica e despartidarização militar.",
+          "analise": "Fato: Diante de plateia estudantil na capital venezuelana, Machado apresentou metas de reconstrução para atrair cerca de um quarto da população que emigrou na última década e prometeu reformar as Forças Armadas. Bastidor/Opinião: O movimento busca legitimar sua liderança popular na transição política tutelada por Washington, enquanto o governo interino local anuncia indultos parciais a manifestantes presos. Lacuna: Não há ainda calendário eleitoral definitivo nem garantias de anistia econômica ampla."
         },
         {
           "id": "2026-12-01-noite--int--eua-senado-chuck-schumer-lideranca-democrata",
@@ -128948,7 +129061,8 @@
               "pontos": [
                 "Parlamentar de Nova York lidera os democratas no Senado desde 2017 e atua no Congresso federal desde 1981.",
                 "Van Hollen declarou aceitar e respeitar a decisão tomada em voto fechado pelos colegas de bancada."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             },
             {
               "fonte": "Financial Times",
@@ -128963,7 +129077,8 @@
               "pontos": [
                 "Compromisso busca cicatrizar a divisão entre o centro partidário e a ala reformista antes da posse em janeiro.",
                 "Maioria democrata no Senado altera radicalmente a margem de manobra legislativa do governo Trump."
-              ]
+              ],
+              "acesso": "Acesso restrito a assinantes."
             },
             {
               "fonte": "Deutsche Welle",
@@ -128978,9 +129093,12 @@
               "pontos": [
                 "Treze senadores recém-eleitos participaram pela primeira vez da escolha da chefia da bancada.",
                 "Reeleição frustrou parlamentares que defendiam um rosto mais jovem rumo à sucessão presidencial de 2028."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             }
-          ]
+          ],
+          "como_noticiaram": "Al Jazeera informa o placar secreto de 38 a 12 na vitória de Chuck Schumer sobre Chris Van Hollen e resume sua trajetória desde 2017; Financial Times foca na promessa de 'populismo econômico' feita para conter a ala progressista; Deutsche Welle mapeia o novo comando das duas Casas do Congresso que toma posse em janeiro.",
+          "analise": "Fato: Schumer derrotou Van Hollen por 38 votos a 12 e comandará a nova maioria democrata de 56 a 44 no Senado a partir de janeiro de 2027, ao lado de Hakeem Jeffries na Câmara. Bastidor/Opinião: Apesar da pressão de novos senadores progressistas por renovação geracional, a bancada optou pela experiência legislativa para enfrentar a Casa Branca nas sabatinas e comissões. Lacuna: Falta testar a coesão entre moderados e progressistas na pauta tributária dos primeiros cem dias."
         },
         {
           "id": "2026-12-01-noite--int--turquia-eua-otan-s400-cacas-f35",
@@ -129017,7 +129135,8 @@
               "pontos": [
                 "Retirada turca do programa em 2019 motivou bloqueios financeiros e de exportação à indústria bélica de Ancara.",
                 "Administração americana também pediu ao Congresso em setembro aval para venda de 48 F-35 à Arábia Saudita."
-              ]
+              ],
+              "acesso": "Texto completo aberto."
             },
             {
               "fonte": "Folha de S.Paulo",
@@ -129032,9 +129151,12 @@
               "pontos": [
                 "Acordo informal depende agora de mecanismos práticos de retirada ou neutralização das baterias russas em solo turco.",
                 "Sinalização reforça alinhamento estratégico no flanco sudeste da aliança atlântica."
-              ]
+              ],
+              "acesso": "Acesso restrito a assinantes."
             }
-          ]
+          ],
+          "como_noticiaram": "Al Jazeera relata o anúncio de Donald Trump na Casa Branca após reunião com o presidente do Azerbaijão, detalhando o impasse das sanções CAATSA desde 2019 e a forte objeção de Israel à venda de caças F-35 à Turquia; Folha de S.Paulo destaca o impacto geopolítico sobre a OTAN e o afastamento bélico de Ancara em relação a Moscou.",
+          "analise": "Fato: Trump afirmou publicamente que a Turquia concordou em abrir mão do sistema russo S-400 para ser reintegrada ao programa de compra dos caças F-35 americanos. Bastidor/Opinião: A reaproximação militar redesenha o flanco sul da OTAN e gera resistência imediata em Jerusalém, que teme perda de superioridade aérea regional. Defesa/Lacuna: O governo turco ainda não detalhou oficialmente o destino físico das baterias S-400 nem o Congresso dos EUA aprovou o levantamento das sanções."
         }
       ],
       "jornais": {
@@ -129165,7 +129287,8 @@
                   "Edson Fachin afirma que o plenário do STF definirá ainda neste ano a relatoria definitiva das investigações sobre o Banco Master."
                 ]
               }
-            ]
+            ],
+            "url_pdf": "https://drive.google.com/file/d/1uU8yubye28BuQKBogRn7cdn_qrzrNoDg/view"
           },
           {
             "jornal": "O Estado de S. Paulo",
@@ -129286,7 +129409,8 @@
                   "Capital paulista teve 57 homicídios dolosos em outubro, mais que o dobro do registrado no mesmo mês de 2025."
                 ]
               }
-            ]
+            ],
+            "url_pdf": "https://drive.google.com/file/d/1f1CorrE_KBPwAyuYsuvzxgTnPhWlczyc/view"
           },
           {
             "jornal": "O Globo",
@@ -129407,7 +129531,8 @@
                   "Estudos conjuntos da OpenAI e do MIT apontam que bots afetivos ampliam isolamento e dependência após alívio inicial."
                 ]
               }
-            ]
+            ],
+            "url_pdf": "https://drive.google.com/file/d/1fv_DAlUcOscGlAiMjOrB_U89UM3koBE0/view"
           },
           {
             "jornal": "Valor Econômico",
@@ -129528,7 +129653,8 @@
                   "Espanha abre calendário eleitoral europeu que levará França, Itália e Polônia às urnas nos próximos 12 meses."
                 ]
               }
-            ]
+            ],
+            "url_pdf": "https://drive.google.com/file/d/1NaynhFYPuqxhFsX6cw7MdBGyRdAJ27ls/view"
           },
           {
             "jornal": "Financial Times",
@@ -129649,7 +129775,8 @@
                   "Panamá une-se a EUA e Arábia Saudita contra cobrança obrigatória de carbono na Organização Marítima Internacional."
                 ]
               }
-            ]
+            ],
+            "url_pdf": "https://drive.google.com/file/d/1kGnKHtWvZH8UL2cZh6EJZ6NF44L72o0u/view"
           },
           {
             "jornal": "The Washington Post",
@@ -129770,7 +129897,8 @@
                   "Familiares de vítimas em Manila acompanham declaração de inocência de Rodrigo Duterte no início do processo em Haia."
                 ]
               }
-            ]
+            ],
+            "url_pdf": "https://drive.google.com/file/d/1dpB-AUm8opnA7VzepeOX1wNjdVVr-Cu2/view"
           },
           {
             "jornal": "The Guardian",
@@ -129891,7 +130019,8 @@
                   "Aliança empresarial se organiza para blindar proteções do Equality Act de 2010 contra ameaças eleitorais da direita."
                 ]
               }
-            ]
+            ],
+            "url_pdf": "https://drive.google.com/file/d/1p75Kt4m3HjHPGbZ1P3gmM4rL0psbysEK/view"
           },
           {
             "jornal": "The Times UK",
@@ -130012,7 +130141,8 @@
                   "Justiça britânica remeteu a Old Bailey processo de homicídio envolvendo adolescente estudante de 16 anos em East Ham."
                 ]
               }
-            ]
+            ],
+            "url_pdf": "https://drive.google.com/file/d/1bhxY6VtrU7CINgBd0VSX_FOrCRRBu8Qe/view"
           },
           {
             "jornal": "The New York Times",
@@ -130149,7 +130279,8 @@
                   "Especialistas na África do Sul avaliam que Washington passou a filtrar sinais de radicalismo após já ter acolhido mais de 17 mil pessoas."
                 ]
               }
-            ]
+            ],
+            "url_pdf": "https://drive.google.com/file/d/1V62Xeu_MNySevfUvCvyM22AUsJV-cegt/view"
           },
           {
             "jornal": "Le Monde",
@@ -130270,7 +130401,8 @@
                   "Energia limpa abundante e clima frio colocam países nórdicos em posição estratégica para hospedar computação de IA."
                 ]
               }
-            ]
+            ],
+            "url_pdf": "https://drive.google.com/file/d/10vK-5BbE7HOtXdxXv35I7UlH2HC2mIfZ/view"
           }
         ],
         "leitura": [
@@ -130373,8 +130505,8 @@
         ]
       },
       "audio": "audios/boletim_2026-12-01-noite.mp3",
-      "audio_duracao": "45:17",
-      "audio_tamanho": 16306272,
+      "audio_duracao": "45:57",
+      "audio_tamanho": 16542720,
       "audio_titulo": "Boletim em Áudio · 1 de dezembro de 2026, edição da noite"
     }
   },
@@ -144602,7 +144734,7 @@
             "url": "https://www.youtube.com/watch_videos?video_ids=2_qgFdRXtVo,EZyG9L4JPUs,1nqIAoeUANI,0cA6xInd-SQ,7tUKaUVRmVA,7gNORhPyQk8,0FtRzYYSWu8,haTVXhuagXQ,QjUeeadA6A0,JInPhbq-fBQ,IocNjnUFUPE,j12DVhkpHAc,Aj398pwcoDI,YFu73gmEzMg,DvYNFgIXviI,IxWzjeWU4bM,5_RrK4S1ZSI,-_s-Vwmd_X4,USRi0dfpxxw,SWUTCZmkIiA,2Ck03qQhQ8A,hTzbFGrR5to,gKYkDgEzxTM,kO4F7o8UwuA,ei4oAa91-wc,_Ezj_7WGUrY,jvI5yPjiH9A,jT5W-ot6nO4,DkNbuaWsUGo,I_ZfcSDkruc"
           }
         ],
-        "em": "2026-12-01T18:28:56-03:00",
+        "em": "2026-12-01T23:31:24-03:00",
         "novosNoRadar": 2,
         "obs": "Edição de Dezembro 2026: 27 bandas em pequenas casas e palcos do Rio. Playlist semanal com 18 atrações no período 30/11 a 06/12. Playlists contínuas reais executáveis diretamente pelo player interno (Ouvir aqui) e YouTube Music. Atualização periódica no início da semana (semanal) e início do mês (mensal).",
         "semana": {
@@ -187168,10 +187300,10 @@
     },
     "sem-sem-2026-11-21-t1-redir.folha.com.br/redir/onlin": {
       "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/apesar-de-ansiedade-do-mercado-lula-4-nao-assume-em-ambiente-de-terra-arrasada-diz-andre-esteves.shtml",
-      "fonte": "Imprensa",
+      "fonte": "Folha de S.Paulo",
       "tipo": "noticia",
       "data": "2026-11-21",
-      "titulo": "Apesar de ansiedade do mercado, Lula 4 não assume em ambiente de terra arrasada, diz André Esteves — Análise por Imprensa",
+      "titulo": "Apesar de ansiedade do mercado, Lula 4 não assume em ambiente de terra arrasada, diz André Esteves — Análise por Folha de S.Paulo",
       "resumo": [
         "Enfoque analítico da apuração: Na cobertura de contas públicas e ajuste fiscal, a reportagem de Folha de S.Paulo confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
         "Enquadramento editorial: Cobertura Analítica e Institucional",
@@ -187189,15 +187321,15 @@
       "pontos": [
         "Enfoque da apuração: Na cobertura de contas públicas e ajuste fiscal, a reportagem de Folha de S.Paulo confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
         "Visão dos vieses em disputa: Na cobertura de contas públicas e ajuste fiscal, a reportagem de Folha de S.Paulo confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
-        "O que faltou na cobertura dominante: {'contexto': 'A declaração foi dada no Fórum de Buenos Aires, versão portenha do evento em Lisboa que ficou conhecido como \"Gilmarpalooza\" por ser capitaneado por Gilmar Mendes, do STF (Supremo Tribunal Federal). O ministro era o mediador da mesa com o banqueiro.', 'o_que_observar': 'Esteves abriu sua fala citando o que considera bons governos desde a redemocratização —Fernando Henrique Cardoso 1 (1995–1998), Lula 1 (2003–2006) e Michel Temer (2016–2018). \"Todos esses governos, ao assumirem, encontraram um ambiente de terra arrasada\", afirmou.'}"
+        "O que faltou na cobertura dominante: "
       ]
     },
     "sem-sem-2026-11-21-t2-valor.globo.com/financas/notic": {
       "url": "https://valor.globo.com/financas/noticia/2026/11/19/ts-lombard-reduz-exposio-em-aes-americanas-e-ia-com-risco-de-juros-mais-altos.ghtml",
-      "fonte": "Imprensa",
+      "fonte": "Valor Econômico",
       "tipo": "noticia",
       "data": "2026-11-21",
-      "titulo": "TS Lombard reduz exposição em ações americanas e IA com risco de juros mais altos — Análise por Imprensa",
+      "titulo": "TS Lombard reduz exposição em ações americanas e IA com risco de juros mais altos — Análise por Valor Econômico",
       "resumo": [
         "Enfoque analítico da apuração: Na cobertura de política monetária, selic e câmbio, a reportagem de Valor Econômico confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
         "Enquadramento editorial: Cobertura Analítica e Institucional",
@@ -187215,15 +187347,15 @@
       "pontos": [
         "Enfoque da apuração: Na cobertura de política monetária, selic e câmbio, a reportagem de Valor Econômico confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
         "Visão dos vieses em disputa: Na cobertura de política monetária, selic e câmbio, a reportagem de Valor Econômico confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
-        "O que faltou na cobertura dominante: {'contexto': '19/11/2026 16h54 Atualizado 19/11/2026 16h54', 'o_que_observar': 'A perspectiva de que o Federal Reserve (Fed), o banco central dos Estados Unidos, mantenha uma política monetária mais conservadora (“hawkish”), diante das pressões inflacionárias, sobretudo no setor de serviços, aumenta o risco de que os juros americanos permaneçam elevados por mais tempo. A avaliação consta no relatório da consultoria TS Lombard, que reduziu sua exposição a ações globais e americanas para uma posição abaixo do peso do índice de referência (underweight). A consultoria também passou a adotar uma posição neutra em investimentos alternativos e a recompor suas reservas em caixa.'}"
+        "O que faltou na cobertura dominante: "
       ]
     },
     "sem-sem-2026-11-21-t3-oglobo.globo.com/patrocinado/d": {
       "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/11/19/china-concentra-59-das-instalacoes-de-robos-industriais-1.ghtml",
-      "fonte": "Imprensa",
+      "fonte": "O Globo",
       "tipo": "noticia",
       "data": "2026-11-21",
-      "titulo": "China concentra 59% das instalações de robôs industriais — Análise por Imprensa",
+      "titulo": "China concentra 59% das instalações de robôs industriais — Análise por O Globo",
       "resumo": [
         "Enfoque analítico da apuração: Na cobertura de emprego, indústria e balança comercial, a reportagem de O Globo confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
         "Enquadramento editorial: Cobertura Analítica e Institucional",
@@ -187241,15 +187373,15 @@
       "pontos": [
         "Enfoque da apuração: Na cobertura de emprego, indústria e balança comercial, a reportagem de O Globo confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
         "Visão dos vieses em disputa: Na cobertura de emprego, indústria e balança comercial, a reportagem de O Globo confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
-        "O que faltou na cobertura dominante: {'contexto': 'O indicador mostra onde os equipamentos foram instalados, não a nacionalidade de seus fabricantes. Portanto, não pode ser usado como estimativa de participação de mercado de marcas chinesas, japonesas ou de qualquer outra origem.', 'o_que_observar': 'Para a indústria brasileira, acompanhar a escala chinesa ajuda a compreender o contexto internacional de investimentos e a diversidade crescente de soluções disponíveis. Entretanto, comparações comerciais exigem considerar suporte local, aplicação, integração e condições de operação.'}"
+        "O que faltou na cobertura dominante: "
       ]
     },
     "sem-sem-2026-11-21-t4-poder360.com.br/poder-congress": {
       "url": "https://www.poder360.com.br/poder-congresso/ajuste-fiscal-chega-a-camara-para-votacao-na-2a-feira/",
-      "fonte": "Imprensa",
+      "fonte": "Poder360",
       "tipo": "noticia",
       "data": "2026-11-21",
-      "titulo": "Ajuste fiscal chega à Câmara para votação na 2ª feira — Análise por Imprensa",
+      "titulo": "Ajuste fiscal chega à Câmara para votação na 2ª feira — Análise por Poder360",
       "resumo": [
         "Enfoque analítico da apuração: Na cobertura de congresso nacional e votações, a reportagem de Poder360 confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
         "Enquadramento editorial: Cobertura Analítica e Institucional",
@@ -187267,15 +187399,15 @@
       "pontos": [
         "Enfoque da apuração: Na cobertura de congresso nacional e votações, a reportagem de Poder360 confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
         "Visão dos vieses em disputa: Na cobertura de congresso nacional e votações, a reportagem de Poder360 confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
-        "O que faltou na cobertura dominante: {'contexto': 'O projeto do ajuste fiscal do governo federal foi protocolado na Câmara dos Deputados nesta 5ª feira (19.nov.2026) para ser votado pelo plenário na 2ª feira (23.nov.2026). O relator, deputado Mauro Benevides Filho (União Brasil-CE), deve apresentar ainda nesta 5ª feira o seu parecer. Caso aprovado, o texto segue para sanção presidencial. Leia a íntegra (PDF – 116 kB).', 'o_que_observar': 'Elaborado pelo ministro do Planejamento e Orçamento, Bruno Moretti, o texto foi aprovado pelo Senado Federal na 4ª feira (17.nov). A expectativa é que o relatório de Benevides Filho não altere o PLP (Projeto de Lei Complementar) 299 de 2026 e que a votação venha exatamente como a proposta veio da Casa Alta.'}"
+        "O que faltou na cobertura dominante: "
       ]
     },
     "sem-sem-2026-11-21-t5-g1.globo.com/politica/noticia/": {
       "url": "https://g1.globo.com/politica/noticia/2026/11/19/compliance-zero-fachin-mantem-prisao-de-felipe-vorcaro-primo-do-ex-dono-do-master.ghtml",
-      "fonte": "Imprensa",
+      "fonte": "g1",
       "tipo": "noticia",
       "data": "2026-11-21",
-      "titulo": "Compliance Zero: Fachin mantém prisão de Felipe Vorcaro, primo do ex-dono do Master — Análise por Imprensa",
+      "titulo": "Compliance Zero: Fachin mantém prisão de Felipe Vorcaro, primo do ex-dono do Master — Análise por g1",
       "resumo": [
         "Enfoque analítico da apuração: Na cobertura de stf e decisões judiciais estruturantes, a reportagem de g1 confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
         "Enquadramento editorial: Cobertura Analítica e Institucional",
@@ -187293,15 +187425,15 @@
       "pontos": [
         "Enfoque da apuração: Na cobertura de stf e decisões judiciais estruturantes, a reportagem de g1 confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
         "Visão dos vieses em disputa: Na cobertura de stf e decisões judiciais estruturantes, a reportagem de g1 confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
-        "O que faltou na cobertura dominante: {'contexto': 'Felipe Vorcaro é investigado no âmbito da Operação Compliance Zero, que apura crimes contra o sistema financeiro nacional, lavagem de dinheiro, ocultação patrimonial e corrupção envolvendo agentes públicos.', 'o_que_observar': 'Segundo as investigações, Felipe atuava no \"núcleo financeiro-operacional\" do grupo como operador de Daniel Vorcaro.'}"
+        "O que faltou na cobertura dominante: "
       ]
     },
     "sem-sem-2026-11-21-t6-jota.info/newsletters/jota-pri": {
       "url": "https://www.jota.info/newsletters/jota-principal/senado-conclui-aprovacao-ajuste-fiscal-governo-lula",
-      "fonte": "Imprensa",
+      "fonte": "JOTA",
       "tipo": "noticia",
       "data": "2026-11-21",
-      "titulo": "JOTA Principal | Senado conclui aprovação do ajuste fiscal em vitória legislativa do governo Lula — Análise por Imprensa",
+      "titulo": "JOTA Principal | Senado conclui aprovação do ajuste fiscal em vitória legislativa do governo Lula — Análise por JOTA",
       "resumo": [
         "Enfoque analítico da apuração: Na cobertura de governo federal e articulação política, a reportagem de JOTA confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
         "Enquadramento editorial: Cobertura Analítica e Institucional",
@@ -187319,15 +187451,15 @@
       "pontos": [
         "Enfoque da apuração: Na cobertura de governo federal e articulação política, a reportagem de JOTA confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
         "Visão dos vieses em disputa: Na cobertura de governo federal e articulação política, a reportagem de JOTA confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
-        "O que faltou na cobertura dominante: {'contexto': 'Em cerimônia no Planalto, daqui a pouco, o presidente assinará o decreto para orientar a regulamentação do fim da escala 6×1.', 'o_que_observar': 'Será uma oportunidade de agradecer a Hugo Motta e Davi Alcolumbre, cuja atuação foi importante para garantir a aprovação da PEC no Congresso — e, em especial no segundo turno, ajudar na vitória eleitoral, Marianna Holanda escreve no JOTA PRO Poder.'}"
+        "O que faltou na cobertura dominante: "
       ]
     },
     "sem-sem-2026-11-21-t7-conjur.com.br/2026-nov-19/redu": {
       "url": "https://conjur.com.br/2026-nov-19/reducao-da-maioridade-penal-afronta-clausula-petrea-da-constituicao/",
-      "fonte": "Imprensa",
+      "fonte": "ConJur",
       "tipo": "noticia",
       "data": "2026-11-21",
-      "titulo": "Redução da maioridade penal afronta cláusula pétrea da Constituição — Análise por Imprensa",
+      "titulo": "Redução da maioridade penal afronta cláusula pétrea da Constituição — Análise por ConJur",
       "resumo": [
         "Enfoque analítico da apuração: Na cobertura de segurança pública e inteligência federativa, a reportagem de ConJur confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
         "Enquadramento editorial: Cobertura Analítica e Institucional",
@@ -187345,15 +187477,15 @@
       "pontos": [
         "Enfoque da apuração: Na cobertura de segurança pública e inteligência federativa, a reportagem de ConJur confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
         "Visão dos vieses em disputa: Na cobertura de segurança pública e inteligência federativa, a reportagem de ConJur confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
-        "O que faltou na cobertura dominante: {'contexto': 'Existe para alguns a ideia de que a Constituição nada diria sobre a idade penal, bastando uma lei ou releitura judicial para alterá-la. Não é assim. O artigo 228 é explícito: “São penalmente inimputáveis os menores de dezoito anos, sujeitos às normas da legislação especial”. Trata-se de decisão constituinte tomada após debate e rejeição de propostas em sentido contrário.', 'o_que_observar': 'O constituinte de 1987-1988 recusou a redução e construiu um sistema próprio de responsabilização. O Supremo e o Congresso reafirmaram esse sistema. A regra dos 18 anos é garantia individual, fora do alcance do poder de reforma.'}"
+        "O que faltou na cobertura dominante: "
       ]
     },
     "sem-sem-2026-11-21-t8-agenciabrasil.ebc.com.br/meio-": {
       "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/mapas-do-caminho-ainda-podem-voltar-decisao-final-da-cop31",
-      "fonte": "Imprensa",
+      "fonte": "Agência Brasil",
       "tipo": "noticia",
       "data": "2026-11-21",
-      "titulo": "Mapas do caminho ainda podem voltar à decisão final da COP31 — Análise por Imprensa",
+      "titulo": "Mapas do caminho ainda podem voltar à decisão final da COP31 — Análise por Agência Brasil",
       "resumo": [
         "Enfoque analítico da apuração: Na cobertura de diplomacia e relações internacionais, a reportagem de Agência Brasil / EBC confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
         "Enquadramento editorial: Cobertura Analítica e Institucional",
@@ -187371,7 +187503,7 @@
       "pontos": [
         "Enfoque da apuração: Na cobertura de diplomacia e relações internacionais, a reportagem de Agência Brasil / EBC confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
         "Visão dos vieses em disputa: Na cobertura de diplomacia e relações internacionais, a reportagem de Agência Brasil / EBC confronta os indicadores técnicos e orçamentários com as posições das lideranças políticas e setoriais envolvidas.",
-        "O que faltou na cobertura dominante: {'contexto': 'Um parágrafo que tratava das ferramentas construídas pelo Brasil para orientar países no caminho da diminuição das emissões por derivados de petróleo e pelo desmatamento foi retirado do rascunho da decisão final divulgado mais cedo.', 'o_que_observar': 'Segundo uma das integrantes da delegação brasileira, Miriam Garcia, gerente sênior de Ação Climática do WRI Brasil, a diplomacia brasileira está trabalhando numa linguagem que possa trazer de volta o tema de uma forma que favoreça o consenso entre os países.'}"
+        "O que faltou na cobertura dominante: "
       ]
     },
     "2026-11-20--regulamenta-es-mais-r-gidas-sobre-ia-podem-le-valor.globo.com/financas/notic": {
@@ -189042,10 +189174,10 @@
     },
     "sem-sem-2026-11-28-t1-oglobo.globo.com/economia/noti": {
       "url": "https://oglobo.globo.com/economia/noticia/2026/11/26/trabuco-chega-ao-alvorada-para-falar-com-lula-apos-convite-para-a-fazenda.ghtml",
-      "fonte": "Imprensa",
+      "fonte": "O Globo",
       "tipo": "noticia",
       "data": "2026-11-28",
-      "titulo": "Trabuco vai ao Alvorada responder convite de Lula para a Fazenda; Bolsa dispara 5% e dólar recua a R$ 5,74 — Análise por Imprensa",
+      "titulo": "Trabuco vai ao Alvorada responder convite de Lula para a Fazenda; Bolsa dispara 5% e dólar recua a R$ 5,74 — Análise por O Globo",
       "resumo": [
         "Enfoque analítico da apuração: Valor Econômico aponta que aliados próximos de Lula veem Trabuco inclinado a aceitar após encaminhar sua sucessão no Bradesco; O Globo destaca que o mercado de ações acelerou para alta de 5% após as 17h, embora parte do governo mantenha ceticismo sobre o sim; Poder360 e Folha registram a expectativa pela resposta direta no Alvorada.",
         "Enquadramento editorial: Cobertura Analítica e Institucional",
@@ -189063,15 +189195,15 @@
       "pontos": [
         "Enfoque da apuração: Valor Econômico aponta que aliados próximos de Lula veem Trabuco inclinado a aceitar após encaminhar sua sucessão no Bradesco; O Globo destaca que o mercado de ações acelerou para alta de 5% após as 17h, embora parte do governo mantenha ceticismo sobre o sim; Poder360 e Folha registram a expectativa pela resposta direta no Alvorada.",
         "Visão dos vieses em disputa: Valor Econômico aponta que aliados próximos de Lula veem Trabuco inclinado a aceitar após encaminhar sua sucessão no Bradesco; O Globo destaca que o mercado de ações acelerou para alta de 5% após as 17h, embora parte do governo mantenha ceticismo sobre o sim; Poder360 e Folha registram a expectativa pela resposta direta no Alvorada.",
-        "O que faltou na cobertura dominante: {'contexto': 'A cotação do dólar havia superado R$ 6,00 na segunda-feira diante de temores fiscais, antes de recuar com a sinalização de nova PEC de ajuste e o nome de Trabuco.', 'o_que_observar': 'Confirmação oficial da resposta de Trabuco e detalhamento do novo pacote de contenção de despesas obrigatórias a ser enviado ao Congresso.'}"
+        "O que faltou na cobertura dominante: A cotação do dólar havia superado R$ 6,00 na segunda-feira diante de temores fiscais, antes de recuar com a sinalização de nova PEC de ajuste e o nome de Trabuco. O que observar: Confirmação oficial da resposta de Trabuco e detalhamento do novo pacote de contenção de despesas obrigatórias a ser enviado ao Congresso."
       ]
     },
     "sem-sem-2026-11-28-t1-valor.globo.com/politica/notic": {
       "url": "https://valor.globo.com/politica/noticia/2026/11/26/trabuco-chega-em-brasilia-e-deve-se-reunir-com-lula-dizem-fontes.ghtml",
-      "fonte": "Imprensa",
+      "fonte": "Valor Econômico",
       "tipo": "noticia",
       "data": "2026-11-28",
-      "titulo": "Trabuco vai ao Alvorada responder convite de Lula para a Fazenda; Bolsa dispara 5% e dólar recua a R$ 5,74 — Análise por Imprensa",
+      "titulo": "Trabuco vai ao Alvorada responder convite de Lula para a Fazenda; Bolsa dispara 5% e dólar recua a R$ 5,74 — Análise por Valor Econômico",
       "resumo": [
         "Enfoque analítico da apuração: Valor Econômico aponta que aliados próximos de Lula veem Trabuco inclinado a aceitar após encaminhar sua sucessão no Bradesco; O Globo destaca que o mercado de ações acelerou para alta de 5% após as 17h, embora parte do governo mantenha ceticismo sobre o sim; Poder360 e Folha registram a expectativa pela resposta direta no Alvorada.",
         "Enquadramento editorial: Cobertura Analítica e Institucional",
@@ -189089,15 +189221,15 @@
       "pontos": [
         "Enfoque da apuração: Valor Econômico aponta que aliados próximos de Lula veem Trabuco inclinado a aceitar após encaminhar sua sucessão no Bradesco; O Globo destaca que o mercado de ações acelerou para alta de 5% após as 17h, embora parte do governo mantenha ceticismo sobre o sim; Poder360 e Folha registram a expectativa pela resposta direta no Alvorada.",
         "Visão dos vieses em disputa: Valor Econômico aponta que aliados próximos de Lula veem Trabuco inclinado a aceitar após encaminhar sua sucessão no Bradesco; O Globo destaca que o mercado de ações acelerou para alta de 5% após as 17h, embora parte do governo mantenha ceticismo sobre o sim; Poder360 e Folha registram a expectativa pela resposta direta no Alvorada.",
-        "O que faltou na cobertura dominante: {'contexto': 'A cotação do dólar havia superado R$ 6,00 na segunda-feira diante de temores fiscais, antes de recuar com a sinalização de nova PEC de ajuste e o nome de Trabuco.', 'o_que_observar': 'Confirmação oficial da resposta de Trabuco e detalhamento do novo pacote de contenção de despesas obrigatórias a ser enviado ao Congresso.'}"
+        "O que faltou na cobertura dominante: A cotação do dólar havia superado R$ 6,00 na segunda-feira diante de temores fiscais, antes de recuar com a sinalização de nova PEC de ajuste e o nome de Trabuco. O que observar: Confirmação oficial da resposta de Trabuco e detalhamento do novo pacote de contenção de despesas obrigatórias a ser enviado ao Congresso."
       ]
     },
     "sem-sem-2026-11-28-t1-poder360.com.br/poder-governo/": {
       "url": "https://www.poder360.com.br/poder-governo/cotado-para-a-fazenda-trabuco-se-reune-com-lula-no-alvorada/",
-      "fonte": "Imprensa",
+      "fonte": "Poder360",
       "tipo": "noticia",
       "data": "2026-11-28",
-      "titulo": "Trabuco vai ao Alvorada responder convite de Lula para a Fazenda; Bolsa dispara 5% e dólar recua a R$ 5,74 — Análise por Imprensa",
+      "titulo": "Trabuco vai ao Alvorada responder convite de Lula para a Fazenda; Bolsa dispara 5% e dólar recua a R$ 5,74 — Análise por Poder360",
       "resumo": [
         "Enfoque analítico da apuração: Valor Econômico aponta que aliados próximos de Lula veem Trabuco inclinado a aceitar após encaminhar sua sucessão no Bradesco; O Globo destaca que o mercado de ações acelerou para alta de 5% após as 17h, embora parte do governo mantenha ceticismo sobre o sim; Poder360 e Folha registram a expectativa pela resposta direta no Alvorada.",
         "Enquadramento editorial: Cobertura Analítica e Institucional",
@@ -189115,15 +189247,15 @@
       "pontos": [
         "Enfoque da apuração: Valor Econômico aponta que aliados próximos de Lula veem Trabuco inclinado a aceitar após encaminhar sua sucessão no Bradesco; O Globo destaca que o mercado de ações acelerou para alta de 5% após as 17h, embora parte do governo mantenha ceticismo sobre o sim; Poder360 e Folha registram a expectativa pela resposta direta no Alvorada.",
         "Visão dos vieses em disputa: Valor Econômico aponta que aliados próximos de Lula veem Trabuco inclinado a aceitar após encaminhar sua sucessão no Bradesco; O Globo destaca que o mercado de ações acelerou para alta de 5% após as 17h, embora parte do governo mantenha ceticismo sobre o sim; Poder360 e Folha registram a expectativa pela resposta direta no Alvorada.",
-        "O que faltou na cobertura dominante: {'contexto': 'A cotação do dólar havia superado R$ 6,00 na segunda-feira diante de temores fiscais, antes de recuar com a sinalização de nova PEC de ajuste e o nome de Trabuco.', 'o_que_observar': 'Confirmação oficial da resposta de Trabuco e detalhamento do novo pacote de contenção de despesas obrigatórias a ser enviado ao Congresso.'}"
+        "O que faltou na cobertura dominante: A cotação do dólar havia superado R$ 6,00 na segunda-feira diante de temores fiscais, antes de recuar com a sinalização de nova PEC de ajuste e o nome de Trabuco. O que observar: Confirmação oficial da resposta de Trabuco e detalhamento do novo pacote de contenção de despesas obrigatórias a ser enviado ao Congresso."
       ]
     },
     "sem-sem-2026-11-28-t1-redir.folha.com.br/redir/onlin": {
       "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/trabuco-vai-ao-alvorada-para-se-reunir-com-lula.shtml",
-      "fonte": "Imprensa",
+      "fonte": "Folha de S.Paulo",
       "tipo": "noticia",
       "data": "2026-11-28",
-      "titulo": "Trabuco vai ao Alvorada responder convite de Lula para a Fazenda; Bolsa dispara 5% e dólar recua a R$ 5,74 — Análise por Imprensa",
+      "titulo": "Trabuco vai ao Alvorada responder convite de Lula para a Fazenda; Bolsa dispara 5% e dólar recua a R$ 5,74 — Análise por Folha de S.Paulo",
       "resumo": [
         "Enfoque analítico da apuração: Valor Econômico aponta que aliados próximos de Lula veem Trabuco inclinado a aceitar após encaminhar sua sucessão no Bradesco; O Globo destaca que o mercado de ações acelerou para alta de 5% após as 17h, embora parte do governo mantenha ceticismo sobre o sim; Poder360 e Folha registram a expectativa pela resposta direta no Alvorada.",
         "Enquadramento editorial: Cobertura Analítica e Institucional",
@@ -189141,15 +189273,15 @@
       "pontos": [
         "Enfoque da apuração: Valor Econômico aponta que aliados próximos de Lula veem Trabuco inclinado a aceitar após encaminhar sua sucessão no Bradesco; O Globo destaca que o mercado de ações acelerou para alta de 5% após as 17h, embora parte do governo mantenha ceticismo sobre o sim; Poder360 e Folha registram a expectativa pela resposta direta no Alvorada.",
         "Visão dos vieses em disputa: Valor Econômico aponta que aliados próximos de Lula veem Trabuco inclinado a aceitar após encaminhar sua sucessão no Bradesco; O Globo destaca que o mercado de ações acelerou para alta de 5% após as 17h, embora parte do governo mantenha ceticismo sobre o sim; Poder360 e Folha registram a expectativa pela resposta direta no Alvorada.",
-        "O que faltou na cobertura dominante: {'contexto': 'A cotação do dólar havia superado R$ 6,00 na segunda-feira diante de temores fiscais, antes de recuar com a sinalização de nova PEC de ajuste e o nome de Trabuco.', 'o_que_observar': 'Confirmação oficial da resposta de Trabuco e detalhamento do novo pacote de contenção de despesas obrigatórias a ser enviado ao Congresso.'}"
+        "O que faltou na cobertura dominante: A cotação do dólar havia superado R$ 6,00 na segunda-feira diante de temores fiscais, antes de recuar com a sinalização de nova PEC de ajuste e o nome de Trabuco. O que observar: Confirmação oficial da resposta de Trabuco e detalhamento do novo pacote de contenção de despesas obrigatórias a ser enviado ao Congresso."
       ]
     },
     "sem-sem-2026-11-28-t2-agenciabrasil.ebc.com.br/polit": {
       "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-e-cleitinho-debatem-negociacao-de-divida-de-minas-gerais",
-      "fonte": "Imprensa",
+      "fonte": "Agência Brasil",
       "tipo": "noticia",
       "data": "2026-11-28",
-      "titulo": "Lula e Cleitinho negociam solução de R$ 180 bilhões para dívida de Minas Gerais no âmbito do Propag — Análise por Imprensa",
+      "titulo": "Lula e Cleitinho negociam solução de R$ 180 bilhões para dívida de Minas Gerais no âmbito do Propag — Análise por Agência Brasil",
       "resumo": [
         "Enfoque analítico da apuração: Agência Brasil destaca a exigência do ministro Dario Durigan de que qualquer proposta respeite os marcos legais e fiscais do Propag; Brasil de Fato enfatiza as críticas de Cleitinho à postura de Romeu Zema de recorrer a liminares para suspender pagamentos e o convite para a posse no Vale do Jequitinhonha.",
         "Enquadramento editorial: Cobertura Analítica e Institucional",
@@ -189167,15 +189299,15 @@
       "pontos": [
         "Enfoque da apuração: Agência Brasil destaca a exigência do ministro Dario Durigan de que qualquer proposta respeite os marcos legais e fiscais do Propag; Brasil de Fato enfatiza as críticas de Cleitinho à postura de Romeu Zema de recorrer a liminares para suspender pagamentos e o convite para a posse no Vale do Jequitinhonha.",
         "Visão dos vieses em disputa: Agência Brasil destaca a exigência do ministro Dario Durigan de que qualquer proposta respeite os marcos legais e fiscais do Propag; Brasil de Fato enfatiza as críticas de Cleitinho à postura de Romeu Zema de recorrer a liminares para suspender pagamentos e o convite para a posse no Vale do Jequitinhonha.",
-        "O que faltou na cobertura dominante: {'contexto': 'Minas Gerais responde por uma das maiores fatias da dívida dos estados com a União, cuja renegociação travada há anos motivou sucessivas ações no STF.', 'o_que_observar': 'Avaliação dos técnicos do Tesouro Nacional sobre os ativos e metas de investimento técnico que Minas oferecerá como contrapartida no Propag.'}"
+        "O que faltou na cobertura dominante: Minas Gerais responde por uma das maiores fatias da dívida dos estados com a União, cuja renegociação travada há anos motivou sucessivas ações no STF. O que observar: Avaliação dos técnicos do Tesouro Nacional sobre os ativos e metas de investimento técnico que Minas oferecerá como contrapartida no Propag."
       ]
     },
     "sem-sem-2026-11-28-t2-brasildefato.com.br/2026/11/26": {
       "url": "https://www.brasildefato.com.br/2026/11/26/cleitinho-convida-lula-para-posse-no-vale-do-jequitinhonha-e-critica-calote-de-zema-na-divida-de-mg/",
-      "fonte": "Imprensa",
+      "fonte": "Brasil de Fato",
       "tipo": "noticia",
       "data": "2026-11-28",
-      "titulo": "Lula e Cleitinho negociam solução de R$ 180 bilhões para dívida de Minas Gerais no âmbito do Propag — Análise por Imprensa",
+      "titulo": "Lula e Cleitinho negociam solução de R$ 180 bilhões para dívida de Minas Gerais no âmbito do Propag — Análise por Brasil de Fato",
       "resumo": [
         "Enfoque analítico da apuração: Agência Brasil destaca a exigência do ministro Dario Durigan de que qualquer proposta respeite os marcos legais e fiscais do Propag; Brasil de Fato enfatiza as críticas de Cleitinho à postura de Romeu Zema de recorrer a liminares para suspender pagamentos e o convite para a posse no Vale do Jequitinhonha.",
         "Enquadramento editorial: Cobertura Analítica e Institucional",
@@ -189193,15 +189325,15 @@
       "pontos": [
         "Enfoque da apuração: Agência Brasil destaca a exigência do ministro Dario Durigan de que qualquer proposta respeite os marcos legais e fiscais do Propag; Brasil de Fato enfatiza as críticas de Cleitinho à postura de Romeu Zema de recorrer a liminares para suspender pagamentos e o convite para a posse no Vale do Jequitinhonha.",
         "Visão dos vieses em disputa: Agência Brasil destaca a exigência do ministro Dario Durigan de que qualquer proposta respeite os marcos legais e fiscais do Propag; Brasil de Fato enfatiza as críticas de Cleitinho à postura de Romeu Zema de recorrer a liminares para suspender pagamentos e o convite para a posse no Vale do Jequitinhonha.",
-        "O que faltou na cobertura dominante: {'contexto': 'Minas Gerais responde por uma das maiores fatias da dívida dos estados com a União, cuja renegociação travada há anos motivou sucessivas ações no STF.', 'o_que_observar': 'Avaliação dos técnicos do Tesouro Nacional sobre os ativos e metas de investimento técnico que Minas oferecerá como contrapartida no Propag.'}"
+        "O que faltou na cobertura dominante: Minas Gerais responde por uma das maiores fatias da dívida dos estados com a União, cuja renegociação travada há anos motivou sucessivas ações no STF. O que observar: Avaliação dos técnicos do Tesouro Nacional sobre os ativos e metas de investimento técnico que Minas oferecerá como contrapartida no Propag."
       ]
     },
     "sem-sem-2026-11-28-t3-redir.folha.com.br/redir/onlin": {
       "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/liquidante-do-master-diz-a-stf-nao-se-opor-a-desbloqueio-de-r-316-milhoes-ao-brb.shtml",
-      "fonte": "Imprensa",
+      "fonte": "Folha de S.Paulo",
       "tipo": "noticia",
       "data": "2026-11-28",
-      "titulo": "Liquidante do Banco Master diz ao STF não se opor ao desbloqueio de R$ 316 milhões para o BRB — Análise por Imprensa",
+      "titulo": "Liquidante do Banco Master diz ao STF não se opor ao desbloqueio de R$ 316 milhões para o BRB — Análise por Folha de S.Paulo",
       "resumo": [
         "Enfoque analítico da apuração: Folha de S.Paulo detalha a manifestação técnica enviada pela EFB Regimes Especiais ao presidente do STF, Edson Fachin, distinguindo créditos incontroversos de fluxos disputados como os do Credcesta; o Banco Central tem agora dois dias para se pronunciar.",
         "Enquadramento editorial: Cobertura Analítica e Institucional",
@@ -189219,15 +189351,15 @@
       "pontos": [
         "Enfoque da apuração: Folha de S.Paulo detalha a manifestação técnica enviada pela EFB Regimes Especiais ao presidente do STF, Edson Fachin, distinguindo créditos incontroversos de fluxos disputados como os do Credcesta; o Banco Central tem agora dois dias para se pronunciar.",
         "Visão dos vieses em disputa: Folha de S.Paulo detalha a manifestação técnica enviada pela EFB Regimes Especiais ao presidente do STF, Edson Fachin, distinguindo créditos incontroversos de fluxos disputados como os do Credcesta; o Banco Central tem agora dois dias para se pronunciar.",
-        "O que faltou na cobertura dominante: {'contexto': 'O BRB acumulou crise aguda de liquidez após adquirir R$ 12,2 bilhões em carteiras suspeitas do Master, tendo sua negociação de ações suspensa pela CVM nesta semana.', 'o_que_observar': 'Manifestação do Banco Central ao STF no prazo de 48 horas e decisão final do Planalto sobre a modelagem de socorro ou federalização do BRB.'}"
+        "O que faltou na cobertura dominante: O BRB acumulou crise aguda de liquidez após adquirir R$ 12,2 bilhões em carteiras suspeitas do Master, tendo sua negociação de ações suspensa pela CVM nesta semana. O que observar: Manifestação do Banco Central ao STF no prazo de 48 horas e decisão final do Planalto sobre a modelagem de socorro ou federalização do BRB."
       ]
     },
     "sem-sem-2026-11-28-t4-g1.globo.com/economia/noticia/": {
       "url": "https://g1.globo.com/economia/noticia/2026/11/26/ate-20-milhoes-de-pessoas-podem-ter-limite-do-cartao-de-credito-reduzido-para-conter-endividamento-diz-banco-central.ghtml",
-      "fonte": "Imprensa",
+      "fonte": "g1",
       "tipo": "noticia",
       "data": "2026-11-28",
-      "titulo": "Até 20 milhões de clientes podem ter limite de cartão reduzido por regra do BC contra uso do rotativo — Análise por Imprensa",
+      "titulo": "Até 20 milhões de clientes podem ter limite de cartão reduzido por regra do BC contra uso do rotativo — Análise por g1",
       "resumo": [
         "Enfoque analítico da apuração: g1 repercute o balanço apresentado pelo diretor de Regulação do Banco Central, Gilneu Vivan, destacando os critérios objetivos de corte gradual de limite após três faturas parciais em seis meses e o foco em evitar que o cartão substitua linhas de crédito mais baratas.",
         "Enquadramento editorial: Cobertura Analítica e Institucional",
@@ -189245,15 +189377,15 @@
       "pontos": [
         "Enfoque da apuração: g1 repercute o balanço apresentado pelo diretor de Regulação do Banco Central, Gilneu Vivan, destacando os critérios objetivos de corte gradual de limite após três faturas parciais em seis meses e o foco em evitar que o cartão substitua linhas de crédito mais baratas.",
         "Visão dos vieses em disputa: g1 repercute o balanço apresentado pelo diretor de Regulação do Banco Central, Gilneu Vivan, destacando os critérios objetivos de corte gradual de limite após três faturas parciais em seis meses e o foco em evitar que o cartão substitua linhas de crédito mais baratas.",
-        "O que faltou na cobertura dominante: {'contexto': 'Mesmo após o teto legal que limitou os juros totais do rotativo a 100% do principal em 2024, o atraso recorrente no cartão segue entre os principais motores da inadimplência doméstica.', 'o_que_observar': 'Adaptação dos algoritmos de concessão de limite dos grandes bancos e fintechs até a entrada em vigor da resolução em julho de 2027.'}"
+        "O que faltou na cobertura dominante: Mesmo após o teto legal que limitou os juros totais do rotativo a 100% do principal em 2024, o atraso recorrente no cartão segue entre os principais motores da inadimplência doméstica. O que observar: Adaptação dos algoritmos de concessão de limite dos grandes bancos e fintechs até a entrada em vigor da resolução em julho de 2027."
       ]
     },
     "sem-sem-2026-11-28-t5-valor.globo.com/empresas/notic": {
       "url": "https://valor.globo.com/empresas/noticia/2026/11/26/bndes-desembolsa-r-26-bilhes-para-capital-de-giro-da-latam.ghtml",
-      "fonte": "Imprensa",
+      "fonte": "Valor Econômico",
       "tipo": "noticia",
       "data": "2026-11-28",
-      "titulo": "BNDES desembolsa R$ 2,644 bilhões do FNAC para capital de giro da Latam com juros de 5,6% ao ano — Análise por Imprensa",
+      "titulo": "BNDES desembolsa R$ 2,644 bilhões do FNAC para capital de giro da Latam com juros de 5,6% ao ano — Análise por Valor Econômico",
       "resumo": [
         "Enfoque analítico da apuração: Valor Econômico destaca as condições financeiras do contrato — prazo até julho de 2031 e custo de 5,6% ao ano — e a declaração do presidente do BNDES, Aloizio Mercadante, ressaltando a operação futura de aeronaves fabricadas no Brasil pela companhia.",
         "Enquadramento editorial: Cobertura Analítica e Institucional",
@@ -189271,15 +189403,15 @@
       "pontos": [
         "Enfoque da apuração: Valor Econômico destaca as condições financeiras do contrato — prazo até julho de 2031 e custo de 5,6% ao ano — e a declaração do presidente do BNDES, Aloizio Mercadante, ressaltando a operação futura de aeronaves fabricadas no Brasil pela companhia.",
         "Visão dos vieses em disputa: Valor Econômico destaca as condições financeiras do contrato — prazo até julho de 2031 e custo de 5,6% ao ano — e a declaração do presidente do BNDES, Aloizio Mercadante, ressaltando a operação futura de aeronaves fabricadas no Brasil pela companhia.",
-        "O que faltou na cobertura dominante: {'contexto': 'O setor aéreo brasileiro tem operado com margens comprimidas pelo câmbio volátil e pelo custo do combustível, mantendo dependência de linhas públicas de alongamento de dívida.', 'o_que_observar': 'Novos desembolsos do FNAC para concorrentes domésticas e cronograma de incorporação de jatos regionais da Embraer na malha nacional.'}"
+        "O que faltou na cobertura dominante: O setor aéreo brasileiro tem operado com margens comprimidas pelo câmbio volátil e pelo custo do combustível, mantendo dependência de linhas públicas de alongamento de dívida. O que observar: Novos desembolsos do FNAC para concorrentes domésticas e cronograma de incorporação de jatos regionais da Embraer na malha nacional."
       ]
     },
     "sem-sem-2026-11-28-t6-poder360.com.br/poder-congress": {
       "url": "https://www.poder360.com.br/poder-congresso/nos-eua-flavio-indica-r-79-mi-em-emendas-para-2027/",
-      "fonte": "Imprensa",
+      "fonte": "Poder360",
       "tipo": "noticia",
       "data": "2026-11-28",
-      "titulo": "Nos EUA contra ordem do STF, Flávio Bolsonaro indica R$ 79,4 milhões em emendas para 2027 e oposição pede bloqueio — Análise por Imprensa",
+      "titulo": "Nos EUA contra ordem do STF, Flávio Bolsonaro indica R$ 79,4 milhões em emendas para 2027 e oposição pede bloqueio — Análise por Poder360",
       "resumo": [
         "Enfoque analítico da apuração: Poder360 detalha o recibo emitido em 19 de novembro na CMO mostrando que 86,5% dos R$ 79,4 milhões foram direcionados ao Rio de Janeiro; O Globo registra a representação da deputada Fernanda Melchionna ao relator-geral Eduardo Braga pedindo a anulação das 14 emendas.",
         "Enquadramento editorial: Cobertura Analítica e Institucional",
@@ -189297,15 +189429,15 @@
       "pontos": [
         "Enfoque da apuração: Poder360 detalha o recibo emitido em 19 de novembro na CMO mostrando que 86,5% dos R$ 79,4 milhões foram direcionados ao Rio de Janeiro; O Globo registra a representação da deputada Fernanda Melchionna ao relator-geral Eduardo Braga pedindo a anulação das 14 emendas.",
         "Visão dos vieses em disputa: Poder360 detalha o recibo emitido em 19 de novembro na CMO mostrando que 86,5% dos R$ 79,4 milhões foram direcionados ao Rio de Janeiro; O Globo registra a representação da deputada Fernanda Melchionna ao relator-geral Eduardo Braga pedindo a anulação das 14 emendas.",
-        "O que faltou na cobertura dominante: {'contexto': 'A indicação de emendas não assegura empenho automático pelo Executivo, mas fixa dotações que podem se tornar impositivas caso incorporadas à Lei Orçamentária Anual.', 'o_que_observar': 'Parecer do relator Eduardo Braga na CMO e eventual provocação à Mesa do Senado ou ao STF sobre o exercício remoto do mandato de Flávio Bolsonaro.'}"
+        "O que faltou na cobertura dominante: A indicação de emendas não assegura empenho automático pelo Executivo, mas fixa dotações que podem se tornar impositivas caso incorporadas à Lei Orçamentária Anual. O que observar: Parecer do relator Eduardo Braga na CMO e eventual provocação à Mesa do Senado ou ao STF sobre o exercício remoto do mandato de Flávio Bolsonaro."
       ]
     },
     "sem-sem-2026-11-28-t6-oglobo.globo.com/blogs/bela-me": {
       "url": "https://oglobo.globo.com/blogs/bela-megale/post/2026/11/deputada-pede-bloqueio-de-r-79-milhoes-em-emendas-de-flavio-bolsonaro-e-alega-fuga-aos-eua.ghtml",
-      "fonte": "Imprensa",
+      "fonte": "O Globo",
       "tipo": "noticia",
       "data": "2026-11-28",
-      "titulo": "Nos EUA contra ordem do STF, Flávio Bolsonaro indica R$ 79,4 milhões em emendas para 2027 e oposição pede bloqueio — Análise por Imprensa",
+      "titulo": "Nos EUA contra ordem do STF, Flávio Bolsonaro indica R$ 79,4 milhões em emendas para 2027 e oposição pede bloqueio — Análise por O Globo",
       "resumo": [
         "Enfoque analítico da apuração: Poder360 detalha o recibo emitido em 19 de novembro na CMO mostrando que 86,5% dos R$ 79,4 milhões foram direcionados ao Rio de Janeiro; O Globo registra a representação da deputada Fernanda Melchionna ao relator-geral Eduardo Braga pedindo a anulação das 14 emendas.",
         "Enquadramento editorial: Cobertura Analítica e Institucional",
@@ -189323,15 +189455,15 @@
       "pontos": [
         "Enfoque da apuração: Poder360 detalha o recibo emitido em 19 de novembro na CMO mostrando que 86,5% dos R$ 79,4 milhões foram direcionados ao Rio de Janeiro; O Globo registra a representação da deputada Fernanda Melchionna ao relator-geral Eduardo Braga pedindo a anulação das 14 emendas.",
         "Visão dos vieses em disputa: Poder360 detalha o recibo emitido em 19 de novembro na CMO mostrando que 86,5% dos R$ 79,4 milhões foram direcionados ao Rio de Janeiro; O Globo registra a representação da deputada Fernanda Melchionna ao relator-geral Eduardo Braga pedindo a anulação das 14 emendas.",
-        "O que faltou na cobertura dominante: {'contexto': 'A indicação de emendas não assegura empenho automático pelo Executivo, mas fixa dotações que podem se tornar impositivas caso incorporadas à Lei Orçamentária Anual.', 'o_que_observar': 'Parecer do relator Eduardo Braga na CMO e eventual provocação à Mesa do Senado ou ao STF sobre o exercício remoto do mandato de Flávio Bolsonaro.'}"
+        "O que faltou na cobertura dominante: A indicação de emendas não assegura empenho automático pelo Executivo, mas fixa dotações que podem se tornar impositivas caso incorporadas à Lei Orçamentária Anual. O que observar: Parecer do relator Eduardo Braga na CMO e eventual provocação à Mesa do Senado ou ao STF sobre o exercício remoto do mandato de Flávio Bolsonaro."
       ]
     },
     "sem-sem-2026-11-28-t7-conjur.com.br/2026-nov-26/stf-": {
       "url": "https://conjur.com.br/2026-nov-26/stf-reconhece-validade-de-resolucao-que-criou-gaeco-nacional/",
-      "fonte": "Imprensa",
+      "fonte": "ConJur",
       "tipo": "noticia",
       "data": "2026-11-28",
-      "titulo": "Por unanimidade, STF valida criação do Gaeco Nacional pelo Ministério Público Federal — Análise por Imprensa",
+      "titulo": "Por unanimidade, STF valida criação do Gaeco Nacional pelo Ministério Público Federal — Análise por ConJur",
       "resumo": [
         "Enfoque analítico da apuração: ConJur detalha o voto unânime liderado por Alexandre de Moraes na sessão virtual do STF, explicando por que a Resolução 243/2025 do CSMPF não cria novas atribuições penais nem subordina a Polícia Federal.",
         "Enquadramento editorial: Cobertura Analítica e Institucional",
@@ -189349,15 +189481,15 @@
       "pontos": [
         "Enfoque da apuração: ConJur detalha o voto unânime liderado por Alexandre de Moraes na sessão virtual do STF, explicando por que a Resolução 243/2025 do CSMPF não cria novas atribuições penais nem subordina a Polícia Federal.",
         "Visão dos vieses em disputa: ConJur detalha o voto unânime liderado por Alexandre de Moraes na sessão virtual do STF, explicando por que a Resolução 243/2025 do CSMPF não cria novas atribuições penais nem subordina a Polícia Federal.",
-        "O que faltou na cobertura dominante: {'contexto': 'A disputa de atribuições investigativas entre delegados de polícia e integrantes do Ministério Público ganhou novo fôlego após a aprovação da PEC da Segurança Pública.', 'o_que_observar': 'Regulamentação da cooperação prática entre o Gaeco Nacional, os Gaecos estaduais e as forças federais na aplicação da nova PEC.'}"
+        "O que faltou na cobertura dominante: A disputa de atribuições investigativas entre delegados de polícia e integrantes do Ministério Público ganhou novo fôlego após a aprovação da PEC da Segurança Pública. O que observar: Regulamentação da cooperação prática entre o Gaeco Nacional, os Gaecos estaduais e as forças federais na aplicação da nova PEC."
       ]
     },
     "sem-sem-2026-11-28-t8-conjur.com.br/2026-nov-26/alex": {
       "url": "https://conjur.com.br/2026-nov-26/alexandre-rejeita-indicar-recursos-para-pagar-penduricalhos-do-mpu/",
-      "fonte": "Imprensa",
+      "fonte": "ConJur",
       "tipo": "noticia",
       "data": "2026-11-28",
-      "titulo": "Moraes rejeita apontar fonte de custeio para R$ 533 milhões em penduricalhos do MPU e do Judiciário — Análise por Imprensa",
+      "titulo": "Moraes rejeita apontar fonte de custeio para R$ 533 milhões em penduricalhos do MPU e do Judiciário — Análise por ConJur",
       "resumo": [
         "Enfoque analítico da apuração: ConJur relata o despacho de Alexandre de Moraes negando o pedido do Ministério Público da União (que estima necessidade de R$ 324 milhões, ante R$ 208,9 milhões do Judiciário) e contextualiza o teto de 35% para indenizações fixado pelo Supremo em março.",
         "Enquadramento editorial: Cobertura Analítica e Institucional",
@@ -189375,7 +189507,7 @@
       "pontos": [
         "Enfoque da apuração: ConJur relata o despacho de Alexandre de Moraes negando o pedido do Ministério Público da União (que estima necessidade de R$ 324 milhões, ante R$ 208,9 milhões do Judiciário) e contextualiza o teto de 35% para indenizações fixado pelo Supremo em março.",
         "Visão dos vieses em disputa: ConJur relata o despacho de Alexandre de Moraes negando o pedido do Ministério Público da União (que estima necessidade de R$ 324 milhões, ante R$ 208,9 milhões do Judiciário) e contextualiza o teto de 35% para indenizações fixado pelo Supremo em março.",
-        "O que faltou na cobertura dominante: {'contexto': 'O corte de supersalários e verbas indenizatórias fora do teto constitucional voltou ao centro das discussões em Brasília como moeda política para equilibrar o novo pacote fiscal.', 'o_que_observar': 'Inclusão ou não da limitação rigorosa de penduricalhos no texto da nova PEC de contenção de despesas obrigatórias do Executivo.'}"
+        "O que faltou na cobertura dominante: O corte de supersalários e verbas indenizatórias fora do teto constitucional voltou ao centro das discussões em Brasília como moeda política para equilibrar o novo pacote fiscal. O que observar: Inclusão ou não da limitação rigorosa de penduricalhos no texto da nova PEC de contenção de despesas obrigatórias do Executivo."
       ]
     }
   },

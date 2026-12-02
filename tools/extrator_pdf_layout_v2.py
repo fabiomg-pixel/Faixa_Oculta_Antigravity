@@ -515,19 +515,113 @@ def extrair_manchete_capa_por_dict(page):
     return res[0], res[1]
 
 
+def extrair_caderno_topo_pagina(page, num_pagina):
+    """Extrai o rótulo real do caderno/seção no cabeçalho superior da página (y < 90pt)."""
+    try:
+        d = page.get_text("dict")
+    except Exception:
+        return ""
+    candidatos = []
+    for b in d.get("blocks", []):
+        if b.get("type") != 0:
+            continue
+        for l in b.get("lines", []):
+            bbox = l.get("bbox", [0, 0, 0, 0])
+            if bbox[1] > 95:
+                continue
+            txt = " ".join(s.get("text", "").strip() for s in l.get("spans", []) if s.get("text", "").strip()).strip()
+            txt = corrigir_colagem_palavras(txt)
+            if not txt or len(txt) > 55:
+                continue
+            for kw_cad in (
+                "Mercado", "Poder", "Mundo", "Cotidiano", "Ilustrada", "Ciência", "Saúde", "Educação",
+                "Ambiente", "Opinião", "Tendências", "Debates", "Economia", "Negócios", "Política",
+                "Metrópole", "Caderno 2", "Cultura", "Empresas", "Finanças", "Agronegócios", "Legislação",
+                "EU&", "País", "Rio", "Segundo Caderno", "Opinions", "Business", "Technology", "Style",
+                "World", "National", "Companies", "Markets", "Lex", "Comment", "Analysis", "Books", "Arts"
+            ):
+                if re.search(rf"\b{re.escape(kw_cad)}\b", txt, re.I):
+                    candidatos.append(kw_cad)
+    if candidatos:
+        vistos = []
+        for c in candidatos:
+            if c not in vistos:
+                vistos.append(c)
+        return " · ".join(vistos[:2])
+    return ""
+
+
 def extrair_blocos_limpos_pagina(page, num_pagina):
     """
-    Usa `page.get_text("blocks")` para extrair blocos de texto ordenados por coluna/fluxo
-    sem misturar tabelas numéricas laterais, cabeçalhos ou rodapés.
+    Usa `page.get_text("dict")` + `page.get_text("blocks")` para extrair blocos de texto ordenados por coluna/fluxo,
+    detectando títulos tipográficos (`is_heading`), assinaturas/colunistas (`byline`) e caderno da página.
     """
     try:
         blocks = page.get_text("blocks")
     except Exception:
         return []
 
+    # Mapear caixas tipográficas de títulos (size >= 13.5pt) e assinaturas na página interna
+    headings_rects = []
+    bylines_pag = []
+    try:
+        d_pag = page.get_text("dict")
+        for b in d_pag.get("blocks", []):
+            if b.get("type") != 0:
+                continue
+            bb = b.get("bbox", [0, 0, 0, 0])
+            max_sz_b = 0.0
+            linhas_txt = []
+            for l in b.get("lines", []):
+                sps = l.get("spans", [])
+                if not sps:
+                    continue
+                sz_l = max(float(s.get("size", 0.0)) for s in sps)
+                if sz_l > max_sz_b:
+                    max_sz_b = sz_l
+                lt = " ".join(s.get("text", "").strip() for s in sps if s.get("text", "").strip()).strip()
+                if lt:
+                    linhas_txt.append(lt)
+            joined_b = corrigir_colagem_palavras(" ".join(linhas_txt))
+            if max_sz_b >= 13.5 and 12 <= len(joined_b) <= 180 and not eh_span_lixo_ou_logo(joined_b):
+                headings_rects.append((bb[0], bb[1], bb[2], bb[3], max_sz_b, joined_b))
+            if 6 <= len(joined_b) <= 85 and re.match(
+                r"^(?:Por|By)\s+[A-ZÀ-Ý][a-zà-ÿ]+(?:\s+(?:de|da|do|dos|e|and|[A-ZÀ-Ý][a-zà-ÿ.\-]+)){1,6}$",
+                joined_b.strip(),
+            ):
+                bylines_pag.append((bb[0], bb[1], re.sub(r"^(?:Por|By)\s+", "", joined_b.strip())))
+    except Exception:
+        pass
+
+    caderno_pag = extrair_caderno_topo_pagina(page, num_pagina)
     rect = page.rect
     page_h = rect.height if rect else 842
     blocos_limpos = []
+    headings_usados = set()
+
+    # Inserir títulos tipográficos explícitos que blocks possa ter ignorado por serem curtos (<45 chars)
+    for hx0, hy0, hx1, hy1, hsz, htxt in headings_rects:
+        if hy0 < 35 or hy1 > page_h * 0.94 or _eh_anuncio_ou_lixo(htxt):
+            continue
+        chave_h = (round(hy0, -1), htxt[:40].lower())
+        if chave_h not in headings_usados and _eh_titulo_valido(htxt):
+            headings_usados.add(chave_h)
+            autor_prox = ""
+            for bx, by, b_aut in bylines_pag:
+                if -20 <= (by - hy1) <= 75 and abs(bx - hx0) <= 180:
+                    autor_prox = b_aut
+                    break
+            blocos_limpos.append({
+                "pagina": num_pagina,
+                "caderno": caderno_pag,
+                "x0": round(hx0, 1),
+                "y0": round(hy0, 1),
+                "largura": round(hx1 - hx0, 1),
+                "size": round(hsz, 1),
+                "is_heading": True,
+                "autor": autor_prox,
+                "texto": htxt,
+            })
 
     for b in blocks:
         # b = (x0, y0, x1, y1, "text", block_no, block_type)
@@ -544,7 +638,15 @@ def extrair_blocos_limpos_pagina(page, num_pagina):
             if raw_linhas:
                 txt = re.sub(r"(\w)-\s+(\w)", r"\1\2", " ".join(rl["text"] for rl in raw_linhas))
         txt = corrigir_colagem_palavras(txt.replace("\n", " "))
-        if len(txt) < 45:
+        if len(txt) < 42:
+            continue
+
+        # Evitar duplicar título já inserido via headings_rects
+        eh_dup_h = any(
+            abs(y0 - hy0) < 18 and (txt[:35].lower() in htxt.lower() or htxt[:35].lower() in txt.lower())
+            for _, hy0, _, _, _, htxt in headings_rects
+        )
+        if eh_dup_h and len(txt) < 190:
             continue
 
         # Descartar blocos que são majoritariamente tabelas de cotações ou números
@@ -563,14 +665,16 @@ def extrair_blocos_limpos_pagina(page, num_pagina):
 
         blocos_limpos.append({
             "pagina": num_pagina,
+            "caderno": caderno_pag,
             "x0": round(x0, 1),
             "y0": round(y0, 1),
             "largura": round(x1 - x0, 1),
+            "is_heading": False,
             "texto": txt
         })
 
-    # Ordenar por faixa vertical aproximada e coluna horizontal
-    blocos_limpos.sort(key=lambda item: (int(item["y0"] // 120), int(item["x0"] // 150), item["y0"]))
+    # Ordenar por coluna/faixa preservando ordem de leitura vertical por coluna quando blocos estreitos
+    blocos_limpos.sort(key=lambda item: (int(item["x0"] // 155), item["y0"]) if item["largura"] < 240 else (int(item["y0"] // 120), int(item["x0"] // 155), item["y0"]))
     return blocos_limpos
 
 
@@ -651,8 +755,25 @@ try? handler.perform([request])
     return ["/usr/bin/swift", tmp_swift]
 
 
-def executar_ocr_apple_vision(doc, max_pages=8, escopo="nacional"):
-    """Executa OCR via Apple Vision Framework preservando colunas espaciais e manchetes reais."""
+def _selecionar_paginas_estrategicas(total_pages, max_alvo):
+    """Seleciona índices de páginas cobrindo capa, início e amostragem proporcional de todos os cadernos internos."""
+    if total_pages <= max_alvo:
+        return list(range(total_pages))
+    fixas_inicio = min(10, max(4, max_alvo // 2))
+    indices = list(range(fixas_inicio))
+    restantes_slots = max_alvo - fixas_inicio
+    span = (total_pages - 1) - fixas_inicio
+    if restantes_slots > 0 and span > 0:
+        for i in range(restantes_slots):
+            cand = fixas_inicio + int(round((i + 0.5) * span / restantes_slots))
+            cand = min(total_pages - 1, max(fixas_inicio, cand))
+            if cand not in indices:
+                indices.append(cand)
+    return sorted(indices)
+
+
+def executar_ocr_apple_vision(doc, max_pages=18, escopo="nacional", page_indices=None):
+    """Executa OCR via Apple Vision Framework preservando colunas espaciais, manchetes e cadernos internos."""
     import hashlib
     lang = "en-US" if escopo == "internacional" else "pt-BR"
     cmd_prefix = _obter_comando_vision_ocr()
@@ -663,8 +784,8 @@ def executar_ocr_apple_vision(doc, max_pages=8, escopo="nacional"):
     submanchetes_ocr = []
     grupos_manchete_ocr = []
 
-    total_p = min(len(doc), max_pages)
-    for page_idx in range(total_p):
+    indices_alvo = page_indices if page_indices is not None else _selecionar_paginas_estrategicas(len(doc), max_pages)
+    for page_idx in indices_alvo:
         page = doc[page_idx]
         rect = page.rect
         pw = float(rect.width) if rect and rect.width else 800.0
@@ -832,37 +953,41 @@ def executar_ocr_apple_vision(doc, max_pages=8, escopo="nacional"):
     }
 
 
-def extrair_layout_pdf_v2(pdf_path, max_pages=12, escopo="nacional"):
+def extrair_layout_pdf_v2(pdf_path, max_pages=64, escopo="nacional"):
     """
-    Extrai a estrutura completa de um PDF de jornal ou revista combinando:
-    - `page.get_text("dict")` na capa para manchete tipográfica real
-    - `page.get_text("blocks")` nas páginas internas para colunas desmembradas
-    - Fallback para Apple Vision OCR (`pt-BR` ou `en-US`) em PDFs escaneados.
+    Extrai a estrutura multi-caderno completa de um PDF de jornal ou revista combinando:
+    - `page.get_text("dict")` na capa e páginas internas para títulos tipográficos, cadernos e colunistas
+    - `page.get_text("blocks")` em até 64 páginas vetoriais (cobrindo todos os cadernos)
+    - Amostragem estratégica de até 18 páginas em Apple Vision OCR (`pt-BR` ou `en-US`) para PDFs escaneados.
     """
     import fitz
 
     doc = fitz.open(pdf_path)
     total_pages = len(doc)
-    pages_to_read = min(total_pages, max_pages)
+    limite_vetorial = max(max_pages, 48) if max_pages >= 15 else max_pages
+    indices_vetoriais = _selecionar_paginas_estrategicas(total_pages, min(total_pages, min(limite_vetorial, 64)))
 
-    # Verificar se alguma das 3 primeiras páginas possui texto vetorial real (evita falso OCR em capas ilustradas de revistas)
+    # Verificar se alguma das 5 primeiras páginas possui texto vetorial real (evita falso OCR em capas ilustradas de revistas)
     tem_texto_vetorial = any(
         len(doc[idx].get_text("text").strip()) >= 120
-        for idx in range(min(total_pages, 3))
+        for idx in range(min(total_pages, 5))
     )
     if not tem_texto_vetorial:
-        ocr_data = executar_ocr_apple_vision(doc, max_pages=min(total_pages, 8), escopo=escopo)
+        alvo_ocr = min(total_pages, 18 if max_pages >= 12 else max_pages)
+        ocr_data = executar_ocr_apple_vision(doc, max_pages=alvo_ocr, escopo=escopo)
         ocr_data["total_paginas"] = total_pages
         return ocr_data
 
     manchete_capa, submanchetes_capa, grupos_manchete = extrair_manchetes_detalhadas_capa_por_dict(doc[0])
     paginas_estruturadas = []
 
-    for idx in range(pages_to_read):
+    for idx in indices_vetoriais:
         blocos = extrair_blocos_limpos_pagina(doc[idx], idx + 1)
         if blocos:
+            cad_p = next((b.get("caderno") for b in blocos if b.get("caderno")), "")
             paginas_estruturadas.append({
                 "pagina": idx + 1,
+                "caderno": cad_p,
                 "blocos": blocos
             })
 
@@ -903,9 +1028,9 @@ def chamar_gemini_estruturado_jornal(veiculo, escopo, data_iso, dados_layout):
         "submanchetes_capa": dados_layout.get("submanchetes_capa", [])[:6],
         "paginas": []
     }
-    orcamento_chars = 52000
+    orcamento_chars = 88000
     acum_chars = 0
-    for p in dados_layout.get("paginas", [])[:12]:
+    for p in dados_layout.get("paginas", [])[:40]:
         textos_b = []
         for b in p.get("blocos", []):
             bt = b.get("texto", "").strip()
@@ -913,11 +1038,12 @@ def chamar_gemini_estruturado_jornal(veiculo, escopo, data_iso, dados_layout):
                 continue
             if acum_chars + len(bt) > orcamento_chars:
                 break
-            textos_b.append({"x0": b.get("x0", 0), "y0": b.get("y0", 0), "h": bool(b.get("is_heading")), "t": bt})
+            textos_b.append({"x0": b.get("x0", 0), "y0": b.get("y0", 0), "h": bool(b.get("is_heading")), "c": b.get("caderno", ""), "a": b.get("autor", ""), "t": bt})
             acum_chars += len(bt)
         if textos_b:
             resumo_dump["paginas"].append({
                 "pagina": p["pagina"],
+                "caderno": p.get("caderno", ""),
                 "blocos": textos_b
             })
         if acum_chars >= orcamento_chars:
@@ -928,35 +1054,40 @@ def chamar_gemini_estruturado_jornal(veiculo, escopo, data_iso, dados_layout):
 
     prompt = (
         f"Você é o editor-chefe da revista cultural e jornalística brasileira Faixa Oculta.\n"
-        f"Abaixo estão os blocos ordenados por coluna/página (com `x0`, `y0` e `t`) extraídos da edição de {data_iso} "
+        f"Abaixo estão os blocos ordenados por coluna/página (com `x0`, `y0`, caderno `c`, autor `a` e texto `t`) extraídos da edição de {data_iso} "
         f"do periódico '{veiculo}' (escopo: {escopo}).\n\n"
-        f"REGRAS INVIOLÁVEIS DE EXTRAÇÃO E TRADUÇÃO:\n"
-        f"1. NÃO RESUMA: Preserve o TEXTO INTEGRAL (4 a 16 parágrafos contínuos por reportagem conforme os blocos reais), ligando colunas da mesma matéria na ordem de leitura correta.\n"
-        f"2. SANEAMENTO FIEL DE OCR: Corrija exclusivamente palavras partidas sem hífen pelo OCR (ex.: 'ampli ação' -> 'ampliação', 'endossa da' -> 'endossada'), acentos perdidos ('legitima' -> 'legítima') e pontuação final omitida antes de novo parágrafo, SEM inventar fatos.\n"
-        f"3. IGNORE RUÍDO: Descarte anúncios comerciais, propagandas de assinatura, QR Codes, palavras cruzadas, cotações isoladas e blocos promocionais em inglês dentro de jornais nacionais.\n"
-        f"4. TRADUÇÃO INTEGRAL: Se escopo == 'internacional', traduza manchete, editorial e 100% dos parágrafos para português culto do Brasil, mantendo os títulos de origem em `manchete_original` e `titulo_original`.\n"
-        f"5. PONTOS FACTUAIS DISTINTOS: Para cada reportagem, crie 2 a 3 `pontos` factuais em frases completas que NÃO copiem a primeira frase de `texto_integral[0]`.\n"
-        f"6. Retorne APENAS JSON válido seguindo exatamente o esquema:\n"
+        f"REGRAS INVIOLÁVEIS DE EXTRAÇÃO PROFUNDA E TRADUÇÃO:\n"
+        f"1. VARREDURA MULTI-CADERNO: Cubra TODOS os cadernos presentes (Capa, Política/Poder, Economia/Mercados/Empresas/Finanças, Internacional/Mundo, Opinião/Colunistas e Ciência/Cultura).\n"
+        f"2. NÃO RESUMA: Preserve o TEXTO INTEGRAL (4 a 10 parágrafos densos por reportagem conforme os blocos reais), ligando colunas da mesma matéria com todos os números, nomes e contrapontos.\n"
+        f"3. SANEAMENTO FIEL DE OCR: Corrija exclusivamente palavras partidas sem hífen pelo OCR, acentos perdidos e pontuação final omitida, SEM inventar fatos.\n"
+        f"4. IGNORE RUÍDO: Descarte anúncios comerciais, propagandas de assinatura, QR Codes, palavras cruzadas e cotações isoladas.\n"
+        f"5. TRADUÇÃO INTEGRAL: Se escopo == 'internacional', traduza manchete, panorama, editorial, colunistas e 100% dos parágrafos para português culto do Brasil, mantendo os títulos de origem em `manchete_original` e `titulo_original`.\n"
+        f"6. PONTOS FACTUAIS DISTINTOS: Para cada reportagem, crie 2 a 3 `pontos` factuais em frases completas que NÃO copiem a primeira frase de `texto_integral[0]`.\n"
+        f"7. Retorne APENAS JSON válido seguindo exatamente o esquema:\n"
         f"{{\n"
         f'  "manchete": "Manchete principal em português",\n'
         f'  "manchete_original": "Manchete no idioma original (ou null se nacional)",\n'
-        f'  "nota": "Síntese executiva (até 240 chars) dos destaques da capa",\n'
-        f'  "resumo_edicao": ["Parágrafo 1 sobre a capa", "Parágrafo 2 sobre os demais cadernos"],\n'
-        f'  "editorial": {{"pagina_origem": 2, "titulo": "Título do editorial", "texto": ["Parágrafo 1", "Parágrafo 2", "..."]}},\n'
+        f'  "nota": "Síntese executiva (até 240 chars) dos destaques da edição",\n'
+        f'  "panorama_critico": "Análise crítica densa (4 a 6 frases) da linha editorial do dia, hierarquia de capa, tom político-econômico e furos exclusivos do impresso",\n'
+        f'  "resumo_edicao": ["Parágrafo 1 sobre a capa e política/economia", "Parágrafo 2 sobre negócios, internacional e cadernos internos"],\n'
+        f'  "editorial": {{"pagina_origem": 2, "titulo": "Título(s) do(s) editorial(is)", "texto": ["Parágrafo 1", "Parágrafo 2", "Parágrafo 3"]}},\n'
+        f'  "colunistas": [\n'
+        f'    {{"autor": "Nome do Colunista / Articulista", "pagina": "2", "caderno": "Opinião / Economia", "titulo": "Título da coluna", "tese": "Síntese analítica de 2 a 3 frases do argumento central"}}\n'
+        f'  ],\n'
         f'  "reportagens": [\n'
         f'    {{\n'
-        f'      "caderno": "Nome do Caderno (ex: Economia, Política, Mundo, Cultura)",\n'
+        f'      "caderno": "Nome do Caderno · Pág. X",\n'
         f'      "pagina": "Número da página",\n'
         f'      "autor": "Autor ou Redação {veiculo}",\n'
         f'      "titulo": "Título da reportagem em português",\n'
         f'      "titulo_original": "Título original se internacional ou null",\n'
         f'      "lide": "Primeiro parágrafo de abertura da matéria",\n'
-        f'      "texto_integral": ["Parágrafo 1 completo...", "Parágrafo 2...", "..."],\n'
+        f'      "texto_integral": ["Parágrafo 1 completo...", "Parágrafo 2...", "Parágrafo 3...", "Parágrafo 4..."],\n'
         f'      "pontos": ["Ponto factual 1 (distinto da abertura)", "Ponto factual 2"]\n'
         f'    }}\n'
         f'  ]\n'
         f"}}\n"
-        f"Extraia o editorial autêntico (pág. 2/3) e exatamente 5 reportagens jornalísticas completas baseadas estritamente nos blocos reais abaixo:\n\n"
+        f"Extraia o editorial completo, 3 a 5 colunistas/articulistas e de 8 a 10 reportagens aprofundadas atravessando todos os cadernos reais abaixo:\n\n"
         f"{json.dumps(resumo_dump, ensure_ascii=False)}"
     )
 
@@ -978,7 +1109,7 @@ def chamar_gemini_estruturado_jornal(veiculo, escopo, data_iso, dados_layout):
         if sum(len(p) for p in ti) < 180:
             continue
         r["texto_integral"] = ti
-        r["texto"] = ti[:6]
+        r["texto"] = ti[:8]
         r["lide"] = r.get("lide") or ti[0]
         pts = [re.sub(r"[\u200b\ufeff\xa0]", " ", str(pt)).strip() for pt in (r.get("pontos") or []) if str(pt).strip()]
         t0_norm = re.sub(r"\s+", " ", ti[0]).lower()[:75]
@@ -991,7 +1122,7 @@ def chamar_gemini_estruturado_jornal(veiculo, escopo, data_iso, dados_layout):
     if len(reps_validas) < 3:
         return None
 
-    parsed["reportagens"] = reps_validas[:6]
+    parsed["reportagens"] = reps_validas[:10]
     log(f"Síntese integral estruturada via Gemini 4 para {veiculo} ({len(parsed['reportagens'])} reportagens)!")
     return parsed
 
@@ -1189,32 +1320,44 @@ def _eh_bloco_ingles_em_nacional(txt):
     return hits >= 3
 
 
-def extrair_artigo_pagina_interna(blocos_pag, num_pag, veiculo, eh_int):
-    """Extrai uma reportagem completa a partir dos blocos da própria página interna (título e corpo 100% alinhados)."""
+def extrair_artigo_pagina_interna(blocos_pag, num_pag, veiculo, eh_int, caderno_hint=""):
+    """Extrai uma reportagem densa a partir dos blocos da página interna (título tipográfico, autor, caderno e corpo)."""
     if not blocos_pag:
         return None
     cand_tit = None
     tit_meta = None
     corpo_blocos = []
+    # Priorizar blocos marcados tipograficamente como is_heading
     for b in blocos_pag:
+        t = b.get("texto", "").strip()
+        if _eh_anuncio_ou_lixo(t) or (not eh_int and _eh_bloco_ingles_em_nacional(t)):
+            continue
+        if b.get("is_heading") and 14 <= len(t) <= 155 and not t.endswith(".") and "@" not in t and _eh_titulo_valido(t):
+            cand_tit = t
+            tit_meta = b
+            break
+
+    for b in blocos_pag:
+        if b is tit_meta:
+            continue
         t = b.get("texto", "").strip()
         if _eh_anuncio_ou_lixo(t):
             continue
         if not eh_int and _eh_bloco_ingles_em_nacional(t):
             continue
-        if not cand_tit and 15 <= len(t) <= 115 and not t.endswith(".") and "@" not in t and ".com" not in t.lower() and _eh_titulo_valido(t):
+        if not cand_tit and 15 <= len(t) <= 125 and not t.endswith(".") and "@" not in t and ".com" not in t.lower() and _eh_titulo_valido(t):
             cand_tit = t
             tit_meta = b
-        elif len(t) >= 60:
+        elif len(t) >= 55 and not b.get("is_heading"):
             if tit_meta is not None:
                 tx0 = float(tit_meta.get("x0", 0) or 0)
                 ty0 = float(tit_meta.get("y0", 0) or 0)
                 tw = float(tit_meta.get("largura", 240) or 240)
                 bx0 = float(b.get("x0", 0) or 0)
                 by0 = float(b.get("y0", 0) or 0)
-                if by0 < ty0 - 25:
+                if by0 < ty0 - 30:
                     continue
-                if tw < 260 and abs(bx0 - tx0) > max(180.0, tw + 40.0):
+                if tw < 240 and abs(bx0 - tx0) > max(220.0, tw + 80.0):
                     continue
             corpo_blocos.append(t)
 
@@ -1226,25 +1369,71 @@ def extrair_artigo_pagina_interna(blocos_pag, num_pag, veiculo, eh_int):
     if not cand_tit or _eh_anuncio_ou_lixo(cand_tit):
         return None
 
-    pars = format_story_paragraphs(corpo_blocos[:20], max_paragraphs=18)
-    if not pars or sum(len(p) for p in pars) < 220:
+    pars = format_story_paragraphs(corpo_blocos[:28], max_paragraphs=8)
+    if not pars or sum(len(p) for p in pars) < 260:
         return None
 
     t_pt = traduzir_texto_pt(cand_tit) if eh_int else cand_tit
     t_orig = cand_tit if eh_int else None
     pars_pt = traduzir_lista_pt(pars) if eh_int else pars
+    cad_base = caderno_hint or (tit_meta.get("caderno") if tit_meta else "") or determinar_caderno(t_pt)
+    autor_real = (tit_meta.get("autor") if tit_meta else "") or f"Redação {veiculo}"
 
     return {
-        "caderno": f"Caderno Principal · Pág. {num_pag}",
+        "caderno": f"{cad_base} · Pág. {num_pag}",
         "pagina": str(num_pag),
-        "autor": f"Redação {veiculo}",
+        "autor": autor_real,
         "titulo": t_pt,
         "titulo_original": t_orig,
         "lide": pars_pt[0],
-        "texto": pars_pt[:6],
+        "texto": pars_pt[:8],
         "texto_integral": pars_pt,
         "pontos": extrair_pontos_chave(pars_pt)
     }
+
+
+def extrair_colunistas_edicao(paginas, veiculo, eh_int):
+    """Mapeia colunas assinadas, artigos de opinião e ensaios ao longo de toda a edição."""
+    colunas = []
+    vistos = set()
+    for p_obj in paginas[1:]:
+        num_pag = p_obj.get("pagina", 2)
+        cad = p_obj.get("caderno", "")
+        blocos = p_obj.get("blocos", [])
+        for idx_b, b in enumerate(blocos):
+            aut = (b.get("autor") or "").strip()
+            tit = (b.get("texto") or "").strip()
+            eh_pag_op = any(k in cad.lower() for k in ("opinião", "tendências", "debates", "opinion", "comment", "analysis")) or num_pag in (2, 3, 4)
+            if not b.get("is_heading") or not _eh_titulo_valido(tit):
+                continue
+            if not aut and not eh_pag_op:
+                continue
+            chave = tit[:40].lower()
+            if chave in vistos:
+                continue
+            apoio = []
+            for b2 in blocos[idx_b + 1 : idx_b + 6]:
+                if b2.get("is_heading"):
+                    break
+                t2 = (b2.get("texto") or "").strip()
+                if len(t2) >= 70 and not _eh_anuncio_ou_lixo(t2):
+                    apoio.append(t2)
+            pars = format_story_paragraphs(apoio, max_paragraphs=2)
+            if not pars:
+                continue
+            vistos.add(chave)
+            tit_pt = traduzir_texto_pt(tit) if eh_int else tit
+            tese_pt = traduzir_texto_pt(pars[0]) if eh_int else pars[0]
+            colunas.append({
+                "autor": aut or f"Artigo / Opinião · {veiculo}",
+                "pagina": str(num_pag),
+                "caderno": cad or "Opinião & Análise",
+                "titulo": tit_pt,
+                "tese": tese_pt[:380],
+            })
+            if len(colunas) >= 5:
+                return colunas
+    return colunas
 
 
 def construir_jornal_de_blocos_fallback(veiculo, escopo, dados_layout):
@@ -1482,34 +1671,37 @@ def construir_jornal_de_blocos_fallback(veiculo, escopo, dados_layout):
                 })
 
     pag_ed = editorial_obj.get("pagina_origem")
-    for p_obj in paginas[1:12]:
-        if len(reportagens) >= 5:
+    alvo_reps = 9
+    # Priorizar páginas de cadernos variados ao longo de toda a edição
+    for p_obj in paginas[1:]:
+        if len(reportagens) >= alvo_reps:
             break
         num_pag = p_obj.get("pagina", 2)
         if num_pag == pag_ed or (num_pag == 2 and not eh_int):
             continue
-        blocos_pag = [b for b in p_obj.get("blocos", []) if len(b.get("texto", "").strip()) >= 40]
+        blocos_pag = [b for b in p_obj.get("blocos", []) if b.get("is_heading") or len(b.get("texto", "").strip()) >= 42]
         if not blocos_pag:
             continue
 
-        # Divide em faixas horizontais se a página tiver muitas colunas/matérias distintas
-        art_interna = extrair_artigo_pagina_interna(blocos_pag, num_pag, veiculo, eh_int)
-        if art_interna and not any(r["titulo"] == art_interna["titulo"] for r in reportagens):
+        art_interna = extrair_artigo_pagina_interna(blocos_pag, num_pag, veiculo, eh_int, caderno_hint=p_obj.get("caderno", ""))
+        if art_interna and not any(r["titulo"][:38].lower() == art_interna["titulo"][:38].lower() for r in reportagens):
             reportagens.append(art_interna)
 
-    # Segunda varredura: se faltarem matérias para completar 5, inclui pág. 2 ou blocos distintos não usados
-    if len(reportagens) < 5:
-        for p_obj in paginas[1:12]:
-            if len(reportagens) >= 5:
+    # Segunda varredura: metade inferior de páginas densas se ainda houver menos de 7 matérias
+    if len(reportagens) < 7:
+        for p_obj in paginas[1:]:
+            if len(reportagens) >= 8:
                 break
             num_pag = p_obj.get("pagina", 2)
-            blocos_pag = [b for b in p_obj.get("blocos", []) if len(b.get("texto", "").strip()) >= 40]
-            if len(blocos_pag) < 4:
+            blocos_pag = [b for b in p_obj.get("blocos", []) if b.get("is_heading") or len(b.get("texto", "").strip()) >= 42]
+            if len(blocos_pag) < 5:
                 continue
             metade = blocos_pag[len(blocos_pag) // 2:]
-            art2 = extrair_artigo_pagina_interna(metade, num_pag, veiculo, eh_int)
+            art2 = extrair_artigo_pagina_interna(metade, num_pag, veiculo, eh_int, caderno_hint=p_obj.get("caderno", ""))
             if art2 and not any(r["titulo"][:35].lower() == art2["titulo"][:35].lower() for r in reportagens):
                 reportagens.append(art2)
+
+    colunistas_lista = extrair_colunistas_edicao(paginas, veiculo, eh_int)
 
     # Só clona fallback em caso extremo onde o PDF inteiro tenha menos de 5 matérias reais
     while len(reportagens) < 5 and len(reportagens) > 0:
@@ -1528,24 +1720,31 @@ def construir_jornal_de_blocos_fallback(veiculo, escopo, dados_layout):
 
     manchete_final = reportagens[0]["titulo"] if reportagens else f"Edição de {veiculo}"
     manchete_orig = reportagens[0]["titulo_original"] if reportagens and eh_int else None
-    resumo_ed = [r["lide"] for r in reportagens[:2]] if reportagens else [manchete_final]
+    cadernos_cobertos = []
+    for r in reportagens:
+        c_limpo = str(r.get("caderno", "")).split("·")[0].strip()
+        if c_limpo and c_limpo not in cadernos_cobertos:
+            cadernos_cobertos.append(c_limpo)
+    resumo_ed = [r["lide"] for r in reportagens[:3]] if reportagens else [manchete_final]
 
     return {
         "manchete": manchete_final,
         "manchete_original": manchete_orig,
         "nota": resumo_ed[0][:240] if resumo_ed else "",
+        "cadernos_lidos": cadernos_cobertos,
         "resumo_edicao": resumo_ed,
         "editorial": editorial_obj,
+        "colunistas": colunistas_lista,
         "reportagens": reportagens
     }
 
 
-def sintetizar_edicao_completa(veiculo, escopo, pdf_path, img_rel_path="", max_pages=12, dados_layout_pronto=None):
+def sintetizar_edicao_completa(veiculo, escopo, pdf_path, img_rel_path="", max_pages=64, dados_layout_pronto=None):
     """
-    Pipeline principal de extração v2 para um arquivo PDF do Beeper:
-    1. Reutiliza layout pré-extraído (evitando OCR duplicado) ou extrai `dict`+`blocks`/Apple Vision.
+    Pipeline principal de extração v2.2 para um arquivo PDF do Beeper:
+    1. Reutiliza layout pré-extraído ou extrai todos os cadernos (`dict`+`blocks` até 64p / Apple Vision 18p).
     2. Tenta síntese estruturada completa via Gemini 4 (`tools/gemini_client.py`).
-    3. Aplica fallback determinístico Layout-Aware com tradução paralela em lote.
+    3. Aplica fallback determinístico Layout-Aware multi-caderno com colunistas e tradução paralela em lote.
     """
     hoje_iso = datetime.now().strftime("%Y-%m-%d")
     dados_layout = dados_layout_pronto or extrair_layout_pdf_v2(pdf_path, max_pages=max_pages, escopo=escopo)
@@ -1570,13 +1769,17 @@ def sintetizar_edicao_completa(veiculo, escopo, pdf_path, img_rel_path="", max_p
         "escopo": escopo,
         "metodo_extracao": dados_layout.get("metodo"),
         "total_paginas": dados_layout.get("total_paginas", 0),
+        "paginas_analisadas": len(dados_layout.get("paginas", [])),
+        "cadernos_lidos": sintese.get("cadernos_lidos", []),
         "imagem": img_rel_path,
         "site": SITES_OFICIAIS.get(veiculo, ""),
         "manchete": sintese.get("manchete"),
         "manchete_original": sintese.get("manchete_original"),
         "nota": sintese.get("nota", ""),
+        "panorama_critico": sintese.get("panorama_critico", ""),
         "resumo_edicao": sintese.get("resumo_edicao", []),
         "editorial": sintese.get("editorial"),
+        "colunistas": sintese.get("colunistas", []),
         "reportagens": sintese.get("reportagens", [])
     }
 

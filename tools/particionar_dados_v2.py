@@ -148,11 +148,19 @@ def _enriquecer_item_cultural(it_copy, item_id, por_ref, por_url):
 
 
 def compactar_hoje_para_boot(dia_id, dia_obj):
-    """Prepara `hoje_inicial` para `data/boot.json`, mantendo 100% das notas e manchetes dentro do orçamento < 150 KB."""
+    """Prepara `hoje_inicial` para `data/boot.json`, mantendo notas, manchetes e url_pdf dentro do orçamento < 150 KB."""
     d = copy.deepcopy(dia_obj)
     d["id"] = dia_id
+    d["_boot_compact"] = True
 
     for n in d.get("notas", []):
+        # Manter texto, como_noticiaram e analise visíveis no primeiro render; texto_completo integral hidrata do shard em seguida
+        if n.get("como_noticiaram"):
+            n.pop("resumo_visoes", None)
+        tc_n = n.get("texto_completo") or []
+        if len(tc_n) > 1:
+            n["texto_completo"] = [tc_n[0]]
+        n.pop("aprofundamento", None)
         for f in n.get("fontes", []):
             f.pop("texto_integral", None)
             f.pop("pontos", None)
@@ -162,21 +170,26 @@ def compactar_hoje_para_boot(dia_id, dia_obj):
         j = d["jornais"]
         j["shard_completo"] = f"data/dias/{dia_id}.json"
         for m in j.get("manchetes", []):
+            m.pop("colunistas", None)
+            m.pop("panorama_critico", None)
             for rep in m.get("reportagens", []):
                 rep.pop("pontos", None)
                 rep.pop("lide", None)
+                rep.pop("texto", None)
                 ti = rep.get("texto_integral") or []
                 if len(ti) >= 1:
-                    rep["texto_integral"] = [ti[0][:80]]
+                    rep["texto_integral"] = [ti[0][:65]]
             if isinstance(m.get("editorial"), dict):
                 ed_t = m["editorial"].get("texto") or []
                 if len(ed_t) > 1:
-                    m["editorial"]["texto"] = [ed_t[0]]
+                    m["editorial"]["texto"] = [ed_t[0][:160]]
+        for dst in j.get("destaques", []):
+            dst.pop("texto_completo", None)
         for l_it in j.get("leitura", []):
             l_it.pop("pontos", None)
             ti = l_it.get("texto_integral") or []
             if len(ti) >= 1:
-                l_it["texto_integral"] = [ti[0][:240]]
+                l_it["texto_integral"] = [ti[0][:140]]
 
     return d
 
@@ -550,8 +563,8 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
     if tamanho_boot > 148 * 1024 and isinstance(boot_obj["hoje_inicial"].get("notas"), list):
         for n in boot_obj["hoje_inicial"]["notas"]:
             tc = n.get("texto_completo")
-            if isinstance(tc, list) and len(tc) > 1:
-                n["texto_completo"] = tc[:1]
+            if isinstance(tc, list) and tc:
+                n["texto_completo"] = [str(tc[0])[:220]]
         with open(boot_path, "w", encoding="utf-8") as f:
             json.dump(boot_obj, f, ensure_ascii=False, separators=(",", ":"))
         tamanho_boot = os.path.getsize(boot_path)

@@ -181,12 +181,16 @@ A curadoria da Faixa Oculta foi desenhada para um leitor de alto capital cultura
    - **3º:** **Geopolítica & Política Internacional** (eleições nos EUA, cúpulas G20/BRICS/ONU, diplomacia, relações internacionais, conflitos e comércio global).
    - **4º:** **Emprego, Indústria & Comércio Exterior** (mercado de trabalho, PNAD Contínua, produção fabril, balança comercial, logística e concessões de transporte).
    - **5º:** **Sociedade, Cidades & Cidadania** (segurança pública e inteligência federativa, defesa do consumidor, crédito, apostas/bets, Defesa Civil em eventos climáticos).
-2. **Estrutura Mandatória de Cada Nota (`dias[dia].notas`):**
+2. **Estrutura Mandatória de Condensação Multi-Fonte (`dias[dia].notas`):**
+   - **Cruzamento Real (Nacional e Internacional):** Priorize cruzar 2 a 6 veículos distintos por nota/tema (inclusive na imprensa internacional, agrupando jornais de países diferentes sobre o mesmo grande fato global).
+   - `texto`: Síntese factual cruzada (100 a 160 palavras) atribuindo nominalmente números, falas e datas a cada veículo (`Segundo Valor e Estadão...`, `(BBC / El País)`), registrando divergências factuais e ausências/defesas.
+   - `como_noticiaram` (exibido em `.d-cob` no card e no leitor): Comparação nominal do ângulo de abertura de cada veículo, entrevistados exclusivos, divergências menores de números/prazos e omissões.
+   - `analise` (exibido em `.d-ana` no card e no leitor): Separação explícita do estatuto epistêmico (**`Fato:`**, **`Opinião:`**, **`Bastidor:`**, **`Defesa:`**), indicando o que está provado e o que ainda não tem documento público.
    - `texto_completo`: 3 a 4 parágrafos densos e analíticos para leitura integral direta sem nenhum placeholder.
-   - `resumo_visoes`: Síntese contrastando as diferentes linhas editoriais e posições políticas da imprensa (*mercado vs independente vs governamental*).
-   - `por_que_importa`: Impacto institucional e econômico direto.
-   - `aprofundamento`: Contexto estrutural, desdobramentos legislativos e o que observar adiante.
-   - `fontes`: Múltiplas fontes com links reais diretos para o site original.
+   - `resumo_visoes`: Síntese complementar das linhas editoriais para retrocompatibilidade.
+   - `por_que_importa`: Impacto institucional/econômico direto e próximo gatilho a observar.
+   - `aprofundamento`: `contexto` + `o_que_observar`.
+   - `fontes`: Múltiplas fontes, cada uma com `perfil` editorial/político preciso (`jornal de economia, centro`, `jornal de referência, centro-direita`, `Reino Unido · emissora pública britânica, centro`), `acesso` (`Texto completo aberto.` ou `Acesso restrito a assinantes.`), `enfoque` específico da matéria, `texto_integral` individual daquele veículo (nunca clonar o texto do cluster inteiro!) e deep-link real (`url`).
 
 ---
 
@@ -341,11 +345,12 @@ O diálogo de leitura (`#texto` para notícias e `#leitura` para obras culturais
    * **PDFs Digitais Vetoriais (*Estadão, O Globo, Valor, WaPo, The Guardian, Pesquisa FAPESP, CartaCapital*):** Extração Layout-Aware (`tools/extrator_pdf_layout_v2.py`) usando `page.get_text("dict")` para ranquear manchetes por tamanho tipográfico e `page.get_text("blocks")` ordenado por coluna `(y0, x0)` para nunca misturar colunas/páginas ou fatiar frases no meio.
    * **PDFs Escaneados em Imagem (*Folha de S.Paulo, Financial Times, The Times UK, The Economist, Revista piauí, Revista Oeste, Veja Rio*):** OCR nativo do macOS via Apple Vision Framework (`VNRecognizeTextRequest` em Swift com `en-US` ou `pt-BR`, até `min(max_pages, 12)` páginas).
    * **Coesão Editorial & Integridade de Sentenças:** Nunca juntar blocos de páginas distintas sob a manchete de capa da página 1 e nunca fatiar `pontos` por índice fixo de caracteres (`[:160]` no meio de uma palavra); extrair sempre sentenças inteiras.
-4. **Contrato Obrigatório de Schema e Hidratação no Modo Leitor (`#texto`):**
-   * **Nunca disponibilizar ou linkar PDFs brutos (`jornais/*.pdf`, `url_pdf`, `jornal_pdf_nome`) na interface.**
-   * **Chave Canônica Obrigatória:** Toda reportagem em `dias[id].jornais.manchetes[*].reportagens[*]` e em `semanas[id].revistas.publicacoes[*].reportagens[*]` DEVE preencher **`texto_integral`** (lista de parágrafos densos e traduzidos para português culto) **e `pontos`** (lista de 1–3 frases completas), além de `titulo`, `titulo_original` (quando estrangeiro) e `citacao` (quando disponível).
-   * **Publicação Automática de Revistas Semanais:** `processar_perfil("semana")` deve invocar `publicar_revistas_semana(resultado)` para gravar/mesclar diretamente em `semanas[sabado_iso].revistas.publicacoes` (Preservando revistas curadas como *Foreign Affairs, The New Yorker, Time, Newsweek* ao lado das extrações Beeper *The Economist, Pesquisa FAPESP, Revista Oeste, piauí, CartaCapital, Veja, Fórum, Valor EU&, FT Weekend Magazine, Observer, NYT Magazine, NYTBR*).
-   * **Proteção Anti-Stub no Boot (`pagina.html` -> `index.html`):** Como `data/boot.json` compacta `reportagens[*].texto_integral` para ~140 caracteres durante a carga inicial, `iniciarEstatico()` DEVE carregar imediatamente `data/dias/<hojeId>.json` logo após o primeiro render do boot, e `abrirJornalCompleto()` DEVE ler `r.texto_integral || r.texto || r.resumo` e hidratar `j.shard_completo` sob demanda caso receba qualquer stub truncado.
+4. **Contrato Obrigatório de Schema, Profundidade Multi-Caderno e Botão de 1 Clique para o PDF (`#texto` e Banca):**
+   * **Acesso de 1 Clique ao PDF via Google Drive Privado (`url_pdf`):** Todo jornal e toda revista cujo PDF foi arquivado em `Meu Drive/Faixa Oculta PDFs/{Jornais,Revistas}/<data>/` DEVE preencher `"url_pdf": "https://drive.google.com/file/d/<DRIVE_FILE_ID>/view"` (obtido via `xattr -p com.google.drivefs.item-id#S`), ativando o botão `📄 Abrir PDF ↗` diretamente nos cards da banca e no Modo Leitor. Continua proibido versionar arquivos `.pdf` brutos dentro do repositório Git (`jornais/*.pdf`).
+   * **Varredura Integral Multi-Caderno (Zero Extração Rasa):** PDFs vetoriais devem ser lidos em toda a sua extensão (até 64 páginas, cobrindo Política, Economia/Mercado B, Empresas/Finanças C, Mundo, Opinião/Colunistas e Ciência/Cultura); PDFs escaneados via Apple Vision OCR devem amostrar estrategicamente até 20 páginas cobrindo capa, editorial/opinião, negócios, internacional e cultura.
+   * **Radiografia Completa no Modo Leitor:** Cada edição deve fornecer `panorama_critico` / `resumo_edicao`, `editorial` completo, `colunistas` (lista de colunas/op-eds com `autor`, `pagina`, `titulo` e `tese`), **7 a 10 `reportagens` densas** (4 a 8 parágrafos em português culto por matéria em `texto_integral` + `pontos` factuais distintos), além de `jornais.destaques` (4 a 6 dossiês transversais cruzando como os jornais do dia convergiram e divergiram nos temas centrais).
+   * **Publicação Automática de Revistas Semanais:** `processar_perfil("semana")` deve invocar `publicar_revistas_semana(resultado)` para gravar/mesclar diretamente em `semanas[sabado_iso].revistas.publicacoes` (com `url_pdf` do Google Drive em cada revista arquivada).
+   * **Proteção Anti-Stub no Boot (`pagina.html` -> `index.html`):** Como `data/boot.json` compacta `reportagens[*].texto_integral` durante a carga inicial, `iniciarEstatico()` DEVE carregar imediatamente `data/dias/<hojeId>.json` logo após o primeiro render do boot, preservando `url_pdf` já no boot para clique instantâneo.
 
 ---
 

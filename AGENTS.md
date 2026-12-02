@@ -50,10 +50,15 @@ Ao executar tarefas neste repositório, obedeça rigorosamente às diretrizes co
    - **Na 'Semana' (Revista da Semana):** Espaço para grandes ensaios reflexivos, ideias, debates de fronteiras do conhecimento e filosofia da ciência como leitura e deleite intelectual de fim de semana.
    - **Música & Cinema (Mensal / Agenda):** Indie rock, pós-punk, vanguarda brasileira, cinema autoral e independente.
 
-11. **Prioridade Editorial e Volume do Boletim Diário ('Hoje' - Notícias Clássicas):**
-   - O boletim diário (manhã e noite) DEVE conter obrigatoriamente **AO MENOS 10 NOTÍCIAS DENSAS NACIONAIS + 10 INTERNACIONAIS TRADUZIDAS** (20 a 22 matérias por dia).
-   - As notícias duras e estruturais de Economia (corte de gastos, juros Selic, câmbio/dólar, dívida pública, reforma tributária, emprego, indústria), Política Nacional (STF, Congresso, governabilidade) e Diplomacia / Política Internacional (geopolítica global, eleições EUA, BRICS, G20, Itamaraty, conflitos) são a espinha dorsal e DEVEM compor a totalidade do boletim diário.
-   - Cada nota do boletim DEVE contar com: múltiplas fontes plurais, síntese das diferentes visões da imprensa (`resumo_visoes`), reportagem completa de 3 a 4 parágrafos para o Modo Leitor (`texto_completo`), contexto de aprofundamento (`aprofundamento`) e link direto para o site original.
+11. **Prioridade Editorial, Volume e Condensação Multi-Fonte do Boletim Diário ('Hoje' — Padrão Analítico Superior):**
+   - O boletim diário (manhã e noite) DEVE conter obrigatoriamente **AO MENOS 10 NOTÍCIAS DENSAS NACIONAIS + 10 TEMAS INTERNACIONAIS TRADUZIDOS** (20 a 22 blocos por edição), cobrindo Economia dura, Política Nacional, Geopolítica/Diplomacia e Sociedade macro.
+   - **Condensação Multi-Fonte Real (Nacional e Internacional):** Priorize cruzar **2 a 6 veículos distintos** sobre o mesmo fato/tema (inclusive no Internacional, agrupando jornais de países diferentes quando cobrirem o mesmo grande evento mundial). No parágrafo de síntese (`texto`), atribua nominalmente números, falas e prazos a cada veículo (`Segundo Valor e Estadão...`, `(BBC / El País)`), registre divergências factuais concretas e assinale negativas/defesas ou lacunas.
+   - **Anatomia Analítica Visível no Card e no Leitor:** Toda nota DEVE preencher obrigatoriamente:
+     - `como_noticiaram` (e `resumo_visoes`): Comparação nominal de como cada veículo abriu a matéria, quem entrevistou com exclusividade, onde divergem nos números/prazos e o que omitiram.
+     - `analise`: Separação explícita do estatuto epistêmico das informações (**`Fato:`**, **`Opinião:`**, **`Bastidor:`**, **`Defesa:`**), apontando o que está comprovado documentalmente e o que falta demonstrar.
+     - `por_que_importa`: Impacto concreto e próximo gatilho decisório.
+     - `texto_completo` (3 a 4 parágrafos densos) e `aprofundamento` (`contexto` + `o_que_observar`).
+     - `fontes`: Cada fonte com `perfil` editorial/ideológico explícito (ex.: `jornal de economia, centro`, `jornal de referência, centro-direita`, `Reino Unido · emissora pública britânica, centro`), `acesso` (`Texto completo aberto.` ou `Acesso restrito a assinantes.`), `enfoque` específico daquela reportagem, `texto_integral` próprio daquele veículo (nunca clonar o texto do cluster inteiro!) e deep-link original (`url`).
 
 12. **Zero Placeholders de Resenha ("O texto completo entra na próxima atualização"):**
    - É estritamente proibido exibir a frase 'O texto completo entra na próxima atualização.' no leitor. 100% dos lançamentos, álbuns, filmes e livros devem ter o array `resenha` com 3 a 4 parágrafos densos de crítica aprofundada, além de ficha técnica, faixas/capítulos e recepção crítica.
@@ -95,11 +100,14 @@ Ao executar tarefas neste repositório, obedeça rigorosamente às diretrizes co
    - 100% das notícias (Nacionais e Internacionais) DEVEM ser apuradas diretamente de matérias reais contemporâneas publicadas nos feeds RSS e portais jornalísticos nas últimas 48 horas, preservando o deep-link real do artigo específico (`f.url`).
    - O material internacional deve ter título e corpo traduzidos para o português culto com fidelidade factual estrita ao despacho original, mantendo o título em língua estrangeira em `titulo_original` e a URL externa autêntica.
 
-21. **Integração Direta com Jornais e Revistas via Beeper (Conteúdo Rico no Modo Leitor, Zero PDFs Expostos):**
-   - O Beeper Desktop no macOS atua como fonte primária de jornalismo impresso de primeira linha via banco local SQLite (`~/Library/Application Support/BeeperTexts/index.db`) e API REST local (`http://localhost:23373`).
-   - É suportado o download automatizado silencioso e sob demanda de qualquer jornal ou revista das salas *Jornais BR*, *International Newspapers* e *Jornais e Revistas 4.0* através de `tools/processar_jornais_beeper.py`.
-   - A extração do texto integral é realizada via PyMuPDF (`fitz`) para edições digitais vetoriais e via Apple Vision Framework OCR nativo no macOS para edições escaneadas em imagem (*Folha de S.Paulo, Financial Times*).
-   - **Proibido expor ou linkar PDFs brutos na interface (`jornais/*.pdf`):** Todo o conteúdo extraído de cada jornal (manchete, editorial/opinião, 5 a 7 reportagens principais divididas por caderno com 3–4 parágrafos em português, destaques cruzados e "Vale ler na íntegra") DEVE ser disponibilizado diretamente no **Modo Leitor interno (`#texto`)**.
+21. **Integração Profunda com Jornais e Revistas via Beeper + Acesso de 1 Clique ao PDF via Google Drive Privado:**
+   - O Beeper Desktop no macOS atua como fonte primária de jornalismo impresso via SQLite (`~/Library/Application Support/BeeperTexts/index.db`) e API REST (`http://localhost:23373`), arquivando cada edição com nome legível em `Meu Drive/Faixa Oculta PDFs/{Jornais,Revistas}/<data>/` (fora do repositório Git público).
+   - **Botão de 1 Clique para o Documento PDF (`url_pdf` via Google Drive Privado):** Todo jornal (`dias[*].jornais.manchetes[*]`) e toda revista (`semanas[*].revistas.publicacoes[*]`) cujo PDF foi arquivado no Meu Drive DEVE preencher `"url_pdf": "https://drive.google.com/file/d/<DRIVE_FILE_ID>/view"` (obtido via `xattr com.google.drivefs.item-id#S`), exibindo o botão clicável `📄 Abrir PDF ↗` diretamente nos cards da banca e dentro do Modo Leitor. Continua proibido comitar arquivos `.pdf` brutos dentro do repositório Git (`jornais/*.pdf`).
+   - **Análise Multi-Caderno Profunda (Zero Extração Rasa):** A leitura dos PDFs DEVE percorrer todos os cadernos da edição (até 64 páginas nos PDFs vetoriais e amostragem estratégica de até 20 páginas cobrindo capa, editorial, opinião, economia/negócios, mundo e cultura nos PDFs escaneados via OCR), entregando no Modo Leitor (`#texto`):
+     1. `panorama_critico` / `resumo_edicao`: radiografia analítica densa da linha editorial, hierarquia de capa e furos exclusivos do impresso;
+     2. `editorial` completo + `colunistas` (mapeando os principais colunistas, articulistas e ensaios de opinião da edição com autor, página e tese central);
+     3. **7 a 10 `reportagens` aprofundadas** atravessando todos os cadernos internos (4 a 8 parágrafos substanciais em português culto por matéria, com dados, cifras e contrapontos completos);
+     4. `jornais.destaques`: 4 a 6 dossiês transversais cruzando como os diferentes jornais impressos do dia enquadraram e divergiram nos temas centrais.
 
 22. **Arquitetura v2.1 de Performance, Higiene de Mídias e Boot Enxuto:**
    - `pagina.html` (e `index.html`) DEVE conter obrigatoriamente o documento HTML5 completo (`<!DOCTYPE html>`, `<html lang="pt-BR">`, `<meta charset="utf-8">`, `<meta name="viewport">` e `[hidden] { display: none !important; }`).

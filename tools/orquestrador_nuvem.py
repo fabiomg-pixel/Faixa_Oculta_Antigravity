@@ -48,8 +48,8 @@ def main():
     rodar_script("tools/boletim_nuvem.py", extra_args)
 
     # 2. JORNAIS DO DIA NO MODO LEITOR (Roda APÓS o boletim para injetar destaques, editoriais e reportagens na edição criada)
-    print("\n[2/6] Processando Jornais do Dia para o Modo Leitor (Beeper / Curadoria)...")
-    rodar_script("tools/processar_jornais_beeper.py", ["--perfil", "diario", "--pages", "15"])
+    print("\n[2/6] Processando Jornais do Dia para o Modo Leitor (Beeper / Multi-Caderno + Drive PDF)...")
+    rodar_script("tools/processar_jornais_beeper.py", ["--perfil", "diario", "--pages", "64"])
 
     # 3. ÁUDIO DO BOLETIM DIÁRIO (Gera narração em áudio da edição integral do turno atual)
     print("\n[3/8] Gerando/Verificando Áudio Narrado do Boletim Diário...")
@@ -74,7 +74,7 @@ def main():
     eh_janela_semanal = (dia_semana == 3 and hora >= 18) or (dia_semana == 4)
     if eh_janela_semanal or forcar:
         print("\n[4/8] Janela da Revista da Semana ativa! Processando revistas semanais e compilação...")
-        rodar_script("tools/processar_jornais_beeper.py", ["--perfil", "semana", "--pages", "12"])
+        rodar_script("tools/processar_jornais_beeper.py", ["--perfil", "semana", "--pages", "64"])
         rodar_script("tools/revista_semanal.py", extra_args)
     else:
         print("\n[4/8] Revista da Semana: fora da janela de quinta à noite / sexta (mantendo edição atual).")

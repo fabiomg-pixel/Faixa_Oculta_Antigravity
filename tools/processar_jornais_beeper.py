@@ -38,6 +38,54 @@ PDF_ARCHIVE_DIR = os.environ.get("FAIXA_PDF_ARCHIVE_DIR") or os.path.expanduser(
 )
 
 
+def obter_url_pdf_drive(caminho_drive, aguardar_s=5):
+    """Extrai o File ID sincronizado pelo Google Drive for Desktop via xattr e devolve link privado de 1 clique."""
+    if not caminho_drive or not os.path.exists(caminho_drive):
+        return None
+    import time
+    tentativas = max(1, int(aguardar_s * 2))
+    for i in range(tentativas):
+        try:
+            proc = subprocess.run(
+                ["xattr", "-p", "com.google.drivefs.item-id#S", caminho_drive],
+                capture_output=True, text=True, timeout=4
+            )
+            fid = (proc.stdout or "").strip()
+            if fid and re.match(r"^[A-Za-z0-9_\-]{15,}$", fid):
+                return f"https://drive.google.com/file/d/{fid}/view"
+        except Exception:
+            pass
+        if i + 1 < tentativas:
+            time.sleep(0.5)
+    return None
+
+
+def resolver_url_pdf_drive_existente(veiculo, data_iso="", perfil_nome="diario"):
+    """Localiza o PDF arquivado no Meu Drive para o veículo/data (com tolerância de ±4 dias p/ semanários) e retorna url_pdf."""
+    import glob
+    from datetime import timedelta
+    pasta_tipo = "Revistas" if perfil_nome == "semana" else "Jornais"
+    nome_safe = re.sub(r'[\\/:*?"<>|]+', "-", str(veiculo)).strip()
+    datas_tentar = []
+    if data_iso and re.match(r"^\d{4}-\d{2}-\d{2}$", str(data_iso)[:10]):
+        base_dt = datetime.strptime(str(data_iso)[:10], "%Y-%m-%d").date()
+        janela = range(0, -10, -1) if perfil_nome == "semana" else [0, -1, 1, -2]
+        for d_off in janela:
+            datas_tentar.append((base_dt + timedelta(days=d_off)).strftime("%Y-%m-%d"))
+    for dt_s in datas_tentar:
+        cand = os.path.join(PDF_ARCHIVE_DIR, pasta_tipo, dt_s, f"{nome_safe} - {dt_s}.pdf")
+        if os.path.exists(cand):
+            u = obter_url_pdf_drive(cand, aguardar_s=1)
+            if u:
+                return u
+    # Busca ampla pelo prefixo do veículo na subpasta mais recente se não bateu data exata
+    padrao = os.path.join(PDF_ARCHIVE_DIR, pasta_tipo, "*", f"{nome_safe} - *.pdf")
+    achados = sorted(glob.glob(padrao), reverse=True)
+    if achados and perfil_nome == "semana":
+        return obter_url_pdf_drive(achados[0], aguardar_s=1)
+    return None
+
+
 def _arquivar_pdf_drive(veiculo, caminho_local, perfil_nome, data_msg=""):
     """Copia o PDF baixado com nome legível para a pasta privada no Google Drive (fora do repo Git)."""
     try:
@@ -753,11 +801,12 @@ def publicar_banca_jornais(digest_resultado):
     with open(revista_json_path, "r", encoding="utf-8") as f:
         db = json.load(f)
 
-    # Limpar quaisquer atributos legados de PDF nas notas de todos os dias
+    # Limpar apenas atributos legados de PDF local em notas avulsas (preservando url_pdf privado do Google Drive nas bancas)
     for d_id, d_obj in db.get("dias", {}).items():
         for n in d_obj.get("notas", []):
-            n.pop("url_pdf", None)
             n.pop("jornal_pdf_nome", None)
+            if str(n.get("url_pdf") or "").lower().startswith("jornais/"):
+                n.pop("url_pdf", None)
 
     # Se estivermos em 2026-11-08 (ou se a curadoria detalhada de 2026-11-08 estiver disponível para esta data), usamos a extração curada completa
     bloco_jornais = None
@@ -794,10 +843,15 @@ def publicar_banca_jornais(digest_resultado):
         for item in digest_resultado.get("itens", []):
             v_nome = item.get("veiculo", "Jornal")
             img_rel = imagens_por_jornal.get(v_nome, "")
+            url_pdf_item = item.get("url_pdf") or resolver_url_pdf_drive_existente(v_nome, hoje_iso, "diario")
+            if url_pdf_item:
+                item["url_pdf"] = url_pdf_item
             if item.get("estrutura_pronta"):
                 pronta = dict(item["estrutura_pronta"])
                 if img_rel:
                     pronta["imagem"] = img_rel
+                if url_pdf_item:
+                    pronta["url_pdf"] = url_pdf_item
                 manchetes_auto.append(pronta)
                 continue
             loc_pdf = item.get("local_path")
@@ -809,12 +863,15 @@ def publicar_banca_jornais(digest_resultado):
                         item.get("escopo", "nacional"),
                         loc_pdf,
                         img_rel_path=img_rel,
+                        max_pages=64,
                         dados_layout_pronto=item.get("layout_v2"),
                     )
                 except Exception as e_v2:
                     log(f"Aviso no extrator v2 para {v_nome}, usando fallback: {e_v2}")
             if not sintetizada:
                 sintetizada = extrair_estrutura_jornal_automatica(item, img_rel)
+            if url_pdf_item:
+                sintetizada["url_pdf"] = url_pdf_item
             item["estrutura_pronta"] = sintetizada
             digest_sujo = True
             manchetes_auto.append(sintetizada)
@@ -940,10 +997,13 @@ def publicar_revistas_semana(digest_resultado):
         if not obj:
             obj = extrair_estrutura_jornal_automatica(item, rel_jpg)
 
-        # Padronizar chave 'revista' em vez de 'jornal' e garantir texto_integral + pontos
+        # Padronizar chave 'revista' em vez de 'jornal', garantir url_pdf do Google Drive e texto_integral + pontos
         obj["revista"] = obj.pop("jornal", v_nome) or v_nome
         if rel_jpg:
             obj["imagem"] = rel_jpg
+        url_pdf_rev = item.get("url_pdf") or resolver_url_pdf_drive_existente(v_nome, sabado_iso, "semana")
+        if url_pdf_rev:
+            obj["url_pdf"] = url_pdf_rev
         for rep in obj.get("reportagens", []):
             ti = rep.get("texto_integral") or rep.get("texto") or []
             if ti:
@@ -1121,21 +1181,25 @@ def processar_perfil(perfil_nome="diario", auto_download=True, max_pages_per_doc
                 log(f"  -> {nome_veiculo} ({escopo}): '{top['arquivo']}' ({top['data_msg']})")
 
             arq_drive = _arquivar_pdf_drive(nome_veiculo, caminho_local, perfil_nome, top.get("data_msg", ""))
+            url_pdf_drive = None
             if arq_drive:
-                log(f"     PDF arquivado no Meu Drive: {os.path.basename(arq_drive)}")
+                url_pdf_drive = obter_url_pdf_drive(arq_drive, aguardar_s=6)
+                log(f"     PDF arquivado no Meu Drive: {os.path.basename(arq_drive)} ({'link Drive OK' if url_pdf_drive else 'sincronizando ID'})")
 
-            # Reaproveitar extração apenas quando arquivo E timestamp da mensagem forem idênticos
+            # Reaproveitar extração apenas quando arquivo E timestamp da mensagem forem idênticos e páginas suficientes
             chave_cache = (_ud.normalize("NFC", str(top["arquivo"])), int(top.get("timestamp", 0) or 0))
             cached = cache_ocr.get(chave_cache)
-            if cached and cached.get("paginas_lidas", 0) >= 6:
+            if cached and cached.get("paginas_lidas", 0) >= 12:
                 cached["local_path"] = caminho_local
                 cached["timestamp"] = int(top.get("timestamp", 0) or 0)
                 cached["data_msg"] = top["data_msg"]
+                if url_pdf_drive:
+                    cached["url_pdf"] = url_pdf_drive
                 resultado["itens"].append(cached)
                 log(f"     Reaproveitado do cache local ({cached['paginas_lidas']} págs via {cached.get('metodo')}).")
                 continue
 
-            log(f"     Extraindo layout único (até {max_pages_per_doc} páginas)...")
+            log(f"     Extraindo layout multi-caderno (até {max_pages_per_doc} páginas)...")
             try:
                 if extrair_layout_pdf_v2:
                     dados_l = extrair_layout_pdf_v2(caminho_local, max_pages=max_pages_per_doc, escopo=escopo)
@@ -1147,6 +1211,7 @@ def processar_perfil(perfil_nome="diario", auto_download=True, max_pages_per_doc
                         "data_msg": top["data_msg"],
                         "timestamp": top.get("timestamp", 0),
                         "local_path": caminho_local,
+                        "url_pdf": url_pdf_drive,
                         "metodo": dados_l.get("metodo"),
                         "total_paginas": dados_l.get("total_paginas", 0),
                         "paginas_lidas": len(pags_l),
@@ -1198,7 +1263,7 @@ def main():
                         help="Lista as publicações de um canal específico (default: nacional)")
     parser.add_argument("--download", type=str, help="Nome do arquivo ou trecho do nome para baixar")
     parser.add_argument("--extract", type=str, help="Caminho local do arquivo ou trecho do nome para extrair")
-    parser.add_argument("--pages", type=int, default=15, help="Número de páginas para extrair")
+    parser.add_argument("--pages", type=int, default=64, help="Número máximo de páginas para extrair por publicação")
     parser.add_argument("--perfil", choices=["diario", "semana", "cultura"],
                         help="Executa a rotina de priorização automática para um dos 3 perfis")
     args = parser.parse_args()

@@ -67,8 +67,9 @@ FEEDS = [
     ("DW Brasil", "https://rss.dw.com/xml/rss-br-all"),
     ("Le Monde Diplomatique Brasil", "https://diplomatique.org.br/feed/"),
 
-    # Mídia Internacional de Referência (Traduzida na Íntegra - Artigos Reais)
+    # Mídia Internacional de Referência Multi-País (Traduzida na Íntegra - Artigos Reais)
     ("The New York Times - World", "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"),
+    ("The New York Times - Economy", "https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml"),
     ("The Guardian - World", "https://www.theguardian.com/world/rss"),
     ("BBC World News", "https://feeds.bbci.co.uk/news/world/rss.xml"),
     ("Financial Times - World", "https://www.ft.com/world?format=rss"),
@@ -76,10 +77,18 @@ FEEDS = [
     ("El País - Internacional", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada"),
     ("Al Jazeera English", "https://www.aljazeera.com/xml/rss/all.xml"),
     ("DW English", "https://rss.dw.com/xml/rss-en-top"),
+    ("Los Angeles Times - World", "https://www.latimes.com/world-nation/rss2.0.xml"),
+    ("The Globe and Mail - World", "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/world/"),
+    ("Sydney Morning Herald - World", "https://www.smh.com.au/rss/world.xml"),
+    ("La Stampa - Esteri", "https://www.lastampa.it/rss/esteri.xml"),
+    ("France 24 - English", "https://www.france24.com/en/rss"),
+    ("Público Portugal - Mundo", "https://feeds.feedburner.com/PublicoRSS"),
+    ("Clarín - Mundo", "https://www.clarin.com/rss/mundo/"),
 ]
 
 FEEDS_INTERNACIONAIS = {
     "The New York Times - World",
+    "The New York Times - Economy",
     "The Guardian - World",
     "BBC World News",
     "Financial Times - World",
@@ -87,6 +96,13 @@ FEEDS_INTERNACIONAIS = {
     "El País - Internacional",
     "Al Jazeera English",
     "DW English",
+    "Los Angeles Times - World",
+    "The Globe and Mail - World",
+    "Sydney Morning Herald - World",
+    "La Stampa - Esteri",
+    "France 24 - English",
+    "Público Portugal - Mundo",
+    "Clarín - Mundo",
 }
 
 SKELETON_HEAD = """<!doctype html>
@@ -1045,24 +1061,28 @@ def main():
         "agenda": boletim_ia.get("agenda", [])
     }
 
-    # 3. Extração e catalogação dos textos integrais das matérias apuradas
-    print("Extraindo e catalogando textos integrais das reportagens selecionadas...")
+    # 3. Extração e catalogação dos textos específicos por veículo em leituras (sem clonar o cluster inteiro!)
+    print("Extraindo e catalogando textos individuais das reportagens selecionadas...")
     for nota in novo_dia["notas"]:
         for f in nota.get("fontes", []):
             url = f.get("url")
             if not url:
                 continue
             chave = f"{nota.get('id', 'nota')}-{url_chave(url)[:30]}"
-            texto_p = nota.get("texto_completo", [])
+            texto_f = f.get("texto_integral") or []
+            if not texto_f:
+                texto_f = [f.get("enfoque") or nota.get("texto", "")]
             db["leituras"][chave] = {
                 "url": url,
                 "fonte": f.get("fonte", "Fonte"),
-                "tipo": "noticia",
+                "autor": f.get("autor", ""),
+                "tipo": "resumo_materia",
                 "data": data_iso,
-                "titulo": nota.get("titulo", ""),
-                "resumo": [nota.get("texto", "")],
-                "texto_integral": texto_p if len(texto_p) >= 2 else [nota.get("texto", "")],
-                "pontos": f.get("pontos", [])
+                "titulo": f.get("titulo") or nota.get("titulo", ""),
+                "resumo": texto_f,
+                "texto_integral": texto_f,
+                "pontos": f.get("pontos", []),
+                "citacao": f.get("citacao", ""),
             }
 
     # 4. Preserva jornais e áudio existentes (ou herda jornais da edição da manhã do mesmo dia)
