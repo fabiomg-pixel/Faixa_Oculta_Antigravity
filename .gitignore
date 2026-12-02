@@ -15,3 +15,5 @@ jornais/
 *.aiff
 faixa_oculta_*.zip
 
+data/estado_leitor.json
+data/perfil_gosto.json

@@ -1048,6 +1048,14 @@ dialog.leitura::backdrop { background: var(--backdrop); }
 .vazio { color: var(--muted); font-style: italic; padding: var(--sp-2) 0 var(--sp-4); }
 footer { border-top: var(--bw-rule) solid var(--ink); margin-top: var(--sp-4); padding-block: var(--sp-3) calc(var(--sp-4) + var(--sp-2)); color: var(--muted); font-size: var(--fs-s); }
 footer p { max-width: 80ch; margin: 0 0 var(--sp-1); }
+#sync-estado { margin-top: var(--sp-2); border-top: 1px solid var(--rule); padding-top: var(--sp-2); }
+#sync-estado summary { cursor: pointer; color: var(--ink); font-weight: 600; }
+#sync-estado code { font: 500 0.92em var(--f-mono); overflow-wrap: anywhere; }
+.sync-form { display: flex; flex-wrap: wrap; gap: var(--sp-1); margin: var(--sp-1) 0; }
+.sync-form input { flex: 1 1 260px; min-width: 0; border: var(--bw) solid var(--ink); background: var(--paper); color: var(--ink); padding: 6px 10px; font: 400 15px var(--f-mono); border-radius: 0; }
+.sync-btn { border: var(--bw) solid var(--ink); background: var(--paper); color: var(--ink); padding: 5px 12px; font: 600 var(--fs-xs) var(--f-mono); text-transform: uppercase; letter-spacing: .04em; cursor: pointer; border-radius: 0; }
+.sync-btn:hover, .sync-btn:focus-visible { background: var(--ink); color: var(--paper); }
+.sync-msg.erro { color: var(--sec, var(--ink)); font-weight: 600; }
 
 @media (max-width: 900px) {
   .capa, .capa.capa-obra, .spread .wrap, .l-hero, .l-corpo, .b-in { grid-template-columns: minmax(0, 1fr); }
@@ -1586,7 +1594,8 @@ dialog.texto.convite-dlg {
   <div class="wrap">
     <div id="versoes"></div>
     <p id="rodape-fontes">Cada disco traz a fonte da informação. Capas e links via Apple Music e Spotify.</p>
-    <p>Os botões "quero ouvir" e "ouvi" ficam guardados só para você e aparecem em "Minha fila".</p>
+    <p>Os botões "quero ouvir" e "ouvi" aparecem em "Minha fila". Ficam neste navegador e, com a sincronização ligada, também no seu repositório privado.</p>
+    <div id="sync-estado"></div>
   </div>
 </footer>
 
@@ -2854,9 +2863,12 @@ dialog.texto.convite-dlg {
         boletim: d ? { _id: d._id, data: d.data, edicao: d.edicao, titulo: d.titulo } : null
       };
     }
+    S.salvasEm = { ...(S.salvasEm || {}), [k]: new Date().toISOString() };
     try {
       localStorage.setItem("faixa_noticias_salvas", JSON.stringify(S.noticiasSalvas));
+      localStorage.setItem("faixa_noticias_salvas_em", JSON.stringify(S.salvasEm));
     } catch (e) {}
+    agendarSync();
     if (btnEl && !S.filtroSalvas) {
       btnEl.classList.toggle("salva", agoraSalva);
       btnEl.textContent = agoraSalva ? "✓ Salva" : "🔖 Salvar";
@@ -4442,6 +4454,7 @@ dialog.texto.convite-dlg {
         localStorage.setItem("fo-idas-mod", JSON.stringify(S.idasMod)); localStorage.setItem("fo-idas-del", JSON.stringify(S.idasDel));
         localStorage.setItem("fo-notas-novas", JSON.stringify(S.notasNovas));
       } catch (e) {}
+      agendarSync();
       return true;
     }
     if (!S.db || !S.uid) return false;
@@ -5121,6 +5134,142 @@ dialog.texto.convite-dlg {
     }, k === "fila" ? h("span", { class: "dot", "aria-hidden": "true" }) : null, label, c != null ? h("span", { class: "n" }, c) : null)));
   }
 
+  // ---------- Sincronização das marcações no site estático ----------
+  // Marcas, comentários, idas, notas de gosto e notícias salvas vão para estado.json num repositório PRIVADO do
+  // GitHub, gravado com um token pessoal restrito a esse repositório (Contents: leitura e escrita), digitado uma vez
+  // por aparelho e guardado só no localStorage dele. A fusão é por chave e vence o lado mais recente (marcas_em,
+  // em, atualizadoEm, salvo_em), então dois aparelhos não apagam o trabalho um do outro. O mesmo arquivo alimenta
+  // a curadoria: tools/baixar_estado.py o baixa e o tools/sync_radar.py o recebe em --estado.
+  const SYNC = { repo: "fabiomg-pixel/faixa-oculta-estado", arq: "estado.json", timer: null, rodando: null, denovo: false, msg: "", erro: false, ultimo: 0 };
+  const tokenSync = () => { try { return localStorage.getItem("fo-sync-token") || ""; } catch (e) { return ""; } };
+  const objOu = (v) => (v && typeof v === "object" && !Array.isArray(v) ? v : {});
+  function canon(v) {
+    if (Array.isArray(v)) return `[${v.map(canon).join(",")}]`;
+    if (v && typeof v === "object") return `{${Object.keys(v).sort().map((k) => `${JSON.stringify(k)}:${canon(v[k])}`).join(",")}}`;
+    return JSON.stringify(v === undefined ? null : v);
+  }
+  // Valores com carimbo de quando mudaram (as remoções ficam só no carimbo).
+  function mesclarComCarimbo(valL, valR, emL, emR) {
+    const em = { ...emR }, val = {};
+    for (const [k, t] of Object.entries(emL)) if (!(k in em) || str(t) > str(em[k])) em[k] = t;
+    for (const k of new Set([...Object.keys(valL), ...Object.keys(valR), ...Object.keys(em)])) {
+      const tl = str(emL[k]), tr = str(emR[k]);
+      const v = tl > tr ? valL[k] : tr > tl ? valR[k] : (valL[k] ?? valR[k]);
+      if (v) val[k] = v;
+    }
+    return [val, em];
+  }
+  function mesclarPorData(a, b, quando) {
+    const out = { ...b };
+    for (const [k, v] of Object.entries(a)) if (!(k in out) || str(quando(v)) >= str(quando(out[k]))) out[k] = v;
+    return out;
+  }
+  function mesclarEstado(L, R) {
+    const [marcas, marcas_em] = mesclarComCarimbo(objOu(L.marcas), objOu(R.marcas), objOu(L.marcas_em), objOu(R.marcas_em));
+    const [noticias_salvas, noticias_salvas_em] = mesclarComCarimbo(objOu(L.noticias_salvas), objOu(R.noticias_salvas), objOu(L.noticias_salvas_em), objOu(R.noticias_salvas_em));
+    const porId = (l) => Object.fromEntries(arr(l).filter((n) => n && n.id).map((n) => [n.id, n]));
+    const notas = mesclarPorData(porId(L.notas_novas), porId(R.notas_novas), (n) => n.em);
+    return {
+      marcas, marcas_em, noticias_salvas, noticias_salvas_em,
+      comentarios: mesclarPorData(objOu(L.comentarios), objOu(R.comentarios), (c) => c && c.em),
+      idas_mod: mesclarPorData(objOu(L.idas_mod), objOu(R.idas_mod), (i) => i && (i.atualizadoEm || i.criadoEm)),
+      idas_del: mesclarPorData(objOu(L.idas_del), objOu(R.idas_del), (t) => t),
+      notas_novas: Object.values(notas).sort((a, b) => str(a.em).localeCompare(str(b.em))),
+    };
+  }
+  const estadoLocal = () => ({ marcas: S.marcas, marcas_em: S.marcasEm, comentarios: S.comentarios, idas_mod: S.idasMod, idas_del: S.idasDel,
+    notas_novas: S.notasNovas, noticias_salvas: S.noticiasSalvas, noticias_salvas_em: S.salvasEm });
+  function aplicarEstado(e) {
+    S.marcas = e.marcas; S.marcasEm = e.marcas_em; S.comentarios = e.comentarios; S.idasMod = e.idas_mod; S.idasDel = e.idas_del;
+    S.notasNovas = e.notas_novas; S.noticiasSalvas = e.noticias_salvas; S.salvasEm = e.noticias_salvas_em;
+    try {
+      for (const [k, v] of [["fo-marcas", S.marcas], ["fo-marcas-em", S.marcasEm], ["fo-comentarios", S.comentarios], ["fo-idas-mod", S.idasMod],
+        ["fo-idas-del", S.idasDel], ["fo-notas-novas", S.notasNovas], ["faixa_noticias_salvas", S.noticiasSalvas], ["faixa_noticias_salvas_em", S.salvasEm]])
+        localStorage.setItem(k, JSON.stringify(v));
+    } catch (e) {}
+  }
+  const b64Texto = (b) => new TextDecoder().decode(Uint8Array.from(atob(str(b).replace(/\s/g, "")), (c) => c.charCodeAt(0)));
+  function textoB64(t) {
+    const bytes = new TextEncoder().encode(t);
+    let bin = "";
+    for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+    return btoa(bin);
+  }
+  function ghEstado(metodo, corpo) {
+    return fetch(`https://api.github.com/repos/${SYNC.repo}/contents/${SYNC.arq}`, {
+      method: metodo, cache: "no-store",
+      headers: { Authorization: `Bearer ${tokenSync()}`, Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28", ...(corpo ? { "Content-Type": "application/json" } : {}) },
+      body: corpo ? JSON.stringify(corpo) : undefined,
+    });
+  }
+  async function rodadaSync() {
+    for (let tentativa = 0; tentativa < 3; tentativa++) {
+      const g = await ghEstado("GET");
+      if (g.status === 401 || g.status === 403) throw new Error("O GitHub recusou o token: ele expirou ou não tem acesso ao repositório faixa-oculta-estado.");
+      if (g.status === 404) throw new Error("O token não enxerga o repositório faixa-oculta-estado. Confira se ele foi criado com acesso a esse repositório.");
+      if (!g.ok) throw new Error(`O GitHub respondeu ${g.status}. Tente de novo em instantes.`);
+      const j = await g.json();
+      let remoto = {};
+      try { remoto = objOu(JSON.parse(b64Texto(j.content))); } catch (e) {}
+      const local = estadoLocal(), novo = mesclarEstado(local, remoto);
+      if (canon(novo) !== canon(mesclarEstado(local, {}))) { aplicarEstado(novo); indices = null; render(); }
+      const { atualizado: _a, ...remotoSemData } = remoto;
+      if (canon(novo) === canon(mesclarEstado(remotoSemData, {}))) return;
+      const p = await ghEstado("PUT", { message: `Marcações · ${new Date().toISOString()}`, sha: j.sha,
+        content: textoB64(JSON.stringify({ ...novo, atualizado: new Date().toISOString() }, null, 1)) });
+      if (p.ok) return;
+      if (p.status !== 409 && p.status !== 422) throw new Error(p.status === 403 || p.status === 404 ? "O token só tem leitura: ele precisa de Contents com leitura e escrita." : `O GitHub recusou a gravação (${p.status}).`);
+    }
+    throw new Error("Outro aparelho gravou ao mesmo tempo. Tente de novo.");
+  }
+  async function sincronizar() {
+    if (S.modo !== "site" || !tokenSync()) return;
+    if (SYNC.rodando) { SYNC.denovo = true; return SYNC.rodando; }
+    SYNC.msg = "Sincronizando…"; SYNC.erro = false; desenharSync();
+    SYNC.rodando = rodadaSync()
+      .then(() => { SYNC.ultimo = Date.now(); SYNC.msg = `Sincronizado às ${new Date().toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" })}`; })
+      .catch((e) => { SYNC.erro = true; SYNC.msg = e instanceof TypeError ? "Sem conexão com o GitHub agora; as marcações ficam guardadas aqui e sobem na próxima vez." : e.message; })
+      .finally(() => { SYNC.rodando = null; desenharSync(); if (SYNC.denovo) { SYNC.denovo = false; agendarSync(); } });
+    return SYNC.rodando;
+  }
+  function agendarSync() {
+    if (S.modo !== "site" || !tokenSync()) return;
+    clearTimeout(SYNC.timer);
+    SYNC.timer = setTimeout(sincronizar, 1500);
+  }
+  function desenharSync() {
+    const alvo = document.getElementById("sync-estado");
+    if (!alvo || S.modo !== "site") return;
+    if (tokenSync()) {
+      alvo.replaceChildren(h("p", { class: "sync-linha" },
+        h("b", null, SYNC.erro ? "Sincronização das marcações com problema: " : "Marcações sincronizadas entre aparelhos. "),
+        h("span", { class: SYNC.erro ? "sync-msg erro" : "sync-msg", role: "status" }, SYNC.msg || "Conectado."), " ",
+        h("button", { type: "button", class: "sync-btn", onclick: () => sincronizar() }, "Sincronizar agora"), " ",
+        h("button", { type: "button", class: "sync-btn", onclick: () => { try { localStorage.removeItem("fo-sync-token"); } catch (e) {} SYNC.msg = ""; SYNC.erro = false; desenharSync(); } }, "Desconectar este aparelho")));
+      return;
+    }
+    const campo = h("input", { id: "sync-token", type: "password", autocomplete: "off", spellcheck: "false", placeholder: "github_pat_…", "aria-label": "Token do GitHub para sincronizar" });
+    const conectar = (ev) => {
+      ev.preventDefault();
+      const t = campo.value.trim();
+      if (!/^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/.test(t)) { SYNC.erro = true; SYNC.msg = "Isso não parece um token do GitHub (começa com github_pat_)."; desenharSync(); return; }
+      try { localStorage.setItem("fo-sync-token", t); } catch (e) { SYNC.erro = true; SYNC.msg = "Este navegador não deixa guardar o token."; desenharSync(); return; }
+      sincronizar();
+    };
+    alvo.replaceChildren(h("details", { class: "sync-box", open: SYNC.erro ? true : null },
+      h("summary", null, "Sincronizar marcações entre aparelhos e com a curadoria"),
+      h("p", null, "Sem isso, 👍 👎 ✓, comentários, idas e notícias salvas ficam só neste navegador. Com um token do GitHub restrito ao repositório privado ",
+        h("code", null, SYNC.repo), " (permissão Contents: leitura e escrita), tudo passa a ser guardado lá e chega à curadoria."),
+      h("form", { class: "sync-form", onsubmit: conectar }, campo, h("button", { type: "submit", class: "sync-btn" }, "Conectar")),
+      SYNC.msg ? h("p", { class: SYNC.erro ? "sync-msg erro" : "sync-msg", role: "status" }, SYNC.msg) : null));
+  }
+  function iniciarSync() {
+    desenharSync();
+    if (!tokenSync()) return;
+    sincronizar();
+    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && Date.now() - SYNC.ultimo > 60000) sincronizar(); });
+  }
+
   // Per-viewer marks: one write at a time.
   let gravando = Promise.resolve();
   // marcas_em records when each mark changed, so the radar sync can tell which side is newer.
@@ -5132,6 +5281,7 @@ dialog.texto.convite-dlg {
       S.marcas = novo; S.marcasEm = em;
       try { localStorage.setItem("fo-marcas", JSON.stringify(novo)); localStorage.setItem("fo-marcas-em", JSON.stringify(em)); } catch (e) {}
       render();
+      agendarSync();
       return;
     }
     if (!S.db || !S.uid) return;
@@ -5146,6 +5296,7 @@ dialog.texto.convite-dlg {
       S.comentarios = novo;
       try { localStorage.setItem("fo-comentarios", JSON.stringify(novo)); } catch (e) {}
       render();
+      agendarSync();
       return;
     }
     if (!S.db || !S.uid) return;
@@ -5332,6 +5483,7 @@ dialog.texto.convite-dlg {
       try { S.marcas = JSON.parse(localStorage.getItem("fo-marcas") || "{}") || {}; } catch (e) { S.marcas = {}; }
       S.modo = "site";
       S.podeMarcar = true;
+      iniciarSync();
     };
     const aplicarBundleCompleto = (b) => {
       const lista = (o) => Object.entries(o || {}).map(([id, d]) => ({ ...d, _id: id }));
@@ -5410,6 +5562,7 @@ dialog.texto.convite-dlg {
 
   (async () => {
     try { S.noticiasSalvas = JSON.parse(localStorage.getItem("faixa_noticias_salvas") || "{}") || {}; } catch (e) { S.noticiasSalvas = {}; }
+    try { S.salvasEm = JSON.parse(localStorage.getItem("faixa_noticias_salvas_em") || "{}") || {}; } catch (e) { S.salvasEm = {}; }
     const db = window.claude?.use ? await window.claude.use("db") : null;
     if (!db) { await iniciarEstatico(); return; }
     S.db = db;

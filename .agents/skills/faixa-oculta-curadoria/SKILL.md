@@ -73,7 +73,8 @@ Este documento estabelece as diretrizes permanentes de qualidade, integridade vi
   * `👍 Sim` — Gosto positivo / salvar na fila.
   * `👎 Não` — Descartar / ocultar da visualização imediata.
   * `✓ Já ouvi / Já vi / Já li / Fui` — Marcar como consumido/aproveitado sem descartar.
-* **Persistência:** As marcações são guardadas no `localStorage` sob a chave `faixa_marcas` e alimentam os filtros e os perfis de gosto para futuras curadorias.
+* **Persistência:** No navegador, as marcações ficam no `localStorage` (`fo-marcas`, `fo-marcas-em`, `fo-comentarios`, `fo-idas-mod`, `fo-idas-del`, `fo-notas-novas`, `faixa_noticias_salvas`). Quando o leitor conecta um token no rodapé do site ("Sincronizar marcações"), tudo é sincronizado com `estado.json` no repositório **privado** `fabiomg-pixel/faixa-oculta-estado` (fusão por chave, vence o mais recente; remoções ficam registradas em `marcas_em`/`noticias_salvas_em`).
+* **Uso obrigatório na curadoria:** Antes de cada rodada (boletim, revista semanal, cultura mensal e agenda), execute `python3 tools/baixar_estado.py`. Ele grava `data/estado_leitor.json` (entrada de `tools/sync_radar.py --estado`) e `data/perfil_gosto.json` (curtidas `quero`/`talvez`, descartes `nao`/`naofui` e aproveitados `ouvi`/`fui`, por eixo, já com título/autor/gênero, além de comentários, notas de gosto e notícias salvas). Use o perfil para priorizar artistas, gêneros e autores curtidos e evitar o que foi descartado. Os dois arquivos são pessoais e estão no `.gitignore`: **nunca** os versione no repositório público do site.
 
 ---
 
