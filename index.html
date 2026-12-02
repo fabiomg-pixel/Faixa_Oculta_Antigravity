@@ -1645,6 +1645,31 @@ dialog.texto.convite-dlg {
   }
   const str = (v) => (typeof v === "string" ? v : v == null ? "" : String(v));
   const safeUrl = (u) => { u = str(u); return /^https:\/\//i.test(u) || u.startsWith("/_blob/") || /^capas\/[A-Za-z0-9_\-]{6,64}\.(?:jpg|jpeg|png|webp)$/i.test(u) || /^audios\/[a-zA-Z0-9_\-]+\.mp3$/.test(u) || /^file:\/\//i.test(u) ? u : null; };
+  // Capas em tamanho adequado (tools/otimizar_midias.py gera capas/p 240px e capas/m 480px).
+  // Só no site estático; se uma versão reduzida faltar, o navegador volta para a capa original.
+  const semSrcset = (e) => { const i = e.currentTarget; if (i.hasAttribute("srcset")) { i.removeAttribute("srcset"); i.removeAttribute("sizes"); } };
+  function capaResponsiva(src, sizes, soMiniatura) {
+    const m = /^capas\/([0-9a-f]{32})\.jpg$/.exec(str(src));
+    if (!m || S.modo !== "site") return {};
+    const p = `capas/p/${m[1]}.jpg 240w`, md = `capas/m/${m[1]}.jpg 480w`;
+    const srcset = soMiniatura ? `${p}, ${src} 1000w` : `${p}, ${md}, ${src} 1000w`;
+    // Sem tamanho conhecido: o srcset entra só depois que a capa está na página e pode ser medida.
+    // O src também espera: uma imagem criada fora da página começa a baixar o src na hora.
+    return sizes ? { srcset, sizes, onerror: semSrcset } : { src: null, "data-src": src, "data-srcset": srcset, onerror: semSrcset };
+  }
+  if ("MutationObserver" in window) {
+    // Roda antes do carregamento preguiçoso começar: mede o espaço real e escolhe a menor capa que o preenche.
+    new MutationObserver(() => {
+      for (const i of document.querySelectorAll("img[data-srcset]")) {
+        const w = Math.ceil(i.getBoundingClientRect().width) || 240;
+        i.setAttribute("sizes", `${w}px`);
+        i.setAttribute("srcset", i.getAttribute("data-srcset"));
+        i.setAttribute("src", i.getAttribute("data-src"));
+        i.removeAttribute("data-srcset");
+        i.removeAttribute("data-src");
+      }
+    }).observe(document.documentElement, { childList: true, subtree: true });
+  }
 
   function fmtData(d) {
     d = str(d);
@@ -1950,7 +1975,7 @@ dialog.texto.convite-dlg {
         class: cls || null,
       };
       if (opts?.lcp) attrs.fetchpriority = "high";
-      else attrs.loading = "lazy";
+      else { attrs.loading = "lazy"; Object.assign(attrs, capaResponsiva(src)); }
       return h("img", attrs);
     }
     const [rot, cor] = PH[str(a._tipo)] || [a._tipo ? str(a._tipo) : "disco", a._tipo ? "outros" : "musica"];
@@ -3162,7 +3187,7 @@ dialog.texto.convite-dlg {
           h("button", { class: "l-btn", type: "button", onclick: () => t.close(), "aria-label": "Fechar" }, "Fechar ×"))),
       barraControlesLeitor(redesenhar),
       h("div", { style: "display:flex;gap:18px;align-items:flex-start;margin:10px 0 18px;flex-wrap:wrap;" },
-        capaSrc ? h("img", { src: capaSrc, alt: `Capa de ${nomePub}`, style: "width:92px;height:auto;border:1px solid var(--lt-rule, var(--rule));box-shadow:0 4px 12px rgba(0,0,0,.14);flex-shrink:0;" }) : null,
+        capaSrc ? h("img", { src: capaSrc, ...capaResponsiva(capaSrc, "92px", true), alt: `Capa de ${nomePub}`, style: "width:92px;height:auto;border:1px solid var(--lt-rule, var(--rule));box-shadow:0 4px 12px rgba(0,0,0,.14);flex-shrink:0;" }) : null,
         h("div", { style: "flex:1;min-width:220px;" },
           h("div", { class: "lt-meta mono", style: "margin-bottom:6px;" },
             h("b", null, nomePub),
@@ -3271,7 +3296,7 @@ dialog.texto.convite-dlg {
         const abrir = () => abrirJornalCompleto(m, j, null);
         return h("li", { class: img ? null : "sem-img", onclick: abrir, style: "cursor:pointer" },
           img ? h("button", { type: "button", class: "jr-thumb-a", onclick: (e) => { e.stopPropagation(); abrir(); }, title: `Ler destaques e reportagens de ${str(m.jornal)} no Modo Leitor`, style: "padding:0;border:none;background:none;cursor:pointer;" },
-            h("img", { class: "jr-thumb", src: img, alt: `Capa de ${str(m.jornal)}`, loading: "lazy", decoding: "async", width: "68", height: "96" })) : null,
+            h("img", { class: "jr-thumb", src: img, alt: `Capa de ${str(m.jornal)}`, loading: "lazy", decoding: "async", width: "68", height: "96", ...capaResponsiva(img, "68px", true) })) : null,
           h("div", { class: "jr-txt" },
             h("span", { class: "jr-jornal mono" },
               h("button", { type: "button", class: "fl-ler", onclick: (e) => { e.stopPropagation(); abrir(); } }, str(m.jornal)),
@@ -3343,7 +3368,7 @@ dialog.texto.convite-dlg {
         const ehInt = m.escopo === "internacional" || (m.pais && m.pais !== "Brasil");
         return h("li", { class: img ? null : "sem-img", onclick: abrir, style: "cursor:pointer" },
           img ? h("button", { type: "button", class: "jr-thumb-a", onclick: (e) => { e.stopPropagation(); abrir(); }, title: `Ler edição completa de ${str(m.revista || m.jornal)} no Modo Leitor`, style: "padding:0;border:none;background:none;cursor:pointer;" },
-            h("img", { class: "jr-thumb", src: img, alt: `Capa de ${str(m.revista || m.jornal)}`, loading: "lazy", decoding: "async", width: "68", height: "96" })) : null,
+            h("img", { class: "jr-thumb", src: img, alt: `Capa de ${str(m.revista || m.jornal)}`, loading: "lazy", decoding: "async", width: "68", height: "96", ...capaResponsiva(img, "68px", true) })) : null,
           h("div", { class: "jr-txt" },
             h("span", { class: "jr-jornal mono" },
               h("button", { type: "button", class: "fl-ler", onclick: (e) => { e.stopPropagation(); abrir(); } }, str(m.revista || m.jornal)),

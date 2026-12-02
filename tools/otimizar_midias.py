@@ -127,6 +127,50 @@ def comprimir_capas_existentes():
     return recomp, economizado
 
 
+# Versões reduzidas servidas via srcset: capas/p/<hash>.jpg (miniaturas até ~120 px na tela)
+# e capas/m/<hash>.jpg (cards até ~240 px). A capa original continua em capas/<hash>.jpg.
+VARIANTES = {"p": (240, 76), "m": (480, 76)}
+
+
+def gerar_variantes_capas():
+    from concurrent.futures import ThreadPoolExecutor
+
+    bases = [fn for fn in os.listdir(CAPAS_DIR) if SAFE_CAPA_RE.match("capas/" + fn)]
+    tarefas = []
+    for pasta, (largura, qual) in VARIANTES.items():
+        d = os.path.join(CAPAS_DIR, pasta)
+        os.makedirs(d, exist_ok=True)
+        for fn in bases:
+            src = os.path.join(CAPAS_DIR, fn)
+            dst = os.path.join(d, fn)
+            if not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(src):
+                tarefas.append((src, dst, largura, qual))
+        # Remove variantes cuja capa original saiu do site
+        base_set = set(bases)
+        for fn in os.listdir(d):
+            if fn not in base_set:
+                os.remove(os.path.join(d, fn))
+
+    def _proc(t):
+        src, dst, largura, qual = t
+        try:
+            with Image.open(src) as im:
+                rgb = im.convert("RGB")
+                w, h = rgb.size
+                if w > largura:
+                    rgb = rgb.resize((largura, max(1, round(h * largura / w))), Image.Resampling.LANCZOS)
+                rgb.save(dst, format="JPEG", quality=qual, optimize=True, progressive=True)
+            return 1
+        except Exception as e:
+            print(f"  [Aviso] Falha ao gerar variante {dst}: {e}", flush=True)
+            return 0
+
+    if not tarefas:
+        return 0
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        return sum(pool.map(_proc, tarefas))
+
+
 def coletar_referencias_protegidas(raw_revista):
     protegidas = set(re.findall(r'capas/([A-Za-z0-9_.\-]+)', raw_revista))
     for padrao in ("tools/*.py", "tools/*.json"):
@@ -159,7 +203,7 @@ def arquivar_orfaos(raw_revista):
     capas_movidas = 0
     bytes_capas_mov = 0
     for fn in sorted(os.listdir(CAPAS_DIR)):
-        if fn.startswith("."):
+        if fn.startswith(".") or os.path.isdir(os.path.join(CAPAS_DIR, fn)):
             continue
         if fn not in protegidas:
             src = os.path.join(CAPAS_DIR, fn)
@@ -227,7 +271,10 @@ def main():
     recomp, econ = comprimir_capas_existentes()
     print(f"  [OK] Capas pesadas recomprimidas (<=1000px, JPEG progressivo): {recomp} arquivos (-{econ/1024/1024:.2f} MB)", flush=True)
 
-    restantes_capas = [os.path.getsize(os.path.join(CAPAS_DIR, c)) for c in os.listdir(CAPAS_DIR) if not c.startswith(".")]
+    novas = gerar_variantes_capas()
+    print(f"  [OK] Capas reduzidas (capas/p 240px, capas/m 480px) geradas/atualizadas: {novas}", flush=True)
+
+    restantes_capas = [os.path.getsize(os.path.join(CAPAS_DIR, c)) for c in os.listdir(CAPAS_DIR) if not c.startswith(".") and os.path.isfile(os.path.join(CAPAS_DIR, c))]
     restantes_audios = [os.path.getsize(os.path.join(AUDIOS_DIR, a)) for a in os.listdir(AUDIOS_DIR) if not a.startswith(".")]
     print(f"  [FINAL] capas/: {len(restantes_capas)} arquivos ({sum(restantes_capas)/1024/1024:.2f} MB)", flush=True)
     print(f"  [FINAL] audios/: {len(restantes_audios)} arquivos ({sum(restantes_audios)/1024/1024:.2f} MB)", flush=True)
