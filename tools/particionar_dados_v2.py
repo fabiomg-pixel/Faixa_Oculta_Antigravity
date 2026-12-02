@@ -238,6 +238,18 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
     db = json.loads(raw_revista)
     versao_dados = hashlib.md5(raw_revista.encode("utf-8")).hexdigest()[:10]
 
+    # Botão "📄 Abrir PDF" em todas as edições com PDF arquivado no Drive (só nos dados publicados).
+    try:
+        try:
+            from tools.preencher_url_pdf import preencher as preencher_url_pdf
+        except ImportError:
+            from preencher_url_pdf import preencher as preencher_url_pdf
+        st_pdf = preencher_url_pdf(db)
+        if st_pdf.get("jornais_preenchidos") or st_pdf.get("revistas_preenchidas"):
+            print(f"  [OK] url_pdf completado: {st_pdf.get('jornais_preenchidos', 0)} jornais, {st_pdf.get('revistas_preenchidas', 0)} revistas")
+    except Exception as e:
+        print(f"  [Aviso] url_pdf não completado: {e}")
+
     dias_dir = os.path.join(base_dir, "dias")
     semanas_dir = os.path.join(base_dir, "semanas")
     cultura_dir = os.path.join(base_dir, "cultura")
