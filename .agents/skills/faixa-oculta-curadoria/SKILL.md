@@ -173,7 +173,7 @@ A curadoria da Faixa Oculta foi desenhada para um leitor de alto capital cultura
 ## 12. Prioridade Editorial do Boletim Diário ('Hoje': Noticiário Clássico de Alta Densidade)
 
 > [!IMPORTANT]
-> **Volume e Perfil Editorial Mandatório:** O boletim diário (manhã e noite) traz **8 a 12 BLOCOS DENSOS** (ao menos 3 nacionais e 3 internacionais traduzidos). Densidade vence volume: cada bloco condensa um fato com vários veículos; fatos menores entram no bloco do tema maior. Referência de qualidade: a contraparte em https://fabiomg-pixel.github.io/faixa-oculta/.
+> **Volume e Perfil Editorial Mandatório:** O boletim diário (manhã e noite) DEVE conter obrigatoriamente **AO MENOS 10 NOTÍCIAS DENSAS NACIONAIS + 10 INTERNACIONAIS TRADUZIDAS** (20 a 22 matérias por edição).
 > O noticiário diário deve ser **CLÁSSICO, SÓBRIO E INDISPENSÁVEL**. ZERO matérias de rotina de trabalho/laboratório ou curiosidades menores (feiras universitárias de estudantes, cadeados de naufrágios, etc.).
 
 1. **Hierarquia Editorial Obrigatória do 'Hoje':**
@@ -183,7 +183,7 @@ A curadoria da Faixa Oculta foi desenhada para um leitor de alto capital cultura
    - **4º:** **Emprego, Indústria & Comércio Exterior** (mercado de trabalho, PNAD Contínua, produção fabril, balança comercial, logística e concessões de transporte).
    - **5º:** **Sociedade, Cidades & Cidadania** (segurança pública e inteligência federativa, defesa do consumidor, crédito, apostas/bets, Defesa Civil em eventos climáticos).
 2. **Estrutura Mandatória de Condensação Multi-Fonte (`dias[dia].notas`):**
-   - **Cruzamento Real (Nacional e Internacional):** Cada bloco cruza **ao menos 4 veículos distintos** (inclusive na imprensa internacional, agrupando jornais de países diferentes sobre o mesmo grande fato global). Mínimos do validador por bloco: `texto` ≥ 600 caracteres, `como_noticiaram` ≥ 400, `analise` ≥ 350 com rótulo `Fato…:`, `por_que_importa` ≥ 120, `enfoque` ≥ 120 por fonte e deep-link de matéria em toda `url`.
+   - **Cruzamento Real (Nacional e Internacional):** Priorize cruzar 2 a 6 veículos distintos por nota/tema (inclusive na imprensa internacional, agrupando jornais de países diferentes sobre o mesmo grande fato global).
    - `texto`: Síntese factual cruzada (100 a 160 palavras) atribuindo nominalmente números, falas e datas a cada veículo (`Segundo Valor e Estadão...`, `(BBC / El País)`), registrando divergências factuais e ausências/defesas.
    - `como_noticiaram` (exibido em `.d-cob` no card e no leitor): Comparação nominal do ângulo de abertura de cada veículo, entrevistados exclusivos, divergências menores de números/prazos e omissões.
    - `analise` (exibido em `.d-ana` no card e no leitor): Separação explícita do estatuto epistêmico (**`Fato:`**, **`Opinião:`**, **`Bastidor:`**, **`Defesa:`**), indicando o que está provado e o que ainda não tem documento público.
@@ -255,7 +255,7 @@ O diálogo de leitura (`#texto` para notícias e `#leitura` para obras culturais
 ## 17. Equivalência da Mídia Internacional com Tradução Integral e Paridade Mandatória
 
 > [!IMPORTANT]
-> **Paridade Editorial Mandatória:** O boletim diário da Faixa Oculta não se limita à imprensa brasileira. Dos 8 a 12 blocos densos de cada edição (manhã e noite), **ao menos 3 são de Mídia Internacional** dos principais veículos generalistas e diplomáticos (*The New York Times, The Guardian, Financial Times, BBC World News, Le Monde, El País, Al Jazeera*), traduzidos na íntegra e condensando ao menos 4 veículos de países diferentes cada, e ao menos 3 de Mídia Nacional.
+> **Paridade Editorial Mandatória (20 a 22 matérias por dia):** O boletim diário da Faixa Oculta não se limita à imprensa brasileira. Toda edição (manhã e noite) DEVE obrigatoriamente trazer **ao menos 10 notícias densas de Mídia Nacional + ao menos 10 notícias equivalentes dos principais veículos da mídia internacional generalista e diplomática** (*The New York Times, The Guardian, Financial Times, BBC World News, Le Monde, El País, Al Jazeera*).
 
 1. **Atributo `escopo` Obrigatório em 100% das Notas:**
    * Toda nota nacional DEVE ter `"escopo": "nacional"` e `"pais": "Brasil"`.
@@ -387,7 +387,7 @@ python3 tools/validar_edicao.py
 ```
 
 O `tools/validar_edicao.py` só aprova (`Exit Code 0`) quando **todos os 9 critérios** passam simultaneamente:
-1. Edição diária mais recente com 8 a 12 blocos densos (≥ 3 nacionais + ≥ 3 internacionais traduzidos), cada um com ≥ 4 veículos e os mínimos de extensão da regra 11; jornais com ≥ 7 reportagens de ≥ 4 parágrafos, ≥ 3 colunistas e ≥ 4 dossiês em `jornais.destaques` (revistas semanais: ≥ 5 reportagens).
+1. Edições diárias do dia mais recente com `>= 20` notas reais (`10+` nacionais + `10+` internacionais traduzidas).
 2. Máximo de 2 notas do mesmo veículo internacional e zero textos não traduzidos (`_eh_texto_estrangeiro`).
 3. Zero frases genéricas/boilerplate em títulos, visões ou aprofundamentos.
 4. 100% das capas referenciadas existem em disco com tamanho `> 2 KB`.

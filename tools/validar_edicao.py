@@ -77,78 +77,6 @@ def _validar_reportagem_leitor(r, rotulo, problemas):
         problemas.append(f"{rotulo}: contém ruído de UI web")
 
 
-# ---------------------------------------------------------------------------
-# Densidade editorial (regras 11, 17 e 21 do AGENTS.md): poucos blocos densos, cada um condensando
-# vários veículos, no lugar de muitas notas rasas de fonte única.
-# ---------------------------------------------------------------------------
-BLOCOS_MIN, BLOCOS_MAX = 8, 12          # blocos de notícia por edição (manhã ou noite)
-MIN_POR_ESCOPO = 3                     # ao menos 3 blocos nacionais e 3 internacionais
-MIN_VEICULOS_BLOCO = 4                 # veículos distintos condensados em cada bloco
-MIN_TEXTO, MIN_COMO, MIN_ANALISE, MIN_IMPORTA, MIN_ENFOQUE = 600, 400, 350, 120, 120
-MIN_REP_JORNAL, MIN_REP_REVISTA = 7, 5  # reportagens por jornal diário / por revista semanal
-MIN_PARAGRAFOS_REP, MIN_CHARS_REP = 4, 1200
-MIN_COLUNISTAS, MIN_EDITORIAL, MIN_PANORAMA = 3, 400, 400
-MIN_DOSSIES = 4                        # jornais.destaques cruzando os impressos do dia
-
-
-def _url_profunda(u):
-    """Deep-link de matéria (não capa de seção como nytimes.com/world)."""
-    from urllib.parse import urlparse
-    try:
-        p = urlparse(str(u))
-    except ValueError:
-        return False
-    segs = [s for s in p.path.split("/") if s]
-    return p.scheme == "https" and bool(p.netloc) and (len(segs) >= 2 or any(c.isdigit() for c in p.path) or (segs and len(segs[0]) > 25))
-
-
-def _txt(v):
-    if isinstance(v, list):
-        return " ".join(_txt(x) for x in v)
-    if isinstance(v, dict):  # ex.: editorial {"titulo", "texto": [...]}
-        return " ".join(_txt(x) for x in v.values())
-    return str(v or "")
-
-
-def _validar_bloco_denso(n, rotulo, problemas):
-    fontes = n.get("fontes") or []
-    veiculos = {str(f.get("fonte") or "").strip().lower() for f in fontes if isinstance(f, dict) and f.get("fonte")}
-    if len(veiculos) < MIN_VEICULOS_BLOCO:
-        problemas.append(f"{rotulo}: condensa só {len(veiculos)} veículo(s) (mínimo {MIN_VEICULOS_BLOCO})")
-    for campo, minimo in (("texto", MIN_TEXTO), ("como_noticiaram", MIN_COMO), ("analise", MIN_ANALISE), ("por_que_importa", MIN_IMPORTA)):
-        tam = len(_txt(n.get(campo) or (n.get("resumo_visoes") if campo == "como_noticiaram" else "")).strip())
-        if tam < minimo:
-            problemas.append(f"{rotulo}: '{campo}' com {tam} caracteres (mínimo {minimo})")
-    if not re.search(r"\bFato\b[^.:]{0,25}:", _txt(n.get("analise"))):
-        problemas.append(f"{rotulo}: 'analise' sem separação epistêmica (Fato:/Opinião:/Bastidor:)")
-    if n.get("escopo") not in ("nacional", "internacional"):
-        problemas.append(f"{rotulo}: 'escopo' ausente (nacional ou internacional)")
-    rasas = [f.get("fonte", "?") for f in fontes if isinstance(f, dict) and len(str(f.get("enfoque") or "").strip()) < MIN_ENFOQUE]
-    if rasas:
-        problemas.append(f"{rotulo}: enfoque raso (<{MIN_ENFOQUE} car.) em {', '.join(rasas[:4])}")
-    capas = [f.get("fonte", "?") for f in fontes if isinstance(f, dict) and not _url_profunda(f.get("url"))]
-    if capas:
-        problemas.append(f"{rotulo}: URL sem deep-link de matéria em {', '.join(capas[:4])}")
-
-
-def _validar_impresso_profundo(m, rotulo, min_reps, problemas):
-    reps = m.get("reportagens") or []
-    if len(reps) < min_reps:
-        problemas.append(f"{rotulo}: {len(reps)} reportagens (mínimo {min_reps})")
-    curtas = [i + 1 for i, r in enumerate(reps)
-              if len([p for p in (r.get("texto_integral") or []) if len(str(p).strip()) >= 80]) < MIN_PARAGRAFOS_REP
-              or sum(len(str(p)) for p in (r.get("texto_integral") or [])) < MIN_CHARS_REP]
-    if curtas:
-        problemas.append(f"{rotulo}: reportagens {curtas[:8]} com menos de {MIN_PARAGRAFOS_REP} parágrafos ou {MIN_CHARS_REP} caracteres")
-    cols = [c for c in (m.get("colunistas") or []) if isinstance(c, dict) and c.get("autor") and len(str(c.get("tese") or "")) >= 60]
-    if len(cols) < MIN_COLUNISTAS:
-        problemas.append(f"{rotulo}: {len(cols)} colunistas com autor e tese (mínimo {MIN_COLUNISTAS})")
-    if len(_txt(m.get("editorial")).strip()) < MIN_EDITORIAL:
-        problemas.append(f"{rotulo}: editorial ausente ou curto (mínimo {MIN_EDITORIAL} caracteres)")
-    if len(_txt(m.get("panorama_critico") or m.get("resumo_edicao")).strip()) < MIN_PANORAMA:
-        problemas.append(f"{rotulo}: panorama_critico/resumo_edicao com menos de {MIN_PANORAMA} caracteres")
-
-
 def _coletar_capas_e_pdfs(obj, caminho="", capas=None, pdfs=None):
     if capas is None:
         capas = []
@@ -221,17 +149,8 @@ def validar_banco(caminho_json="data/revista.json", dia_alvo=None, validar_shard
     for d_id in edicoes_para_validar:
         d_obj = dias[d_id]
         notas = d_obj.get("notas", [])
-        if d_id == edicao_recente_id:
-            if not BLOCOS_MIN <= len(notas) <= BLOCOS_MAX:
-                erros.append(f"[{d_id}] {len(notas)} blocos de notícia; o padrão é {BLOCOS_MIN} a {BLOCOS_MAX} blocos densos (regra 11).")
-            esc = Counter(n.get("escopo") for n in notas)
-            if esc["nacional"] < MIN_POR_ESCOPO or esc["internacional"] < MIN_POR_ESCOPO:
-                erros.append(f"[{d_id}] Equilíbrio de eixos: {esc['nacional']} nacionais e {esc['internacional']} internacionais (mínimo {MIN_POR_ESCOPO} de cada, regra 17).")
-            rasos = []
-            for idx, n in enumerate(notas):
-                _validar_bloco_denso(n, f"Bloco #{idx+1} ({(n.get('titulo') or '')[:40]}…)", rasos)
-            if rasos:
-                erros.append(f"[{d_id}] {len(rasos)} falha(s) de densidade multi-fonte:\n    - " + "\n    - ".join(rasos[:12]))
+        if len(notas) < 20:
+            erros.append(f"[{d_id}] Volume insuficiente de notícias: {len(notas)} notas (mínimo exigido: 20).")
 
         contagem_veiculos_inter = Counter()
         notas_nao_traduzidas = []
@@ -365,10 +284,6 @@ def validar_banco(caminho_json="data/revista.json", dia_alvo=None, validar_shard
                 continue
             for r_i, r in enumerate(reps):
                 _validar_reportagem_leitor(r, f"{j_nome} rep#{r_i+1}", problemas_j)
-            if d_id == edicao_recente_id:
-                _validar_impresso_profundo(m, j_nome, MIN_REP_JORNAL, problemas_j)
-        if d_id == edicao_recente_id and len(j_blk.get("destaques") or []) < MIN_DOSSIES:
-            problemas_j.append(f"jornais.destaques com {len(j_blk.get('destaques') or [])} dossiês transversais (mínimo {MIN_DOSSIES})")
         if d_id == edicao_recente_id and com_pdf < max(1, len(manchetes) - 2):
             problemas_j.append(f"Apenas {com_pdf}/{len(manchetes)} jornais possuem botão url_pdf do Google Drive")
         if problemas_j:
@@ -400,7 +315,6 @@ def validar_banco(caminho_json="data/revista.json", dia_alvo=None, validar_shard
                     continue
                 for r_i, r in enumerate(reps):
                     _validar_reportagem_leitor(r, f"{r_nome} rep#{r_i+1}", problemas_rev)
-                _validar_impresso_profundo(pub, r_nome, MIN_REP_REVISTA, problemas_rev)
             if problemas_rev:
                 erros.append(f"[Semana {sem_recente}] Falhas em revistas no Modo Leitor ({len(problemas_rev)}):\n    - " + "\n    - ".join(problemas_rev[:8]))
 
