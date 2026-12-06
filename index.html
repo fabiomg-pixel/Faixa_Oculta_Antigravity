@@ -778,6 +778,29 @@ dialog.texto.ida-dlg { width: min(640px, calc(100% - 24px)); }
 .d-fontes small { display: block; color: var(--muted); margin-top: 2px; line-height: 1.42; }
 .btn-pdf-doc { font: 600 var(--fs-xs) var(--f-mono); padding: 6px 12px; border-radius: var(--pill); border: 1px solid var(--ink); background: var(--paper); color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; gap: 5px; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .btn-pdf-doc:hover { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.btn-pdf-pag { font: 600 11px/1.1 var(--f-mono); padding: 4px 9px; border-radius: var(--pill); border: 1px solid var(--lt-rule, var(--rule)); background: var(--lt-paper, var(--paper)); color: var(--lt-ink, var(--ink)); text-decoration: none; display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; transition: background .15s, color .15s, border-color .15s; }
+.btn-pdf-pag:hover { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.mel-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; margin: 14px 0 22px; padding-bottom: 14px; border-bottom: 1px solid var(--rule); }
+.mel-filtros { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.mel-sel { font: 500 var(--fs-xs) var(--f-mono); padding: 6px 10px; border: 1px solid var(--rule); border-radius: var(--pill); background: var(--paper); color: var(--ink); max-width: 260px; }
+.mel-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 18px; }
+.mel-card { background: var(--card); border: 1px solid var(--rule); padding: 16px; display: flex; flex-direction: column; gap: 10px; cursor: pointer; transition: border-color .15s, transform .15s; }
+.mel-card:hover { border-color: var(--ink); transform: translateY(-1px); }
+.mel-card-top { display: flex; gap: 14px; align-items: flex-start; }
+.mel-capa { width: 84px; flex-shrink: 0; border: 1px solid var(--rule); object-fit: cover; background: var(--paper); box-shadow: 0 3px 10px rgba(0,0,0,.1); }
+.mel-capa.quad { aspect-ratio: 1 / 1; height: 84px; }
+.mel-capa.vert { aspect-ratio: 2 / 3; height: 126px; }
+.mel-badges { display: flex; flex-wrap: wrap; gap: 5px; }
+.mel-badge { font: 600 10.5px/1.2 var(--f-mono); padding: 3px 7px; border: 1px solid var(--rule); background: var(--paper); color: var(--ink); border-radius: 2px; }
+.mel-badge b { color: var(--sec); }
+.mel-chamada { margin: 0; font-size: 14px; line-height: 1.5; color: var(--ink); }
+.mel-painel-sec { margin: 18px 0; padding: 15px 18px; background: var(--lt-card, var(--card)); border: 1px solid var(--lt-rule, var(--rule)); border-left: 3px solid var(--sec, var(--red)); }
+.mel-painel-sec.ctx { border-left-color: var(--anil, #2F4F6F); }
+.mel-painel-sec.guia { border-left-color: var(--ocre, #B5862C); }
+.mel-painel-sec h4 { margin: 0 0 8px; font: 600 var(--fs-xs) var(--f-mono); text-transform: uppercase; letter-spacing: .06em; color: var(--lt-muted, var(--muted)); }
+.mel-painel-sec p { margin: 0 0 8px; font-size: 15px; line-height: 1.62; }
+.mel-painel-sec p:last-child { margin-bottom: 0; }
+.mel-guia-ul { margin: 0; padding-left: 18px; display: grid; gap: 7px; font-size: 14.5px; line-height: 1.55; }
 .lt-colunistas-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 12px 0 22px; }
 .lt-col-card { padding: 12px 14px; background: var(--lt-card, var(--card)); border: 1px solid var(--lt-rule, var(--rule)); border-left: 3px solid var(--anil, #2F4F6F); }
 .lt-col-card h5 { margin: 4px 0 6px; font-size: 15px; line-height: 1.25; }
@@ -1636,8 +1659,8 @@ dialog.texto.convite-dlg {
     },
   };
   const COLS_REV = ["cine_edicoes", "cine_itens", "cine_guias", "livro_edicoes", "livro_itens", "livro_guias", "leituras"];
-  const S = { db: null, uid: null, versao: "", edicoes: [], itens: [], guias: [], semanas: [], cultura: [], dias: [], cine_edicoes: [], cine_itens: [], cine_guias: [], livro_edicoes: [], livro_itens: [], livro_guias: [], leituras: [], arquivoIndex: null, selRev: {}, agenda: null, agQuando: "mes", agOnde: "todos", agTipo: "todos", agQ: "", agAbertos: {}, agRasc: {}, agNota: null, agDispOpen: false, agInfo: {}, agPlInfo: false, agArtistas: {}, agArtistasYT: {}, comentarios: {}, marcasEm: {}, idasMod: {}, idasDel: {}, notasNovas: [], fIda: { ano: String(new Date().getFullYear()), tipo: "todos" }, notaMsg: "", loaded: {}, marcas: {}, sel: null, selSem: null, selDia: null, aba: "hoje", filtro: "tudo", podeMarcar: false, falhou: false, noticiasSalvas: {}, filtroSalvas: false };
-  const ABAS = [["hoje", "hoje"], ["noticias", "semana"], ["musica", "música"], ["filmes", "filmes"], ["livros", "livros"], ["agenda", "agenda"], ["arquivo", "arquivo"]];
+  const S = { db: null, uid: null, versao: "", edicoes: [], itens: [], guias: [], semanas: [], cultura: [], dias: [], cine_edicoes: [], cine_itens: [], cine_guias: [], livro_edicoes: [], livro_itens: [], livro_guias: [], leituras: [], arquivoIndex: null, melhores: null, melTipo: "todos", melFonte: "todas", selRev: {}, agenda: null, agQuando: "mes", agOnde: "todos", agTipo: "todos", agQ: "", agAbertos: {}, agRasc: {}, agNota: null, agDispOpen: false, agInfo: {}, agPlInfo: false, agArtistas: {}, agArtistasYT: {}, comentarios: {}, marcasEm: {}, idasMod: {}, idasDel: {}, notasNovas: [], fIda: { ano: String(new Date().getFullYear()), tipo: "todos" }, notaMsg: "", loaded: {}, marcas: {}, sel: null, selSem: null, selDia: null, aba: "hoje", filtro: "tudo", podeMarcar: false, falhou: false, noticiasSalvas: {}, filtroSalvas: false };
+  const ABAS = [["hoje", "hoje"], ["noticias", "semana"], ["musica", "música"], ["filmes", "filmes"], ["livros", "livros"], ["melhores", "melhores 2026"], ["agenda", "agenda"], ["arquivo", "arquivo"]];
   const DSEM = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
 
   // DOM helper: text only, never HTML from data.
@@ -3226,34 +3249,52 @@ dialog.texto.convite-dlg {
 
       colsEd.length ? h("div", { style: "margin:22px 0;" },
         h("h4", { class: "mono", style: "margin:0 0 8px;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--anil, #2F4F6F);" }, `Colunistas, Articulistas & Opinião (${colsEd.length})`),
-        h("div", { class: "lt-colunistas-grid" }, colsEd.map((c) => h("div", { class: "lt-col-card" },
-          h("div", { class: "mono", style: "font-size:11px;color:var(--lt-muted);" }, [c.autor, c.caderno, c.pagina ? `Pág. ${c.pagina}` : ""].filter(Boolean).join(" · ")),
-          h("h5", null, str(c.titulo)),
-          h("p", null, str(c.tese || c.resumo || ""))
-        )))
+        h("div", { class: "lt-colunistas-grid" }, colsEd.map((c) => {
+          const colPdf = safeUrl(c.url_pdf);
+          const colPag = str(c.pagina || c.pagina_pdf || "");
+          return h("div", { class: "lt-col-card" },
+            h("div", { style: "display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;" },
+              h("div", { class: "mono", style: "font-size:11px;color:var(--lt-muted);" }, [c.autor, c.caderno, colPag ? `Pág. ${colPag}` : ""].filter(Boolean).join(" · ")),
+              colPdf ? h("a", { class: "btn-pdf-pag", href: colPdf, target: "_blank", rel: "noopener", title: `Abrir página ${colPag} desta coluna no Google Drive` }, `📄 p. ${colPag || "PDF"} ↗`) : null
+            ),
+            h("h5", null, str(c.titulo)),
+            h("p", null, str(c.tese || c.resumo || ""))
+          );
+        }))
       ) : null,
 
       reps.length ? h("div", { style: "margin:20px 0 24px;padding:14px 18px;border:1px solid var(--lt-rule, var(--rule));background:var(--lt-card, var(--card));" },
         h("h4", { class: "mono", style: "margin:0 0 10px;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--lt-muted);" }, `Índice desta edição (${reps.length} matérias e ensaios)`),
-        h("ol", { style: "margin:0;padding-left:18px;display:grid;gap:6px;" }, reps.map((r, idx) =>
-          h("li", null,
+        h("ol", { style: "margin:0;padding-left:18px;display:grid;gap:7px;" }, reps.map((r, idx) => {
+          const rPdf = safeUrl(r.url_pdf);
+          const rPag = str(r.pagina || r.pagina_pdf || "");
+          return h("li", { style: "display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;" },
             h("button", {
               type: "button",
               class: "fl-ler",
-              style: "text-align:left;font-weight:600;",
+              style: "text-align:left;font-weight:600;flex:1;min-width:200px;",
               onclick: () => document.getElementById(`jr-rep-${idx}`)?.scrollIntoView({ behavior: "smooth", block: "start" })
-            }, `${r.caderno ? `[${str(r.caderno)}] ` : ""}${str(r.titulo)}`))
-        ))
+            }, `${r.caderno ? `[${str(r.caderno)}] ` : ""}${str(r.titulo)}`),
+            rPdf ? h("a", { class: "btn-pdf-pag", href: rPdf, target: "_blank", rel: "noopener", title: `Abrir página ${rPag} desta matéria no PDF` }, `📄 p. ${rPag || "PDF"} ↗`) : null
+          );
+        }))
       ) : null,
 
       reps.length ? [
         h("h4", { class: "lt-divisor-tit", style: "margin:32px 0 12px;text-transform:uppercase;font-size:12px;letter-spacing:.06em;color:var(--sec, var(--red));" }, isRevista ? `Principais Reportagens, Ensaios & Seções de ${nomePub}` : `Principais Reportagens & Cadernos de ${nomePub}`),
         ...reps.map((r, idx) => {
           const paras = arr(r.texto_integral && r.texto_integral.length ? r.texto_integral : (r.texto && r.texto.length ? r.texto : r.resumo));
+          const rPdf = safeUrl(r.url_pdf);
+          const rPag = str(r.pagina || r.pagina_pdf || "");
           return h("article", { id: `jr-rep-${idx}`, class: "lt-fonte-bloco", style: "border-top:2px solid var(--lt-rule, var(--rule));padding:22px 0 16px;margin-top:20px;scroll-margin-top:24px;" },
             h("div", { class: "lt-meta mono", style: "margin-bottom:6px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;" },
-              h("span", null, h("b", null, str(r.caderno || "Reportagem")), r.pagina ? ` · Pág. ${str(r.pagina)}` : "", r.autor ? ` · ${str(r.autor)}` : ""),
-              h("span", { class: "badge mono", style: "font-size:10px;text-transform:uppercase;padding:2px 6px;border:1px solid var(--lt-rule, var(--rule));border-radius:2px;" }, `${nomePub} · Nº ${idx + 1}`)),
+              h("span", null, h("b", null, str(r.caderno || "Reportagem")), rPag ? ` · Pág. ${rPag}` : "", r.autor ? ` · ${str(r.autor)}` : ""),
+              h("div", { style: "display:flex;align-items:center;gap:8px;flex-wrap:wrap;" },
+                rPdf
+                  ? h("a", { class: "btn-pdf-pag", href: rPdf, target: "_blank", rel: "noopener", title: `Abrir diretamente a página ${rPag} desta notícia no Google Drive` }, `📄 Abrir p. ${rPag || "PDF"} ↗`)
+                  : (pdfHref && rPag ? h("a", { class: "btn-pdf-pag", href: pdfHref, target: "_blank", rel: "noopener", title: `Abrir PDF completo de ${nomePub} (página ${rPag})` }, `📄 PDF · p. ${rPag} ↗`) : null),
+                h("span", { class: "badge mono", style: "font-size:10px;text-transform:uppercase;padding:2px 6px;border:1px solid var(--lt-rule, var(--rule));border-radius:2px;" }, `${nomePub} · Nº ${idx + 1}`)
+              )),
             h("h3", { class: "lt-tit", style: "font-size:clamp(18px,2.3vw,23px);margin:8px 0 10px;line-height:1.22;" }, str(r.titulo)),
             r.titulo_original && r.titulo_original !== r.titulo ? h("p", { class: "d-nota-subtit-orig mono", style: "margin:0 0 12px;font-size:13px;" }, `Original: “${str(r.titulo_original)}”`) : null,
             h("div", { class: "lt-corpo-completo", style: "margin:12px 0;" }, paras.map((p) => h("p", null, str(p)))),
@@ -3317,16 +3358,21 @@ dialog.texto.convite-dlg {
             h("b", null, str(m.manchete)),
             m.manchete_original && m.manchete_original !== m.manchete ? h("small", { class: "mono", style: "font-size:11px;color:var(--muted);display:block;" }, `Original: “${str(m.manchete_original)}”`) : null,
             m.nota ? h("small", null, str(m.nota)) : null,
-            reps.length ? h("ul", { style: "margin:6px 0 4px;padding-left:15px;font-size:12.5px;color:var(--ink);display:grid;gap:3px;", onclick: (e) => e.stopPropagation() },
-              reps.slice(0, 3).map((r, idx) => h("li", null,
-                h("button", { type: "button", class: "fl-ler", style: "font-size:12.5px;text-align:left;font-weight:400;", onclick: () => abrirJornalCompleto(m, j, idx) },
-                  r.caderno ? h("b", { class: "mono", style: "font-size:10.5px;text-transform:uppercase;margin-right:4px;color:var(--muted);" }, `[${str(r.caderno)}]`) : null,
-                  str(r.titulo))
-              ))
+            reps.length ? h("ul", { style: "margin:6px 0 4px;padding-left:15px;font-size:12.5px;color:var(--ink);display:grid;gap:4px;", onclick: (e) => e.stopPropagation() },
+              reps.slice(0, 3).map((r, idx) => {
+                const rPdf = safeUrl(r.url_pdf);
+                const rPag = str(r.pagina || r.pagina_pdf || "");
+                return h("li", { style: "display:flex;align-items:baseline;justify-content:space-between;gap:6px;" },
+                  h("button", { type: "button", class: "fl-ler", style: "font-size:12.5px;text-align:left;font-weight:400;flex:1;", onclick: () => abrirJornalCompleto(m, j, idx) },
+                    r.caderno ? h("b", { class: "mono", style: "font-size:10.5px;text-transform:uppercase;margin-right:4px;color:var(--muted);" }, `[${str(r.caderno)}]`) : null,
+                    str(r.titulo)),
+                  rPdf ? h("a", { class: "btn-pdf-pag", style: "font-size:10px;padding:2px 6px;", href: rPdf, target: "_blank", rel: "noopener", title: `Abrir diretamente a página ${rPag} desta matéria no PDF` }, `📄 p.${rPag || ""}`) : null
+                );
+              })
             ) : null,
             h("div", { style: "margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;", onclick: (e) => e.stopPropagation() },
               h("button", { type: "button", class: "ler", onclick: abrir }, reps.length ? `📖 Ler análise no Modo Leitor (${reps.length} matérias)` : "📖 Ler destaques no Modo Leitor"),
-              safeUrl(m.url_pdf) ? h("a", { class: "btn-pdf-doc", href: safeUrl(m.url_pdf), target: "_blank", rel: "noopener", title: `Abrir PDF integral de ${str(m.jornal)} no Google Drive` }, "📄 Abrir PDF ↗") : null
+              safeUrl(m.url_pdf) ? h("a", { class: "btn-pdf-doc", href: safeUrl(m.url_pdf), target: "_blank", rel: "noopener", title: `Abrir PDF completo de ${str(m.jornal)} (página 1) no Google Drive` }, "📄 Abrir PDF (p. 1) ↗") : null
             )
           ));
       })) : null,
@@ -5024,9 +5070,9 @@ dialog.texto.convite-dlg {
       document.getElementById("edsel-wrap").hidden = true;
       const s = semanaAtual();
       const dd = diaAtual();
-      document.getElementById("edline").textContent = S.aba === "hoje" && dd ? `Boletim de ${rotuloBoletim(dd)}` : S.aba === "agenda" ? "Agenda do Rio" : S.aba === "arquivo" ? "Arquivo"
+      document.getElementById("edline").textContent = S.aba === "hoje" && dd ? `Boletim de ${rotuloBoletim(dd)}` : S.aba === "melhores" ? "Melhores do Ano · 2026" : S.aba === "agenda" ? "Agenda do Rio" : S.aba === "arquivo" ? "Arquivo"
         : (S.aba === "noticias" || S.aba === "temas") && s ? `Semana de ${fmtPeriodo(s.inicio, s.fim)}` : "Edição do mês";
-      const partes = S.aba === "hoje" ? blocoHoje() : S.aba === "agenda" ? blocoAgenda() : S.aba === "arquivo" ? blocoArquivo() : S.aba === "noticias" ? blocoNoticias() : S.aba === "temas" ? blocoTemas()
+      const partes = S.aba === "hoje" ? blocoHoje() : S.aba === "melhores" ? blocoMelhores() : S.aba === "agenda" ? blocoAgenda() : S.aba === "arquivo" ? blocoArquivo() : S.aba === "noticias" ? blocoNoticias() : S.aba === "temas" ? blocoTemas()
         : S.aba === "filmes" ? blocoRevista(REVISTAS.cinema, () => blocoCultura(["filme", "serie"], "filmes e séries", "Poucos e curtos, para caber na semana.", ["Quero ver", "Vi"]))
         : blocoRevista(REVISTAS.livros, () => blocoCultura(["livro"], "livros", "Livros curtos, de ficção e não ficção.", ["Quero ler", "Li"]));
       main.append(...partes.filter(Boolean));
@@ -5462,6 +5508,176 @@ dialog.texto.convite-dlg {
     if (promessas.length) await Promise.all(promessas);
   }
 
+  async function garantirMelhores() {
+    if (S.melhores) return;
+    const dados = await _dedupFetchJson("melhores_2026", `data/melhores_2026.json?v=${_verQuery()}`);
+    if (dados && Array.isArray(dados.itens)) {
+      S.melhores = dados;
+      if (S.aba === "melhores") render();
+    }
+  }
+
+  function abrirPainelMelhor(it) {
+    aplicarLeitorPrefs();
+    const t = document.getElementById("texto");
+    const redesenhar = () => abrirPainelMelhor(it);
+    const capaSrc = safeUrl(it.capa);
+    const isDisco = it.tipo === "disco";
+    const isFilme = it.tipo === "filme";
+    const isLivro = it.tipo === "livro";
+    const tipoLabel = isDisco ? "Música · Álbum" : isFilme ? "Cinema · Filme" : "Literatura · Livro";
+    const rotMarcas = isDisco ? ["Quero ouvir", "Ouvi"] : isFilme ? ["Quero ver", "Vi"] : ["Quero ler", "Li"];
+
+    const linksConsumo = [];
+    if (isDisco) {
+      if (safeUrl(it.spotify_url)) linksConsumo.push(h("a", { class: "lt-orig-btn mono", href: safeUrl(it.spotify_url), target: "_blank", rel: "noopener" }, "Spotify ↗"));
+      if (safeUrl(it.ytmusic_url)) linksConsumo.push(h("a", { class: "lt-orig-btn mono", href: safeUrl(it.ytmusic_url), target: "_blank", rel: "noopener" }, "YT Music ↗"));
+    } else if (isFilme) {
+      if (safeUrl(it.stremio_url)) linksConsumo.push(h("a", { class: "lt-orig-btn mono", href: safeUrl(it.stremio_url), target: "_blank", rel: "noopener" }, "Stremio ↗"));
+      if (safeUrl(it.justwatch_url)) linksConsumo.push(h("a", { class: "lt-orig-btn mono", href: safeUrl(it.justwatch_url), target: "_blank", rel: "noopener" }, "JustWatch ↗"));
+      if (safeUrl(it.letterboxd_url)) linksConsumo.push(h("a", { class: "lt-orig-btn mono", href: safeUrl(it.letterboxd_url), target: "_blank", rel: "noopener" }, "Letterboxd ↗"));
+    } else if (isLivro) {
+      if (safeUrl(it.google_books_url)) linksConsumo.push(h("a", { class: "lt-orig-btn mono", href: safeUrl(it.google_books_url), target: "_blank", rel: "noopener" }, "Google Play Livros ↗"));
+      if (safeUrl(it.estante_url)) linksConsumo.push(h("a", { class: "lt-orig-btn mono", href: safeUrl(it.estante_url), target: "_blank", rel: "noopener" }, "Estante Virtual ↗"));
+    }
+
+    t.replaceChildren(h("div", { class: "lt-box" },
+      h("div", { class: "lt-bar" },
+        h("span", { class: "mono" }, `Painel de Apreciação · Melhores de 2026 · ${tipoLabel}`),
+        h("button", { class: "l-btn", type: "button", onclick: () => t.close(), "aria-label": "Fechar" }, "Fechar ×")),
+      barraControlesLeitor(redesenhar),
+      h("div", { style: "display:flex;gap:18px;align-items:flex-start;margin:12px 0 18px;flex-wrap:wrap;" },
+        capaSrc ? h("img", { src: capaSrc, alt: `Capa de ${str(it.titulo)}`, class: `mel-capa ${isDisco ? "quad" : "vert"}`, style: isDisco ? "width:118px;height:118px;" : "width:104px;height:156px;" }) : null,
+        h("div", { style: "flex:1;min-width:220px;" },
+          h("div", { class: "lt-meta mono", style: "margin-bottom:6px;" },
+            h("b", null, str(it.autor)),
+            [it.pais, it.ano, it.genero].filter(Boolean).join(" · ")),
+          h("h2", { class: "lt-tit", style: "margin:4px 0 8px;line-height:1.16;" }, str(it.titulo)),
+          it.titulo_original && it.titulo_original !== it.titulo ? h("p", { class: "d-nota-subtit-orig mono", style: "margin:0 0 8px;font-size:12.5px;" }, `Título original: “${str(it.titulo_original)}”`) : null,
+          it.editora ? h("p", { class: "mono", style: "margin:0 0 8px;font-size:12px;color:var(--lt-muted);" }, `Edição: ${str(it.editora)}`) : null,
+          h("div", { class: "mel-badges", style: "margin:8px 0 10px;" },
+            arr(it.listas).map((l) => h("span", { class: "mel-badge" }, h("b", null, str(l.veiculo)), l.destaque ? ` · ${str(l.destaque)}` : ""))),
+          h("div", { style: "display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px;" }, ...linksConsumo)
+        )
+      ),
+      h("div", { class: "acts", style: "margin:0 0 16px;" }, marcas(it.id, rotMarcas)),
+
+      h("div", { class: "mel-painel-sec" },
+        h("h4", null, "Síntese das críticas (listas de 2026)"),
+        h("p", null, str(it.sintese_criticas)),
+        arr(it.analises_criticas).length ? h("div", { style: "margin-top:12px;display:grid;gap:10px;" },
+          arr(it.analises_criticas).map((c) => h("blockquote", { style: "margin:0;padding:8px 14px;border-left:3px solid var(--ocre, #B5862C);background:var(--lt-paper, var(--paper));font-size:14px;line-height:1.55;" },
+            h("div", { class: "mono", style: "font-size:11px;color:var(--lt-muted);margin-bottom:3px;" }, h("b", null, str(c.veiculo)), c.nota ? ` · ${str(c.nota)}` : ""),
+            `“${str(c.citacao)}”`
+          ))
+        ) : null
+      ),
+
+      h("div", { class: "mel-painel-sec ctx" },
+        h("h4", null, isDisco ? "Sobre o artista e o disco" : isFilme ? "Sobre o cineasta e o filme" : "Sobre o autor e a obra"),
+        h("p", null, str(it.sobre_autor_obra))
+      ),
+
+      h("div", { class: "mel-painel-sec ctx" },
+        h("h4", null, "Contexto cultural, histórico e estético"),
+        h("p", null, str(it.contexto))
+      ),
+
+      arr(it.guia_apreciacao).length ? h("div", { class: "mel-painel-sec guia" },
+        h("h4", null, "Guia de apreciação (antes ou durante a obra · sem spoilers)"),
+        h("ul", { class: "mel-guia-ul" }, arr(it.guia_apreciacao).map((g) => h("li", null, str(g))))
+      ) : null
+    ));
+    if (!t.open) {
+      t.showModal();
+      t.querySelector(".l-btn")?.focus({ preventScroll: true });
+    }
+  }
+
+  function blocoMelhores() {
+    if (!S.melhores) {
+      garantirMelhores();
+      return [estado("abrindo melhores do ano", "Carregando as listas de referência de 2026 (livros, filmes e música).")];
+    }
+    const dados = S.melhores;
+    const todos = arr(dados.itens);
+    const nLiv = todos.filter((x) => x.tipo === "livro").length;
+    const nFil = todos.filter((x) => x.tipo === "filme").length;
+    const nDis = todos.filter((x) => x.tipo === "disco").length;
+
+    const fontesUnicas = Array.from(new Set(todos.flatMap((x) => arr(x.listas).map((l) => str(l.veiculo)).filter(Boolean)))).sort();
+    const filtrados = todos.filter((x) => {
+      if (S.melTipo !== "todos" && x.tipo !== S.melTipo) return false;
+      if (S.melFonte !== "todas" && !arr(x.listas).some((l) => str(l.veiculo) === S.melFonte)) return false;
+      return true;
+    });
+
+    const capasBanner = todos.slice(0, 16).map((x) => ({ a: { capa: x.capa, album: x.titulo } }));
+    const tipos = [
+      ["todos", `Todos (${todos.length})`],
+      ["livro", `📚 Livros (${nLiv})`],
+      ["filme", `🎬 Filmes (${nFil})`],
+      ["disco", `🎵 Música (${nDis})`],
+    ];
+
+    return [
+      banner({
+        nome: "melhores do ano",
+        numero: "2026",
+        mes: "listas internacionais e nacionais",
+        capas: capasBanner,
+        toc: [],
+        quadrado: false,
+        stats: `${nLiv} livros · ${nFil} filmes · ${nDis} discos · painéis de apreciação`,
+      }),
+      h("section", { class: "wrap secao", style: "padding-top:14px;" },
+        h("p", { style: "max-width:74ch;color:var(--muted);margin:0 0 12px;line-height:1.58;" }, str(dados.subtitulo)),
+        h("div", { class: "mel-bar" },
+          h("div", { class: "mel-filtros" }, tipos.map(([k, rot]) => h("button", {
+            class: "chip", type: "button", "aria-pressed": String(S.melTipo === k),
+            onclick: () => { S.melTipo = k; render(); }
+          }, rot))),
+          h("div", { style: "display:flex;align-items:center;gap:8px;flex-wrap:wrap;" },
+            h("label", { class: "mono", for: "mel-fonte-sel", style: "font-size:11px;color:var(--muted);" }, "Lista:"),
+            (() => {
+              const sel = h("select", {
+                id: "mel-fonte-sel", class: "mel-sel",
+                onchange: (e) => { S.melFonte = e.target.value; render(); }
+              },
+                h("option", { value: "todas" }, "Todas as listas de referência"),
+                fontesUnicas.map((f) => h("option", { value: f }, f)));
+              sel.value = S.melFonte;
+              return sel;
+            })()
+          )
+        ),
+        filtrados.length ? h("div", { class: "mel-grid" }, filtrados.map((it) => {
+          const isDisco = it.tipo === "disco";
+          const isFilme = it.tipo === "filme";
+          const rotMarcas = isDisco ? ["Quero ouvir", "Ouvi"] : isFilme ? ["Quero ver", "Vi"] : ["Quero ler", "Li"];
+          const capaSrc = safeUrl(it.capa);
+          return h("article", { class: "mel-card", onclick: () => abrirPainelMelhor(it) },
+            h("div", { class: "mel-card-top" },
+              capaSrc ? h("img", { src: capaSrc, alt: `Capa de ${str(it.titulo)}`, class: `mel-capa ${isDisco ? "quad" : "vert"}`, loading: "lazy", decoding: "async" }) : null,
+              h("div", { style: "flex:1;min-width:0;" },
+                h("span", { class: "edt" }, isDisco ? "música" : isFilme ? "cinema" : "livros"),
+                h("h3", { style: "margin:3px 0 4px;font-size:18px;line-height:1.2;" }, str(it.titulo)),
+                h("div", { class: "mono", style: "font-size:11.5px;color:var(--muted);" }, [it.autor, it.pais].filter(Boolean).join(" · ")),
+                it.genero ? h("div", { class: "mono", style: "font-size:11px;color:var(--muted);margin-top:2px;" }, str(it.genero)) : null
+              )
+            ),
+            h("div", { class: "mel-badges" }, arr(it.listas).map((l) => h("span", { class: "mel-badge" }, h("b", null, str(l.veiculo)), l.destaque ? ` · ${str(l.destaque)}` : ""))),
+            h("p", { class: "mel-chamada" }, str(it.chamada)),
+            h("div", { style: "margin-top:auto;padding-top:8px;border-top:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;", onclick: (e) => e.stopPropagation() },
+              h("button", { type: "button", class: "ler", onclick: () => abrirPainelMelhor(it) }, "📖 Abrir painel de apreciação"),
+              h("div", { class: "acts" }, marcas(it.id, rotMarcas))
+            )
+          );
+        })) : h("p", { class: "mono", style: "color:var(--muted);" }, "Nenhuma obra encontrada para este filtro.")
+      )
+    ];
+  }
+
   function garantirAbaAtiva() {
     if (S.modo !== "site") return Promise.resolve();
     if (S.aba === "hoje") return garantirDia();
@@ -5469,6 +5685,7 @@ dialog.texto.convite-dlg {
     if (S.aba === "musica") return S.filtro === "fila" ? Promise.all([garantirCultura("musica"), garantirFila()]) : garantirCultura("musica");
     if (S.aba === "filmes") return garantirCultura("cinema");
     if (S.aba === "livros") return garantirCultura("livros");
+    if (S.aba === "melhores") return garantirMelhores();
     if (S.aba === "arquivo") return garantirArquivoIndex();
     return Promise.resolve();
   }

@@ -173,7 +173,7 @@ def gerar_variantes_capas():
 
 def coletar_referencias_protegidas(raw_revista):
     protegidas = set(re.findall(r'capas/([A-Za-z0-9_.\-]+)', raw_revista))
-    for padrao in ("tools/*.py", "tools/*.json"):
+    for padrao in ("tools/*.py", "tools/*.json", "data/melhores_*.json"):
         for arq in glob.glob(os.path.join(ROOT_DIR, padrao)):
             try:
                 txt = open(arq, "r", encoding="utf-8", errors="ignore").read()

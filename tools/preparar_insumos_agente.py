@@ -97,9 +97,9 @@ def checar_status():
             if doc_id not in ed_inspecionadas:
                 precisa = True
                 motivo = f"Edição {doc_id} ainda não foi gravada em data/revista.json."
-            elif not (8 <= len(notas) <= 12):
+            elif len(notas) < 20:
                 precisa = True
-                motivo = f"Edição {doc_id} tem {len(notas)} notas (esperado 8 a 12 blocos densos)."
+                motivo = f"Edição {doc_id} tem {len(notas)} notas (esperado 20 a 22 blocos densos)."
             elif len(jornais) < 6:
                 precisa = True
                 motivo = f"Jornais de {doc_id} incompletos ({len(jornais)} < 6)."

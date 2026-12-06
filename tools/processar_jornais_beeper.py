@@ -912,6 +912,17 @@ def publicar_banca_jornais(digest_resultado):
             }
 
     if bloco_jornais:
+        try:
+            import recortar_paginas_pdf
+            criados_rec, vinc_rec = recortar_paginas_pdf.gerar_recortes_para_manchetes(
+                bloco_jornais.get("manchetes", []),
+                bloco_jornais.get("data_edicao") or hoje_iso,
+                perfil="diario",
+            )
+            log(f"Recortes por página no Drive: {criados_rec} criados, {vinc_rec} matérias/colunistas vinculados.")
+        except Exception as e_rec:
+            log(f"Aviso ao gerar recortes por página: {e_rec}")
+
         dias = db.setdefault("dias", {})
         for alvo_id in [hoje_iso, f"{hoje_iso}-noite"]:
             if alvo_id in dias:
@@ -1046,6 +1057,16 @@ def publicar_revistas_semana(digest_resultado):
         "contraste": rev_prev.get("contraste") or "Cruzamento plural das revistas semanais brasileiras e internacionais.",
         "publicacoes": list(mapa_prev.values())
     }
+    try:
+        import recortar_paginas_pdf
+        criados_rec, vinc_rec = recortar_paginas_pdf.gerar_recortes_para_manchetes(
+            sem_obj["revistas"]["publicacoes"],
+            sem_obj["revistas"]["data_edicao"],
+            perfil="semana",
+        )
+        log(f"Recortes semanais por página no Drive: {criados_rec} criados, {vinc_rec} matérias vinculadas.")
+    except Exception as e_rec:
+        log(f"Aviso ao gerar recortes semanais por página: {e_rec}")
 
     with open(revista_json_path, "w", encoding="utf-8") as f:
         json.dump(db, f, ensure_ascii=False, indent=2)

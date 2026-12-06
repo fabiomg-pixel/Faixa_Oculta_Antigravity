@@ -179,11 +179,16 @@ def compactar_hoje_para_boot(dia_id, dia_obj):
             for idx_r, rep in enumerate(m.get("reportagens", [])):
                 # Preserva stub de 1 elemento <=145 chars para manter hidratação automática em abrirJornalCompleto()
                 if idx_r < 3:
-                    reps_compactas.append({
+                    stub_r = {
                         "caderno": rep.get("caderno", ""),
                         "titulo": rep.get("titulo", ""),
                         "texto_integral": [""],
-                    })
+                    }
+                    if rep.get("pagina"):
+                        stub_r["pagina"] = rep["pagina"]
+                    if rep.get("url_pdf"):
+                        stub_r["url_pdf"] = rep["url_pdf"]
+                    reps_compactas.append(stub_r)
                 else:
                     reps_compactas.append({"texto_integral": [""]})
             m["reportagens"] = reps_compactas
