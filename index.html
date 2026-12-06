@@ -2484,7 +2484,9 @@ dialog.texto.convite-dlg {
     t.replaceChildren(h("div", { class: "lt-box" },
       h("div", { class: "lt-bar" },
         h("span", { class: "mono" }, `Modo Leitor · ${str(n.editoria || "Notícia")}`),
-        h("button", { class: "l-btn", type: "button", onclick: () => t.close(), "aria-label": "Fechar" }, "Fechar ×")),
+        h("div", { style: "display:flex;align-items:center;gap:8px;flex-wrap:wrap;" },
+          h("button", { type: "button", class: "btn-pdf-doc", onclick: () => abrirNoAppLeitor(() => montarLivroNotaParaLeitor(n, d)), title: "Enviar este dossiê completo para o app Leitor" }, "📚 Enviar ao Leitor ↗"),
+          h("button", { class: "l-btn", type: "button", onclick: () => t.close(), "aria-label": "Fechar" }, "Fechar ×"))),
       barraControlesLeitor(redesenharNota),
       h("div", { class: "lt-meta mono" }, str(rotulo)),
       h("h2", { class: "lt-tit", style: "margin:10px 0 16px;line-height:1.18;" }, str(n.titulo)),
@@ -3180,6 +3182,358 @@ dialog.texto.convite-dlg {
     return [head, blocoAudioBoletim(d), blocoJornais(d.jornais), grade, fim];
   }
 
+  // ---------- Integração nativa com o app Leitor (https://fabiomg-pixel.github.io/leitor/) ----------
+  const LEITOR_URL = "https://fabiomg-pixel.github.io/leitor/";
+
+  function _slugLeitor(s) {
+    return String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 48) || "item";
+  }
+
+  function _escHtmlLeitor(s) {
+    return String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;" }[c]));
+  }
+
+  function _imgAbsLeitor(u) {
+    const s = safeUrl(u);
+    if (!s) return null;
+    try { return new URL(s, location.href).href; } catch (e) { return s; }
+  }
+
+  function _gerarLivroPorSecoes({ id, titulo, curto, autor, ano, capa, idioma, origem, secoes }) {
+    let cursor = 0;
+    const capitulos = [];
+    const sumario = [];
+    secoes.forEach((sec, idx) => {
+      const partes = [];
+      const pgs = [];
+      const pri = cursor;
+      const add = (tag, texto, cls, pg) => {
+        const t = String(texto || "").trim();
+        if (!t) return;
+        const b = cursor++;
+        partes.push(`<${tag} data-b="${b}"${cls ? ` class="${cls}"` : ""}>${_escHtmlLeitor(t)}</${tag}>`);
+        pgs.push(pg ? String(pg) : null);
+      };
+      add("h1", sec.titulo, "", sec.pagina);
+      if (sec.subtitulo) add("p", sec.subtitulo, "subtitulo", sec.pagina);
+      for (const bl of (sec.blocos || [])) {
+        if (typeof bl === "string") add("p", bl, "", sec.pagina);
+        else if (bl && bl.tag === "h2") add("h2", bl.texto, "", bl.pagina || sec.pagina);
+        else if (bl && bl.tag === "quote") add("blockquote", bl.texto, "", bl.pagina || sec.pagina);
+        else if (bl && bl.tag === "li") add("p", "• " + bl.texto, "", bl.pagina || sec.pagina);
+        else if (bl && bl.texto) add(bl.tag || "p", bl.texto, "", bl.pagina || sec.pagina);
+      }
+      if (!partes.length) return;
+      const ult = cursor - 1;
+      const html = partes.join("\n");
+      const palavras = partes.join(" ").replace(/<[^>]+>/g, " ").trim().split(/\s+/).filter(Boolean).length;
+      const capIdx = capitulos.length;
+      capitulos.push({
+        indice: capIdx,
+        arquivo: `sec-${capIdx}`,
+        titulo: sec.titulo,
+        html,
+        primeiro: pri,
+        ultimo: ult,
+        palavras,
+        paginas: pgs.some(Boolean) ? pgs.map((p) => p || "") : [],
+        temTexto: true,
+      });
+      sumario.push({ titulo: sec.titulo, capitulo: capIdx, ancora: null });
+    });
+
+    const totalBlocos = Math.max(1, cursor);
+    const agoraSec = Math.floor(Date.now() / 1000);
+    const capaAbs = _imgAbsLeitor(capa);
+    const livro = {
+      id,
+      meta: { titulo, autor, ano: ano || 2026, idioma: idioma || "pt", genero: "materia" },
+      capa: capaAbs,
+      sumario,
+      capitulos,
+      notas: {},
+      totalBlocos,
+      inicioCorpo: 0,
+      fimCorpo: totalBlocos - 1,
+      temPaginas: capitulos.some((c) => c.paginas && c.paginas.length),
+      origem: Object.assign({ fonte: "Faixa Oculta" }, origem || {}),
+    };
+    const entrada = {
+      id,
+      tipo: "materia",
+      titulo,
+      curto: String(curto || titulo).slice(0, 48),
+      autor: String(autor || "Faixa Oculta"),
+      ano: ano || 2026,
+      capa: capaAbs,
+      idioma: idioma || "pt",
+      genero: "materia",
+      inicioCorpo: 0,
+      fimCorpo: totalBlocos - 1,
+      capitulos: capitulos.map((c) => [c.primeiro, c.ultimo, String(c.titulo).slice(0, 70)]),
+      usuario: true,
+      local: true,
+      origem: livro.origem,
+      adicionado: agoraSec,
+    };
+    return { entrada, livro };
+  }
+
+  function montarLivroEdicaoParaLeitor(m, j) {
+    const nomePub = str(m.revista || m.jornal || "Edição");
+    const dataEd = str((j && j.data_edicao) || m.edicao_vigente || "2026");
+    const id = `fo-ed-${_slugLeitor(nomePub)}-${_slugLeitor(dataEd)}`;
+    const secs = [];
+
+    const blocosCapa = [];
+    if (m.manchete_original && m.manchete_original !== m.manchete) blocosCapa.push(`Manchete original: “${str(m.manchete_original)}”`);
+    if (m.panorama_critico) {
+      blocosCapa.push({ tag: "h2", texto: "Radiografia crítica da edição" });
+      blocosCapa.push(str(m.panorama_critico));
+    }
+    const resEd = Array.isArray(m.resumo_edicao) && m.resumo_edicao.length ? m.resumo_edicao : [m.nota].filter(Boolean);
+    if (resEd.length) {
+      blocosCapa.push({ tag: "h2", texto: "Síntese da edição" });
+      resEd.forEach((p) => blocosCapa.push(str(p)));
+    }
+    if (m.editorial) {
+      blocosCapa.push({ tag: "h2", texto: `Editorial · ${str(m.editorial.titulo || "Linha editorial")}` });
+      const edPs = Array.isArray(m.editorial.texto) ? m.editorial.texto : [m.editorial.texto || m.editorial];
+      edPs.filter(Boolean).forEach((p) => blocosCapa.push(str(p)));
+    }
+    secs.push({
+      titulo: "Capa, Panorama & Editorial",
+      subtitulo: [nomePub, m.pais, m.edicao_rotulo || m.edicao_vigente || (j && j.data_edicao ? fmtData(j.data_edicao) : "")].filter(Boolean).join(" · "),
+      pagina: "1",
+      blocos: blocosCapa.length ? blocosCapa : [str(m.manchete)],
+    });
+
+    let colCapOffset = 0;
+    const colsEd = arr(m.colunistas);
+    if (colsEd.length) {
+      colCapOffset = 1;
+      const blocosCol = [];
+      colsEd.forEach((c) => {
+        const pagC = str(c.pagina || c.pagina_pdf || "");
+        blocosCol.push({ tag: "h2", texto: `${str(c.autor)}${c.caderno ? ` (${str(c.caderno)})` : ""}${pagC ? ` · p. ${pagC}` : ""} — ${str(c.titulo)}`, pagina: pagC });
+        if (c.tese || c.resumo) blocosCol.push({ texto: str(c.tese || c.resumo), pagina: pagC });
+      });
+      secs.push({
+        titulo: `Colunistas & Opinião (${colsEd.length})`,
+        subtitulo: `Articulistas e colunas selecionadas de ${nomePub}`,
+        blocos: blocosCol,
+      });
+    }
+
+    const repCapIdxMap = [];
+    arr(m.reportagens).forEach((r, idx) => {
+      repCapIdxMap[idx] = secs.length;
+      const rPag = str(r.pagina || r.pagina_pdf || "");
+      const blocosRep = [];
+      if (r.titulo_original && r.titulo_original !== r.titulo) blocosRep.push(`Título original: “${str(r.titulo_original)}”`);
+      const paras = arr(r.texto_integral && r.texto_integral.length ? r.texto_integral : (r.texto && r.texto.length ? r.texto : r.resumo));
+      paras.forEach((p) => blocosRep.push(str(p)));
+      if (arr(r.pontos).length) {
+        blocosRep.push({ tag: "h2", texto: "Pontos centrais da reportagem" });
+        arr(r.pontos).forEach((pt) => blocosRep.push({ tag: "li", texto: str(pt) }));
+      }
+      if (r.citacao) blocosRep.push({ tag: "quote", texto: `“${str(r.citacao)}”` });
+      secs.push({
+        titulo: `${r.caderno ? `[${str(r.caderno)}] ` : ""}${str(r.titulo || `Matéria ${idx + 1}`)}`,
+        subtitulo: [r.caderno, rPag ? `Pág. ${rPag}` : "", r.autor].filter(Boolean).join(" · "),
+        pagina: rPag,
+        blocos: blocosRep,
+      });
+    });
+
+    const rotEd = str(m.edicao_vigente || m.edicao_rotulo || (j && j.data_edicao ? fmtData(j.data_edicao) : ""));
+    const pacote = _gerarLivroPorSecoes({
+      id,
+      titulo: `${nomePub}${rotEd ? ` · ${rotEd}` : ""}`,
+      curto: nomePub,
+      autor: rotEd || nomePub,
+      ano: 2026,
+      capa: m.imagem || m.capa,
+      idioma: "pt",
+      origem: {
+        veiculo: nomePub,
+        dataEdicao: (j && j.data_edicao) || "",
+        periodicidade: m.periodicidade || "",
+        urlPdfDrive: safeUrl(m.url_pdf) || "",
+      },
+      secoes: secs,
+    });
+    pacote._repCapIdxMap = repCapIdxMap;
+    pacote._colCapIdx = colCapOffset ? 1 : 0;
+    return pacote;
+  }
+
+  function montarLivroNotaParaLeitor(n, d) {
+    const id = `fo-nota-${_slugLeitor(n.id || n.titulo)}`;
+    const blocos = [];
+    if (n.titulo_original && n.titulo_original !== n.titulo) blocos.push(`Original: “${str(n.titulo_original)}”`);
+    const paras = Array.isArray(n.texto_completo) && n.texto_completo.length ? n.texto_completo : [str(n.texto || n.resumo)];
+    paras.forEach((p) => blocos.push(str(p)));
+    if (n.como_noticiaram || n.resumo_visoes) {
+      blocos.push({ tag: "h2", texto: "Como os veículos noticiaram" });
+      blocos.push(str(n.como_noticiaram || n.resumo_visoes));
+    }
+    if (n.analise) {
+      blocos.push({ tag: "h2", texto: "Análise · Fato, Opinião & Bastidor" });
+      blocos.push(str(n.analise));
+    }
+    if (n.por_que_importa) {
+      blocos.push({ tag: "h2", texto: "Por que importa" });
+      blocos.push(str(n.por_que_importa));
+    }
+    const secs = [{
+      titulo: str(n.titulo),
+      subtitulo: [n.editoria || "Boletim", d && d.data ? fmtData(d.data) : "", n.pais].filter(Boolean).join(" · "),
+      blocos,
+    }];
+    arr(n.fontes).forEach((f) => {
+      const fPs = Array.isArray(f.texto_integral) && f.texto_integral.length ? f.texto_integral : [str(f.enfoque || f.titulo)];
+      const bf = [];
+      if (f.enfoque) bf.push(`Enfoque: ${str(f.enfoque)}`);
+      fPs.forEach((p) => bf.push(str(p)));
+      secs.push({
+        titulo: `${str(f.fonte)} · ${str(f.titulo || "Apuração")}`,
+        subtitulo: [f.pais, f.perfil, f.acesso].filter(Boolean).join(" · "),
+        blocos: bf,
+      });
+    });
+    return _gerarLivroPorSecoes({
+      id,
+      titulo: str(n.titulo),
+      curto: str(n.titulo).slice(0, 48),
+      autor: `Boletim Faixa Oculta${d && d.data ? ` · ${fmtData(d.data)}` : ""}`,
+      ano: 2026,
+      capa: null,
+      idioma: "pt",
+      origem: { veiculo: "Faixa Oculta", dataEdicao: (d && d.data) || "" },
+      secoes: secs,
+    });
+  }
+
+  function montarLivroMelhorParaLeitor(it) {
+    const id = `fo-mel-${_slugLeitor(it.id || it.titulo)}`;
+    const blocos = [];
+    blocos.push({ tag: "h2", texto: "Síntese das críticas (listas de 2026)" });
+    blocos.push(str(it.sintese_criticas));
+    arr(it.analises_criticas).forEach((c) => {
+      blocos.push({ tag: "quote", texto: `${str(c.veiculo)}${c.nota ? ` (${str(c.nota)})` : ""}: “${str(c.citacao)}”` });
+    });
+    blocos.push({ tag: "h2", texto: it.tipo === "disco" ? "Sobre o artista e o disco" : it.tipo === "filme" ? "Sobre o cineasta e o filme" : "Sobre o autor e a obra" });
+    blocos.push(str(it.sobre_autor_obra));
+    blocos.push({ tag: "h2", texto: "Contexto cultural, histórico e estético" });
+    blocos.push(str(it.contexto));
+    if (arr(it.guia_apreciacao).length) {
+      blocos.push({ tag: "h2", texto: "Guia de apreciação (sem spoilers)" });
+      arr(it.guia_apreciacao).forEach((g) => blocos.push({ tag: "li", texto: str(g) }));
+    }
+    return _gerarLivroPorSecoes({
+      id,
+      titulo: `${str(it.titulo)} — ${str(it.autor)}`,
+      curto: str(it.titulo).slice(0, 48),
+      autor: str(it.autor),
+      ano: it.ano || 2026,
+      capa: it.capa,
+      idioma: "pt",
+      origem: { veiculo: "Melhores 2026 · Faixa Oculta" },
+      secoes: [{
+        titulo: str(it.titulo),
+        subtitulo: [it.autor, it.pais, it.genero].filter(Boolean).join(" · "),
+        blocos,
+      }],
+    });
+  }
+
+  async function _gravarPacoteParaLeitor(pacote) {
+    // 1. Grava diretamente no IndexedDB 'estante-leitor' (compartilhado em fabiomg-pixel.github.io)
+    try {
+      await new Promise((resolve) => {
+        const req = indexedDB.open("estante-leitor", 1);
+        req.onupgradeneeded = () => {
+          if (!req.result.objectStoreNames.contains("livros")) req.result.createObjectStore("livros");
+        };
+        req.onsuccess = () => {
+          const db = req.result;
+          try {
+            const tx = db.transaction("livros", "readwrite");
+            tx.objectStore("livros").put(pacote.livro, pacote.livro.id);
+            tx.oncomplete = () => { db.close(); resolve(); };
+            tx.onerror = () => { db.close(); resolve(); };
+          } catch (e) { db.close(); resolve(); }
+        };
+        req.onerror = () => resolve();
+      });
+    } catch (e) {}
+    // 2. Grava também em localStorage (leitor.inbox + leitor.adicionados)
+    try {
+      const inbox = JSON.parse(localStorage.getItem("leitor.inbox") || "[]");
+      const filtrado = Array.isArray(inbox) ? inbox.filter((x) => x && x.livro && x.livro.id !== pacote.livro.id) : [];
+      filtrado.push({ entrada: pacote.entrada, livro: pacote.livro });
+      localStorage.setItem("leitor.inbox", JSON.stringify(filtrado.slice(-12)));
+
+      const ads = JSON.parse(localStorage.getItem("leitor.adicionados") || "[]");
+      const adsF = Array.isArray(ads) ? ads.filter((x) => x && x.id !== pacote.entrada.id) : [];
+      adsF.push(pacote.entrada);
+      localStorage.setItem("leitor.adicionados", JSON.stringify(adsF));
+    } catch (e) {}
+  }
+
+  async function abrirNoAppLeitor(montadorFn, resolverCapFn = null) {
+    // Abre a janela sincronamente para evitar bloqueio de pop-up no Safari/iOS
+    const win = window.open(LEITOR_URL, "_blank");
+    const pacote = await montadorFn();
+    if (!pacote || !pacote.livro) return;
+    await _gravarPacoteParaLeitor(pacote);
+    const capIdx = resolverCapFn ? resolverCapFn(pacote) : 0;
+    const destino = `${LEITOR_URL}#abrir=${encodeURIComponent(pacote.livro.id)}&cap=${capIdx}`;
+    if (win) {
+      const onReady = (ev) => {
+        if (ev.data && ev.data.tipo === "leitor-pronto") {
+          window.removeEventListener("message", onReady);
+          try { win.postMessage({ tipo: "faixa-oculta-pacote", pacote: { entrada: pacote.entrada, livro: pacote.livro }, abrir: true, cap: capIdx }, "*"); } catch (e) {}
+        }
+      };
+      window.addEventListener("message", onReady);
+      setTimeout(() => window.removeEventListener("message", onReady), 15000);
+      try { win.location.href = destino; } catch (e) {}
+      try { win.postMessage({ tipo: "faixa-oculta-pacote", pacote: { entrada: pacote.entrada, livro: pacote.livro }, abrir: true, cap: capIdx }, "*"); } catch (e) {}
+    } else {
+      window.open(destino, "_blank", "noopener");
+    }
+  }
+
+  async function abrirEdicaoNoLeitor(m, j, alvo = "capa", repIdx = 0) {
+    await abrirNoAppLeitor(async () => {
+      const reps = arr(m.reportagens);
+      const pareceStub = !!(j && j.shard_completo && !m._shardHydrated && reps.some((r) => !arr(r.pontos).length && arr(r.texto_integral).length === 1 && str(r.texto_integral[0]).length <= 145));
+      if (pareceStub) {
+        m._shardHydrated = true;
+        try {
+          const resp = await fetch(`${j.shard_completo}?v=${encodeURIComponent(S.versao || Math.floor(Date.now() / 60000))}`);
+          if (resp.ok) {
+            const diaFull = await resp.json();
+            const jFull = diaFull && diaFull.jornais;
+            const alvoNome = str(m.revista || m.jornal);
+            const mFull = jFull && arr(jFull.manchetes).find((x) => str(x.revista || x.jornal) === alvoNome);
+            if (mFull) {
+              Object.assign(m, mFull, { _shardHydrated: true });
+              Object.assign(j, jFull);
+            }
+          }
+        } catch (e) {}
+      }
+      return montarLivroEdicaoParaLeitor(m, j);
+    }, (pacote) => {
+      if (alvo === "colunistas") return pacote._colCapIdx || 0;
+      if (alvo === "rep" && pacote._repCapIdxMap && pacote._repCapIdxMap[repIdx] != null) return pacote._repCapIdxMap[repIdx];
+      return 0;
+    });
+  }
+
   function abrirJornalCompleto(m, j, scrollIdx = null) {
     aplicarLeitorPrefs();
     const t = document.getElementById("texto");
@@ -3216,9 +3570,9 @@ dialog.texto.convite-dlg {
 
     t.replaceChildren(h("div", { class: "lt-box" },
       h("div", { class: "lt-bar" },
-        h("span", { class: "mono" }, isRevista ? `Modo Leitor · Revista Semanal · ${nomePub}` : `Modo Leitor · Edição do Dia · ${nomePub}`),
-        h("div", { style: "display:flex;align-items:center;gap:8px;" },
-          pdfHref ? h("a", { class: "btn-pdf-doc", href: pdfHref, target: "_blank", rel: "noopener", title: `Abrir documento PDF integral de ${nomePub} no Google Drive` }, "📄 Abrir PDF completo ↗") : null,
+        h("span", { class: "mono" }, isRevista ? `Modo Leitor · Revista · ${nomePub}` : `Modo Leitor · Edição do Dia · ${nomePub}`),
+        h("div", { style: "display:flex;align-items:center;gap:8px;flex-wrap:wrap;" },
+          h("button", { type: "button", class: "btn-pdf-doc", onclick: () => abrirEdicaoNoLeitor(m, j, "capa"), title: `Abrir edição completa de ${nomePub} no app Leitor (Gemini + marcações)` }, "📚 Abrir edição no Leitor ↗"),
           h("button", { class: "l-btn", type: "button", onclick: () => t.close(), "aria-label": "Fechar" }, "Fechar ×"))),
       barraControlesLeitor(redesenhar),
       h("div", { style: "display:flex;gap:18px;align-items:flex-start;margin:10px 0 18px;flex-wrap:wrap;" },
@@ -3226,12 +3580,12 @@ dialog.texto.convite-dlg {
         h("div", { style: "flex:1;min-width:220px;" },
           h("div", { class: "lt-meta mono", style: "margin-bottom:6px;" },
             h("b", null, nomePub),
-            [m.pais, j && j.data_edicao ? fmtData(j.data_edicao) : "", m.total_paginas ? `${m.total_paginas} págs.` : "", m.paginas_analisadas ? `${m.paginas_analisadas} págs. inspecionadas` : ""].filter(Boolean).join(" · ")),
+            [m.pais, m.periodicidade, m.edicao_vigente || m.edicao_rotulo || (j && j.data_edicao ? fmtData(j.data_edicao) : ""), m.total_paginas ? `${m.total_paginas} págs.` : ""].filter(Boolean).join(" · ")),
           h("h2", { class: "lt-tit", style: "margin:4px 0 10px;line-height:1.16;" }, str(m.manchete)),
           m.manchete_original && m.manchete_original !== m.manchete ? h("p", { class: "d-nota-subtit-orig mono", style: "margin:0 0 8px;font-size:13px;" }, `Manchete original: “${str(m.manchete_original)}”`) : null,
           h("div", { style: "display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:6px;" },
             ehInt ? h("span", { class: "badge-int mono" }, "🌍 Edição Internacional Traduzida na Íntegra") : null,
-            pdfHref ? h("a", { class: "btn-pdf-doc", href: pdfHref, target: "_blank", rel: "noopener" }, "📄 Ler PDF original ↗") : null
+            h("button", { type: "button", class: "btn-pdf-doc", onclick: () => abrirEdicaoNoLeitor(m, j, "capa") }, "📚 Ler edição no app Leitor ↗")
           ),
           cadsEd.length ? h("p", { class: "mono", style: "margin:8px 0 0;font-size:11px;color:var(--lt-muted);" }, `Cadernos cobertos: ${cadsEd.join(" · ")}`) : null
         )
@@ -3248,14 +3602,16 @@ dialog.texto.convite-dlg {
       ) : null,
 
       colsEd.length ? h("div", { style: "margin:22px 0;" },
-        h("h4", { class: "mono", style: "margin:0 0 8px;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--anil, #2F4F6F);" }, `Colunistas, Articulistas & Opinião (${colsEd.length})`),
+        h("div", { style: "display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0 0 8px;" },
+          h("h4", { class: "mono", style: "margin:0;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--anil, #2F4F6F);" }, `Colunistas, Articulistas & Opinião (${colsEd.length})`),
+          h("button", { type: "button", class: "btn-pdf-pag", onclick: () => abrirEdicaoNoLeitor(m, j, "colunistas") }, "📚 Abrir colunas no Leitor ↗")
+        ),
         h("div", { class: "lt-colunistas-grid" }, colsEd.map((c) => {
-          const colPdf = safeUrl(c.url_pdf);
           const colPag = str(c.pagina || c.pagina_pdf || "");
           return h("div", { class: "lt-col-card" },
             h("div", { style: "display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;" },
               h("div", { class: "mono", style: "font-size:11px;color:var(--lt-muted);" }, [c.autor, c.caderno, colPag ? `Pág. ${colPag}` : ""].filter(Boolean).join(" · ")),
-              colPdf ? h("a", { class: "btn-pdf-pag", href: colPdf, target: "_blank", rel: "noopener", title: `Abrir página ${colPag} desta coluna no Google Drive` }, `📄 p. ${colPag || "PDF"} ↗`) : null
+              h("button", { type: "button", class: "btn-pdf-pag", onclick: () => abrirEdicaoNoLeitor(m, j, "colunistas"), title: `Abrir colunas de ${nomePub} no app Leitor` }, `📚 Leitor${colPag ? ` · p.${colPag}` : ""} ↗`)
             ),
             h("h5", null, str(c.titulo)),
             h("p", null, str(c.tese || c.resumo || ""))
@@ -3266,7 +3622,6 @@ dialog.texto.convite-dlg {
       reps.length ? h("div", { style: "margin:20px 0 24px;padding:14px 18px;border:1px solid var(--lt-rule, var(--rule));background:var(--lt-card, var(--card));" },
         h("h4", { class: "mono", style: "margin:0 0 10px;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--lt-muted);" }, `Índice desta edição (${reps.length} matérias e ensaios)`),
         h("ol", { style: "margin:0;padding-left:18px;display:grid;gap:7px;" }, reps.map((r, idx) => {
-          const rPdf = safeUrl(r.url_pdf);
           const rPag = str(r.pagina || r.pagina_pdf || "");
           return h("li", { style: "display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;" },
             h("button", {
@@ -3275,7 +3630,7 @@ dialog.texto.convite-dlg {
               style: "text-align:left;font-weight:600;flex:1;min-width:200px;",
               onclick: () => document.getElementById(`jr-rep-${idx}`)?.scrollIntoView({ behavior: "smooth", block: "start" })
             }, `${r.caderno ? `[${str(r.caderno)}] ` : ""}${str(r.titulo)}`),
-            rPdf ? h("a", { class: "btn-pdf-pag", href: rPdf, target: "_blank", rel: "noopener", title: `Abrir página ${rPag} desta matéria no PDF` }, `📄 p. ${rPag || "PDF"} ↗`) : null
+            h("button", { type: "button", class: "btn-pdf-pag", onclick: () => abrirEdicaoNoLeitor(m, j, "rep", idx), title: `Abrir esta matéria diretamente no app Leitor` }, `📚 Leitor${rPag ? ` · p.${rPag}` : ""} ↗`)
           );
         }))
       ) : null,
@@ -3284,15 +3639,12 @@ dialog.texto.convite-dlg {
         h("h4", { class: "lt-divisor-tit", style: "margin:32px 0 12px;text-transform:uppercase;font-size:12px;letter-spacing:.06em;color:var(--sec, var(--red));" }, isRevista ? `Principais Reportagens, Ensaios & Seções de ${nomePub}` : `Principais Reportagens & Cadernos de ${nomePub}`),
         ...reps.map((r, idx) => {
           const paras = arr(r.texto_integral && r.texto_integral.length ? r.texto_integral : (r.texto && r.texto.length ? r.texto : r.resumo));
-          const rPdf = safeUrl(r.url_pdf);
           const rPag = str(r.pagina || r.pagina_pdf || "");
           return h("article", { id: `jr-rep-${idx}`, class: "lt-fonte-bloco", style: "border-top:2px solid var(--lt-rule, var(--rule));padding:22px 0 16px;margin-top:20px;scroll-margin-top:24px;" },
             h("div", { class: "lt-meta mono", style: "margin-bottom:6px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;" },
               h("span", null, h("b", null, str(r.caderno || "Reportagem")), rPag ? ` · Pág. ${rPag}` : "", r.autor ? ` · ${str(r.autor)}` : ""),
               h("div", { style: "display:flex;align-items:center;gap:8px;flex-wrap:wrap;" },
-                rPdf
-                  ? h("a", { class: "btn-pdf-pag", href: rPdf, target: "_blank", rel: "noopener", title: `Abrir diretamente a página ${rPag} desta notícia no Google Drive` }, `📄 Abrir p. ${rPag || "PDF"} ↗`)
-                  : (pdfHref && rPag ? h("a", { class: "btn-pdf-pag", href: pdfHref, target: "_blank", rel: "noopener", title: `Abrir PDF completo de ${nomePub} (página ${rPag})` }, `📄 PDF · p. ${rPag} ↗`) : null),
+                h("button", { type: "button", class: "btn-pdf-pag", onclick: () => abrirEdicaoNoLeitor(m, j, "rep", idx), title: `Abrir esta matéria no app Leitor (Gemini + marcações)` }, `📚 Ler matéria no Leitor ↗`),
                 h("span", { class: "badge mono", style: "font-size:10px;text-transform:uppercase;padding:2px 6px;border:1px solid var(--lt-rule, var(--rule));border-radius:2px;" }, `${nomePub} · Nº ${idx + 1}`)
               )),
             h("h3", { class: "lt-tit", style: "font-size:clamp(18px,2.3vw,23px);margin:8px 0 10px;line-height:1.22;" }, str(r.titulo)),
@@ -3312,12 +3664,12 @@ dialog.texto.convite-dlg {
         h("h4", { style: "margin:0 0 6px;text-transform:uppercase;font-size:var(--fs-xs);letter-spacing:.06em;color:var(--anil, #2F4F6F);" }, isRevista ? "Onde as revistas convergem e divergem" : "Onde os jornais divergem hoje"),
         h("p", { style: "margin:0;font-size:15px;line-height:1.6;" }, str(j.contraste))) : null,
 
-      (safeUrl(m.site) || pdfHref) ? h("div", { class: "lt-link-rodape", style: "margin-top:28px;padding-top:16px;border-top:1px solid var(--lt-rule, var(--rule));display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;" },
+      h("div", { class: "lt-link-rodape", style: "margin-top:28px;padding-top:16px;border-top:1px solid var(--lt-rule, var(--rule));display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;" },
         h("div", { style: "display:flex;gap:10px;align-items:center;flex-wrap:wrap;" },
-          pdfHref ? h("a", { class: "btn-pdf-doc", href: pdfHref, target: "_blank", rel: "noopener" }, `📄 Abrir PDF completo de ${nomePub} ↗`) : null,
+          h("button", { type: "button", class: "btn-pdf-doc", onclick: () => abrirEdicaoNoLeitor(m, j, "capa") }, `📚 Abrir edição de ${nomePub} no Leitor ↗`),
           safeUrl(m.site) ? h("a", { class: "lt-orig-btn mono", href: safeUrl(m.site), target: "_blank", rel: "noopener" }, `Visitar portal de ${nomePub} ↗`) : null
         ),
-        h("span", { class: "mono lt-aviso" }, "Edição multi-caderno analisada e traduzida na Faixa Oculta")) : null
+        h("span", { class: "mono lt-aviso" }, "Integrado ao app Leitor com paginação, marcações e Gemini"))
     ));
     if (!t.open) {
       t.showModal();
@@ -3360,19 +3712,18 @@ dialog.texto.convite-dlg {
             m.nota ? h("small", null, str(m.nota)) : null,
             reps.length ? h("ul", { style: "margin:6px 0 4px;padding-left:15px;font-size:12.5px;color:var(--ink);display:grid;gap:4px;", onclick: (e) => e.stopPropagation() },
               reps.slice(0, 3).map((r, idx) => {
-                const rPdf = safeUrl(r.url_pdf);
                 const rPag = str(r.pagina || r.pagina_pdf || "");
                 return h("li", { style: "display:flex;align-items:baseline;justify-content:space-between;gap:6px;" },
                   h("button", { type: "button", class: "fl-ler", style: "font-size:12.5px;text-align:left;font-weight:400;flex:1;", onclick: () => abrirJornalCompleto(m, j, idx) },
                     r.caderno ? h("b", { class: "mono", style: "font-size:10.5px;text-transform:uppercase;margin-right:4px;color:var(--muted);" }, `[${str(r.caderno)}]`) : null,
                     str(r.titulo)),
-                  rPdf ? h("a", { class: "btn-pdf-pag", style: "font-size:10px;padding:2px 6px;", href: rPdf, target: "_blank", rel: "noopener", title: `Abrir diretamente a página ${rPag} desta matéria no PDF` }, `📄 p.${rPag || ""}`) : null
+                  h("button", { type: "button", class: "btn-pdf-pag", style: "font-size:10px;padding:2px 6px;", onclick: () => abrirEdicaoNoLeitor(m, j, "rep", idx), title: `Abrir matéria${rPag ? ` (p. ${rPag})` : ""} no app Leitor` }, `📚 Leitor${rPag ? ` · p.${rPag}` : ""} ↗`)
                 );
               })
             ) : null,
             h("div", { style: "margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;", onclick: (e) => e.stopPropagation() },
-              h("button", { type: "button", class: "ler", onclick: abrir }, reps.length ? `📖 Ler análise no Modo Leitor (${reps.length} matérias)` : "📖 Ler destaques no Modo Leitor"),
-              safeUrl(m.url_pdf) ? h("a", { class: "btn-pdf-doc", href: safeUrl(m.url_pdf), target: "_blank", rel: "noopener", title: `Abrir PDF completo de ${str(m.jornal)} (página 1) no Google Drive` }, "📄 Abrir PDF (p. 1) ↗") : null
+              h("button", { type: "button", class: "ler", onclick: abrir }, reps.length ? `📖 Ler análise aqui (${reps.length} matérias)` : "📖 Ler destaques aqui"),
+              h("button", { type: "button", class: "btn-pdf-doc", onclick: () => abrirEdicaoNoLeitor(m, j, "capa"), title: `Abrir edição completa de ${str(m.jornal)} no app Leitor` }, "📚 Abrir no Leitor ↗")
             )
           ));
       })) : null,
@@ -3431,22 +3782,28 @@ dialog.texto.convite-dlg {
             h("span", { class: "jr-jornal mono" },
               h("button", { type: "button", class: "fl-ler", onclick: (e) => { e.stopPropagation(); abrir(); } }, str(m.revista || m.jornal)),
               m.pais ? h("i", null, ` (${str(m.pais)})`) : null,
+              m.periodicidade ? h("span", { class: "badge-int mono", style: "margin-left:6px;font-size:10px;padding:1px 6px;background:var(--paper);border-color:var(--rule);color:var(--ink);" }, str(m.periodicidade)) : null,
               reps.length ? h("span", { style: "color:var(--sec);font-size:11px;margin-left:4px;" }, `· ${reps.length} matérias`) : null,
               ehInt ? h("span", { class: "badge-int mono", style: "margin-left:6px;font-size:10px;padding:1px 5px;" }, "🌍 Internacional") : null
             ),
             h("b", null, str(m.manchete)),
+            (m.edicao_vigente || m.edicao_rotulo) ? h("small", { class: "mono", style: "font-size:11px;color:var(--sec);display:block;" }, str(m.edicao_vigente || m.edicao_rotulo)) : null,
             m.manchete_original && m.manchete_original !== m.manchete ? h("small", { class: "mono", style: "font-size:11px;color:var(--muted);display:block;" }, `Original: “${str(m.manchete_original)}”`) : null,
             m.nota ? h("small", null, str(m.nota)) : null,
-            reps.length ? h("ul", { style: "margin:6px 0 4px;padding-left:15px;font-size:12.5px;color:var(--ink);display:grid;gap:3px;", onclick: (e) => e.stopPropagation() },
-              reps.slice(0, 3).map((r, idx) => h("li", null,
-                h("button", { type: "button", class: "fl-ler", style: "font-size:12.5px;text-align:left;font-weight:400;", onclick: () => abrirJornalCompleto(m, revs, idx) },
-                  r.caderno ? h("b", { class: "mono", style: "font-size:10.5px;text-transform:uppercase;margin-right:4px;color:var(--muted);" }, `[${str(r.caderno)}]`) : null,
-                  str(r.titulo))
-              ))
+            reps.length ? h("ul", { style: "margin:6px 0 4px;padding-left:15px;font-size:12.5px;color:var(--ink);display:grid;gap:4px;", onclick: (e) => e.stopPropagation() },
+              reps.slice(0, 3).map((r, idx) => {
+                const rPag = str(r.pagina || r.pagina_pdf || "");
+                return h("li", { style: "display:flex;align-items:baseline;justify-content:space-between;gap:6px;" },
+                  h("button", { type: "button", class: "fl-ler", style: "font-size:12.5px;text-align:left;font-weight:400;flex:1;", onclick: () => abrirJornalCompleto(m, revs, idx) },
+                    r.caderno ? h("b", { class: "mono", style: "font-size:10.5px;text-transform:uppercase;margin-right:4px;color:var(--muted);" }, `[${str(r.caderno)}]`) : null,
+                    str(r.titulo)),
+                  h("button", { type: "button", class: "btn-pdf-pag", style: "font-size:10px;padding:2px 6px;", onclick: () => abrirEdicaoNoLeitor(m, revs, "rep", idx), title: `Abrir matéria${rPag ? ` (${rPag})` : ""} no app Leitor` }, `📚 Leitor ↗`)
+                );
+              })
             ) : null,
             h("div", { style: "margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;", onclick: (e) => e.stopPropagation() },
-              h("button", { type: "button", class: "ler", onclick: abrir }, reps.length ? `📖 Ler análise no Modo Leitor (${reps.length} matérias)` : "📖 Ler destaques no Modo Leitor"),
-              safeUrl(m.url_pdf) ? h("a", { class: "btn-pdf-doc", href: safeUrl(m.url_pdf), target: "_blank", rel: "noopener", title: `Abrir PDF integral de ${str(m.revista || m.jornal)} no Google Drive` }, "📄 Abrir PDF ↗") : null
+              h("button", { type: "button", class: "ler", onclick: abrir }, reps.length ? `📖 Ler análise aqui (${reps.length} matérias)` : "📖 Ler destaques aqui"),
+              h("button", { type: "button", class: "btn-pdf-doc", onclick: () => abrirEdicaoNoLeitor(m, revs, "capa"), title: `Abrir edição completa de ${str(m.revista || m.jornal)} no app Leitor` }, "📚 Abrir no Leitor ↗")
             )
           )
         );
@@ -5544,7 +5901,9 @@ dialog.texto.convite-dlg {
     t.replaceChildren(h("div", { class: "lt-box" },
       h("div", { class: "lt-bar" },
         h("span", { class: "mono" }, `Painel de Apreciação · Melhores de 2026 · ${tipoLabel}`),
-        h("button", { class: "l-btn", type: "button", onclick: () => t.close(), "aria-label": "Fechar" }, "Fechar ×")),
+        h("div", { style: "display:flex;align-items:center;gap:8px;flex-wrap:wrap;" },
+          h("button", { type: "button", class: "btn-pdf-doc", onclick: () => abrirNoAppLeitor(() => montarLivroMelhorParaLeitor(it)), title: "Enviar este dossiê de apreciação ao app Leitor" }, "📚 Enviar ao Leitor ↗"),
+          h("button", { class: "l-btn", type: "button", onclick: () => t.close(), "aria-label": "Fechar" }, "Fechar ×"))),
       barraControlesLeitor(redesenhar),
       h("div", { style: "display:flex;gap:18px;align-items:flex-start;margin:12px 0 18px;flex-wrap:wrap;" },
         capaSrc ? h("img", { src: capaSrc, alt: `Capa de ${str(it.titulo)}`, class: `mel-capa ${isDisco ? "quad" : "vert"}`, style: isDisco ? "width:118px;height:118px;" : "width:104px;height:156px;" }) : null,

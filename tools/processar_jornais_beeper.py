@@ -145,8 +145,12 @@ SITES_OFICIAIS = {
     "Le Monde": "https://www.lemonde.fr",
     "The Economist": "https://www.economist.com",
     "Foreign Affairs": "https://www.foreignaffairs.com",
+    "Foreign Policy": "https://foreignpolicy.com",
     "The New Yorker": "https://www.newyorker.com",
-    "Revista piauí": "https://piaui.folha.uol.com.br",
+    "The Atlantic": "https://www.theatlantic.com",
+    "Revista piauí": "https://piaui.uol.com.br",
+    "Le Monde Diplomatique Brasil": "https://diplomatique.org.br",
+    "Quatro Cinco Um": "https://quatrocincoum.com.br",
     "CartaCapital": "https://www.cartacapital.com.br",
     "Pesquisa FAPESP": "https://revistapesquisa.fapesp.br",
     "Revista Oeste": "https://revistaoeste.com",
@@ -174,11 +178,15 @@ PAISES_POR_JORNAL = {
     "Le Monde": "França",
     "The Economist": "Reino Unido / Global",
     "Foreign Affairs": "Estados Unidos / Global",
+    "Foreign Policy": "Estados Unidos / Global",
     "The New Yorker": "Estados Unidos",
+    "The Atlantic": "Estados Unidos",
     "The New York Times Magazine": "Estados Unidos",
     "FT Weekend Magazine": "Reino Unido",
     "NYT Book Review": "Estados Unidos",
     "Revista piauí": "Brasil",
+    "Le Monde Diplomatique Brasil": "Brasil",
+    "Quatro Cinco Um": "Brasil",
     "CartaCapital": "Brasil",
     "Pesquisa FAPESP": "Brasil",
     "Revista Oeste": "Brasil",
@@ -187,6 +195,41 @@ PAISES_POR_JORNAL = {
     "Time": "Estados Unidos / Global",
     "Newsweek": "Estados Unidos / Global",
 }
+
+PERIODICIDADE_REVISTAS = {
+    "Revista piauí": "Mensal",
+    "Le Monde Diplomatique Brasil": "Mensal",
+    "Quatro Cinco Um": "Mensal",
+    "Pesquisa FAPESP": "Mensal",
+    "The Atlantic": "Mensal",
+    "Foreign Affairs": "Bimestral",
+    "Foreign Policy": "Trimestral",
+    "The Economist": "Semanal",
+    "The New Yorker": "Semanal",
+    "CartaCapital": "Semanal",
+    "Valor Econômico · EU&": "Semanal",
+    "Veja": "Semanal",
+    "Revista Oeste": "Semanal",
+    "Revista Fórum": "Semanal",
+    "FT Weekend Magazine": "Semanal",
+    "The New York Times Magazine": "Semanal",
+    "NYT Book Review": "Semanal",
+    "The Observer": "Semanal",
+    "Time": "Semanal",
+    "Newsweek": "Semanal",
+}
+
+REVISTAS_ESSENCIAIS_ORDEM = [
+    "Revista piauí",
+    "The Economist",
+    "Foreign Affairs",
+    "Foreign Policy",
+    "Le Monde Diplomatique Brasil",
+    "The New Yorker",
+    "The Atlantic",
+    "Quatro Cinco Um",
+    "Pesquisa FAPESP",
+]
 
 PERFIS_CONFIG = {
     "diario": {
@@ -208,17 +251,21 @@ PERFIS_CONFIG = {
     "semana": {
         "nacional": [
             ("Revista piauí", ["piauí", "piaui"]),
-            ("CartaCapital", ["carta capital", "cartacapital"]),
+            ("Le Monde Diplomatique Brasil", ["diplomatique"]),
+            ("Quatro Cinco Um", ["quatro cinco um"]),
             ("Pesquisa FAPESP", ["pesquisa fapesp"]),
-            ("Revista Oeste", ["revista oeste"]),
+            ("CartaCapital", ["carta capital", "cartacapital"]),
             ("Valor Econômico · EU&", ["eu&", "valor econômico- eu&", "valor econômico‐ eu&"]),
             ("Veja", ["veja digital", "revista veja-", "veja rio"]),
+            ("Revista Oeste", ["revista oeste"]),
             ("Revista Fórum", ["revista forum", "revista fórum"])
         ],
         "internacional": [
             ("The Economist", ["the economist"]),
             ("Foreign Affairs", ["foreign affairs", "foreign-affairs"]),
+            ("Foreign Policy", ["foreign policy", "foreign-policy"]),
             ("The New Yorker", ["the new yorker"]),
+            ("The Atlantic", ["the atlantic"]),
             ("The New York Times Magazine", ["nyt magazine", "nytimes magazine"]),
             ("The Observer", ["the observer"]),
             ("FT Weekend Magazine", ["ft weekend", "ft magazine", "weekend magazine"]),
@@ -1047,15 +1094,39 @@ def publicar_revistas_semana(digest_resultado):
         sem_obj = db["semanas"].setdefault(sabado_iso, {"id": sabado_iso, "fim": sabado_iso, "temas": []})
 
     rev_prev = sem_obj.get("revistas") or {}
-    mapa_prev = {p.get("revista"): p for p in rev_prev.get("publicacoes", []) if p.get("revista")}
+    # Carry-forward obrigatório das revistas essenciais e edições vigentes da semana anterior mais próxima
+    mapa_prev = {}
+    for sk_ant in sorted(db.get("semanas", {}).keys()):
+        if sk_ant < sabado_iso:
+            for p in (db["semanas"][sk_ant].get("revistas") or {}).get("publicacoes", []):
+                rn = p.get("revista") or p.get("jornal")
+                if rn:
+                    mapa_prev[rn] = dict(p)
+    for p in rev_prev.get("publicacoes", []):
+        rn = p.get("revista") or p.get("jornal")
+        if rn:
+            mapa_prev[rn] = p
     for nova in extraidas:
-        mapa_prev[nova["revista"]] = nova
+        rn = nova.get("revista") or nova.get("jornal")
+        if rn:
+            if not nova.get("periodicidade") and PERIODICIDADE_REVISTAS.get(rn):
+                nova["periodicidade"] = PERIODICIDADE_REVISTAS[rn]
+            mapa_prev[rn] = nova
+
+    # Garantir periodicidade e priorizar revistas essenciais no topo
+    prioridade = {nome: idx for idx, nome in enumerate(REVISTAS_ESSENCIAIS_ORDEM)}
+    pubs_ordenadas = list(mapa_prev.values())
+    for p in pubs_ordenadas:
+        rn = p.get("revista") or p.get("jornal")
+        if rn and not p.get("periodicidade") and PERIODICIDADE_REVISTAS.get(rn):
+            p["periodicidade"] = PERIODICIDADE_REVISTAS[rn]
+    pubs_ordenadas.sort(key=lambda p: (prioridade.get(p.get("revista") or p.get("jornal"), 999), p.get("revista") or ""))
 
     sem_obj["revistas"] = {
         "data_edicao": datetime.now().strftime("%Y-%m-%d"),
-        "resumo": rev_prev.get("resumo") or f"Banca semanal com {len(mapa_prev)} revistas extraídas integralmente para o Modo Leitor.",
-        "contraste": rev_prev.get("contraste") or "Cruzamento plural das revistas semanais brasileiras e internacionais.",
-        "publicacoes": list(mapa_prev.values())
+        "resumo": rev_prev.get("resumo") or f"Banca semanal com {len(pubs_ordenadas)} revistas essenciais, semanais e mensais para leitura no Leitor.",
+        "contraste": rev_prev.get("contraste") or "Cruzamento plural das revistas brasileiras e internacionais.",
+        "publicacoes": pubs_ordenadas
     }
     try:
         import recortar_paginas_pdf
@@ -1103,7 +1174,8 @@ def processar_perfil(perfil_nome="diario", auto_download=True, max_pages_per_doc
         return digest_path
 
     log(f"Iniciando processamento do perfil '{perfil_nome.upper()}'...")
-    all_pubs = list_publications(limit=250)
+    lim_pubs = 1500 if perfil_nome == "semana" else 250
+    all_pubs = list_publications(limit=lim_pubs)
 
     # Cache keyed por (arquivo NFC, timestamp) para nunca colidir nomes recorrentes como 'FT Asia.pdf'
     import unicodedata as _ud

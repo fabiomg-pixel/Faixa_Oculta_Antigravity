@@ -141,9 +141,14 @@ def gerar_edicao_semanal_dinamica(db, inicio_iso, fim_iso):
         "albuns": trilha_albuns
     }
 
-    # Preserva bloco de revistas se já existir para a edição ou em edições anteriores próximas
+    # Preserva bloco de revistas se já existir para a edição ou herda da última semana disponível
     prev_sem = db.get("semanas", {}).get(fim_iso, {})
     revistas_bloco = prev_sem.get("revistas")
+    if not revistas_bloco:
+        for sk_ant in sorted(db.get("semanas", {}).keys(), reverse=True):
+            if sk_ant < fim_iso and (db["semanas"][sk_ant].get("revistas") or {}).get("publicacoes"):
+                revistas_bloco = json.loads(json.dumps(db["semanas"][sk_ant]["revistas"]))
+                break
 
     # Roteiro de fim de semana a partir da agenda ativa do Rio
     ev_agenda = db.get("agenda", {}).get("atual", {}).get("eventos", [])[:6]

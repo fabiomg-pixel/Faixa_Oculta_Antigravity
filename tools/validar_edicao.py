@@ -317,6 +317,16 @@ def validar_banco(caminho_json="data/revista.json", dia_alvo=None, validar_shard
                     _validar_reportagem_leitor(r, f"{r_nome} rep#{r_i+1}", problemas_rev)
             if problemas_rev:
                 erros.append(f"[Semana {sem_recente}] Falhas em revistas no Modo Leitor ({len(problemas_rev)}):\n    - " + "\n    - ".join(problemas_rev[:8]))
+            essenciais_obrigatorias = [
+                "Revista piauí", "The Economist", "Foreign Affairs",
+                "Le Monde Diplomatique Brasil", "The New Yorker", "Pesquisa FAPESP",
+            ]
+            nomes_presentes = {str(p.get("revista") or p.get("jornal") or "").strip() for p in pubs_rev}
+            faltando_essenciais = [e for e in essenciais_obrigatorias if e not in nomes_presentes]
+            if faltando_essenciais:
+                erros.append(
+                    f"[Semana {sem_recente}] Revistas essenciais ausentes da banca semanal: {', '.join(faltando_essenciais)}"
+                )
 
     # 9. Paridade garantida entre pagina.html e index.html, HTML5 válido e orçamento de boot.json <= 150 KB
     base_dir = os.path.dirname(os.path.dirname(os.path.abspath(caminho_json)))
