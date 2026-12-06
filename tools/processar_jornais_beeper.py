@@ -1348,6 +1348,16 @@ def processar_perfil(perfil_nome="diario", auto_download=True, max_pages_per_doc
         except Exception as e:
             log(f"Aviso ao publicar revistas semanais no revista.json: {e}")
 
+    if perfil_nome in ("diario", "semana"):
+        try:
+            try:
+                from tools.sincronizar_pdfs_privados import main as sincronizar_pdfs_privados
+            except ImportError:
+                from sincronizar_pdfs_privados import main as sincronizar_pdfs_privados
+            sincronizar_pdfs_privados()
+        except Exception as e:
+            log(f"Aviso ao sincronizar PDFs privados para o Leitor: {e}")
+
     return digest_path
 
 

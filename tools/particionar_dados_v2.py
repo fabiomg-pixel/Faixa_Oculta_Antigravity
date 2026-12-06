@@ -186,6 +186,8 @@ def compactar_hoje_para_boot(dia_id, dia_obj):
                     }
                     if rep.get("pagina"):
                         stub_r["pagina"] = rep["pagina"]
+                    if rep.get("pagina_pdf"):
+                        stub_r["pagina_pdf"] = rep["pagina_pdf"]
                     if rep.get("url_pdf"):
                         stub_r["url_pdf"] = rep["url_pdf"]
                     reps_compactas.append(stub_r)

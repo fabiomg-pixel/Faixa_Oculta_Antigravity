@@ -21105,7 +21105,8 @@
                   "Estudo aponta nove facções transnacionais atuando simultaneamente em dois ou mais países da bacia amazônica.",
                   "Levantamento no Peru documenta mais de 13 mil direitos minerários sobrepostos a áreas de cultivo de coca.",
                   "Relatório do Instituto Igarapé estima cerca de 200 toneladas de mercúrio contrabandeadas na região desde 2019."
-                ]
+                ],
+                "pagina_pdf": 12
               },
               {
                 "caderno": "Seu País · Judiciário",
@@ -21123,7 +21124,8 @@
                   "Planalto negocia com Hugo Motta e Davi Alcolumbre projeto para instituir mandato de 15 anos e idade mínima no STF.",
                   "Cármen Lúcia aconselhou Edson Fachin a adiar a votação interna do Código de Ética por falta de consenso no plenário.",
                   "Cerca de trinta projetos de reformulação do Judiciário já tramitam paralelamente nas duas Casas do Congresso."
-                ]
+                ],
+                "pagina_pdf": 20
               },
               {
                 "caderno": "Economia · Desenvolvimento",
@@ -21141,7 +21143,8 @@
                   "Venda da mineradora Serra Verde por US$ 2,8 bilhões aos EUA motivou regra de triagem estatal para contratos minerais.",
                   "Fundo conjunto de BNDES e Vale prevê R$ 1 bilhão para exploração mineral e já aportou recursos no projeto Colossus em MG.",
                   "Projetos em estágio avançado no Brasil somam US$ 6,3 bilhões em encomendas previstas de bens de capital até 2030."
-                ]
+                ],
+                "pagina_pdf": 33
               },
               {
                 "caderno": "Brasiliana · Educação",
@@ -21159,7 +21162,8 @@
                   "Quase nove em cada dez beneficiários do auxílio de R$ 700 estudam na Universidade Federal Fluminense.",
                   "Cerca de 87,8% dos contemplados nas seleções iniciais migraram de outros municípios brasileiros ou do exterior.",
                   "Prefeitura concluiu documentação do terceiro edital em setembro e prevê abertura da quarta chamada em 2027."
-                ]
+                ],
+                "pagina_pdf": 6
               },
               {
                 "caderno": "Economia · Moeda & Comércio",
@@ -21177,7 +21181,8 @@
                   "Ensaio contrasta o projeto derrotado de moeda de compensação internacional de Keynes com o padrão dólar vigente.",
                   "Operações bilionárias de arbitragem entre câmbio e juros subordinam economias periféricas às decisões do Fed.",
                   "Contratos de derivativos cambiais liquidados em reais amplificam a dependência das contas financeiras brasileiras."
-                ]
+                ],
+                "pagina_pdf": 36
               },
               {
                 "caderno": "Seu País · São Paulo",
@@ -21195,7 +21200,8 @@
                   "Vídeos publicados em novembro pelo vice-prefeito miraram contratos da Educação e empresas com endereços incompatíveis.",
                   "Gabinete de Ricardo Nunes optou por não responder publicamente às falas de Mello Araújo à imprensa.",
                   "Conflito interno reflete disputa por espaço entre o MDB municipal e alas bolsonaristas rumo a 2028."
-                ]
+                ],
+                "pagina_pdf": 25
               }
             ],
             "panorama_critico": "A edição de 2 de dezembro de 2026 articula investigação transnacional de fôlego com a conjuntura de abertura do quarto mandato presidencial. Na capa, o mapeamento da Amazônia em seis países desloca o diagnóstico tradicional do narcotráfico para a economia clandestina do ouro e do mercúrio. Nos cadernos internos, a revista combina cobertura da crise ética no STF após o caso Master e da política de minerais críticos com uma ala de colunistas francamente dividida entre cobranças desenvolvimentistas duras a Lula e defesas do realismo fiscal.",
@@ -21205,39 +21211,50 @@
                 "caderno": "Seu País · Coluna",
                 "pagina": "23",
                 "titulo": "O PT e o ajuste fiscal",
-                "tese": "Sustenta que governar impõe escolhas pragmáticas desde a Carta aos Brasileiros de 2002 e critica alas do PT e do PSOL que resistem ao ajuste de Lula 4 como em 2014."
+                "tese": "Sustenta que governar impõe escolhas pragmáticas desde a Carta aos Brasileiros de 2002 e critica alas do PT e do PSOL que resistem ao ajuste de Lula 4 como em 2014.",
+                "pagina_pdf": 23
               },
               {
                 "autor": "Aldo Fornazieri",
                 "caderno": "Seu País · Coluna",
                 "pagina": "27",
                 "titulo": "Lula e o STF",
-                "tese": "Afirma que o Supremo vive degradação moral inédita e propõe que Lula rompa o critério de proximidade política indicando uma jurista negra de reputação independente."
+                "tese": "Afirma que o Supremo vive degradação moral inédita e propõe que Lula rompa o critério de proximidade política indicando uma jurista negra de reputação independente.",
+                "pagina_pdf": 27
               },
               {
                 "autor": "Paulo Nogueira Batista Jr.",
                 "caderno": "Economia · Coluna",
                 "pagina": "35",
                 "titulo": "Novo modo de governar?",
-                "tese": "Avalia que Lula quase perdeu a eleição por um terceiro mandato apático e defende troca ampla de ministros liberais na Fazenda, MDIC, Planejamento e Itamaraty."
+                "tese": "Avalia que Lula quase perdeu a eleição por um terceiro mandato apático e defende troca ampla de ministros liberais na Fazenda, MDIC, Planejamento e Itamaraty.",
+                "pagina_pdf": 35
               },
               {
                 "autor": "Jamil Chade",
                 "caderno": "Nosso Mundo · Coluna",
                 "pagina": "47",
                 "titulo": "A aliança Brasil, Canadá e México",
-                "tese": "Revela articulação de Brasília com Mark Carney e Claudia Sheinbaum para ampliar comércio e conter o projeto militar-tarifário de Donald Trump nas Américas."
+                "tese": "Revela articulação de Brasília com Mark Carney e Claudia Sheinbaum para ampliar comércio e conter o projeto militar-tarifário de Donald Trump nas Américas.",
+                "pagina_pdf": 47
               },
               {
                 "autor": "Elnara Negri",
                 "caderno": "Saúde · Coluna",
                 "pagina": "57",
                 "titulo": "Responsabilidade coletiva",
-                "tese": "Relaciona biomarcadores sanguíneos de câncer de pulmão publicados na revista Cell à inflamação ambiental e cobra combate ao retorno do tabagismo e aos cigarros eletrônicos."
+                "tese": "Relaciona biomarcadores sanguíneos de câncer de pulmão publicados na revista Cell à inflamação ambiental e cobra combate ao retorno do tabagismo e aos cigarros eletrônicos.",
+                "pagina_pdf": 57
               }
             ],
             "url_pdf": "https://drive.google.com/file/d/1AeQHah5t4ZfAlL8Z07AIjPYkXvbGwhCk/view",
-            "periodicidade": "Semanal"
+            "periodicidade": "Semanal",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "revistas/2026-11-27/cartacapital.pdf",
+              "data": "2026-11-27"
+            }
           },
           {
             "revista": "FT Weekend Magazine",
@@ -21279,7 +21296,8 @@
                   "Operação em La Romana interceptou vinte malas de cocaína graças a piloto infiltrado da DEA com câmera oculta.",
                   "Koleilat driblou mandados internacionais usando passaportes diplomáticos comprados e papéis falsos de ajuda humanitária.",
                   "Investigação de Newark enfrentou ceticismo interno em Washington antes de obter sinal verde para indiciar o traficante."
-                ]
+                ],
+                "pagina_pdf": 22
               },
               {
                 "caderno": "Intellect · Justiça Global",
@@ -21297,7 +21315,8 @@
                   "Sanções americanas impedem juízes como o francês Nicolas Guillou de utilizar contas digitais e cartões vinculados aos EUA.",
                   "Corte internacional arquivou investigação sobre tortura em prisões da CIA no Afeganistão sob pressão crescente de Washington.",
                   "Registrador do TPI afirma ter substituído parte majoritária dos 92% de sistemas dependentes de tecnologia norte-americana."
-                ]
+                ],
+                "pagina_pdf": 16
               },
               {
                 "caderno": "Intellect · Economia & IA",
@@ -21315,7 +21334,8 @@
                   "Estudo de Van Nieuwerburgh projeta que infraestrutura de IA precisará faturar quase 10% do PIB dos EUA para pagar custos.",
                   "Financiamento fora de balanço por veículos especiais transfere riscos sem eliminá-los, adverte o economista.",
                   "Explosão das caldeiras no espetáculo ferroviário de 1896 matou duas pessoas e feriu o fotógrafo oficial do evento."
-                ]
+                ],
+                "pagina_pdf": 9
               },
               {
                 "caderno": "História & Memória",
@@ -21333,7 +21353,8 @@
                   "Princípio mecânico da tunelagem moderna foi concebido por Marc Brunel ao observar o molusco perfurador de madeira naval.",
                   "Pesquisa cruza acervos do Museu Brunel, Biblioteca Pública de Nova York e Biblioteca do Congresso dos EUA.",
                   "Diário de Castorland revela choque de imigrantes franceses com a desconfiança econômica na jovem república de 1793."
-                ]
+                ],
+                "pagina_pdf": 30
               },
               {
                 "caderno": "Intellect · Fotografia & América do Sul",
@@ -21351,7 +21372,8 @@
                   "Livro 'Coirón', publicado pela editora Gost Books, documenta seis anos de acompanhamento fotográfico em Magallanes.",
                   "Isolamento prolongado produz graves impactos de saúde mental entre trabalhadores sem acesso a redes comunitárias.",
                   "Aerts evoca escritor chileno Ramón Díaz Eterovic ao notar que a paisagem patagônica impede apagar o passado de quem foge."
-                ]
+                ],
+                "pagina_pdf": 12
               }
             ],
             "panorama_critico": "A edição 1.204 da revista de fim de semana do Financial Times, publicada em 28 de novembro de 2026, equilibra jornalismo narrativo transnacional com ensaios de economia política e história intelectual. Da capa investigativa sobre o traficante libanês Ali Koleilat à anatomia da pressão americana contra o Tribunal Penal Internacional, passando pela comparação histórica de Tim Harford entre data centers de IA e a febre ferroviária vitoriana, o número preserva rigor factual, arquivo histórico e olhar crítico sobre o poder global.",
@@ -21361,32 +21383,42 @@
                 "caderno": "Intellect · Undercover Economist",
                 "pagina": "9",
                 "titulo": "Um conto de dois booms de investimento",
-                "tese": "Sustenta que a corrida atual por data centers de IA repete alertas históricos da mania ferroviária de 1845 ao exigir receitas equivalentes a 10% do PIB e ocultar dívida em veículos externos."
+                "tese": "Sustenta que a corrida atual por data centers de IA repete alertas históricos da mania ferroviária de 1845 ao exigir receitas equivalentes a 10% do PIB e ocultar dívida em veículos externos.",
+                "pagina_pdf": 9
               },
               {
                 "autor": "Jancis Robinson",
                 "caderno": "Appetites · Vinho",
                 "pagina": "39",
                 "titulo": "Os melhores champanhes e espumantes para o Natal de 2026",
-                "tese": "Avalia safras maduras como Billecart-Salmon 2008, Dom Pérignon 2018 e Krug Clos du Mesnil, destacando o equilíbrio entre acidez elétrica e complexidade nas garrafas selecionadas."
+                "tese": "Avalia safras maduras como Billecart-Salmon 2008, Dom Pérignon 2018 e Krug Clos du Mesnil, destacando o equilíbrio entre acidez elétrica e complexidade nas garrafas selecionadas.",
+                "pagina_pdf": 39
               },
               {
                 "autor": "Jay Rayner",
                 "caderno": "Appetites · Gastronomia",
                 "pagina": "41",
                 "titulo": "Ondine, St Andrews",
-                "tese": "Elogia a reencarnação litorânea do restaurante de frutos do mar do chef Roy Brett após o fechamento forçado em Edimburgo por cinco anos de obras e andaimes municipais."
+                "tese": "Elogia a reencarnação litorânea do restaurante de frutos do mar do chef Roy Brett após o fechamento forçado em Edimburgo por cinco anos de obras e andaimes municipais.",
+                "pagina_pdf": 41
               },
               {
                 "autor": "Miranda Green",
                 "caderno": "Plus · Crônica",
                 "pagina": "46",
                 "titulo": "Você merece um agrado?",
-                "tese": "Defende pequenas indulgências reais no inverno contra a autossabotagem da negação, distinguindo recompensas cotidianas legítimas da subversão eleitoral e dos estímulos artificiais de aplicativos."
+                "tese": "Defende pequenas indulgências reais no inverno contra a autossabotagem da negação, distinguindo recompensas cotidianas legítimas da subversão eleitoral e dos estímulos artificiais de aplicativos.",
+                "pagina_pdf": 46
               }
             ],
             "url_pdf": "https://drive.google.com/file/d/1pDTHlSzhgryenlR2w0xFhU1Ho-cr8UoK/view",
-            "periodicidade": "Semanal"
+            "periodicidade": "Semanal",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "revistas/2026-11-27/ft-weekend-magazine.pdf",
+              "data": "2026-11-27"
+            }
           },
           {
             "revista": "NYT Book Review",
@@ -21428,7 +21460,8 @@
                   "Autor aponta que jovens gerações aderiram a grupos extremistas antes mesmo do colapso econômico de 1929.",
                   "Artigo 48 defendido por Max Weber na Constituição abriu brecha para governos por decreto sob Paul von Hindenburg.",
                   "Judiciário alemão tratou com leniência sistemática conspiradores de direita enquanto reprimia severamente a esquerda."
-                ]
+                ],
+                "pagina_pdf": 6
               },
               {
                 "caderno": "Memórias & Não Ficção",
@@ -21446,7 +21479,8 @@
                   "Obra acompanha viagem de Carrère a Moscou exatamente na data da invasão russa da Ucrânia em fevereiro de 2022.",
                   "Tio do escritor descreve o ambiente familiar do pós-guerra francês como uma camada sobreposta de ficções defensivas.",
                   "Narrativa culmina nos últimos dias de Hélène Carrère d'Encausse cercada pelos três filhos em leito hospitalar."
-                ]
+                ],
+                "pagina_pdf": 8
               },
               {
                 "caderno": "Ficção & Conto",
@@ -21464,7 +21498,8 @@
                   "Volume condensa décadas de contos publicados originalmente na New Yorker após estreia tardia de Proulx aos 50 anos.",
                   "Crítica compara densidade verbal da autora ao contraste entre uma travessa rústica e a leveza padronizada do mercado.",
                   "Texto ressalta que ironia feroz convive com crítica contínua à gentrificação rural dos ranchos no Oeste americano."
-                ]
+                ],
+                "pagina_pdf": 7
               },
               {
                 "caderno": "Ficção Contemporânea · Tecnologia",
@@ -21482,7 +21517,8 @@
                   "Trama entrelaça o desligamento da TV analógica em 2009, moderação de vídeos na internet atual e Los Alamos nos anos 1940.",
                   "Junot Díaz destaca que prosa acessível da cineasta mantém o rigor estranho e inquietante de sua obra audiovisual.",
                   "Romance de 600 páginas pela Hogarth é celebrado pelo crítico como ponto de referência geracional."
-                ]
+                ],
+                "pagina_pdf": 15
               },
               {
                 "caderno": "Não Ficção · Ciência, Estado & Espionagem",
@@ -21500,7 +21536,8 @@
                   "Investidores da Síndrome de Havana detalham exames de ressonância magnética mostrando lesões em oficiais de inteligência.",
                   "Diretor da CIA recuou parcialmente em audiência parlamentar de março da tese de 2022 sobre mera histeria coletiva.",
                   "Michael Lewis documenta invasão do Instituto da Paz dos EUA por quadros do DOGE apesar de status autônomo sem fins lucrativos."
-                ]
+                ],
+                "pagina_pdf": 14
               },
               {
                 "caderno": "Economia & Biografia",
@@ -21518,7 +21555,8 @@
                   "Jeanna Smialek mostra que escritos de Edgeworth inspiraram diretamente pioneiras econômicas como Harriet Martineau.",
                   "David Byrne baseia sua tipologia de ideias adormecidas em artigo cientométrico publicado originalmente em 2004.",
                   "Memórias de Hoffman trazem episódios inéditos do teatro e do cinema nova-iorquino, mas evitam aprofundar polêmicas de 2017."
-                ]
+                ],
+                "pagina_pdf": 10
               }
             ],
             "panorama_critico": "O suplemento literário de 22 de novembro de 2026 concentra-se em obras que interrogam a fragilidade das democracias, os custos éticos das instituições e a reinvenção da memória pessoal. Do ensaio de capa sobre a autobiografia elíptica de Dustin Hoffman às críticas centrais sobre a República de Weimar de Victor Sebestyen, 'Kolkhoz' de Emmanuel Carrère, 'Blockers' de Michael Lewis sobre o desmonte federal pelo DOGE e a estreia ficcional de Jane Schoenbrun, o caderno privilegia livros com forte carga política e formal.",
@@ -21528,32 +21566,42 @@
                 "caderno": "Crime & Mystery",
                 "pagina": "5",
                 "titulo": "Novos romances policiais investigam segredos de arquivo e desaparecimentos indígenas",
-                "tese": "Destaca o suspense de Amber Blaeser-Wardzala sobre mulheres indígenas desaparecidas ao lado dos novos livros de Louise Penny, Jess Mey e do clássico traduzido de Jiro Akagawa."
+                "tese": "Destaca o suspense de Amber Blaeser-Wardzala sobre mulheres indígenas desaparecidas ao lado dos novos livros de Louise Penny, Jess Mey e do clássico traduzido de Jiro Akagawa.",
+                "pagina_pdf": 5
               },
               {
                 "autor": "Sadie Stein",
                 "caderno": "Children's Books · Essay",
                 "pagina": "12",
                 "titulo": "Lendo Pinóquio na era pós-menino-de-verdade",
-                "tese": "Nos 200 anos de Carlo Collodi, relê a brutalidade original do boneco como sátira anticlerical italiana que defende a escola pública contra um mundo cruel e arbitrário."
+                "tese": "Nos 200 anos de Carlo Collodi, relê a brutalidade original do boneco como sátira anticlerical italiana que defende a escola pública contra um mundo cruel e arbitrário.",
+                "pagina_pdf": 12
               },
               {
                 "autor": "Jennifer Harlan",
                 "caderno": "Read Like the Wind",
                 "pagina": "23",
                 "titulo": "Fantasias acolhedoras para enfrentar a queda da temperatura",
-                "tese": "Recomenda obras de ficção fantástica de baixa tensão focadas em pessoas solitárias que reconstroem laços familiares afetivos fora do circuito convencional."
+                "tese": "Recomenda obras de ficção fantástica de baixa tensão focadas em pessoas solitárias que reconstroem laços familiares afetivos fora do circuito convencional.",
+                "pagina_pdf": 23
               },
               {
                 "autor": "Tim Wu",
                 "caderno": "Nonfiction · Estado",
                 "pagina": "17",
                 "titulo": "Os dias do DOGE na burocracia americana",
-                "tese": "Analisa 'Blockers', de Michael Lewis, mostrando que a ofensiva de Elon Musk contra servidores federais se apoiou em caricaturas superficiais sobre o funcionamento complexo do Estado."
+                "tese": "Analisa 'Blockers', de Michael Lewis, mostrando que a ofensiva de Elon Musk contra servidores federais se apoiou em caricaturas superficiais sobre o funcionamento complexo do Estado.",
+                "pagina_pdf": 17
               }
             ],
             "url_pdf": "https://drive.google.com/file/d/1hxqh5fWl2VCk0P2TH6uEIvQetwJKb86X/view",
-            "periodicidade": "Semanal"
+            "periodicidade": "Semanal",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "revistas/2026-11-22/nyt-book-review.pdf",
+              "data": "2026-11-22"
+            }
           },
           {
             "revista": "Revista Fórum",
@@ -21595,7 +21643,8 @@
                   "Estudo do FMI citado pela revista atribui às fintechs queda de 0,9 ponto percentual nas margens líquidas dos grandes bancos.",
                   "Debate público enfrentou Roberto Campos Neto, no Nubank, e a Febraban sobre tributação mínima de 17,5% no setor.",
                   "Operações policiais recentes como a Carbono Oculto reforçaram cobranças por supervisão equivalente em meios digitais."
-                ]
+                ],
+                "pagina_pdf": 14
               },
               {
                 "caderno": "Política · Câmara dos Deputados",
@@ -21613,7 +21662,8 @@
                   "Aliança costurada em torno da continuidade de Hugo Motta já reúne quinze partidos e 361 dos 513 deputados federais.",
                   "Saída do bloco majoritário rebaixa o PL ao 16º lugar na partilha de presidências das comissões permanentes da Casa.",
                   "Rompimento abre mão da gestão direta de emendas de comissão que somaram R$ 15,7 bilhões no último biênio."
-                ]
+                ],
+                "pagina_pdf": 27
               },
               {
                 "caderno": "Global · Comércio & Soberania",
@@ -21631,7 +21681,8 @@
                   "Investigação sob a Seção 301 inclui expressamente serviços brasileiros de pagamentos eletrônicos como alvo de pressão.",
                   "Relatório do USTR critica o triplo papel do Banco Central como proprietário, operador e regulador do sistema Pix.",
                   "Governo brasileiro rejeitou condicionar regras financeiras domésticas para evitar sobretaxa de 10% sobre a Embraer."
-                ]
+                ],
+                "pagina_pdf": 61
               },
               {
                 "caderno": "Sociedade · Violência de Gênero",
@@ -21649,7 +21700,8 @@
                   "Quase 87% das vítimas mapeadas em 16 estados pelo Fórum de Segurança Pública estavam sem medida protetiva ativa.",
                   "País contabilizou 132.025 descumprimentos de ordens judiciais protetivas em 2025, salto de 16,7% em um ano.",
                   "Ensaio denuncia que varas de família seguem respondendo a relatos de violência com acusações de alienação parental."
-                ]
+                ],
+                "pagina_pdf": 35
               },
               {
                 "caderno": "Políticas Públicas · Maricá",
@@ -21667,7 +21719,8 @@
                   "Programa municipal destina até R$ 10 mil por quarto para que pequenas pousadas modernizem infraestrutura e equipamentos.",
                   "Hotel Maricá em parceria público-privada somará 188 quartos voltados ao fluxo de eventos e setor offshore em 2027.",
                   "Capacidade de leitos na cidade já aumentou 82,9% em comparação à base apurada em 2017."
-                ]
+                ],
+                "pagina_pdf": 44
               }
             ],
             "panorama_critico": "A edição 243 da Revista Fórum assume tom investigativo e crítico à esquerda diante da confirmação de Luiz Carlos Trabuco na Fazenda, recusando a leitura simplista de capitulação à Faria Lima para situar o movimento dentro de uma disputa entre bancos nacionais tradicionais e fintechs internacionalizadas. Ao lado do dossiê financeiro, a revista entrega reportagens densas sobre o isolamento radical no PL, a epidemia estrutural de feminicídios, o papel do Pix na ofensiva tarifária dos EUA e a relação do campo progressista com evangélicos.",
@@ -21677,32 +21730,42 @@
                 "caderno": "Coluna do Rovai",
                 "pagina": "4",
                 "titulo": "Trabuco na Fazenda: o que está por trás da aposta de Lula?",
-                "tese": "Contrasta a posse de Trabuco com a de Levy em 2014 e alerta que não baixar juros em seis meses pode aprisionar Lula 4 na austeridade e desgastar sua base."
+                "tese": "Contrasta a posse de Trabuco com a de Levy em 2014 e alerta que não baixar juros em seis meses pode aprisionar Lula 4 na austeridade e desgastar sua base.",
+                "pagina_pdf": 4
               },
               {
                 "autor": "Thaís Cremasco",
                 "caderno": "Sociedade · Análise",
                 "pagina": "35",
                 "titulo": "Cinco mulheres mortas por hora",
-                "tese": "Demonstra que leis mais duras não frearam o recorde de 1.571 feminicídios em 2025 porque o Estado ignora descumprimentos e revitimiza mulheres com acusações de alienação parental."
+                "tese": "Demonstra que leis mais duras não frearam o recorde de 1.571 feminicídios em 2025 porque o Estado ignora descumprimentos e revitimiza mulheres com acusações de alienação parental.",
+                "pagina_pdf": 34
               },
               {
                 "autor": "Pastor Zé Barbosa Jr.",
                 "caderno": "Religião · Coluna",
                 "pagina": "50",
                 "titulo": "Daqui a quatro anos, novamente procuraremos os evangélicos",
-                "tese": "Critica a abordagem puramente eleitoral e cupulista de partidos de esquerda junto a pastores e cobra presença comunitária contínua respeitando a diversidade teológica."
+                "tese": "Critica a abordagem puramente eleitoral e cupulista de partidos de esquerda junto a pastores e cobra presença comunitária contínua respeitando a diversidade teológica.",
+                "pagina_pdf": 50
               },
               {
                 "autor": "Luis Cosme Pinto",
                 "caderno": "Crônica",
                 "pagina": "68",
                 "titulo": "Paulista",
-                "tese": "Entre memórias de repórter da madrugada em 1988 e caminhadas dominicais atuais, retrata a Avenida Paulista como praia democrática sustentada por trabalhadores de rua."
+                "tese": "Entre memórias de repórter da madrugada em 1988 e caminhadas dominicais atuais, retrata a Avenida Paulista como praia democrática sustentada por trabalhadores de rua.",
+                "pagina_pdf": 68
               }
             ],
             "url_pdf": "https://drive.google.com/file/d/1-i84Za1R6-tQjUlObKIhCdarA2gl-IXM/view",
-            "periodicidade": "Semanal"
+            "periodicidade": "Semanal",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "revistas/2026-11-28/revista-forum.pdf",
+              "data": "2026-11-28"
+            }
           },
           {
             "revista": "The New York Times Magazine",
@@ -21744,7 +21807,8 @@
                   "Depoimentos e documentos corroborados por Percy detalham como jovens imigrantes vulneráveis foram cooptadas no Queens.",
                   "Sobreviventes relatam que apresentar novas adolescentes funcionava como tentativa desesperada de desviar abusos físicos.",
                   "Caso voltou ao centro do debate político americano após a divulgação oficial de novas levas dos arquivos Epstein."
-                ]
+                ],
+                "pagina_pdf": 20
               },
               {
                 "caderno": "Política & Constituição",
@@ -21762,7 +21826,8 @@
                   "Democrata Jamie Raskin afirma que casos de corrupção ligando negócios privados a cofres públicos devem abrir a pauta.",
                   "Câmara sinalizou apoio a processo de impeachment direcionado ao secretário de Defesa Pete Hegseth, poupando Trump.",
                   "Pesquisas pós-eleitorais apontaram preocupações com ética governamental ligadas ao encarecimento do custo de vida."
-                ]
+                ],
+                "pagina_pdf": 7
               },
               {
                 "caderno": "Cultura & Tecnologia",
@@ -21780,7 +21845,8 @@
                   "Empresa Mercor expandiu de 30 mil para mais de 100 mil avaliadores terceirizados treinando critérios estéticos em modelos de IA.",
                   "Ensaio recorre ao conceito de desejo mimético de René Girard para explicar a padronização estética em redes sociais.",
                   "Jony Ive afirma que modelos da OpenAI agilizam experimentação visual, mas não substituem lápis nem discernimento humano."
-                ]
+                ],
+                "pagina_pdf": 28
               },
               {
                 "caderno": "Perfil & Cinema",
@@ -21798,7 +21864,8 @@
                   "Atriz credita à experiência atrás das câmeras a liberdade para aceitar papéis complexos após completar 40 anos.",
                   "Wilde afirma ter se inspirado no documentário de Madonna para compor a personagem provocadora do filme de Gregg Araki.",
                   "Cineasta sustenta que filhos percebem imediatamente encenações conjugais artificiais dentro de casa."
-                ]
+                ],
+                "pagina_pdf": 14
               },
               {
                 "caderno": "Crônica & Natureza Digital",
@@ -21816,7 +21883,8 @@
                   "Câmera ambiental sem fins lucrativos transformou o ninho californiano em fenômeno global desde os isolamentos da pandemia.",
                   "Pássaros reais surpreendem espectadores habituados ao cinema por emitirem guinchos agudos e ofegarem como cães no calor.",
                   "Reportagem contrasta a paz idealizada das transmissões naturais com dramas pessoais à margem do próprio lago."
-                ]
+                ],
+                "pagina_pdf": 36
               }
             ],
             "panorama_critico": "A edição de 22 de novembro de 2026 combina jornalismo investigativo de alto impacto com ensaios longos sobre os impasses culturais e constitucionais da era pós-eleitoral norte-americana. A reportagem de capa de Jen Percy ilumina o mecanismo de aliciamento em cadeia na rede de Jeffrey Epstein sob a ótica de vítimas imigrantes, enquanto Emily Bazelon, Jonah Weiner, Nitsuh Abebe e Sam Anderson examinam freios ao Executivo, homogeneização do gosto pela IA e refúgios digitais na natureza.",
@@ -21826,32 +21894,42 @@
                 "caderno": "The Context · Política",
                 "pagina": "7",
                 "titulo": "Os limites constitucionais da fiscalização pelo novo Congresso",
-                "tese": "Sustenta que comissões parlamentares podem conter abusos executivos e negócios privados do entorno presidencial se evitarem retaliação partidária e mirarem fatos apuráveis."
+                "tese": "Sustenta que comissões parlamentares podem conter abusos executivos e negócios privados do entorno presidencial se evitarem retaliação partidária e mirarem fatos apuráveis.",
+                "pagina_pdf": 7
               },
               {
                 "autor": "Nitsuh Abebe",
                 "caderno": "On Language",
                 "pagina": "12",
                 "titulo": "O que a saudação 'Welcome in' revela sobre o trabalho afetivo no varejo",
-                "tese": "Rastreia a adoção padronizada da expressão nas lojas americanas para mostrar como empresas terceirizam artificialmente cordialidade por meio de roteiros verbais."
+                "tese": "Rastreia a adoção padronizada da expressão nas lojas americanas para mostrar como empresas terceirizam artificialmente cordialidade por meio de roteiros verbais.",
+                "pagina_pdf": 12
               },
               {
                 "autor": "David Marchese",
                 "caderno": "The Interview",
                 "pagina": "14",
                 "titulo": "A virada de Olivia Wilde após o cerco midiático de Hollywood",
-                "tese": "Entrevista a atriz e diretora aos 42 anos sobre liberdade criativa após dirigir e atuar em comédias eróticas maduras e lidar com exposição tabloide."
+                "tese": "Entrevista a atriz e diretora aos 42 anos sobre liberdade criativa após dirigir e atuar em comédias eróticas maduras e lidar com exposição tabloide.",
+                "pagina_pdf": 14
               },
               {
                 "autor": "Kwame Anthony Appiah",
                 "caderno": "The Ethicist",
                 "pagina": "18",
                 "titulo": "Devo contar à noiva que o parceiro a traiu com uma amiga?",
-                "tese": "Responde que o valor de um relacionamento depende de compreensão realista, legitimando alertar a futura esposa mesmo por intermédio de terceira pessoa."
+                "tese": "Responde que o valor de um relacionamento depende de compreensão realista, legitimando alertar a futura esposa mesmo por intermédio de terceira pessoa.",
+                "pagina_pdf": 18
               }
             ],
             "url_pdf": "https://drive.google.com/file/d/1uJCva340RAUfGpneNlTnS_j2NlkOYB9s/view",
-            "periodicidade": "Semanal"
+            "periodicidade": "Semanal",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "revistas/2026-11-22/the-new-york-times-magazine.pdf",
+              "data": "2026-11-22"
+            }
           },
           {
             "revista": "The Observer",
@@ -21893,7 +21971,8 @@
                   "Acordo de alimentos, carbono e mobilidade juvenil quase travou em Bruxelas por exigência europeia sobre taxas universitárias.",
                   "Ministro John Healey destaca que 16 mil empresas britânicas deixaram de exportar para a UE desde 2021 por custos aduaneiros.",
                   "Mesmo entre eleitores trabalhistas de 2024 tentados a migrar para o Reform UK, 60% preferem retornar ao bloco europeu."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Investigação · Mercado Editorial",
@@ -21911,7 +21990,8 @@
                   "Funcionária deixou a editora britânica com indenização de cinco dígitos após sindicância confidencial aberta em 2023.",
                   "Mesmo após o desligamento de dezembro de 2025, empresa ainda faturou ao menos £ 1 milhão até encerrar vendas do catálogo.",
                   "Líderes do setor como Tom Weldon, da Penguin Random House, cobraram prestação de contas pessoal das chefias editoriais."
-                ]
+                ],
+                "pagina_pdf": 5
               },
               {
                 "caderno": "Cultura & Literatura",
@@ -21929,7 +22009,8 @@
                   "Obra 'The Serial', de Cyra McFadden, foi pioneira na literatura americana ao cunhar a sátira do jargão terapêutico dos anos 1970.",
                   "Cena de tribunal em 'Prudence' repete linha por linha a arquitetura narrativa de capítulo de Josephine Tey publicado em 1948.",
                   "Descoberta atinge o catálogo justamente durante a exibição da segunda temporada de 'Rivals' pela Disney+."
-                ]
+                ],
+                "pagina_pdf": 8
               },
               {
                 "caderno": "Economia & IA · Ciência",
@@ -21947,7 +22028,8 @@
                   "Avaliação de US$ 93,5 bilhões no IPO deixou cerca de quinze dezesseis avos do capital da Anthropic em mãos privadas.",
                   "Testador de segurança Ahmed Amer demonstrou que modelos de IA exibem confusão interna diante de travas políticas de censura.",
                   "Inibidor experimental daraxonrasib bloqueia mutações da proteína KRAS que aceleram a divisão de células pancreáticas."
-                ]
+                ],
+                "pagina_pdf": 3
               },
               {
                 "caderno": "Mundo · Geopolítica & Tecnologia",
@@ -21965,7 +22047,8 @@
                   "Programa taiwanês de defesa sem insumos chineses prevê fabricar mais de cem mil drones militares mensais até 2030.",
                   "Análise de Poppy Sebag-Montefiore mostra imprensa chinesa celebrando cúpula em Shenzhen como marco da hegemonia de Pequim.",
                   "Chanceler britânico Ed Miliband cobrou ação do Conselho de Segurança da ONU após condenação de Mianmar por genocídio na CIJ."
-                ]
+                ],
+                "pagina_pdf": 27
               },
               {
                 "caderno": "Investigação · Consumo & Segurança",
@@ -21983,7 +22066,8 @@
                   "Mais de 1.800 integrantes da Polícia Metropolitana de Londres foram desligados em quatro anos por má conduta estrutural.",
                   "Produtores britânicos de sal marinho pedem vedação legal a embalagens que ocultam origem industrial estrangeira.",
                   "Relatório sobre presídios juvenis na Inglaterra expõe descumprimento sistemático da carga horária mínima de ensino."
-                ]
+                ],
+                "pagina_pdf": 12
               }
             ],
             "panorama_critico": "A edição dominical de 22 de novembro do Observer articula furo político doméstico com alerta geopolítico direto e jornalismo investigativo sobre cultura e mercado editorial. Na capa e nos cadernos internos, o jornal expõe a ambição reservada do premiê Andy Burnham de reverter o Brexit frente à resistência de seu próprio gabinete, dedica o editorial a qualificar Donald Trump como ativo estratégico de Vladimir Putin e publica duas investigações paralelas atingindo gigantes britânicos de livros e alimentos.",
@@ -21993,39 +22077,50 @@
                 "caderno": "Comment · Economia",
                 "pagina": "6",
                 "titulo": "Grã-Bretanha e Europa podem vencer juntas — e o acordo de £ 17 bilhões prova isso",
-                "tese": "O ministro das Finanças defende o novo pacto com Bruxelas que elimina certificados sanitários e alinha mercados de carbono para baratear alimentos e proteger exportações."
+                "tese": "O ministro das Finanças defende o novo pacto com Bruxelas que elimina certificados sanitários e alinha mercados de carbono para baratear alimentos e proteger exportações.",
+                "pagina_pdf": 6
               },
               {
                 "autor": "Andrew Rawnsley",
                 "caderno": "Forum · Política",
                 "pagina": "31",
                 "titulo": "Andy Burnham sobe 10 pontos — agora vem a aposta do plano de dez anos",
-                "tese": "Analisa a ascensão de 10 pontos do premiê nas pesquisas e adverte que prometer um plano decenal antes do Natal exige substância real para não parecer mero marketing."
+                "tese": "Analisa a ascensão de 10 pontos do premiê nas pesquisas e adverte que prometer um plano decenal antes do Natal exige substância real para não parecer mero marketing.",
+                "pagina_pdf": 31
               },
               {
                 "autor": "Kenan Malik",
                 "caderno": "Forum · Ideias",
                 "pagina": "32",
                 "titulo": "Processar Michel Houellebecq só dará um novo mártir à extrema direita",
-                "tese": "Defende que declarações intolerantes sobre muçulmanos devem ser combatidas no debate público, não nos tribunais franceses sob leis vagas de discurso de ódio."
+                "tese": "Defende que declarações intolerantes sobre muçulmanos devem ser combatidas no debate público, não nos tribunais franceses sob leis vagas de discurso de ódio.",
+                "pagina_pdf": 32
               },
               {
                 "autor": "Will Hutton",
                 "caderno": "Forum · Sociedade",
                 "pagina": "33",
                 "titulo": "Um corpo juvenil nacional resolverá nossa crise dos nem-nem",
-                "tese": "Apoia o relatório de Alan Milburn sobre quase um milhão de jovens britânicos fora da escola e do trabalho, propondo serviço cívico remunerado como resposta estrutural."
+                "tese": "Apoia o relatório de Alan Milburn sobre quase um milhão de jovens britânicos fora da escola e do trabalho, propondo serviço cívico remunerado como resposta estrutural.",
+                "pagina_pdf": 33
               },
               {
                 "autor": "Melanie Reid",
                 "caderno": "Forum · Cultura",
                 "pagina": "32",
                 "titulo": "Para encontrar comunidade, desligue o celular e saia de casa",
-                "tese": "Ironiza a monetização digital da solidão por influenciadores de bem-estar e defende o convívio físico cotidiano com vizinhos de opiniões diversas como base da saúde."
+                "tese": "Ironiza a monetização digital da solidão por influenciadores de bem-estar e defende o convívio físico cotidiano com vizinhos de opiniões diversas como base da saúde.",
+                "pagina_pdf": 32
               }
             ],
             "url_pdf": "https://drive.google.com/file/d/15edsOSQzq1VT0KU7edJ-aYbqAANx_Lba/view",
-            "periodicidade": "Semanal"
+            "periodicidade": "Semanal",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "revistas/2026-11-22/the-observer.pdf",
+              "data": "2026-11-22"
+            }
           },
           {
             "revista": "Valor Econômico · EU&",
@@ -22067,7 +22162,8 @@
                   "Anúncio oficial ocorreu após rodada de conversas de Trabuco com auxiliares presidenciais em São Paulo e no Alvorada.",
                   "Coluna política aponta próximas confirmações de Camilo Santana na Casa Civil e Geraldo Alckmin na Segurança Pública.",
                   "Silvia Matos (FGV Ibre) e analistas bancários condicionam queda estrutural da Selic à entrega de reforma nos gastos."
-                ]
+                ],
+                "pagina_pdf": 8
               },
               {
                 "caderno": "EU& · Saúde & Biotecnologia",
@@ -22085,7 +22181,8 @@
                   "Anvisa já concedeu nove registros para terapias com genes modificados desde 2020 em oncologia e doenças raras.",
                   "Mais de vinte ensaios clínicos com biotecnologia genética avançada estão em curso em centros hospitalares brasileiros.",
                   "Produção nacional em núcleos como o Nutera é apontada por médicos como saída para viabilizar adoção futura pelo SUS."
-                ]
+                ],
+                "pagina_pdf": 37
               },
               {
                 "caderno": "Brasil · Conjuntura & Inflação",
@@ -22103,7 +22200,8 @@
                   "Sete das nove categorias do IPCA-15 desaceleraram em novembro, mas índice de difusão segue elevado em 57,5%.",
                   "Necessidade líquida de financiamento do setor público brasileiro atingiu R$ 936,2 bilhões em 2025 com peso dos juros.",
                   "Economistas preveem que efeitos do câmbio e do El Niño limitarão espaço de alívio monetário ao longo de 2027."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Brasil · Contas Externas",
@@ -22121,7 +22219,8 @@
                   "Déficit na conta de viagens internacionais ampliou-se para US$ 1,491 bilhão em outubro frente a US$ 1,092 bi em 2025.",
                   "Projeção privada do PicPay prevê US$ 85 bilhões em IDP para 2026, US$ 10 bilhões acima da estimativa do Banco Central.",
                   "Juros elevados multiplicaram a entrada de capital estrangeiro de curto prazo em renda fixa negociada no país."
-                ]
+                ],
+                "pagina_pdf": 6
               },
               {
                 "caderno": "Brasil · Energia & Mercosul",
@@ -22139,7 +22238,8 @@
                   "Parcela brasileira na energia total produzida por Itaipu recuou de 89,03% em 2016 para 63,28% até outubro de 2026.",
                   "Consumidores intensivos de dados e criptomoedas já respondem por um quarto de toda a eletricidade paraguaia.",
                   "Redução do excedente binacional obriga distribuidoras do Brasil a contratar energia alternativa mais cara."
-                ]
+                ],
+                "pagina_pdf": 7
               },
               {
                 "caderno": "Empresas & Finanças · Caso Master",
@@ -22157,7 +22257,8 @@
                   "MPSP e Polícia Civil apontam que até 90% dos R$ 4,3 bilhões captados pelo Grupo Fictor não foram aplicados nos projetos prometidos.",
                   "Uso de sociedades em conta de participação permitiu ao grupo operar captações bilionárias fora do crivo direto da CVM.",
                   "Reinstalação de Jensen Huang na Nvidia sob intervenção de Donald Trump e JD Vance reacende debate sobre conselhos frágeis."
-                ]
+                ],
+                "pagina_pdf": 35
               }
             ],
             "panorama_critico": "A edição combina o jornal econômico de 27 de novembro com o caderno semanal EU& e o suplemento jurídico paulista, oferecendo retrato amplo da reação dos mercados à indicação de Luiz Carlos Trabuco para a Fazenda. Enquanto o noticiário duro detalha o avanço do déficit público de 2025, a perda de excedente energético em Itaipu e a ação empresarial no STF contra a CBS, o EU& abre espaço para biotecnologia médica, diagnósticos do federalismo estadual e ensaios culturais de fôlego.",
@@ -22167,39 +22268,50 @@
                 "caderno": "Opinião",
                 "pagina": "A17",
                 "titulo": "COP 31 sem acordo e o greenwashing do Altruísmo Eficaz",
-                "tese": "Critica o fracasso consecutivo das cúpulas climáticas e compara doações de big techs de IA e royalties petrolíferos noruegueses a uma licença moral que terceiriza danos ambientais."
+                "tese": "Critica o fracasso consecutivo das cúpulas climáticas e compara doações de big techs de IA e royalties petrolíferos noruegueses a uma licença moral que terceiriza danos ambientais.",
+                "pagina_pdf": 17
               },
               {
                 "autor": "Gustavo Loyola e Gabriel Madeira",
                 "caderno": "Finanças · Palavra do Gestor",
                 "pagina": "C6",
                 "titulo": "O ativo fiscal que trava o crédito bancário",
-                "tese": "Mostra que seis grandes bancos carregam R$ 163,1 bilhões em créditos tributários diferidos (49,2% do patrimônio na mediana) e sugere alongar a dedução para destravar crédito."
+                "tese": "Mostra que seis grandes bancos carregam R$ 163,1 bilhões em créditos tributários diferidos (49,2% do patrimônio na mediana) e sugere alongar a dedução para destravar crédito.",
+                "pagina_pdf": 36
               },
               {
                 "autor": "José de Souza Martins",
                 "caderno": "EU& · Coluna Social",
                 "pagina": "40",
                 "titulo": "Sociologia no ensino médio",
-                "tese": "Defende o projeto que torna obrigatórias sociologia e filosofia no ensino médio como antídoto educativo contra meio século de anomia social e manipulação política."
+                "tese": "Defende o projeto que torna obrigatórias sociologia e filosofia no ensino médio como antídoto educativo contra meio século de anomia social e manipulação política.",
+                "pagina_pdf": 40
               },
               {
                 "autor": "Fernando Luiz Abrucio",
                 "caderno": "EU& · Res Publica",
                 "pagina": "41",
                 "titulo": "O futuro do país para além de Brasília",
-                "tese": "Analisa a renovação nos governos estaduais e aponta que governadores oposicionistas em estados quebrados como MG, RJ e RS terão de negociar pragmaticamente com Lula."
+                "tese": "Analisa a renovação nos governos estaduais e aponta que governadores oposicionistas em estados quebrados como MG, RJ e RS terão de negociar pragmaticamente com Lula.",
+                "pagina_pdf": 41
               },
               {
                 "autor": "Amir Labaki",
                 "caderno": "EU& · É Tudo Verdade",
                 "pagina": "50",
                 "titulo": "Bogdanovich conta sua ascensão",
-                "tese": "Resenha os diários de 1965 a 1971 de Peter Bogdanovich editados por Sam Wasson, iluminando a transição da crítica cinéfila à Nova Hollywood ao lado de Polly Platt e Orson Welles."
+                "tese": "Resenha os diários de 1965 a 1971 de Peter Bogdanovich editados por Sam Wasson, iluminando a transição da crítica cinéfila à Nova Hollywood ao lado de Polly Platt e Orson Welles.",
+                "pagina_pdf": 50
               }
             ],
             "url_pdf": "https://drive.google.com/file/d/1mfvQGOL9yo0bpCD_tloQE_NmBZ3iJjpv/view",
-            "periodicidade": "Semanal"
+            "periodicidade": "Semanal",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "revistas/2026-11-27/valor-economico-eu.pdf",
+              "data": "2026-11-27"
+            }
           },
           {
             "revista": "Veja",
@@ -22241,7 +22353,8 @@
                   "Deputada do PSB afirma que seu partido apoiou a reeleição de Lula sem condicionar votos à distribuição de ministérios.",
                   "Parlamentar aponta que R$ 50 bilhões em emendas e benefícios tributários sem metas de emprego drenam recursos sociais.",
                   "Negociação de federação entre PSB e PDT busca viabilizar alternativa de centro-esquerda para sucessão de 2030."
-                ]
+                ],
+                "pagina_pdf": 10
               },
               {
                 "caderno": "Economia & Política · Capa",
@@ -22259,7 +22372,8 @@
                   "Projeções colhidas pela revista apontam desaceleração do crescimento brasileiro de 1,7% para 1% ou menos em 2027.",
                   "Dívida bruta do governo geral atingiu R$ 11 trilhões após avançar mais de quatro pontos do PIB em nove meses.",
                   "Economistas comparam o peso simbólico do convite à indicação de Joaquim Levy em 2014 no governo Dilma."
-                ]
+                ],
+                "pagina_pdf": 96
               },
               {
                 "caderno": "Política · Oposição & Radar",
@@ -22277,7 +22391,8 @@
                   "Levantamento da Frente Evangélica citado pelo Radar projeta alta de até 15% da bancada religiosa, passando de 90 deputados.",
                   "Governadores eleitos de direita como Tarcísio de Freitas evitam confronto institucional aberto após derrota presidencial.",
                   "Deputado Nikolas Ferreira afirmou a Veja que posto de liderança oposicionista está vago e recusou acordo com Hugo Motta."
-                ]
+                ],
+                "pagina_pdf": 38
               },
               {
                 "caderno": "Economia · Comércio Exterior",
@@ -22295,7 +22410,8 @@
                   "Estados Unidos responderam por US$ 2,7 bilhões em compras de aeronaves brasileiras no ano anterior, dois terços do total.",
                   "Divergências sobre tarifa de 18% ao etanol americano no Brasil e cotas ao açúcar travaram acordo bilateral por mais de um ano.",
                   "Contratos de longo prazo sem repasse automático deixam Embraer e operadoras regionais americanas expostas à sobretaxa."
-                ]
+                ],
+                "pagina_pdf": 108
               },
               {
                 "caderno": "Tecnologia & Risco Global",
@@ -22313,7 +22429,8 @@
                   "Estudo da CrowdStrike aponta que tempo recorde de movimentação lateral de invasores caiu para 27 segundos em 2025.",
                   "Consultoria Gartner prevê que metade dos ciberataques e vazamentos envolverá inteligência artificial generativa em 2027.",
                   "Dossiê inclui protocolo antifraude com senha verbal familiar e autenticação multicanal contra golpes de voz sintética."
-                ]
+                ],
+                "pagina_pdf": 128
               },
               {
                 "caderno": "Saúde & Investigação",
@@ -22331,7 +22448,8 @@
                   "Um terço dos inquéritos de falsificação abertos pela Anvisa refere-se a medicamentos oncológicos de alto custo.",
                   "Polícia Federal deteve 5.460 produtos irregulares em ofensivas recentes focadas em canetas para obesidade e diabetes.",
                   "Estimativa da OMS indica presença de até 10% de medicamentos adulterados nos mercados de nações em desenvolvimento."
-                ]
+                ],
+                "pagina_pdf": 156
               }
             ],
             "panorama_critico": "A edição 3023 combina cobertura política e econômica de fôlego em 228 páginas digitais, tendo como eixo a escolha de Luiz Carlos Trabuco para a Fazenda e o vácuo de comando na oposição bolsonarista após a saída de Flávio Bolsonaro para os Estados Unidos. Além das entrevistas com Tabata Amaral e Josh Malerman e da coluna Radar, a revista traz um bloco amplo de dossiês sobre risco cibernético com inteligência artificial, crise na pós-graduação e falsificação de remédios, equilibrado por cinco colunistas fixos.",
@@ -22341,39 +22459,50 @@
                 "caderno": "Economia · Coluna",
                 "pagina": "80",
                 "titulo": "Pragmatismo e estabilidade",
-                "tese": "Sustenta que o Brasil só estancará a saída de US$ 17 bilhões da bolsa e recuperará o fluxo histórico de investimento direto se garantir previsibilidade fiscal e segurança jurídica."
+                "tese": "Sustenta que o Brasil só estancará a saída de US$ 17 bilhões da bolsa e recuperará o fluxo histórico de investimento direto se garantir previsibilidade fiscal e segurança jurídica.",
+                "pagina_pdf": 80
               },
               {
                 "autor": "Alexandre Schwartsman",
                 "caderno": "Economia · Coluna",
                 "pagina": "105",
                 "titulo": "A recessão no radar",
-                "tese": "Aponta queda de 0,9% no IBC-Br do terceiro trimestre e adverte que o descontrole fiscal pode repetir 2015–2016, convertendo retração moderada em recessão prolongada."
+                "tese": "Aponta queda de 0,9% no IBC-Br do terceiro trimestre e adverte que o descontrole fiscal pode repetir 2015–2016, convertendo retração moderada em recessão prolongada.",
+                "pagina_pdf": 105
               },
               {
                 "autor": "Lucília Diniz",
                 "caderno": "Comportamento · Coluna",
                 "pagina": "176",
                 "titulo": "O autoengano do 'não é nada'",
-                "tese": "Relata cirurgia de hérnia de disco após ignorar dor no ciático na esteira para distinguir determinação saudável da teimosia que sabota os limites físicos no fim do ano."
+                "tese": "Relata cirurgia de hérnia de disco após ignorar dor no ciático na esteira para distinguir determinação saudável da teimosia que sabota os limites físicos no fim do ano.",
+                "pagina_pdf": 176
               },
               {
                 "autor": "Walcyr Carrasco",
                 "caderno": "Crônica · Coluna",
                 "pagina": "212",
                 "titulo": "Socorro, fui hackeado!",
-                "tese": "Ironiza a dependência civilizatória de redes digitais que expõe dados pessoais e finanças a fraudes de voz por IA, questionando quem controla o botão de desligamento."
+                "tese": "Ironiza a dependência civilizatória de redes digitais que expõe dados pessoais e finanças a fraudes de voz por IA, questionando quem controla o botão de desligamento.",
+                "pagina_pdf": 212
               },
               {
                 "autor": "José Casado",
                 "caderno": "Política & Infraestrutura · Coluna",
                 "pagina": "223",
                 "titulo": "Desperdício",
-                "tese": "Documenta quatro décadas e mais de R$ 20 bilhões gastos sem estudo de viabilidade na Transnordestina e no canal do Xingó, comparando o atraso à eficiência histórica do Visconde de Mauá."
+                "tese": "Documenta quatro décadas e mais de R$ 20 bilhões gastos sem estudo de viabilidade na Transnordestina e no canal do Xingó, comparando o atraso à eficiência histórica do Visconde de Mauá.",
+                "pagina_pdf": 223
               }
             ],
             "url_pdf": "https://drive.google.com/file/d/1XD21fIbwOugStLUcMlQsEktYe9HZ1pSt/view",
-            "periodicidade": "Semanal"
+            "periodicidade": "Semanal",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "revistas/2026-11-27/veja.pdf",
+              "data": "2026-11-27"
+            }
           }
         ]
       }
@@ -129343,7 +129472,8 @@
                 "pontos": [
                   "Construção, indústria e agropecuária somaram mais de 37 mil demissões líquidas em outubro, compensadas parcialmente por serviços e comércio.",
                   "Ministro Luiz Marinho responsabilizou os juros altos pelo arrefecimento contínuo do mercado de trabalho desde abril."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Economia · A19 & A26",
@@ -129359,7 +129489,8 @@
                 "pontos": [
                   "Estoque da dívida bruta chegou a R$ 11,3 trilhões em outubro após avanço acumulado de 12 pontos do PIB em Lula 3.",
                   "Estudos da Caixa para adquirir o BRB preveem manter instituição como subsidiária com aporte de capital e reserva contra perdas."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Opinião / Tendências & Debates · Pág. A4",
@@ -129375,7 +129506,8 @@
                 "pontos": [
                   "Despesas discricionárias do Executivo somam apenas 1,8% do PIB em 2026, insuficientes para estabilizar a dívida sem rever gastos obrigatórios.",
                   "Artigo propõe vincular metas físicas do PPA 2028-2031 ao orçamento anual para evitar que cortes recaiam só sobre investimentos."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Poder · Bastidores · Pág. A6",
@@ -129391,7 +129523,8 @@
                 "pontos": [
                   "Trabuco e Dario Durigan acertam visita à sede do Ministério da Fazenda para dar início à montagem da nova equipe econômica.",
                   "Senador Carlos Portinho defende reabertura de conversas entre bancada do PL e o Planalto apesar do ruído sobre anistia."
-                ]
+                ],
+                "pagina_pdf": 6
               },
               {
                 "caderno": "Poder · Eleições & Partidos · Pág. A8",
@@ -129407,7 +129540,8 @@
                 "pontos": [
                   "PL atraiu 84,8 mil novos membros em 12 meses e atingiu saldo positivo de 69,2 mil filiados segundo registros do TSE.",
                   "PT teve saldo negativo de 2.850 filiados no ciclo, mas manteve 58,9% de participação feminina entre os novos ingressantes."
-                ]
+                ],
+                "pagina_pdf": 8
               },
               {
                 "caderno": "Poder · Judiciário · Pág. A12–A14",
@@ -129423,10 +129557,17 @@
                 "pontos": [
                   "Pressão no Legislativo busca elevar teto de R$ 46.366 ainda nesta legislatura para permitir reajuste de parlamentares até 2030.",
                   "Edson Fachin afirma que o plenário do STF definirá ainda neste ano a relatoria definitiva das investigações sobre o Banco Master."
-                ]
+                ],
+                "pagina_pdf": 13
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1uU8yubye28BuQKBogRn7cdn_qrzrNoDg/view"
+            "url_pdf": "https://drive.google.com/file/d/1uU8yubye28BuQKBogRn7cdn_qrzrNoDg/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/folha-de-s-paulo.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "O Estado de S. Paulo",
@@ -129465,7 +129606,8 @@
                 "pontos": [
                   "Pelo critério internacional do FMI, endividamento brasileiro subiu de 95,3% para 95,8% do PIB em outubro.",
                   "Atualização metodológica do IPCA a partir de janeiro elevará participação de planos de saúde, gasolina e aluguel."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Política · Coluna do Estadão · Pág. A2",
@@ -129481,7 +129623,8 @@
                 "pontos": [
                   "Lula confiou a Luiz Carlos Trabuco carta branca para escolher os secretários da nova equipe econômica.",
                   "Indicação de Alckmin neutraliza desgaste da esquerda na segurança, mas já gera ciumeira no PT visando 2030."
-                ]
+                ],
+                "pagina_pdf": 2
               },
               {
                 "caderno": "Política · Pág. A8",
@@ -129497,7 +129640,8 @@
                 "pontos": [
                   "Andrei Rodrigues e o promotor Lincoln Gakiya são cotados para secretarias estratégicas sob o comando de Alckmin.",
                   "Orçamento inicial previsto para 2027 varia entre R$ 2,3 bilhões e R$ 4,5 bilhões após promulgação da PEC da Segurança."
-                ]
+                ],
+                "pagina_pdf": 8
               },
               {
                 "caderno": "Política · Pág. A10–A11",
@@ -129513,7 +129657,8 @@
                 "pontos": [
                   "Negativas com justificativa de sigilo alcançaram 44,3% dos pedidos barrados na LAI até novembro, dez pontos acima da gestão anterior.",
                   "Primeira Turma do STF manteve por unanimidade cancelamento de passaportes e proibição de saída do país de Flávio Bolsonaro."
-                ]
+                ],
+                "pagina_pdf": 10
               },
               {
                 "caderno": "Internacional · Pág. A12–A13",
@@ -129529,7 +129674,8 @@
                 "pontos": [
                   "Pedro Sánchez deixa liderança do PSOE e renuncia ao cargo de deputado após derrota na eleição legislativa espanhola.",
                   "PP e Vox divergem sobre conceito de 'remigração', política ambiental e relação com instituições da União Europeia."
-                ]
+                ],
+                "pagina_pdf": 13
               },
               {
                 "caderno": "Metrópole & Sustentabilidade · Pág. A14–A15",
@@ -129545,10 +129691,17 @@
                 "pontos": [
                   "Flávio Dino deu cinco dias para a União reforçar o combate ao fogo no Pará e no Maranhão com apoio militar e da Força Nacional.",
                   "Capital paulista teve 57 homicídios dolosos em outubro, mais que o dobro do registrado no mesmo mês de 2025."
-                ]
+                ],
+                "pagina_pdf": 14
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1f1CorrE_KBPwAyuYsuvzxgTnPhWlczyc/view"
+            "url_pdf": "https://drive.google.com/file/d/1f1CorrE_KBPwAyuYsuvzxgTnPhWlczyc/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/o-estado-de-s-paulo.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "O Globo",
@@ -129587,7 +129740,8 @@
                 "pontos": [
                   "Tripé central de Lula 4 combina Luiz Carlos Trabuco (Fazenda), Geraldo Alckmin (Segurança) e Camilo Santana (Casa Civil).",
                   "Alckmin e Camilo defendem aprovação de PEC reduzindo maioridade penal de 18 para 16 anos em crimes graves."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Política · Pág. 5",
@@ -129603,7 +129757,8 @@
                 "pontos": [
                   "MST contesta balanço de reforma agrária do terceiro mandato e pressiona por troca no comando do MDA.",
                   "Doze entidades da agricultura familiar divulgaram manifesto apoiando a manutenção de Fernanda Machiaveli no cargo."
-                ]
+                ],
+                "pagina_pdf": 5
               },
               {
                 "caderno": "Política · Pág. 8",
@@ -129619,7 +129774,8 @@
                 "pontos": [
                   "Relatório final da PF indicia 14 envolvidos por organização criminosa, violação de sigilo funcional, corrupção e lavagem.",
                   "Fachin informa que plenário do STF definirá ainda neste ano o relator definitivo dos processos envolvendo o Banco Master."
-                ]
+                ],
+                "pagina_pdf": 8
               },
               {
                 "caderno": "País & Meio Ambiente · Pág. 9–10",
@@ -129635,7 +129791,8 @@
                 "pontos": [
                   "Concentração de fumaça em Manaus ultrapassou em seis vezes o teto recomendado pela OMS, segundo decisão de Dino.",
                   "Poços de Caldas e Matias Barbosa decretaram emergência de 180 dias em Minas após transbordamentos e estragos."
-                ]
+                ],
+                "pagina_pdf": 9
               },
               {
                 "caderno": "Economia · Pág. 11–12",
@@ -129651,7 +129808,8 @@
                 "pontos": [
                   "Despesa com juros acumulada em 12 meses alcança R$ 1,216 trilhão (9,03% do PIB), elevando déficit nominal a 9,43%.",
                   "Boletim Focus já projeta expansão abaixo de 1% para a economia brasileira em 2027 sob juros elevados."
-                ]
+                ],
+                "pagina_pdf": 11
               },
               {
                 "caderno": "Opinião / Tecnologia · Pág. 3",
@@ -129667,10 +129825,17 @@
                 "pontos": [
                   "Mais de 40 procuradores-gerais estaduais nos EUA tentam impedir comercialização de históricos íntimos de usuários no leilão.",
                   "Estudos conjuntos da OpenAI e do MIT apontam que bots afetivos ampliam isolamento e dependência após alívio inicial."
-                ]
+                ],
+                "pagina_pdf": 4
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1fv_DAlUcOscGlAiMjOrB_U89UM3koBE0/view"
+            "url_pdf": "https://drive.google.com/file/d/1fv_DAlUcOscGlAiMjOrB_U89UM3koBE0/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/o-globo.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "Valor Econômico",
@@ -129709,7 +129874,8 @@
                 "pontos": [
                   "Diferença salarial média entre CLT e autônomo encolheu de R$ 720 na pré-pandemia para R$ 260 em 2026.",
                   "Ausência de reserva, juros elevados e custo da cesta básica impedem melhora da percepção de bem-estar entre empreendedores."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Contas Públicas · Pág. A6",
@@ -129725,7 +129891,8 @@
                 "pontos": [
                   "Juros nominais de R$ 1,007 trilhão entre janeiro e outubro batem recorde da série histórica iniciada em 2002.",
                   "Estudo do FGV Ibre propõe financiar investimentos verdes e resultado primário com revisão gradual do Repetro."
-                ]
+                ],
+                "pagina_pdf": 6
               },
               {
                 "caderno": "Empresas & Infraestrutura · Capa & B1",
@@ -129741,7 +129908,8 @@
                 "pontos": [
                   "Expectativa de mercado projeta reajuste de 15% a 20% para a Sabesp a partir de janeiro de 2027.",
                   "Tesouro paulista aportou R$ 8,7 bilhões em fundo destinado a compensar a empresa pelo teto de repasse ao usuário."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Poderes & Judiciário · Pág. A12",
@@ -129757,7 +129925,8 @@
                 "pontos": [
                   "Davi Alcolumbre sinaliza que Luis Felipe Salomão teria aprovação fluida no Senado ainda antes do fim da atual legislatura.",
                   "Movimentos negros cobram no Planalto nomeação de Edilene Lôbo como primeira mulher negra na história do STF."
-                ]
+                ],
+                "pagina_pdf": 12
               },
               {
                 "caderno": "Judiciário & Política · Pág. A13–A14",
@@ -129773,7 +129942,8 @@
                 "pontos": [
                   "Investigação que levou ao bloqueio de até R$ 6 bilhões de Willer Tomaz aponta perfil 'master' do senador em conta portuguesa.",
                   "Esperidião Amin prevê desgaste do atual ciclo de polarização ao se despedir após mais de cinco décadas de política."
-                ]
+                ],
+                "pagina_pdf": 13
               },
               {
                 "caderno": "Política Internacional · Pág. A15",
@@ -129789,10 +129959,17 @@
                 "pontos": [
                   "Programa do Vox rejeita o acordo comercial UE–Mercosul e defende preferência nacional sobre serviços e moradia.",
                   "Espanha abre calendário eleitoral europeu que levará França, Itália e Polônia às urnas nos próximos 12 meses."
-                ]
+                ],
+                "pagina_pdf": 15
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1NaynhFYPuqxhFsX6cw7MdBGyRdAJ27ls/view"
+            "url_pdf": "https://drive.google.com/file/d/1NaynhFYPuqxhFsX6cw7MdBGyRdAJ27ls/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/valor-economico.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "Financial Times",
@@ -129831,7 +130008,8 @@
                 "pontos": [
                   "PP e Vox alcançaram juntos 184 cadeiras no Parlamento espanhol, superando os 176 necessários para formar gabinete.",
                   "Abascal pressiona por pastas como Interior ou Defesa para executar agenda anti-imigração e cortes tributários."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Empresas & Mercados · Capa",
@@ -129847,7 +130025,8 @@
                 "pontos": [
                   "Prejuízo antes de impostos da construtora superará os £ 345 milhões previstos após deterioração súbita das vendas.",
                   "Companhia planeja emissão de novas ações no início de 2027 para reduzir dívida líquida acima de £ 800 milhões."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Reino Unido · Economia & Trabalho · Pág. 3",
@@ -129863,7 +130042,8 @@
                 "pontos": [
                   "Valor voluntário de referência calculado pela Living Wage Foundation supera o salário mínimo legal após reajustes recentes.",
                   "Redes como Marks & Spencer, Co-op e hospitais do NHS enfrentam pressão de custos para sustentar piso salarial ampliado."
-                ]
+                ],
+                "pagina_pdf": 3
               },
               {
                 "caderno": "Saúde & Tecnologia · Pág. 3",
@@ -129879,7 +130059,8 @@
                 "pontos": [
                   "Acordo envolve análise automatizada de mais de 11 milhões de registros hospitalares para identificar voluntários em estudos.",
                   "Setor de ensaios clínicos movimenta £ 7,4 bilhões na economia britânica e busca reverter perda de espaço internacional."
-                ]
+                ],
+                "pagina_pdf": 3
               },
               {
                 "caderno": "Mundo · Diplomacia · Pág. 4",
@@ -129895,7 +130076,8 @@
                 "pontos": [
                   "Marrocos e Kosovo formalizaram adesão à força internacional para Gaza enquanto ONU cobra entrada de governo tecnocrata.",
                   "Chanceler do Congo aponta que sanções americanas pressionam Kigali pelo apoio armado no leste rico em minerais críticos."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Ásia & Comércio Global · Pág. 8",
@@ -129911,10 +130093,17 @@
                 "pontos": [
                   "Licenças chinesas miram robôs articulados capazes de operar em missões militares de reconhecimento ou desarme.",
                   "Panamá une-se a EUA e Arábia Saudita contra cobrança obrigatória de carbono na Organização Marítima Internacional."
-                ]
+                ],
+                "pagina_pdf": 8
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1kGnKHtWvZH8UL2cZh6EJZ6NF44L72o0u/view"
+            "url_pdf": "https://drive.google.com/file/d/1kGnKHtWvZH8UL2cZh6EJZ6NF44L72o0u/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/financial-times.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "The Washington Post",
@@ -129953,7 +130142,8 @@
                 "pontos": [
                   "Crise imobiliária, denúncias contra aliados e acidentes ferroviários pesaram contra Sánchez apesar do crescimento do PIB.",
                   "França, Itália e Polônia enfrentarão urnas em 2027 sob risco de ruptura institucional nos orçamentos e comércio da UE."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Política Nacional · Capa & Pág. A6",
@@ -129969,7 +130159,8 @@
                 "pontos": [
                   "Juíza April Perry apura se Boutros ocultou pressão de Washington ou má conduta perante o grande júri em Chicago.",
                   "Mais de cem veteranos da procuradoria local denunciaram interferência política no caso contra manifestantes do ICE."
-                ]
+                ],
+                "pagina_pdf": 6
               },
               {
                 "caderno": "Congresso · Capa & Pág. A7",
@@ -129985,7 +130176,8 @@
                 "pontos": [
                   "Disputa entre Schumer e Van Hollen define estratégia da nova maioria democrata após triunfo nas midterms.",
                   "Van Hollen propõe reabrir debate sobre fim do filibuster e criação de opção pública de seguro de saúde."
-                ]
+                ],
+                "pagina_pdf": 7
               },
               {
                 "caderno": "Economia & Tecnologia · Capa & Pág. A10–A11",
@@ -130001,7 +130193,8 @@
                 "pontos": [
                   "Oferta de US$ 45,6 milhões multiplicou por quase dez vezes a avaliação imobiliária do terreno na Pensilvânia.",
                   "Projeto energético BAAJA em votação na Câmara enfrenta críticas por cortar exigências de proteção a sítios históricos."
-                ]
+                ],
+                "pagina_pdf": 10
               },
               {
                 "caderno": "Justiça & Clima · Pág. A2 & A7",
@@ -130017,7 +130210,8 @@
                 "pontos": [
                   "Execução militar de Nidal Hasan seria a primeira desde 1961 e fica suspensa ao menos até análise de petição em 2027.",
                   "Rio atmosférico sobre o sul da Califórnia gera alerta máximo para enxurradas e deslizamentos em cicatrizes de incêndios."
-                ]
+                ],
+                "pagina_pdf": 7
               },
               {
                 "caderno": "Mundo · Pág. A13 & A15",
@@ -130033,10 +130227,17 @@
                 "pontos": [
                   "Democratas no Congresso exigem esclarecimentos da SpaceX sobre uso iraniano do Starlink e cortes de sinal na Ucrânia.",
                   "Familiares de vítimas em Manila acompanham declaração de inocência de Rodrigo Duterte no início do processo em Haia."
-                ]
+                ],
+                "pagina_pdf": 15
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1dpB-AUm8opnA7VzepeOX1wNjdVVr-Cu2/view"
+            "url_pdf": "https://drive.google.com/file/d/1dpB-AUm8opnA7VzepeOX1wNjdVVr-Cu2/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/the-washington-post.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "The Guardian",
@@ -130075,7 +130276,8 @@
                 "pontos": [
                   "Novembro concentrou mais ataques cibernéticos assistidos por IA no Reino Unido do que o semestre anterior inteiro.",
                   "AISI alertou Downing Street que capacidade dos modelos pode superar instrumentos atuais de supervisão e controle."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Economia & Energia · Pág. 2",
@@ -130091,7 +130293,8 @@
                 "pontos": [
                   "Teto regulado pela Ofgem elevará conta típica anual de gás e luz para £ 2.166 em janeiro para 22 milhões de famílias.",
                   "Tesouro britânico distribuirá pagamento de £ 100 a 20 milhões de domicílios além de reduzir imposto sobre eletricidade."
-                ]
+                ],
+                "pagina_pdf": 2
               },
               {
                 "caderno": "Justiça & Sociedade · Pág. 2",
@@ -130107,7 +130310,8 @@
                 "pontos": [
                   "Ex-autoridade policial de Lancashire renunciou ao anonimato legal após absolvição do ator em tribunal de Londres.",
                   "Crítica mira perguntas de defesa apoiadas em mitos sobre comportamento de vítimas durante julgamentos criminais."
-                ]
+                ],
+                "pagina_pdf": 2
               },
               {
                 "caderno": "Clima & Tecnologia · Pág. 3",
@@ -130123,7 +130327,8 @@
                 "pontos": [
                   "Projeto Norwich Apex prevê investimento de £ 1,2 bilhão a menos de um quilômetro de pântano protegido em Norfolk.",
                   "Campanha Stop Dirty Data Centres critica impacto climático e consumo de energia da expansão de IA sem controle local."
-                ]
+                ],
+                "pagina_pdf": 3
               },
               {
                 "caderno": "Europa · Espanha · Pág. 4–5",
@@ -130139,7 +130344,8 @@
                 "pontos": [
                   "Sánchez anunciou saída imediata do comando do PSOE e do assento parlamentar após oito anos à frente da Espanha.",
                   "Coalizão da esquerda sofreu com divisão entre Frente Ampla e o Podemos, que não obteve nenhuma cadeira."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Mídia & Trabalho · Pág. 7–8",
@@ -130155,10 +130361,17 @@
                 "pontos": [
                   "Autoridades e ex-ministras cobram explicações do Channel 4 sobre mitigação de danos antes de veicular entrevistas com Edwards.",
                   "Aliança empresarial se organiza para blindar proteções do Equality Act de 2010 contra ameaças eleitorais da direita."
-                ]
+                ],
+                "pagina_pdf": 7
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1p75Kt4m3HjHPGbZ1P3gmM4rL0psbysEK/view"
+            "url_pdf": "https://drive.google.com/file/d/1p75Kt4m3HjHPGbZ1P3gmM4rL0psbysEK/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/the-guardian.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "The Times UK",
@@ -130197,7 +130410,8 @@
                 "pontos": [
                   "Testes obrigatórios de ortografia e gramática ao fim do primário passam a opcionais e dão lugar a avaliação oral.",
                   "Críticos temem queda de alfabetização comparável às reformas baseadas em competências aplicadas no País de Gales."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Política & Trabalho · Capa",
@@ -130213,7 +130427,8 @@
                 "pontos": [
                   "Tesouro recomenda teto de 2,3% a 2,4% e proíbe recursos adicionais para cobrir aumentos salariais nos ministérios.",
                   "Diferença frente à inflação de 3,6% projeta choque sindical diante de eventual escalada de preços ao consumidor."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Diplomacia & Segurança · Pág. 4",
@@ -130229,7 +130444,8 @@
                 "pontos": [
                   "Recusa chinesa em suspender imunidade diplomática impediu Polícia Metropolitana de interrogar suspeitos e periciar armas.",
                   "Deputados britânicos cobram expulsão dos funcionários envolvidos amparados pela Convenção de Viena."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Cultura & Justiça · Pág. 5",
@@ -130245,7 +130461,8 @@
                 "pontos": [
                   "Corte de Florença reduziu multa original de € 1 milhão para € 100 mil, mantendo condenação por ofensa cultural e uso sem licença.",
                   "Tradicional restaurante La Famiglia obteve vitória no conselho de Kensington & Chelsea para manter jardim noturno aberto."
-                ]
+                ],
+                "pagina_pdf": 5
               },
               {
                 "caderno": "Política & IA · Pág. 6",
@@ -130261,7 +130478,8 @@
                 "pontos": [
                   "Darren Jones projeta perda fiscal de £ 70 bilhões pela automação se o Reino Unido não capturar parcela do valor gerado pela IA.",
                   "Proposta recomenda exigir pagamento por uso ou participação societária para liberar acesso a bases públicas de saúde."
-                ]
+                ],
+                "pagina_pdf": 6
               },
               {
                 "caderno": "Justiça & Segurança · Pág. 7",
@@ -130277,10 +130495,17 @@
                 "pontos": [
                   "Dupla presa com auxílio de drone térmico escalou cano de esgoto em Norfolk para invadir quarto em Anmer Hall.",
                   "Justiça britânica remeteu a Old Bailey processo de homicídio envolvendo adolescente estudante de 16 anos em East Ham."
-                ]
+                ],
+                "pagina_pdf": 7
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1bhxY6VtrU7CINgBd0VSX_FOrCRRBu8Qe/view"
+            "url_pdf": "https://drive.google.com/file/d/1bhxY6VtrU7CINgBd0VSX_FOrCRRBu8Qe/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/the-times-uk.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "The New York Times",
@@ -130319,7 +130544,8 @@
                 "pontos": [
                   "Ações ucranianas no Báltico e em Benghazi ampliaram conflito marítimo para além do teatro tradicional do Mar Negro.",
                   "Zelensky admitiu à primeira-ministra italiana que ataque no Mediterrâneo foi conduzido sem aviso prévio a aliados."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Estados Unidos · Capa & Pág. 2",
@@ -130335,7 +130561,8 @@
                 "pontos": [
                   "Memórias de Bob Woodward expõem bastidores inéditos de entrevistas mantidas em arquivo desde a era Nixon.",
                   "Obituário traça a trajetória musical e as disputas legais de Mike Love na história dos Beach Boys."
-                ]
+                ],
+                "pagina_pdf": 2
               },
               {
                 "caderno": "Europa · Pág. 3",
@@ -130351,7 +130578,8 @@
                 "pontos": [
                   "Investigações oficiais registraram atuação de milícias de extrema direita em pelo menos dez cidades francesas e dez réus em julgamento.",
                   "Imagens de confronto em Montpellier abriram debate sobre postura das forças de segurança, embora Macron e Laurent Nuñez refutem conivência."
-                ]
+                ],
+                "pagina_pdf": 3
               },
               {
                 "caderno": "Estados Unidos · Política · Pág. 5",
@@ -130367,7 +130595,8 @@
                 "pontos": [
                   "Racha republicano opõe isolacionistas críticos da guerra com o Irã a defensores de postura militar ativa.",
                   "Declaração de Elon Musk se distanciando do rótulo MAGA acentua disputa entre potenciais pré-candidatos para 2028."
-                ]
+                ],
+                "pagina_pdf": 5
               },
               {
                 "caderno": "Educação & Ciência · Pág. 6",
@@ -130383,7 +130612,8 @@
                 "pontos": [
                   "Cancelamento de 75 vínculos e recuo em temas ambientais e raciais visou proteger financiamentos gerais do NIH.",
                   "Concessões silenciosas da reitoria em Chapel Hill provocaram ruptura de confiança entre corpo docente e administração."
-                ]
+                ],
+                "pagina_pdf": 6
               },
               {
                 "caderno": "Negócios & América Latina · Pág. 7–8",
@@ -130399,7 +130629,8 @@
                 "pontos": [
                   "Cota sem imposto de 50 mil híbridos e elétricos acelerou desembarque de marcas chinesas na Avenida Libertador em Buenos Aires.",
                   "Inflação de calçados nos EUA atingiu 2,1% em outubro sob impacto combinado de tarifas asiáticas e alta do petróleo."
-                ]
+                ],
+                "pagina_pdf": 7
               },
               {
                 "caderno": "África & Estados Unidos · Pág. 3",
@@ -130415,10 +130646,17 @@
                 "pontos": [
                   "Solicitantes rejeitados recorreram à Justiça após receberem vetos sem detalhamento motivados por perguntas sobre vínculos com grupos como Suidlanders.",
                   "Especialistas na África do Sul avaliam que Washington passou a filtrar sinais de radicalismo após já ter acolhido mais de 17 mil pessoas."
-                ]
+                ],
+                "pagina_pdf": 3
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1V62Xeu_MNySevfUvCvyM22AUsJV-cegt/view"
+            "url_pdf": "https://drive.google.com/file/d/1V62Xeu_MNySevfUvCvyM22AUsJV-cegt/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/the-new-york-times.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "Le Monde",
@@ -130457,7 +130695,8 @@
                 "pontos": [
                   "Fábrica alemã de Colônia não conseguiu viabilizar parceria industrial equivalente à planejada em Valência.",
                   "Acordo em curso na Espanha com a Geely simboliza avanço das alianças sino-europeias no setor elétrico."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "International · Oriente Médio",
@@ -130473,7 +130712,8 @@
                 "pontos": [
                   "Acordo une quatro legendas judaicas de oposição sob liderança centrista de Gadi Eisenkot.",
                   "Bloco pretende apresentar o novo gabinete rapidamente à votação de confiança na Knesset."
-                ]
+                ],
+                "pagina_pdf": 2
               },
               {
                 "caderno": "Société · Justiça & Política",
@@ -130489,7 +130729,8 @@
                 "pontos": [
                   "Buscas ocorreram no endereço profissional de Sarkozy na rue de Miromesnil na investigação francesa do Qatargate.",
                   "Inquérito examina negociações de bastidores ocorridas antes da escolha do Qatar como sede da Copa do Mundo."
-                ]
+                ],
+                "pagina_pdf": 3
               },
               {
                 "caderno": "Société · Mobilização Social",
@@ -130505,7 +130746,8 @@
                 "pontos": [
                   "Mobilização de 1º de dezembro marca o quarto dia de protestos sindicais do funcionalismo desde setembro.",
                   "Reivindicação central exige revisão das grades indiciárias e correção salarial contra perda de poder de compra."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Politique · Presidencial 2027",
@@ -130521,7 +130763,8 @@
                 "pontos": [
                   "Filiados do partido Os Ecologistas votam ratificação do acordo programático entre 10 e 13 de dezembro.",
                   "Pacto busca unificar esquerda radical e verdes antes do primeiro turno presidencial da primavera de 2027."
-                ]
+                ],
+                "pagina_pdf": 5
               },
               {
                 "caderno": "International · Tecnologia & Energia",
@@ -130537,10 +130780,17 @@
                 "pontos": [
                   "Estados Unidos detêm 40% da potência elétrica global de data centers frente a 20%–30% da China e 10% da Europa.",
                   "Energia limpa abundante e clima frio colocam países nórdicos em posição estratégica para hospedar computação de IA."
-                ]
+                ],
+                "pagina_pdf": 6
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/10vK-5BbE7HOtXdxXv35I7UlH2HC2mIfZ/view"
+            "url_pdf": "https://drive.google.com/file/d/10vK-5BbE7HOtXdxXv35I7UlH2HC2mIfZ/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-11-25/le-monde.pdf",
+              "data": "2026-11-25"
+            }
           }
         ],
         "leitura": [
@@ -132484,7 +132734,8 @@
                 "pontos": [
                   "Construção, indústria e agropecuária somaram mais de 37 mil demissões líquidas em outubro, compensadas parcialmente por serviços e comércio.",
                   "Ministro Luiz Marinho responsabilizou os juros altos pelo arrefecimento contínuo do mercado de trabalho desde abril."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Economia · A19 & A26",
@@ -132500,7 +132751,8 @@
                 "pontos": [
                   "Estoque da dívida bruta chegou a R$ 11,3 trilhões em outubro após avanço acumulado de 12 pontos do PIB em Lula 3.",
                   "Estudos da Caixa para adquirir o BRB preveem manter instituição como subsidiária com aporte de capital e reserva contra perdas."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Opinião / Tendências & Debates · Pág. A4",
@@ -132516,7 +132768,8 @@
                 "pontos": [
                   "Despesas discricionárias do Executivo somam apenas 1,8% do PIB em 2026, insuficientes para estabilizar a dívida sem rever gastos obrigatórios.",
                   "Artigo propõe vincular metas físicas do PPA 2028-2031 ao orçamento anual para evitar que cortes recaiam só sobre investimentos."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Poder · Bastidores · Pág. A6",
@@ -132532,7 +132785,8 @@
                 "pontos": [
                   "Trabuco e Dario Durigan acertam visita à sede do Ministério da Fazenda para dar início à montagem da nova equipe econômica.",
                   "Senador Carlos Portinho defende reabertura de conversas entre bancada do PL e o Planalto apesar do ruído sobre anistia."
-                ]
+                ],
+                "pagina_pdf": 6
               },
               {
                 "caderno": "Poder · Eleições & Partidos · Pág. A8",
@@ -132548,7 +132802,8 @@
                 "pontos": [
                   "PL atraiu 84,8 mil novos membros em 12 meses e atingiu saldo positivo de 69,2 mil filiados segundo registros do TSE.",
                   "PT teve saldo negativo de 2.850 filiados no ciclo, mas manteve 58,9% de participação feminina entre os novos ingressantes."
-                ]
+                ],
+                "pagina_pdf": 8
               },
               {
                 "caderno": "Poder · Judiciário · Pág. A12–A14",
@@ -132564,10 +132819,17 @@
                 "pontos": [
                   "Pressão no Legislativo busca elevar teto de R$ 46.366 ainda nesta legislatura para permitir reajuste de parlamentares até 2030.",
                   "Edson Fachin afirma que o plenário do STF definirá ainda neste ano a relatoria definitiva das investigações sobre o Banco Master."
-                ]
+                ],
+                "pagina_pdf": 13
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1uU8yubye28BuQKBogRn7cdn_qrzrNoDg/view"
+            "url_pdf": "https://drive.google.com/file/d/1uU8yubye28BuQKBogRn7cdn_qrzrNoDg/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/folha-de-s-paulo.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "O Estado de S. Paulo",
@@ -132606,7 +132868,8 @@
                 "pontos": [
                   "Pelo critério internacional do FMI, endividamento brasileiro subiu de 95,3% para 95,8% do PIB em outubro.",
                   "Atualização metodológica do IPCA a partir de janeiro elevará participação de planos de saúde, gasolina e aluguel."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Política · Coluna do Estadão · Pág. A2",
@@ -132622,7 +132885,8 @@
                 "pontos": [
                   "Lula confiou a Luiz Carlos Trabuco carta branca para escolher os secretários da nova equipe econômica.",
                   "Indicação de Alckmin neutraliza desgaste da esquerda na segurança, mas já gera ciumeira no PT visando 2030."
-                ]
+                ],
+                "pagina_pdf": 2
               },
               {
                 "caderno": "Política · Pág. A8",
@@ -132638,7 +132902,8 @@
                 "pontos": [
                   "Andrei Rodrigues e o promotor Lincoln Gakiya são cotados para secretarias estratégicas sob o comando de Alckmin.",
                   "Orçamento inicial previsto para 2027 varia entre R$ 2,3 bilhões e R$ 4,5 bilhões após promulgação da PEC da Segurança."
-                ]
+                ],
+                "pagina_pdf": 8
               },
               {
                 "caderno": "Política · Pág. A10–A11",
@@ -132654,7 +132919,8 @@
                 "pontos": [
                   "Negativas com justificativa de sigilo alcançaram 44,3% dos pedidos barrados na LAI até novembro, dez pontos acima da gestão anterior.",
                   "Primeira Turma do STF manteve por unanimidade cancelamento de passaportes e proibição de saída do país de Flávio Bolsonaro."
-                ]
+                ],
+                "pagina_pdf": 10
               },
               {
                 "caderno": "Internacional · Pág. A12–A13",
@@ -132670,7 +132936,8 @@
                 "pontos": [
                   "Pedro Sánchez deixa liderança do PSOE e renuncia ao cargo de deputado após derrota na eleição legislativa espanhola.",
                   "PP e Vox divergem sobre conceito de 'remigração', política ambiental e relação com instituições da União Europeia."
-                ]
+                ],
+                "pagina_pdf": 13
               },
               {
                 "caderno": "Metrópole & Sustentabilidade · Pág. A14–A15",
@@ -132686,10 +132953,17 @@
                 "pontos": [
                   "Flávio Dino deu cinco dias para a União reforçar o combate ao fogo no Pará e no Maranhão com apoio militar e da Força Nacional.",
                   "Capital paulista teve 57 homicídios dolosos em outubro, mais que o dobro do registrado no mesmo mês de 2025."
-                ]
+                ],
+                "pagina_pdf": 14
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1f1CorrE_KBPwAyuYsuvzxgTnPhWlczyc/view"
+            "url_pdf": "https://drive.google.com/file/d/1f1CorrE_KBPwAyuYsuvzxgTnPhWlczyc/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/o-estado-de-s-paulo.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "O Globo",
@@ -132728,7 +133002,8 @@
                 "pontos": [
                   "Tripé central de Lula 4 combina Luiz Carlos Trabuco (Fazenda), Geraldo Alckmin (Segurança) e Camilo Santana (Casa Civil).",
                   "Alckmin e Camilo defendem aprovação de PEC reduzindo maioridade penal de 18 para 16 anos em crimes graves."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Política · Pág. 5",
@@ -132744,7 +133019,8 @@
                 "pontos": [
                   "MST contesta balanço de reforma agrária do terceiro mandato e pressiona por troca no comando do MDA.",
                   "Doze entidades da agricultura familiar divulgaram manifesto apoiando a manutenção de Fernanda Machiaveli no cargo."
-                ]
+                ],
+                "pagina_pdf": 5
               },
               {
                 "caderno": "Política · Pág. 8",
@@ -132760,7 +133036,8 @@
                 "pontos": [
                   "Relatório final da PF indicia 14 envolvidos por organização criminosa, violação de sigilo funcional, corrupção e lavagem.",
                   "Fachin informa que plenário do STF definirá ainda neste ano o relator definitivo dos processos envolvendo o Banco Master."
-                ]
+                ],
+                "pagina_pdf": 8
               },
               {
                 "caderno": "País & Meio Ambiente · Pág. 9–10",
@@ -132776,7 +133053,8 @@
                 "pontos": [
                   "Concentração de fumaça em Manaus ultrapassou em seis vezes o teto recomendado pela OMS, segundo decisão de Dino.",
                   "Poços de Caldas e Matias Barbosa decretaram emergência de 180 dias em Minas após transbordamentos e estragos."
-                ]
+                ],
+                "pagina_pdf": 9
               },
               {
                 "caderno": "Economia · Pág. 11–12",
@@ -132792,7 +133070,8 @@
                 "pontos": [
                   "Despesa com juros acumulada em 12 meses alcança R$ 1,216 trilhão (9,03% do PIB), elevando déficit nominal a 9,43%.",
                   "Boletim Focus já projeta expansão abaixo de 1% para a economia brasileira em 2027 sob juros elevados."
-                ]
+                ],
+                "pagina_pdf": 11
               },
               {
                 "caderno": "Opinião / Tecnologia · Pág. 3",
@@ -132808,10 +133087,17 @@
                 "pontos": [
                   "Mais de 40 procuradores-gerais estaduais nos EUA tentam impedir comercialização de históricos íntimos de usuários no leilão.",
                   "Estudos conjuntos da OpenAI e do MIT apontam que bots afetivos ampliam isolamento e dependência após alívio inicial."
-                ]
+                ],
+                "pagina_pdf": 4
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1fv_DAlUcOscGlAiMjOrB_U89UM3koBE0/view"
+            "url_pdf": "https://drive.google.com/file/d/1fv_DAlUcOscGlAiMjOrB_U89UM3koBE0/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/o-globo.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "Valor Econômico",
@@ -132850,7 +133136,8 @@
                 "pontos": [
                   "Diferença salarial média entre CLT e autônomo encolheu de R$ 720 na pré-pandemia para R$ 260 em 2026.",
                   "Ausência de reserva, juros elevados e custo da cesta básica impedem melhora da percepção de bem-estar entre empreendedores."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Contas Públicas · Pág. A6",
@@ -132866,7 +133153,8 @@
                 "pontos": [
                   "Juros nominais de R$ 1,007 trilhão entre janeiro e outubro batem recorde da série histórica iniciada em 2002.",
                   "Estudo do FGV Ibre propõe financiar investimentos verdes e resultado primário com revisão gradual do Repetro."
-                ]
+                ],
+                "pagina_pdf": 6
               },
               {
                 "caderno": "Empresas & Infraestrutura · Capa & B1",
@@ -132882,7 +133170,8 @@
                 "pontos": [
                   "Expectativa de mercado projeta reajuste de 15% a 20% para a Sabesp a partir de janeiro de 2027.",
                   "Tesouro paulista aportou R$ 8,7 bilhões em fundo destinado a compensar a empresa pelo teto de repasse ao usuário."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Poderes & Judiciário · Pág. A12",
@@ -132898,7 +133187,8 @@
                 "pontos": [
                   "Davi Alcolumbre sinaliza que Luis Felipe Salomão teria aprovação fluida no Senado ainda antes do fim da atual legislatura.",
                   "Movimentos negros cobram no Planalto nomeação de Edilene Lôbo como primeira mulher negra na história do STF."
-                ]
+                ],
+                "pagina_pdf": 12
               },
               {
                 "caderno": "Judiciário & Política · Pág. A13–A14",
@@ -132914,7 +133204,8 @@
                 "pontos": [
                   "Investigação que levou ao bloqueio de até R$ 6 bilhões de Willer Tomaz aponta perfil 'master' do senador em conta portuguesa.",
                   "Esperidião Amin prevê desgaste do atual ciclo de polarização ao se despedir após mais de cinco décadas de política."
-                ]
+                ],
+                "pagina_pdf": 13
               },
               {
                 "caderno": "Política Internacional · Pág. A15",
@@ -132930,10 +133221,17 @@
                 "pontos": [
                   "Programa do Vox rejeita o acordo comercial UE–Mercosul e defende preferência nacional sobre serviços e moradia.",
                   "Espanha abre calendário eleitoral europeu que levará França, Itália e Polônia às urnas nos próximos 12 meses."
-                ]
+                ],
+                "pagina_pdf": 15
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1NaynhFYPuqxhFsX6cw7MdBGyRdAJ27ls/view"
+            "url_pdf": "https://drive.google.com/file/d/1NaynhFYPuqxhFsX6cw7MdBGyRdAJ27ls/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/valor-economico.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "Financial Times",
@@ -132972,7 +133270,8 @@
                 "pontos": [
                   "PP e Vox alcançaram juntos 184 cadeiras no Parlamento espanhol, superando os 176 necessários para formar gabinete.",
                   "Abascal pressiona por pastas como Interior ou Defesa para executar agenda anti-imigração e cortes tributários."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Empresas & Mercados · Capa",
@@ -132988,7 +133287,8 @@
                 "pontos": [
                   "Prejuízo antes de impostos da construtora superará os £ 345 milhões previstos após deterioração súbita das vendas.",
                   "Companhia planeja emissão de novas ações no início de 2027 para reduzir dívida líquida acima de £ 800 milhões."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Reino Unido · Economia & Trabalho · Pág. 3",
@@ -133004,7 +133304,8 @@
                 "pontos": [
                   "Valor voluntário de referência calculado pela Living Wage Foundation supera o salário mínimo legal após reajustes recentes.",
                   "Redes como Marks & Spencer, Co-op e hospitais do NHS enfrentam pressão de custos para sustentar piso salarial ampliado."
-                ]
+                ],
+                "pagina_pdf": 3
               },
               {
                 "caderno": "Saúde & Tecnologia · Pág. 3",
@@ -133020,7 +133321,8 @@
                 "pontos": [
                   "Acordo envolve análise automatizada de mais de 11 milhões de registros hospitalares para identificar voluntários em estudos.",
                   "Setor de ensaios clínicos movimenta £ 7,4 bilhões na economia britânica e busca reverter perda de espaço internacional."
-                ]
+                ],
+                "pagina_pdf": 3
               },
               {
                 "caderno": "Mundo · Diplomacia · Pág. 4",
@@ -133036,7 +133338,8 @@
                 "pontos": [
                   "Marrocos e Kosovo formalizaram adesão à força internacional para Gaza enquanto ONU cobra entrada de governo tecnocrata.",
                   "Chanceler do Congo aponta que sanções americanas pressionam Kigali pelo apoio armado no leste rico em minerais críticos."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Ásia & Comércio Global · Pág. 8",
@@ -133052,10 +133355,17 @@
                 "pontos": [
                   "Licenças chinesas miram robôs articulados capazes de operar em missões militares de reconhecimento ou desarme.",
                   "Panamá une-se a EUA e Arábia Saudita contra cobrança obrigatória de carbono na Organização Marítima Internacional."
-                ]
+                ],
+                "pagina_pdf": 8
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1kGnKHtWvZH8UL2cZh6EJZ6NF44L72o0u/view"
+            "url_pdf": "https://drive.google.com/file/d/1kGnKHtWvZH8UL2cZh6EJZ6NF44L72o0u/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/financial-times.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "The Washington Post",
@@ -133094,7 +133404,8 @@
                 "pontos": [
                   "Crise imobiliária, denúncias contra aliados e acidentes ferroviários pesaram contra Sánchez apesar do crescimento do PIB.",
                   "França, Itália e Polônia enfrentarão urnas em 2027 sob risco de ruptura institucional nos orçamentos e comércio da UE."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Política Nacional · Capa & Pág. A6",
@@ -133110,7 +133421,8 @@
                 "pontos": [
                   "Juíza April Perry apura se Boutros ocultou pressão de Washington ou má conduta perante o grande júri em Chicago.",
                   "Mais de cem veteranos da procuradoria local denunciaram interferência política no caso contra manifestantes do ICE."
-                ]
+                ],
+                "pagina_pdf": 6
               },
               {
                 "caderno": "Congresso · Capa & Pág. A7",
@@ -133126,7 +133438,8 @@
                 "pontos": [
                   "Disputa entre Schumer e Van Hollen define estratégia da nova maioria democrata após triunfo nas midterms.",
                   "Van Hollen propõe reabrir debate sobre fim do filibuster e criação de opção pública de seguro de saúde."
-                ]
+                ],
+                "pagina_pdf": 7
               },
               {
                 "caderno": "Economia & Tecnologia · Capa & Pág. A10–A11",
@@ -133142,7 +133455,8 @@
                 "pontos": [
                   "Oferta de US$ 45,6 milhões multiplicou por quase dez vezes a avaliação imobiliária do terreno na Pensilvânia.",
                   "Projeto energético BAAJA em votação na Câmara enfrenta críticas por cortar exigências de proteção a sítios históricos."
-                ]
+                ],
+                "pagina_pdf": 10
               },
               {
                 "caderno": "Justiça & Clima · Pág. A2 & A7",
@@ -133158,7 +133472,8 @@
                 "pontos": [
                   "Execução militar de Nidal Hasan seria a primeira desde 1961 e fica suspensa ao menos até análise de petição em 2027.",
                   "Rio atmosférico sobre o sul da Califórnia gera alerta máximo para enxurradas e deslizamentos em cicatrizes de incêndios."
-                ]
+                ],
+                "pagina_pdf": 7
               },
               {
                 "caderno": "Mundo · Pág. A13 & A15",
@@ -133174,10 +133489,17 @@
                 "pontos": [
                   "Democratas no Congresso exigem esclarecimentos da SpaceX sobre uso iraniano do Starlink e cortes de sinal na Ucrânia.",
                   "Familiares de vítimas em Manila acompanham declaração de inocência de Rodrigo Duterte no início do processo em Haia."
-                ]
+                ],
+                "pagina_pdf": 15
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1dpB-AUm8opnA7VzepeOX1wNjdVVr-Cu2/view"
+            "url_pdf": "https://drive.google.com/file/d/1dpB-AUm8opnA7VzepeOX1wNjdVVr-Cu2/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/the-washington-post.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "The Guardian",
@@ -133216,7 +133538,8 @@
                 "pontos": [
                   "Novembro concentrou mais ataques cibernéticos assistidos por IA no Reino Unido do que o semestre anterior inteiro.",
                   "AISI alertou Downing Street que capacidade dos modelos pode superar instrumentos atuais de supervisão e controle."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Economia & Energia · Pág. 2",
@@ -133232,7 +133555,8 @@
                 "pontos": [
                   "Teto regulado pela Ofgem elevará conta típica anual de gás e luz para £ 2.166 em janeiro para 22 milhões de famílias.",
                   "Tesouro britânico distribuirá pagamento de £ 100 a 20 milhões de domicílios além de reduzir imposto sobre eletricidade."
-                ]
+                ],
+                "pagina_pdf": 2
               },
               {
                 "caderno": "Justiça & Sociedade · Pág. 2",
@@ -133248,7 +133572,8 @@
                 "pontos": [
                   "Ex-autoridade policial de Lancashire renunciou ao anonimato legal após absolvição do ator em tribunal de Londres.",
                   "Crítica mira perguntas de defesa apoiadas em mitos sobre comportamento de vítimas durante julgamentos criminais."
-                ]
+                ],
+                "pagina_pdf": 2
               },
               {
                 "caderno": "Clima & Tecnologia · Pág. 3",
@@ -133264,7 +133589,8 @@
                 "pontos": [
                   "Projeto Norwich Apex prevê investimento de £ 1,2 bilhão a menos de um quilômetro de pântano protegido em Norfolk.",
                   "Campanha Stop Dirty Data Centres critica impacto climático e consumo de energia da expansão de IA sem controle local."
-                ]
+                ],
+                "pagina_pdf": 3
               },
               {
                 "caderno": "Europa · Espanha · Pág. 4–5",
@@ -133280,7 +133606,8 @@
                 "pontos": [
                   "Sánchez anunciou saída imediata do comando do PSOE e do assento parlamentar após oito anos à frente da Espanha.",
                   "Coalizão da esquerda sofreu com divisão entre Frente Ampla e o Podemos, que não obteve nenhuma cadeira."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Mídia & Trabalho · Pág. 7–8",
@@ -133296,10 +133623,17 @@
                 "pontos": [
                   "Autoridades e ex-ministras cobram explicações do Channel 4 sobre mitigação de danos antes de veicular entrevistas com Edwards.",
                   "Aliança empresarial se organiza para blindar proteções do Equality Act de 2010 contra ameaças eleitorais da direita."
-                ]
+                ],
+                "pagina_pdf": 7
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1p75Kt4m3HjHPGbZ1P3gmM4rL0psbysEK/view"
+            "url_pdf": "https://drive.google.com/file/d/1p75Kt4m3HjHPGbZ1P3gmM4rL0psbysEK/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/the-guardian.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "The Times UK",
@@ -133338,7 +133672,8 @@
                 "pontos": [
                   "Testes obrigatórios de ortografia e gramática ao fim do primário passam a opcionais e dão lugar a avaliação oral.",
                   "Críticos temem queda de alfabetização comparável às reformas baseadas em competências aplicadas no País de Gales."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Política & Trabalho · Capa",
@@ -133354,7 +133689,8 @@
                 "pontos": [
                   "Tesouro recomenda teto de 2,3% a 2,4% e proíbe recursos adicionais para cobrir aumentos salariais nos ministérios.",
                   "Diferença frente à inflação de 3,6% projeta choque sindical diante de eventual escalada de preços ao consumidor."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Diplomacia & Segurança · Pág. 4",
@@ -133370,7 +133706,8 @@
                 "pontos": [
                   "Recusa chinesa em suspender imunidade diplomática impediu Polícia Metropolitana de interrogar suspeitos e periciar armas.",
                   "Deputados britânicos cobram expulsão dos funcionários envolvidos amparados pela Convenção de Viena."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Cultura & Justiça · Pág. 5",
@@ -133386,7 +133723,8 @@
                 "pontos": [
                   "Corte de Florença reduziu multa original de € 1 milhão para € 100 mil, mantendo condenação por ofensa cultural e uso sem licença.",
                   "Tradicional restaurante La Famiglia obteve vitória no conselho de Kensington & Chelsea para manter jardim noturno aberto."
-                ]
+                ],
+                "pagina_pdf": 5
               },
               {
                 "caderno": "Política & IA · Pág. 6",
@@ -133402,7 +133740,8 @@
                 "pontos": [
                   "Darren Jones projeta perda fiscal de £ 70 bilhões pela automação se o Reino Unido não capturar parcela do valor gerado pela IA.",
                   "Proposta recomenda exigir pagamento por uso ou participação societária para liberar acesso a bases públicas de saúde."
-                ]
+                ],
+                "pagina_pdf": 6
               },
               {
                 "caderno": "Justiça & Segurança · Pág. 7",
@@ -133418,10 +133757,17 @@
                 "pontos": [
                   "Dupla presa com auxílio de drone térmico escalou cano de esgoto em Norfolk para invadir quarto em Anmer Hall.",
                   "Justiça britânica remeteu a Old Bailey processo de homicídio envolvendo adolescente estudante de 16 anos em East Ham."
-                ]
+                ],
+                "pagina_pdf": 7
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1bhxY6VtrU7CINgBd0VSX_FOrCRRBu8Qe/view"
+            "url_pdf": "https://drive.google.com/file/d/1bhxY6VtrU7CINgBd0VSX_FOrCRRBu8Qe/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/the-times-uk.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "The New York Times",
@@ -133460,7 +133806,8 @@
                 "pontos": [
                   "Ações ucranianas no Báltico e em Benghazi ampliaram conflito marítimo para além do teatro tradicional do Mar Negro.",
                   "Zelensky admitiu à primeira-ministra italiana que ataque no Mediterrâneo foi conduzido sem aviso prévio a aliados."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Estados Unidos · Capa & Pág. 2",
@@ -133476,7 +133823,8 @@
                 "pontos": [
                   "Memórias de Bob Woodward expõem bastidores inéditos de entrevistas mantidas em arquivo desde a era Nixon.",
                   "Obituário traça a trajetória musical e as disputas legais de Mike Love na história dos Beach Boys."
-                ]
+                ],
+                "pagina_pdf": 2
               },
               {
                 "caderno": "Europa · Pág. 3",
@@ -133492,7 +133840,8 @@
                 "pontos": [
                   "Investigações oficiais registraram atuação de milícias de extrema direita em pelo menos dez cidades francesas e dez réus em julgamento.",
                   "Imagens de confronto em Montpellier abriram debate sobre postura das forças de segurança, embora Macron e Laurent Nuñez refutem conivência."
-                ]
+                ],
+                "pagina_pdf": 3
               },
               {
                 "caderno": "Estados Unidos · Política · Pág. 5",
@@ -133508,7 +133857,8 @@
                 "pontos": [
                   "Racha republicano opõe isolacionistas críticos da guerra com o Irã a defensores de postura militar ativa.",
                   "Declaração de Elon Musk se distanciando do rótulo MAGA acentua disputa entre potenciais pré-candidatos para 2028."
-                ]
+                ],
+                "pagina_pdf": 5
               },
               {
                 "caderno": "Educação & Ciência · Pág. 6",
@@ -133524,7 +133874,8 @@
                 "pontos": [
                   "Cancelamento de 75 vínculos e recuo em temas ambientais e raciais visou proteger financiamentos gerais do NIH.",
                   "Concessões silenciosas da reitoria em Chapel Hill provocaram ruptura de confiança entre corpo docente e administração."
-                ]
+                ],
+                "pagina_pdf": 6
               },
               {
                 "caderno": "Negócios & América Latina · Pág. 7–8",
@@ -133540,7 +133891,8 @@
                 "pontos": [
                   "Cota sem imposto de 50 mil híbridos e elétricos acelerou desembarque de marcas chinesas na Avenida Libertador em Buenos Aires.",
                   "Inflação de calçados nos EUA atingiu 2,1% em outubro sob impacto combinado de tarifas asiáticas e alta do petróleo."
-                ]
+                ],
+                "pagina_pdf": 7
               },
               {
                 "caderno": "África & Estados Unidos · Pág. 3",
@@ -133556,10 +133908,17 @@
                 "pontos": [
                   "Solicitantes rejeitados recorreram à Justiça após receberem vetos sem detalhamento motivados por perguntas sobre vínculos com grupos como Suidlanders.",
                   "Especialistas na África do Sul avaliam que Washington passou a filtrar sinais de radicalismo após já ter acolhido mais de 17 mil pessoas."
-                ]
+                ],
+                "pagina_pdf": 3
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1V62Xeu_MNySevfUvCvyM22AUsJV-cegt/view"
+            "url_pdf": "https://drive.google.com/file/d/1V62Xeu_MNySevfUvCvyM22AUsJV-cegt/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/the-new-york-times.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "Le Monde",
@@ -133598,7 +133957,8 @@
                 "pontos": [
                   "Fábrica alemã de Colônia não conseguiu viabilizar parceria industrial equivalente à planejada em Valência.",
                   "Acordo em curso na Espanha com a Geely simboliza avanço das alianças sino-europeias no setor elétrico."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "International · Oriente Médio",
@@ -133614,7 +133974,8 @@
                 "pontos": [
                   "Acordo une quatro legendas judaicas de oposição sob liderança centrista de Gadi Eisenkot.",
                   "Bloco pretende apresentar o novo gabinete rapidamente à votação de confiança na Knesset."
-                ]
+                ],
+                "pagina_pdf": 2
               },
               {
                 "caderno": "Société · Justiça & Política",
@@ -133630,7 +133991,8 @@
                 "pontos": [
                   "Buscas ocorreram no endereço profissional de Sarkozy na rue de Miromesnil na investigação francesa do Qatargate.",
                   "Inquérito examina negociações de bastidores ocorridas antes da escolha do Qatar como sede da Copa do Mundo."
-                ]
+                ],
+                "pagina_pdf": 3
               },
               {
                 "caderno": "Société · Mobilização Social",
@@ -133646,7 +134008,8 @@
                 "pontos": [
                   "Mobilização de 1º de dezembro marca o quarto dia de protestos sindicais do funcionalismo desde setembro.",
                   "Reivindicação central exige revisão das grades indiciárias e correção salarial contra perda de poder de compra."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Politique · Presidencial 2027",
@@ -133662,7 +134025,8 @@
                 "pontos": [
                   "Filiados do partido Os Ecologistas votam ratificação do acordo programático entre 10 e 13 de dezembro.",
                   "Pacto busca unificar esquerda radical e verdes antes do primeiro turno presidencial da primavera de 2027."
-                ]
+                ],
+                "pagina_pdf": 5
               },
               {
                 "caderno": "International · Tecnologia & Energia",
@@ -133678,10 +134042,17 @@
                 "pontos": [
                   "Estados Unidos detêm 40% da potência elétrica global de data centers frente a 20%–30% da China e 10% da Europa.",
                   "Energia limpa abundante e clima frio colocam países nórdicos em posição estratégica para hospedar computação de IA."
-                ]
+                ],
+                "pagina_pdf": 6
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/10vK-5BbE7HOtXdxXv35I7UlH2HC2mIfZ/view"
+            "url_pdf": "https://drive.google.com/file/d/10vK-5BbE7HOtXdxXv35I7UlH2HC2mIfZ/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-11-25/le-monde.pdf",
+              "data": "2026-11-25"
+            }
           }
         ],
         "leitura": [
@@ -135404,7 +135775,13 @@
                 "url_pdf": "https://drive.google.com/file/d/1y0cUZCJCWVTNte-NO9WcK5mHLmw70LaR/view"
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1uU8yubye28BuQKBogRn7cdn_qrzrNoDg/view"
+            "url_pdf": "https://drive.google.com/file/d/1uU8yubye28BuQKBogRn7cdn_qrzrNoDg/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/folha-de-s-paulo.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "O Estado de S. Paulo",
@@ -135635,7 +136012,13 @@
                 "url_pdf": "https://drive.google.com/file/d/1eNJj0sca42PMdqF3IDRm7pvRQJgRMKy2/view"
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1f1CorrE_KBPwAyuYsuvzxgTnPhWlczyc/view"
+            "url_pdf": "https://drive.google.com/file/d/1f1CorrE_KBPwAyuYsuvzxgTnPhWlczyc/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/o-estado-de-s-paulo.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "O Globo",
@@ -135844,7 +136227,13 @@
                 "url_pdf": "https://drive.google.com/file/d/1uRIoPQcQ1oN4fBQuQuXaLjZNboj7KXIj/view"
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1fv_DAlUcOscGlAiMjOrB_U89UM3koBE0/view"
+            "url_pdf": "https://drive.google.com/file/d/1fv_DAlUcOscGlAiMjOrB_U89UM3koBE0/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/o-globo.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "Valor Econômico",
@@ -136025,7 +136414,13 @@
                 "url_pdf": "https://drive.google.com/file/d/18tJAsRSqw2fzQoGJ6GWzt_4tMJsnfhEQ/view"
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1NaynhFYPuqxhFsX6cw7MdBGyRdAJ27ls/view"
+            "url_pdf": "https://drive.google.com/file/d/1NaynhFYPuqxhFsX6cw7MdBGyRdAJ27ls/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/valor-economico.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "The Washington Post",
@@ -136219,7 +136614,13 @@
                 "url_pdf": "https://drive.google.com/file/d/1gxrBS2qiREc94wG3kgwUsL2wEbChEjxv/view"
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1dpB-AUm8opnA7VzepeOX1wNjdVVr-Cu2/view"
+            "url_pdf": "https://drive.google.com/file/d/1dpB-AUm8opnA7VzepeOX1wNjdVVr-Cu2/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/the-washington-post.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "The Guardian",
@@ -136619,7 +137020,13 @@
                 "url_pdf": "https://drive.google.com/file/d/1PwzsFFm-Tl0MFZbd__piEP8723q4eJu5/view"
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1p75Kt4m3HjHPGbZ1P3gmM4rL0psbysEK/view"
+            "url_pdf": "https://drive.google.com/file/d/1p75Kt4m3HjHPGbZ1P3gmM4rL0psbysEK/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/the-guardian.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "The Times UK",
@@ -136977,7 +137384,13 @@
                 "url_pdf": "https://drive.google.com/file/d/1SbJr7uOc0DM47mIny5kU3RpXIayQST2X/view"
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1bhxY6VtrU7CINgBd0VSX_FOrCRRBu8Qe/view"
+            "url_pdf": "https://drive.google.com/file/d/1bhxY6VtrU7CINgBd0VSX_FOrCRRBu8Qe/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/the-times-uk.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "The New York Times",
@@ -137362,7 +137775,13 @@
                 "url_pdf": "https://drive.google.com/file/d/1nHbxzIU1zCYo2w4zSGZXj2htkAtV-Tij/view"
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1V62Xeu_MNySevfUvCvyM22AUsJV-cegt/view"
+            "url_pdf": "https://drive.google.com/file/d/1V62Xeu_MNySevfUvCvyM22AUsJV-cegt/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/the-new-york-times.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "Le Monde",
@@ -137402,14 +137821,16 @@
                 "pagina": "4",
                 "caderno": "Opinião & Análise",
                 "titulo": "Em Espanha, Sánchez ainda acredita num regresso No poder desde 2018, o primeiro-ministro recusa vislumbrar uma derrota nas eleições legislativas de 29 de novembro",
-                "tese": "MADRI (Reuters) - O correspondente Edro Sanchez frustrado por apostas arriscadas ou vitórias não comprovadas, o primeiro-ministro socialista espanhol ainda acredita nas suas chances de vitória, apesar das pesquisas que dão maioria parlamentar à direita ligada à extrema direita."
+                "tese": "MADRI (Reuters) - O correspondente Edro Sanchez frustrado por apostas arriscadas ou vitórias não comprovadas, o primeiro-ministro socialista espanhol ainda acredita nas suas chances de vitória, apesar das pesquisas que dão maioria parlamentar à direita ligada à extrema direita.",
+                "pagina_pdf": 4
               },
               {
                 "autor": "Artigo / Opinião · Le Monde",
                 "pagina": "4",
                 "caderno": "Opinião & Análise",
                 "titulo": "Imigração, tema polêmico na campanha eleitoral",
-                "tese": "Antes das eleições antecipadas de 29 de Novembro, os líderes de direita e de extrema-direita prometem regressos em massa de migrantes. BARCELONA - correspondência O tema da imigração está de volta na campanha eleitoral em Espanha, graças a uma nova crise migratória nas Ilhas Canárias."
+                "tese": "Antes das eleições antecipadas de 29 de Novembro, os líderes de direita e de extrema-direita prometem regressos em massa de migrantes. BARCELONA - correspondência O tema da imigração está de volta na campanha eleitoral em Espanha, graças a uma nova crise migratória nas Ilhas Canárias.",
+                "pagina_pdf": 4
               }
             ],
             "reportagens": [
@@ -137438,7 +137859,8 @@
                   "• “Le Monde” recolheu testemunhos de pais de estudantes do ensino secundário, pró ou anti-bloqueio, que acompanham os seus filhos durante dois meses.",
                   "• Eles relatam os seus receios pela escolaridade dos seus filhos ou pelo risco de violência, mas também expressam o seu orgulho em ver esta geração envolvida.",
                   "Jensen Huang, na sede da Nvidia, após ter sido reintegrado como CEO, em Santa Clara (Califórnia), no dia 23 de novembro."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Capa · Destaque",
@@ -137455,7 +137877,8 @@
                 ],
                 "pontos": [
                   "segunda-feira, pelo duplo ataque de drones navais, perpetrado na véspera, na zona marítima da cidade de Benghazi Vida pública Cautelosos, em apoio ou surpreendidos, os prefeitos."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Poder & Judiciário · Pág. 3",
@@ -137488,7 +137911,8 @@
                   "Em Novembro de 2010, foi lançada uma organização política, Ready for AOC.",
                   "Na Câmara dos Representantes, Yassamin An sari (Arizona) é um dos eleitos de esquerda que acredita nesta candidatura e a apoia sem demora.",
                   "“Isso reflete a imagem do país”, disse ela."
-                ]
+                ],
+                "pagina_pdf": 3
               },
               {
                 "caderno": "Destaque · Pág. 4",
@@ -137521,7 +137945,8 @@
                   "A uma semana das eleições legislativas antecipadas de 29 de novembro, que ele próprio convocou após a rejeição pelo Parlamento das suas propostas sobre habitação, ele aposta numa nova remontaaa.",
                   "Para o seu último domingo de campanha, 22 de novembro, Pedro Sánchez escolheu Múrcia.",
                   "Os dois campos travam ali uma batalha acirrada, a tal ponto que Alberto Nuñez Feijó, líder do PP e principal adversário de Pedro Sánchez, também se reuniu ali, quase ao mesmo tempo."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Destaque · Pág. 5",
@@ -137554,7 +137979,8 @@
                   "“Acampamos por mais de um ano”, lembra Feliz Arango, que passou 25 anos trabalhando com o libertino.",
                   "Dez anos depois da paz, este homem de aparência frágil, de 58 anos, ainda vive lá, tal como dois terços dos seus antigos camaradas de armas que chegaram ao mesmo tempo que ele.",
                   "Depende do subsídio de subsistência que o governo distribui aos ex-guerrilheiros necessitados."
-                ]
+                ],
+                "pagina_pdf": 5
               },
               {
                 "caderno": "Destaque · Pág. 6",
@@ -137587,7 +138013,8 @@
                   "Tropas do Corpo de África ou atingidas na costa do Golfo de Sirte.",
                   "A expulsão de inquilinos de países não ocidentais não constituiria, segundo os juízes, discriminação étnica.",
                   "os inquilinos despejados das suas casas aguardavam a decisão do Supremo Tribunal."
-                ]
+                ],
+                "pagina_pdf": 6
               },
               {
                 "caderno": "Mercado & Finanças · Pág. 7",
@@ -137620,7 +138047,8 @@
                   "Aqui, uma cidade costeira vê o mar ganhar terreno.",
                   "Lá, as casas estão rachando sob o efeito do encolhimento-intumescimento das argilas.",
                   "Em outros lugares, um vale teme inundações, um maciço florestal teme incêndios, uma metrópole teme ilhas de calor."
-                ]
+                ],
+                "pagina_pdf": 7
               },
               {
                 "caderno": "Destaque · Pág. 8",
@@ -137653,7 +138081,8 @@
                   "Isto é mais de dez vezes a concentração média da população francesa em geral (10,7 ng/m L).",
                   "Bernard Côme, 62 anos, passou toda a sua carreira na Arkema, no “vale da química” ao sul de Lyon.",
                   "“Inalei uma porcaria”, resume o jovem aposentado, que planeja realizar nos próximos dias uma ultrassonografia de rins e testículos."
-                ]
+                ],
+                "pagina_pdf": 8
               },
               {
                 "caderno": "Destaque · Pág. 9",
@@ -137676,10 +138105,17 @@
                   "*A ARCEP é a autoridade reguladora das comunicações electrónicas, dos correios e da distribuição de imprensa.",
                   "Não transformem este sucesso colectivo num fracasso nacional.",
                   "Não deixem que a exclusão digital divida a França novamente."
-                ]
+                ],
+                "pagina_pdf": 9
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/10vK-5BbE7HOtXdxXv35I7UlH2HC2mIfZ/view"
+            "url_pdf": "https://drive.google.com/file/d/10vK-5BbE7HOtXdxXv35I7UlH2HC2mIfZ/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-11-25/le-monde.pdf",
+              "data": "2026-11-25"
+            }
           }
         ],
         "leitura": [
@@ -139246,7 +139682,13 @@
                 "url_pdf": "https://drive.google.com/file/d/1y0cUZCJCWVTNte-NO9WcK5mHLmw70LaR/view"
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1uU8yubye28BuQKBogRn7cdn_qrzrNoDg/view"
+            "url_pdf": "https://drive.google.com/file/d/1uU8yubye28BuQKBogRn7cdn_qrzrNoDg/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/folha-de-s-paulo.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "O Estado de S. Paulo",
@@ -139477,7 +139919,13 @@
                 "url_pdf": "https://drive.google.com/file/d/1eNJj0sca42PMdqF3IDRm7pvRQJgRMKy2/view"
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1f1CorrE_KBPwAyuYsuvzxgTnPhWlczyc/view"
+            "url_pdf": "https://drive.google.com/file/d/1f1CorrE_KBPwAyuYsuvzxgTnPhWlczyc/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/o-estado-de-s-paulo.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "O Globo",
@@ -139686,7 +140134,13 @@
                 "url_pdf": "https://drive.google.com/file/d/1uRIoPQcQ1oN4fBQuQuXaLjZNboj7KXIj/view"
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1fv_DAlUcOscGlAiMjOrB_U89UM3koBE0/view"
+            "url_pdf": "https://drive.google.com/file/d/1fv_DAlUcOscGlAiMjOrB_U89UM3koBE0/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/o-globo.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "Valor Econômico",
@@ -139867,7 +140321,13 @@
                 "url_pdf": "https://drive.google.com/file/d/18tJAsRSqw2fzQoGJ6GWzt_4tMJsnfhEQ/view"
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1NaynhFYPuqxhFsX6cw7MdBGyRdAJ27ls/view"
+            "url_pdf": "https://drive.google.com/file/d/1NaynhFYPuqxhFsX6cw7MdBGyRdAJ27ls/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/valor-economico.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "The Washington Post",
@@ -140061,7 +140521,13 @@
                 "url_pdf": "https://drive.google.com/file/d/1gxrBS2qiREc94wG3kgwUsL2wEbChEjxv/view"
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1dpB-AUm8opnA7VzepeOX1wNjdVVr-Cu2/view"
+            "url_pdf": "https://drive.google.com/file/d/1dpB-AUm8opnA7VzepeOX1wNjdVVr-Cu2/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/the-washington-post.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "The Guardian",
@@ -140461,7 +140927,13 @@
                 "url_pdf": "https://drive.google.com/file/d/1PwzsFFm-Tl0MFZbd__piEP8723q4eJu5/view"
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1p75Kt4m3HjHPGbZ1P3gmM4rL0psbysEK/view"
+            "url_pdf": "https://drive.google.com/file/d/1p75Kt4m3HjHPGbZ1P3gmM4rL0psbysEK/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/the-guardian.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "The Times UK",
@@ -140819,7 +141291,13 @@
                 "url_pdf": "https://drive.google.com/file/d/1SbJr7uOc0DM47mIny5kU3RpXIayQST2X/view"
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1bhxY6VtrU7CINgBd0VSX_FOrCRRBu8Qe/view"
+            "url_pdf": "https://drive.google.com/file/d/1bhxY6VtrU7CINgBd0VSX_FOrCRRBu8Qe/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/the-times-uk.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "The New York Times",
@@ -141204,7 +141682,13 @@
                 "url_pdf": "https://drive.google.com/file/d/1nHbxzIU1zCYo2w4zSGZXj2htkAtV-Tij/view"
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1V62Xeu_MNySevfUvCvyM22AUsJV-cegt/view"
+            "url_pdf": "https://drive.google.com/file/d/1V62Xeu_MNySevfUvCvyM22AUsJV-cegt/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-01/the-new-york-times.pdf",
+              "data": "2026-12-01"
+            }
           },
           {
             "jornal": "Le Monde",
@@ -141244,14 +141728,16 @@
                 "pagina": "4",
                 "caderno": "Opinião & Análise",
                 "titulo": "Em Espanha, Sánchez ainda acredita num regresso No poder desde 2018, o primeiro-ministro recusa vislumbrar uma derrota nas eleições legislativas de 29 de novembro",
-                "tese": "MADRI (Reuters) - O correspondente Edro Sanchez frustrado por apostas arriscadas ou vitórias não comprovadas, o primeiro-ministro socialista espanhol ainda acredita nas suas chances de vitória, apesar das pesquisas que dão maioria parlamentar à direita ligada à extrema direita."
+                "tese": "MADRI (Reuters) - O correspondente Edro Sanchez frustrado por apostas arriscadas ou vitórias não comprovadas, o primeiro-ministro socialista espanhol ainda acredita nas suas chances de vitória, apesar das pesquisas que dão maioria parlamentar à direita ligada à extrema direita.",
+                "pagina_pdf": 4
               },
               {
                 "autor": "Artigo / Opinião · Le Monde",
                 "pagina": "4",
                 "caderno": "Opinião & Análise",
                 "titulo": "Imigração, tema polêmico na campanha eleitoral",
-                "tese": "Antes das eleições antecipadas de 29 de Novembro, os líderes de direita e de extrema-direita prometem regressos em massa de migrantes. BARCELONA - correspondência O tema da imigração está de volta na campanha eleitoral em Espanha, graças a uma nova crise migratória nas Ilhas Canárias."
+                "tese": "Antes das eleições antecipadas de 29 de Novembro, os líderes de direita e de extrema-direita prometem regressos em massa de migrantes. BARCELONA - correspondência O tema da imigração está de volta na campanha eleitoral em Espanha, graças a uma nova crise migratória nas Ilhas Canárias.",
+                "pagina_pdf": 4
               }
             ],
             "reportagens": [
@@ -141280,7 +141766,8 @@
                   "• “Le Monde” recolheu testemunhos de pais de estudantes do ensino secundário, pró ou anti-bloqueio, que acompanham os seus filhos durante dois meses.",
                   "• Eles relatam os seus receios pela escolaridade dos seus filhos ou pelo risco de violência, mas também expressam o seu orgulho em ver esta geração envolvida.",
                   "Jensen Huang, na sede da Nvidia, após ter sido reintegrado como CEO, em Santa Clara (Califórnia), no dia 23 de novembro."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Capa · Destaque",
@@ -141297,7 +141784,8 @@
                 ],
                 "pontos": [
                   "segunda-feira, pelo duplo ataque de drones navais, perpetrado na véspera, na zona marítima da cidade de Benghazi Vida pública Cautelosos, em apoio ou surpreendidos, os prefeitos."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Poder & Judiciário · Pág. 3",
@@ -141330,7 +141818,8 @@
                   "Em Novembro de 2010, foi lançada uma organização política, Ready for AOC.",
                   "Na Câmara dos Representantes, Yassamin An sari (Arizona) é um dos eleitos de esquerda que acredita nesta candidatura e a apoia sem demora.",
                   "“Isso reflete a imagem do país”, disse ela."
-                ]
+                ],
+                "pagina_pdf": 3
               },
               {
                 "caderno": "Destaque · Pág. 4",
@@ -141363,7 +141852,8 @@
                   "A uma semana das eleições legislativas antecipadas de 29 de novembro, que ele próprio convocou após a rejeição pelo Parlamento das suas propostas sobre habitação, ele aposta numa nova remontaaa.",
                   "Para o seu último domingo de campanha, 22 de novembro, Pedro Sánchez escolheu Múrcia.",
                   "Os dois campos travam ali uma batalha acirrada, a tal ponto que Alberto Nuñez Feijó, líder do PP e principal adversário de Pedro Sánchez, também se reuniu ali, quase ao mesmo tempo."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Destaque · Pág. 5",
@@ -141396,7 +141886,8 @@
                   "“Acampamos por mais de um ano”, lembra Feliz Arango, que passou 25 anos trabalhando com o libertino.",
                   "Dez anos depois da paz, este homem de aparência frágil, de 58 anos, ainda vive lá, tal como dois terços dos seus antigos camaradas de armas que chegaram ao mesmo tempo que ele.",
                   "Depende do subsídio de subsistência que o governo distribui aos ex-guerrilheiros necessitados."
-                ]
+                ],
+                "pagina_pdf": 5
               },
               {
                 "caderno": "Destaque · Pág. 6",
@@ -141429,7 +141920,8 @@
                   "Tropas do Corpo de África ou atingidas na costa do Golfo de Sirte.",
                   "A expulsão de inquilinos de países não ocidentais não constituiria, segundo os juízes, discriminação étnica.",
                   "os inquilinos despejados das suas casas aguardavam a decisão do Supremo Tribunal."
-                ]
+                ],
+                "pagina_pdf": 6
               },
               {
                 "caderno": "Mercado & Finanças · Pág. 7",
@@ -141462,7 +141954,8 @@
                   "Aqui, uma cidade costeira vê o mar ganhar terreno.",
                   "Lá, as casas estão rachando sob o efeito do encolhimento-intumescimento das argilas.",
                   "Em outros lugares, um vale teme inundações, um maciço florestal teme incêndios, uma metrópole teme ilhas de calor."
-                ]
+                ],
+                "pagina_pdf": 7
               },
               {
                 "caderno": "Destaque · Pág. 8",
@@ -141495,7 +141988,8 @@
                   "Isto é mais de dez vezes a concentração média da população francesa em geral (10,7 ng/m L).",
                   "Bernard Côme, 62 anos, passou toda a sua carreira na Arkema, no “vale da química” ao sul de Lyon.",
                   "“Inalei uma porcaria”, resume o jovem aposentado, que planeja realizar nos próximos dias uma ultrassonografia de rins e testículos."
-                ]
+                ],
+                "pagina_pdf": 8
               },
               {
                 "caderno": "Destaque · Pág. 9",
@@ -141518,10 +142012,17 @@
                   "*A ARCEP é a autoridade reguladora das comunicações electrónicas, dos correios e da distribuição de imprensa.",
                   "Não transformem este sucesso colectivo num fracasso nacional.",
                   "Não deixem que a exclusão digital divida a França novamente."
-                ]
+                ],
+                "pagina_pdf": 9
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/10vK-5BbE7HOtXdxXv35I7UlH2HC2mIfZ/view"
+            "url_pdf": "https://drive.google.com/file/d/10vK-5BbE7HOtXdxXv35I7UlH2HC2mIfZ/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-11-25/le-monde.pdf",
+              "data": "2026-11-25"
+            }
           }
         ],
         "leitura": [

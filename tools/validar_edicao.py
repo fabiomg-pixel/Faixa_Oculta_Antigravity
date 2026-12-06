@@ -84,6 +84,8 @@ def _coletar_capas_e_pdfs(obj, caminho="", capas=None, pdfs=None):
         pdfs = []
 
     if isinstance(obj, dict):
+        if obj.get("repo") == "fabiomg-pixel/faixa-oculta-estado" and caminho.endswith(".pdf_privado"):
+            return capas, pdfs
         for k, v in obj.items():
             sub_path = f"{caminho}.{k}" if caminho else k
             if isinstance(v, str):
