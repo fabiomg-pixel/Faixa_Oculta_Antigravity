@@ -781,9 +781,11 @@ def main():
         if rn:
             mapa_final[rn] = p
 
-    # Injetar/atualizar as essenciais mantendo url_pdf privado se alguma edição anterior ou atual tiver
+    # Injetar/atualizar as essenciais mantendo edições com PDF real privado já vinculadas
     for rn, p_ess in mapa_essenciais.items():
         ant = mapa_final.get(rn) or {}
+        if ant.get("pdf_privado") and len(ant.get("reportagens") or []) >= 3:
+            continue
         if not p_ess.get("url_pdf") and ant.get("url_pdf"):
             p_ess["url_pdf"] = ant["url_pdf"]
         mapa_final[rn] = p_ess

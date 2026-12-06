@@ -166,6 +166,8 @@ def compactar_hoje_para_boot(dia_id, dia_obj):
             f.pop("texto_integral", None)
             f.pop("pontos", None)
             f.pop("citacao", None)
+            f.pop("enfoque", None)
+            f.pop("acesso", None)
 
     if isinstance(d.get("jornais"), dict):
         j = d["jornais"]
@@ -196,6 +198,15 @@ def compactar_hoje_para_boot(dia_id, dia_obj):
             m["reportagens"] = reps_compactas
         for dst in j.get("destaques", []):
             dst.pop("texto_completo", None)
+            dst.pop("como_noticiaram", None)
+            dst.pop("divergencias", None)
+            dst.pop("analise", None)
+            dst.pop("fontes", None)
+            dst.pop("pontos", None)
+            if isinstance(dst.get("resumo"), str) and len(dst["resumo"]) > 240:
+                dst["resumo"] = dst["resumo"][:237] + "..."
+            if isinstance(dst.get("texto"), str) and len(dst["texto"]) > 240:
+                dst["texto"] = dst["texto"][:237] + "..."
         j["leitura"] = []
 
     return d
