@@ -598,8 +598,25 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
         tamanho_boot = os.path.getsize(boot_path)
 
     if tamanho_boot > 148 * 1024 and isinstance(boot_obj["hoje_inicial"].get("jornais"), dict):
-        for dst in boot_obj["hoje_inicial"]["jornais"].get("destaques", []):
+        jornais_boot = boot_obj["hoje_inicial"]["jornais"]
+        for dst in jornais_boot.get("destaques", []):
             dst.pop("por_que_importa", None)
+        for m in jornais_boot.get("manchetes", []):
+            m.pop("cadernos_lidos", None)
+            m.pop("metodo_extracao", None)
+            m.pop("total_paginas", None)
+            m.pop("resumo_edicao", None)
+        with open(boot_path, "w", encoding="utf-8") as f:
+            json.dump(boot_obj, f, ensure_ascii=False, separators=(",", ":"))
+        tamanho_boot = os.path.getsize(boot_path)
+
+    if tamanho_boot > 148 * 1024:
+        for idx_d, d_meta in enumerate(boot_obj.get("dias_index") or []):
+            if idx_d >= 3:
+                d_meta.pop("titulo", None)
+        pl_boot = (boot_obj.get("agenda") or {}).get("atual", {}).get("playlists", {})
+        if isinstance(pl_boot.get("anteriores"), list) and len(pl_boot["anteriores"]) > 2:
+            pl_boot["anteriores"] = pl_boot["anteriores"][-2:]
         with open(boot_path, "w", encoding="utf-8") as f:
             json.dump(boot_obj, f, ensure_ascii=False, separators=(",", ":"))
         tamanho_boot = os.path.getsize(boot_path)

@@ -8,7 +8,8 @@ Uso:
     python3 tools/gerar_audio_boletim.py [--dia YYYY-MM-DD] [--voz pt-BR-AntonioNeural]
 """
 
-import argparse, json, os, re, subprocess, sys
+import argparse, glob, json, os, re, subprocess, sys, time
+from concurrent.futures import ThreadPoolExecutor
 
 MESES = {
     "01": "janeiro", "02": "fevereiro", "03": "março", "04": "abril",
@@ -100,89 +101,119 @@ def obter_duracao(audio_path):
         pass
     return "5:00"
 
+def _sintetizar_bloco(idx_b, b_str, saida_mp3, edge_tts_bin, voz):
+    """Sintetiza um bloco de texto via edge-tts (com retries) ou fallback macOS say+ffmpeg."""
+    b_txt = f"{saida_mp3}.part{idx_b}.txt"
+    b_mp3 = f"{saida_mp3}.part{idx_b}.mp3"
+    b_aiff = f"{saida_mp3}.part{idx_b}.aiff"
+    with open(b_txt, "w", encoding="utf-8") as fb:
+        fb.write(b_str)
+
+    try:
+        if edge_tts_bin:
+            for tentativa in range(3):
+                if os.path.exists(b_mp3):
+                    os.remove(b_mp3)
+                try:
+                    rb = subprocess.run(
+                        [edge_tts_bin, "--voice", voz, "--rate=+3%", "--file", b_txt, "--write-media", b_mp3],
+                        capture_output=True,
+                        timeout=120,
+                    )
+                    if rb.returncode == 0 and os.path.exists(b_mp3) and os.path.getsize(b_mp3) > 2000:
+                        return b_mp3
+                except Exception:
+                    pass
+                if tentativa < 2:
+                    time.sleep(2)
+
+        if sys.platform == "darwin":
+            if os.path.exists(b_mp3):
+                os.remove(b_mp3)
+            try:
+                r1 = subprocess.run(
+                    ["say", "-v", "Luciana", "-o", b_aiff, "-f", b_txt],
+                    capture_output=True,
+                    timeout=90,
+                )
+                if r1.returncode == 0 and os.path.exists(b_aiff):
+                    r2 = subprocess.run(
+                        ["ffmpeg", "-y", "-i", b_aiff, "-codec:a", "libmp3lame", "-b:a", "48k", "-ac", "1", b_mp3],
+                        capture_output=True,
+                        timeout=60,
+                    )
+                    if r2.returncode == 0 and os.path.exists(b_mp3) and os.path.getsize(b_mp3) > 2000:
+                        return b_mp3
+            except Exception:
+                pass
+        return None
+    finally:
+        for tmp_p in (b_txt, b_aiff):
+            if os.path.exists(tmp_p):
+                os.remove(tmp_p)
+
+
 def gerar_audio(roteiro_txt, saida_mp3, voz="pt-BR-AntonioNeural"):
     os.makedirs(os.path.dirname(os.path.abspath(saida_mp3)), exist_ok=True)
     tmp_txt = saida_mp3 + ".txt"
+    tmp_aiff = saida_mp3 + ".aiff"
     with open(tmp_txt, "w", encoding="utf-8") as f:
         f.write(roteiro_txt)
-        
-    # Tentativa 1: edge-tts
+
     edge_tts_bin = None
     for b in ["edge-tts", "/Library/Frameworks/Python.framework/Versions/3.14/bin/edge-tts", "/opt/homebrew/bin/edge-tts", "/usr/local/bin/edge-tts"]:
         if os.path.exists(b) or subprocess.run(["which", b], capture_output=True).returncode == 0:
             edge_tts_bin = b
             break
-            
-    if edge_tts_bin:
-        print(f"Gerando áudio em blocos com {edge_tts_bin} (voz: {voz})...")
-        blocos_txt = []
-        atual = []
-        tam_atual = 0
-        for par in roteiro_txt.split("\n\n"):
-            par = par.strip()
-            if not par:
-                continue
-            if tam_atual + len(par) > 3500 and atual:
-                blocos_txt.append("\n\n".join(atual))
-                atual = [par]
-                tam_atual = len(par)
-            else:
-                atual.append(par)
-                tam_atual += len(par)
-        if atual:
+
+    blocos_txt = []
+    atual = []
+    tam_atual = 0
+    for par in roteiro_txt.split("\n\n"):
+        par = par.strip()
+        if not par:
+            continue
+        if tam_atual + len(par) > 3500 and atual:
             blocos_txt.append("\n\n".join(atual))
+            atual = [par]
+            tam_atual = len(par)
+        else:
+            atual.append(par)
+            tam_atual += len(par)
+    if atual:
+        blocos_txt.append("\n\n".join(atual))
 
-        partes_mp3 = []
-        ok_blocos = True
-        for idx_b, b_str in enumerate(blocos_txt):
-            b_txt = f"{saida_mp3}.part{idx_b}.txt"
-            b_mp3 = f"{saida_mp3}.part{idx_b}.mp3"
-            with open(b_txt, "w", encoding="utf-8") as fb:
-                fb.write(b_str)
-            try:
-                rb = subprocess.run(
-                    [edge_tts_bin, "--voice", voz, "--rate=+3%", "--file", b_txt, "--write-media", b_mp3],
-                    capture_output=True, timeout=120
+    try:
+        if edge_tts_bin:
+            print(f"Gerando áudio em {len(blocos_txt)} blocos com {edge_tts_bin} (voz: {voz})...")
+        elif sys.platform == "darwin":
+            print(f"Gerando áudio em {len(blocos_txt)} blocos via macOS say (Luciana)...")
+        else:
+            return False
+
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            partes_mp3 = list(
+                pool.map(
+                    lambda item: _sintetizar_bloco(item[0], item[1], saida_mp3, edge_tts_bin, voz),
+                    enumerate(blocos_txt),
                 )
-                if rb.returncode == 0 and os.path.exists(b_mp3) and os.path.getsize(b_mp3) > 2000:
-                    partes_mp3.append(b_mp3)
-                else:
-                    ok_blocos = False
-                    break
-            except Exception:
-                ok_blocos = False
-                break
-            finally:
-                if os.path.exists(b_txt):
-                    os.remove(b_txt)
+            )
 
-        if ok_blocos and partes_mp3:
+        if partes_mp3 and all(p and os.path.exists(p) for p in partes_mp3):
             with open(saida_mp3, "wb") as fout:
                 for p_mp3 in partes_mp3:
                     with open(p_mp3, "rb") as fin:
                         fout.write(fin.read())
-                    os.remove(p_mp3)
-            if os.path.exists(tmp_txt):
-                os.remove(tmp_txt)
-            return True
-        for p_mp3 in partes_mp3:
-            if os.path.exists(p_mp3):
-                os.remove(p_mp3)
-
-    # Tentativa 2: macOS say + ffmpeg
-    if sys.platform == "darwin":
-        print("Fallback: Gerando áudio via macOS say (Luciana)...")
-        tmp_aiff = saida_mp3 + ".aiff"
-        r1 = subprocess.run(["say", "-v", "Luciana", "-o", tmp_aiff, "-f", tmp_txt])
-        if r1.returncode == 0 and os.path.exists(tmp_aiff):
-            r2 = subprocess.run(["ffmpeg", "-y", "-i", tmp_aiff, "-codec:a", "libmp3lame", "-b:a", "32k", "-ac", "1", saida_mp3], capture_output=True)
-            if os.path.exists(tmp_aiff): os.remove(tmp_aiff)
-            if r2.returncode == 0 and os.path.exists(saida_mp3):
-                if os.path.exists(tmp_txt): os.remove(tmp_txt)
-                return True
-                
-    if os.path.exists(tmp_txt): os.remove(tmp_txt)
-    return False
+            return os.path.exists(saida_mp3) and os.path.getsize(saida_mp3) > 5000
+        return False
+    finally:
+        for pat in (f"{saida_mp3}.part*.txt", f"{saida_mp3}.part*.mp3", f"{saida_mp3}.part*.aiff"):
+            for tmp_p in glob.glob(pat):
+                if os.path.exists(tmp_p):
+                    os.remove(tmp_p)
+        for tmp_p in (tmp_txt, tmp_aiff):
+            if os.path.exists(tmp_p):
+                os.remove(tmp_p)
 
 def main():
     parser = argparse.ArgumentParser(description="Gera áudio do boletim diário")
