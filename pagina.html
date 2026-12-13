@@ -801,6 +801,12 @@ dialog.texto.ida-dlg { width: min(640px, calc(100% - 24px)); }
 .mel-painel-sec p { margin: 0 0 8px; font-size: 15px; line-height: 1.62; }
 .mel-painel-sec p:last-child { margin-bottom: 0; }
 .mel-guia-ul { margin: 0; padding-left: 18px; display: grid; gap: 7px; font-size: 14.5px; line-height: 1.55; }
+.mel-gen-bar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: -10px 0 18px; }
+.mel-gen-sec { margin: 0 0 28px; }
+.mel-gen-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 14px; margin: 0 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+.mel-gen-head h3 { margin: 0; font-size: 20px; line-height: 1.2; }
+.mel-gen-ref { font: 500 11px/1.4 var(--f-mono); color: var(--muted); }
+.mel-gen-ref b { color: var(--sec); }
 .lt-colunistas-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 12px 0 22px; }
 .lt-col-card { padding: 12px 14px; background: var(--lt-card, var(--card)); border: 1px solid var(--lt-rule, var(--rule)); border-left: 3px solid var(--anil, #2F4F6F); }
 .lt-col-card h5 { margin: 4px 0 6px; font-size: 15px; line-height: 1.25; }
@@ -1659,7 +1665,7 @@ dialog.texto.convite-dlg {
     },
   };
   const COLS_REV = ["cine_edicoes", "cine_itens", "cine_guias", "livro_edicoes", "livro_itens", "livro_guias", "leituras"];
-  const S = { db: null, uid: null, versao: "", edicoes: [], itens: [], guias: [], semanas: [], cultura: [], dias: [], cine_edicoes: [], cine_itens: [], cine_guias: [], livro_edicoes: [], livro_itens: [], livro_guias: [], leituras: [], arquivoIndex: null, melhores: null, melTipo: "todos", melFonte: "todas", selRev: {}, agenda: null, agQuando: "mes", agOnde: "todos", agTipo: "todos", agQ: "", agAbertos: {}, agRasc: {}, agNota: null, agDispOpen: false, agInfo: {}, agPlInfo: false, agArtistas: {}, agArtistasYT: {}, comentarios: {}, marcasEm: {}, idasMod: {}, idasDel: {}, notasNovas: [], fIda: { ano: String(new Date().getFullYear()), tipo: "todos" }, notaMsg: "", loaded: {}, marcas: {}, sel: null, selSem: null, selDia: null, aba: "hoje", filtro: "tudo", podeMarcar: false, falhou: false, noticiasSalvas: {}, filtroSalvas: false };
+  const S = { db: null, uid: null, versao: "", edicoes: [], itens: [], guias: [], semanas: [], cultura: [], dias: [], cine_edicoes: [], cine_itens: [], cine_guias: [], livro_edicoes: [], livro_itens: [], livro_guias: [], leituras: [], arquivoIndex: null, melhores: null, melTipo: "todos", melGenero: "todos", melFonte: "todas", selRev: {}, agenda: null, agQuando: "mes", agOnde: "todos", agTipo: "todos", agQ: "", agAbertos: {}, agRasc: {}, agNota: null, agDispOpen: false, agInfo: {}, agPlInfo: false, agArtistas: {}, agArtistasYT: {}, comentarios: {}, marcasEm: {}, idasMod: {}, idasDel: {}, notasNovas: [], fIda: { ano: String(new Date().getFullYear()), tipo: "todos" }, notaMsg: "", loaded: {}, marcas: {}, sel: null, selSem: null, selDia: null, aba: "hoje", filtro: "tudo", podeMarcar: false, falhou: false, noticiasSalvas: {}, filtroSalvas: false };
   const ABAS = [["hoje", "hoje"], ["noticias", "semana"], ["musica", "música"], ["filmes", "filmes"], ["livros", "livros"], ["melhores", "melhores 2026"], ["agenda", "agenda"], ["arquivo", "arquivo"]];
   const DSEM = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
 
@@ -5656,24 +5662,97 @@ dialog.texto.convite-dlg {
     }
     const dados = S.melhores;
     const todos = arr(dados.itens);
+    const generosLivros = arr(dados.generos_livros);
     const nLiv = todos.filter((x) => x.tipo === "livro").length;
     const nFil = todos.filter((x) => x.tipo === "filme").length;
     const nDis = todos.filter((x) => x.tipo === "disco").length;
 
-    const fontesUnicas = Array.from(new Set(todos.flatMap((x) => arr(x.listas).map((l) => str(l.veiculo)).filter(Boolean)))).sort();
+    const baseTipo = S.melTipo === "todos" ? todos : todos.filter((x) => x.tipo === S.melTipo);
+    const fontesUnicas = Array.from(new Set(baseTipo.flatMap((x) => arr(x.listas).map((l) => str(l.veiculo)).filter(Boolean)))).sort();
+    if (S.melFonte !== "todas" && !fontesUnicas.includes(S.melFonte)) S.melFonte = "todas";
+
     const filtrados = todos.filter((x) => {
       if (S.melTipo !== "todos" && x.tipo !== S.melTipo) return false;
+      if (S.melTipo === "livro" && S.melGenero !== "todos" && x.genero_cat !== S.melGenero) return false;
       if (S.melFonte !== "todas" && !arr(x.listas).some((l) => str(l.veiculo) === S.melFonte)) return false;
       return true;
     });
 
-    const capasBanner = todos.slice(0, 16).map((x) => ({ a: { capa: x.capa, album: x.titulo } }));
+    const capasMix = [
+      ...todos.filter((x) => x.tipo === "livro").slice(0, 6),
+      ...todos.filter((x) => x.tipo === "filme").slice(0, 5),
+      ...todos.filter((x) => x.tipo === "disco").slice(0, 5),
+    ];
+    const capasBanner = (capasMix.length ? capasMix : todos.slice(0, 16)).map((x) => ({ a: { capa: x.capa, album: x.titulo } }));
     const tipos = [
       ["todos", `Todos (${todos.length})`],
       ["livro", `📚 Livros (${nLiv})`],
       ["filme", `🎬 Filmes (${nFil})`],
       ["disco", `🎵 Música (${nDis})`],
     ];
+
+    const cardMelhor = (it) => {
+      const isDisco = it.tipo === "disco";
+      const isFilme = it.tipo === "filme";
+      const isLivro = it.tipo === "livro";
+      const rotMarcas = isDisco ? ["Quero ouvir", "Ouvi"] : isFilme ? ["Quero ver", "Vi"] : ["Quero ler", "Li"];
+      const capaSrc = safeUrl(it.capa);
+      const edtLabel = isLivro && it.genero_nome ? it.genero_nome : (isDisco ? "música" : isFilme ? "cinema" : "livros");
+      return h("article", { class: "mel-card", onclick: () => abrirPainelMelhor(it) },
+        h("div", { class: "mel-card-top" },
+          capaSrc ? h("img", { src: capaSrc, alt: `Capa de ${str(it.titulo)}`, class: `mel-capa ${isDisco ? "quad" : "vert"}`, loading: "lazy", decoding: "async" }) : null,
+          h("div", { style: "flex:1;min-width:0;" },
+            h("span", { class: "edt" }, edtLabel),
+            h("h3", { style: "margin:3px 0 4px;font-size:18px;line-height:1.2;" }, str(it.titulo)),
+            h("div", { class: "mono", style: "font-size:11.5px;color:var(--muted);" }, [it.autor, it.pais].filter(Boolean).join(" · ")),
+            it.genero ? h("div", { class: "mono", style: "font-size:11px;color:var(--muted);margin-top:2px;" }, str(it.genero)) : null
+          )
+        ),
+        h("div", { class: "mel-badges" }, arr(it.listas).map((l) => h("span", { class: "mel-badge" }, h("b", null, str(l.veiculo)), l.destaque ? ` · ${str(l.destaque)}` : ""))),
+        h("p", { class: "mel-chamada" }, str(it.chamada)),
+        h("div", { style: "margin-top:auto;padding-top:8px;border-top:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;", onclick: (e) => e.stopPropagation() },
+          h("button", { type: "button", class: "ler", onclick: () => abrirPainelMelhor(it) }, "📖 Abrir painel de apreciação"),
+          h("div", { class: "acts" }, marcas(it.id, rotMarcas))
+        )
+      );
+    };
+
+    const ehLivrosComGeneros = S.melTipo === "livro" && generosLivros.length > 0;
+    const genSel = ehLivrosComGeneros && S.melGenero !== "todos" ? generosLivros.find((g) => g.id === S.melGenero) : null;
+
+    let corpo;
+    if (ehLivrosComGeneros && S.melGenero === "todos" && S.melFonte === "todas" && filtrados.length) {
+      const secoes = [];
+      for (const g of generosLivros) {
+        const sub = filtrados.filter((x) => x.genero_cat === g.id);
+        if (!sub.length) continue;
+        secoes.push(h("div", { class: "mel-gen-sec" },
+          h("div", { class: "mel-gen-head" },
+            h("h3", null, `${g.nome} (${sub.length})`),
+            arr(g.referencias_prioritarias).length ? h("div", { class: "mel-gen-ref" },
+              h("b", null, "Prioridade: "),
+              g.referencias_prioritarias.join(" · ")) : null),
+          h("div", { class: "mel-grid" }, sub.map(cardMelhor))
+        ));
+      }
+      const outros = filtrados.filter((x) => !generosLivros.some((g) => g.id === x.genero_cat));
+      if (outros.length) {
+        secoes.push(h("div", { class: "mel-gen-sec" },
+          h("div", { class: "mel-gen-head" }, h("h3", null, `Outros (${outros.length})`)),
+          h("div", { class: "mel-grid" }, outros.map(cardMelhor))
+        ));
+      }
+      corpo = secoes;
+    } else if (filtrados.length) {
+      corpo = [
+        genSel && arr(genSel.referencias_prioritarias).length ? h("div", { class: "mel-gen-ref", style: "margin: -4px 0 14px;" },
+          h("b", null, `Referências prioritárias (${genSel.nome}): `),
+          genSel.referencias_prioritarias.join(" · ")) : null,
+        h("div", { class: "mel-grid" }, filtrados.map(cardMelhor)),
+      ];
+    } else {
+      corpo = [h("p", { class: "mono", style: "color:var(--muted);" }, "Nenhuma obra encontrada para este filtro.")];
+    }
 
     return [
       banner({
@@ -5683,14 +5762,14 @@ dialog.texto.convite-dlg {
         capas: capasBanner,
         toc: [],
         quadrado: false,
-        stats: `${nLiv} livros · ${nFil} filmes · ${nDis} discos · painéis de apreciação`,
+        stats: `${nLiv} livros por gênero · ${nFil} filmes · ${nDis} discos · painéis de apreciação`,
       }),
       h("section", { class: "wrap secao", style: "padding-top:14px;" },
         h("p", { style: "max-width:74ch;color:var(--muted);margin:0 0 12px;line-height:1.58;" }, str(dados.subtitulo)),
         h("div", { class: "mel-bar" },
           h("div", { class: "mel-filtros" }, tipos.map(([k, rot]) => h("button", {
             class: "chip", type: "button", "aria-pressed": String(S.melTipo === k),
-            onclick: () => { S.melTipo = k; render(); }
+            onclick: () => { S.melTipo = k; S.melFonte = "todas"; if (k !== "livro") S.melGenero = "todos"; render(); }
           }, rot))),
           h("div", { style: "display:flex;align-items:center;gap:8px;flex-wrap:wrap;" },
             h("label", { class: "mono", for: "mel-fonte-sel", style: "font-size:11px;color:var(--muted);" }, "Lista:"),
@@ -5706,29 +5785,20 @@ dialog.texto.convite-dlg {
             })()
           )
         ),
-        filtrados.length ? h("div", { class: "mel-grid" }, filtrados.map((it) => {
-          const isDisco = it.tipo === "disco";
-          const isFilme = it.tipo === "filme";
-          const rotMarcas = isDisco ? ["Quero ouvir", "Ouvi"] : isFilme ? ["Quero ver", "Vi"] : ["Quero ler", "Li"];
-          const capaSrc = safeUrl(it.capa);
-          return h("article", { class: "mel-card", onclick: () => abrirPainelMelhor(it) },
-            h("div", { class: "mel-card-top" },
-              capaSrc ? h("img", { src: capaSrc, alt: `Capa de ${str(it.titulo)}`, class: `mel-capa ${isDisco ? "quad" : "vert"}`, loading: "lazy", decoding: "async" }) : null,
-              h("div", { style: "flex:1;min-width:0;" },
-                h("span", { class: "edt" }, isDisco ? "música" : isFilme ? "cinema" : "livros"),
-                h("h3", { style: "margin:3px 0 4px;font-size:18px;line-height:1.2;" }, str(it.titulo)),
-                h("div", { class: "mono", style: "font-size:11.5px;color:var(--muted);" }, [it.autor, it.pais].filter(Boolean).join(" · ")),
-                it.genero ? h("div", { class: "mono", style: "font-size:11px;color:var(--muted);margin-top:2px;" }, str(it.genero)) : null
-              )
-            ),
-            h("div", { class: "mel-badges" }, arr(it.listas).map((l) => h("span", { class: "mel-badge" }, h("b", null, str(l.veiculo)), l.destaque ? ` · ${str(l.destaque)}` : ""))),
-            h("p", { class: "mel-chamada" }, str(it.chamada)),
-            h("div", { style: "margin-top:auto;padding-top:8px;border-top:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;", onclick: (e) => e.stopPropagation() },
-              h("button", { type: "button", class: "ler", onclick: () => abrirPainelMelhor(it) }, "📖 Abrir painel de apreciação"),
-              h("div", { class: "acts" }, marcas(it.id, rotMarcas))
-            )
-          );
-        })) : h("p", { class: "mono", style: "color:var(--muted);" }, "Nenhuma obra encontrada para este filtro.")
+        ehLivrosComGeneros ? h("div", { class: "mel-gen-bar" },
+          h("button", {
+            class: "chip", type: "button", "aria-pressed": String(S.melGenero === "todos"),
+            onclick: () => { S.melGenero = "todos"; render(); }
+          }, `Todos os gêneros (${nLiv})`),
+          generosLivros.map((g) => {
+            const cnt = todos.filter((x) => x.tipo === "livro" && x.genero_cat === g.id).length;
+            return h("button", {
+              class: "chip", type: "button", "aria-pressed": String(S.melGenero === g.id),
+              onclick: () => { S.melGenero = g.id; render(); }
+            }, `${g.nome} (${cnt})`);
+          })
+        ) : null,
+        ...corpo
       )
     ];
   }

@@ -1,26 +1,541 @@
 {
   "ano": 2026,
-  "atualizado_em": "2026-12-05",
+  "atualizado_em": "2026-12-13",
   "titulo": "Melhores do Ano · 2026",
-  "subtitulo": "Curadoria cruzada das principais listas de referência da grande mídia internacional e brasileira em livros, cinema e música — com painéis de apreciação para ler antes ou durante a obra.",
+  "subtitulo": "Curadoria cruzada das listas e prêmios de referência de 2026: 20 discos, 20 filmes e 30 livros organizados em 7 gêneros com listas prioritárias (Hugo, Nebula, Locus, Bram Stoker, Edgar, CWA, Booker, Jabuti, Oceanos, Royal Society, Baillie Gifford e Pulitzer) — com painéis de apreciação completos para ler antes ou durante a obra.",
   "fontes_referencia": [
+    "Hugo Awards 2026",
+    "Nebula Awards 2026",
+    "Locus Awards 2026",
+    "Arthur C. Clarke Award 2026",
+    "Bram Stoker Awards 2026",
+    "Shirley Jackson Awards 2026",
+    "World Fantasy Award 2026",
+    "Edgar Awards 2026",
+    "CWA Gold Dagger 2026",
+    "Booker Prize 2026",
+    "International Booker Prize 2026",
+    "National Book Award 2026",
+    "Prêmio Jabuti 2026",
+    "Prêmio Oceanos 2026",
+    "Quatro Cinco Um",
+    "Royal Society Science Book Prize 2026",
+    "Baillie Gifford Prize 2026",
+    "Pulitzer Prize 2026",
+    "The Economist",
     "The New York Times",
     "The Guardian",
-    "The Economist",
-    "Financial Times",
     "Sight & Sound",
     "Cahiers du Cinéma",
     "IndieWire",
     "Pitchfork",
-    "Rolling Stone",
     "Stereogum",
+    "Rolling Stone",
     "Rough Trade",
-    "Quatro Cinco Um",
+    "The Quietus",
+    "NPR Music",
     "APCA",
     "Pela Crítica",
-    "Folha / O Globo"
+    "Scream & Yell"
+  ],
+  "generos_livros": [
+    {
+      "id": "ficcao-cientifica",
+      "nome": "Ficção Científica & Especulativa",
+      "referencias_prioritarias": [
+        "Hugo Awards 2026",
+        "Nebula Awards 2026",
+        "Locus Awards 2026",
+        "Arthur C. Clarke Award 2026"
+      ]
+    },
+    {
+      "id": "horror-fantastico",
+      "nome": "Horror & Fantástico",
+      "referencias_prioritarias": [
+        "Bram Stoker Awards 2026",
+        "Nebula Awards 2026",
+        "Shirley Jackson Awards 2026",
+        "World Fantasy Award 2026"
+      ]
+    },
+    {
+      "id": "policial-thriller",
+      "nome": "Policial, Noir & Thriller",
+      "referencias_prioritarias": [
+        "Edgar Awards 2026",
+        "CWA Gold Dagger 2026",
+        "The New York Times",
+        "The Guardian"
+      ]
+    },
+    {
+      "id": "ficcao-literaria",
+      "nome": "Ficção Literária Internacional",
+      "referencias_prioritarias": [
+        "Booker Prize 2026",
+        "International Booker Prize 2026",
+        "National Book Award 2026",
+        "The Guardian"
+      ]
+    },
+    {
+      "id": "literatura-brasileira",
+      "nome": "Literatura Brasileira & Lusófona",
+      "referencias_prioritarias": [
+        "Prêmio Jabuti 2026",
+        "Prêmio Oceanos 2026",
+        "Quatro Cinco Um"
+      ]
+    },
+    {
+      "id": "ciencia-ideias",
+      "nome": "Ciência, Tecnologia & Ideias",
+      "referencias_prioritarias": [
+        "Royal Society Science Book Prize 2026",
+        "The Economist",
+        "Quatro Cinco Um"
+      ]
+    },
+    {
+      "id": "historia-nao-ficcao",
+      "nome": "História, Biografia & Ensaios",
+      "referencias_prioritarias": [
+        "Baillie Gifford Prize 2026",
+        "Pulitzer Prize 2026",
+        "Prêmio Jabuti 2026",
+        "Quatro Cinco Um"
+      ]
+    }
   ],
   "itens": [
+    {
+      "id": "melhor-2026-livro-the-everlasting",
+      "tipo": "livro",
+      "titulo": "The Everlasting",
+      "titulo_original": "The Everlasting",
+      "autor": "Alix E. Harrow",
+      "pais": "EUA",
+      "ano": 2026,
+      "editora": "Tor Books",
+      "genero": "Ficção científica · Viagem no tempo · Fantasia histórica",
+      "genero_cat": "ficcao-cientifica",
+      "genero_nome": "Ficção Científica & Especulativa",
+      "listas": [
+        {
+          "veiculo": "Hugo Awards 2026",
+          "destaque": "Vencedor · Melhor Romance (Best Novel)"
+        },
+        {
+          "veiculo": "Locus Awards 2026",
+          "destaque": "Vencedor · Melhor Romance de Fantasia"
+        }
+      ],
+      "chamada": "Vencedor do Hugo 2026 e do Locus de Fantasia, Harrow reinventa o ciclo arturiano e a viagem no tempo como disputa sobre quem escreve o mito.",
+      "sintese_criticas": "Consagrado como o grande romance especulativo do ano ao conquistar simultaneamente o Prêmio Hugo e o Locus Awards, The Everlasting conquistou leitores e votantes ao subverter o épico medieval por dentro. A crítica destacou como Alix E. Harrow combina rigor estrutural de ficção científica temporal com uma reflexão incisiva sobre propaganda estatal, heroísmo fabricado e lealdade.",
+      "sobre_autor_obra": "Alix E. Harrow já acumulava indicações ao Hugo e ao Nebula por romances e contos marcados por prosa lírica e subversão de arquétipos. Aqui, acompanha um historiador enviado através de loops temporais para preservar — ou reescrever — a lenda de uma guerreira mítica que se recusa a cumprir o papel previsto nos arquivos oficiais.",
+      "contexto": "O livro emerge no cruzamento entre a fantasia literária contemporânea e o debate sobre manipulação da memória histórica em narrativas épicas.",
+      "guia_apreciacao": [
+        "Repare na tensão entre o tom de crônica acadêmica do narrador e a brutalidade física das repetições temporais.",
+        "Leia atento às pequenas mudanças de detalhe a cada retorno no tempo — são elas que revelam quem está alterando a história.",
+        "Ideal para quem aprecia ficção especulativa com forte densidade emocional e construção de mundo enxuta."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Hugo Awards / Worldcon 2026",
+          "nota": "Best Novel Winner",
+          "citacao": "Um triunfo de arquitetura temporal e lírica fantástica que interroga o próprio desejo humano por mitos fundadores."
+        },
+        {
+          "veiculo": "Locus Magazine",
+          "nota": "Locus Award Winner",
+          "citacao": "Harrow constrói um paradoxo comovente no qual amar a história significa aceitar rasgar suas versões oficiais."
+        }
+      ],
+      "capa": "capas/7f3cc3ad5ba2346640ba22133c1f5f1b.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=The+Everlasting+Alix+E.+Harrow&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=The+Everlasting+Alix+E.+Harrow"
+    },
+    {
+      "id": "melhor-2026-livro-death-of-the-author",
+      "tipo": "livro",
+      "titulo": "Death of the Author",
+      "titulo_original": "Death of the Author",
+      "autor": "Nnedi Okorafor",
+      "pais": "Nigéria / EUA",
+      "ano": 2026,
+      "editora": "William Morrow",
+      "genero": "Ficção científica · Metaficção · Robótica",
+      "genero_cat": "ficcao-cientifica",
+      "genero_nome": "Ficção Científica & Especulativa",
+      "listas": [
+        {
+          "veiculo": "Locus Awards 2026",
+          "destaque": "Vencedor · Melhor Romance de Ficção Científica"
+        },
+        {
+          "veiculo": "Hugo Awards 2026",
+          "destaque": "Finalista · Melhor Romance"
+        },
+        {
+          "veiculo": "Nebula Awards 2026",
+          "destaque": "Finalista · Melhor Romance"
+        }
+      ],
+      "chamada": "Vencedor do Locus de Ficção Científica e finalista do Hugo e do Nebula 2026, um jogo em camadas entre uma escritora em crise e seu romance sobre robôs pós-humanos.",
+      "sintese_criticas": "Consagrado na trinca principal da ficção científica de língua inglesa em 2026, Death of the Author foi celebrado pela ousadia metaficcional ao colocar em espelho duas histórias inseparáveis: a ascensão súbita de uma autora nigeriano-americana paraplégica que escreve um best-seller sci-fi e os capítulos reais desse romance povoado por inteligências mecânicas após a extinção humana.",
+      "sobre_autor_obra": "Veterana premiada do afrofuturismo e da ficção especulativa, Nnedi Okorafor transforma experiências concretas de autoria, tecnologia assistiva e exposição midiática em matéria-prima para investigar inteligência artificial, autoria coletiva e sobrevivência cultural.",
+      "contexto": "Publicada em meio à explosão dos debates sobre autoria algorítmica e direitos criativos, a obra atualiza o clássico ensaio de Roland Barthes sob o olhar da literatura especulativa contemporânea.",
+      "guia_apreciacao": [
+        "Observe como os capítulos da narrativa interna de robôs iluminam as pressões familiares e editoriais da protagonista.",
+        "A estrutura intercalada pede atenção aos ecos entre biologia, prótese e consciência sintética.",
+        "Excelente porta de entrada para a fase madura de Okorafor, unindo humor ácido e especulação científica."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Locus Awards 2026",
+          "nota": "Best Sci-Fi Novel",
+          "citacao": "Um livro dentro de outro livro que expande a ficção científica com inteligência feroz, invenção técnica e humanidade."
+        },
+        {
+          "veiculo": "Kirkus Reviews",
+          "nota": "Starred Review",
+          "citacao": "Okorafor entrega sua obra mais inventiva e pessoal ao fundir trauma corporal, cultura digital e mitologia de máquinas."
+        }
+      ],
+      "capa": "capas/8676988f39e41d79e6ea1ddf70f0576d.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=Death+of+the+Author+Nnedi+Okorafor&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Death+of+the+Author+Nnedi+Okorafor"
+    },
+    {
+      "id": "melhor-2026-livro-when-there-are-wolves-again",
+      "tipo": "livro",
+      "titulo": "When There Are Wolves Again",
+      "titulo_original": "When There Are Wolves Again",
+      "autor": "E.J. Swift",
+      "pais": "Reino Unido",
+      "ano": 2026,
+      "editora": "Unsung Stories",
+      "genero": "Ficção científica · Ficção climática (Cli-Fi)",
+      "genero_cat": "ficcao-cientifica",
+      "genero_nome": "Ficção Científica & Especulativa",
+      "listas": [
+        {
+          "veiculo": "Arthur C. Clarke Award 2026",
+          "destaque": "Vencedor (Winner)"
+        },
+        {
+          "veiculo": "British Science Fiction",
+          "destaque": "Destaque da crítica britânica"
+        }
+      ],
+      "chamada": "Vencedor do Arthur C. Clarke Award 2026, um romance de ficção climática sobre reconstrução ecológica, luto e convivência entre humanos e fauna selvagem.",
+      "sintese_criticas": "Escolhido pelo júri do mais prestigiado prêmio britânico de ficção científica, o romance de E.J. Swift destacou-se entre os finalistas ao fugir do apocalipse fácil e retratar os dilemas políticos, afetivos e científicos da reintrodução de espécies e da restauração ambiental num século XXI em ruínas.",
+      "sobre_autor_obra": "Reconhecida na cena independente britânica pela atenção ao detalhe ecológico e aos personagens comuns diante de colapsos lentos, E.J. Swift constrói uma narrativa polifônica onde guardas florestais, cientistas e comunidades locais disputam o futuro do território.",
+      "contexto": "O prêmio consolida a virada da ficção científica europeia para narrativas centradas em restauração ecológica, ética interespecífica e adaptação social pós-crise climática.",
+      "guia_apreciacao": [
+        "Aprecie o ritmo contemplativo da paisagem: o ambiente funciona como força narrativa ativa, não apenas cenário.",
+        "Repare no contraste entre a linguagem técnica da ecologia de restauração e as mitologias locais em torno dos lobos.",
+        "Indispensável para leitores que buscam ficção científica literária próxima de Jeff VanderMeer e Kim Stanley Robinson."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Arthur C. Clarke Award Jury",
+          "nota": "2026 Winner",
+          "citacao": "Uma obra urgente, luminosa e desprovida de cinismo sobre o que significa dividir novamente um mundo ferido."
+        },
+        {
+          "veiculo": "The Guardian",
+          "nota": "Destaque Sci-Fi 2026",
+          "citacao": "Swift escreve sobre extinção e renascimento ecológico com precisão científica rara e grande força poética."
+        }
+      ],
+      "capa": "capas/0d6b8032a67b2074e10cad3793579f58.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=When+There+Are+Wolves+Again+E.J.+Swift&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=When+There+Are+Wolves+Again+E.J.+Swift"
+    },
+    {
+      "id": "melhor-2026-livro-shroud",
+      "tipo": "livro",
+      "titulo": "Shroud",
+      "titulo_original": "Shroud",
+      "autor": "Adrian Tchaikovsky",
+      "pais": "Reino Unido",
+      "ano": 2026,
+      "editora": "Tor UK / Orbit",
+      "genero": "Hard sci-fi · Primeiro contato",
+      "genero_cat": "ficcao-cientifica",
+      "genero_nome": "Ficção Científica & Especulativa",
+      "listas": [
+        {
+          "veiculo": "Hugo Awards 2026",
+          "destaque": "Finalista · Melhor Romance"
+        },
+        {
+          "veiculo": "Listas Sci-Fi 2026",
+          "destaque": "Consenso hard sci-fi"
+        }
+      ],
+      "chamada": "Finalista do Hugo 2026, Tchaikovsky leva duas engenheiras à superfície escura de uma lua de alta gravidade para imaginar uma inteligência verdadeiramente alienígena.",
+      "sintese_criticas": "Considerado pela crítica especializada um dos ápices recentes da ficção científica hard, Shroud recupera o vigor de obras como Children of Time para construir um ecossistema extremo, sem luz solar visível, governado por pressões esmagadoras e ondas eletromagnéticas.",
+      "sobre_autor_obra": "Biólogo de formação e um dos nomes mais prolíficos do gênero hoje, Adrian Tchaikovsky volta a explorar como a anatomia e o ambiente moldam percepção, comunicação e conflito entre espécies incompatíveis.",
+      "contexto": "Em um ano dominado por romances especulativos híbridos, Shroud manteve alta a bandeira do rigor astrobiológico e da claustrofobia espacial.",
+      "guia_apreciacao": [
+        "Observe como Tchaikovsky descreve a percepção sensorial da criatura local antes mesmo do contato com as humanas.",
+        "As passagens dentro dos módulos de sobrevivência funcionam como thriller técnico de alta tensão.",
+        "Vale acompanhar os paralelos sutis entre exploração corporativa espacial e colonialismo extrativista."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "New Scientist",
+          "nota": "Best Sci-Fi 2026",
+          "citacao": "Poucos autores hoje tornam a biologia alienígena tão fisicamente plausível e aterrorizante quanto Tchaikovsky."
+        },
+        {
+          "veiculo": "Locus Magazine",
+          "nota": "Hugo Finalist 2026",
+          "citacao": "Ficção científica de sobrevivência e primeiro contato no limite absoluto da imaginação materialista."
+        }
+      ],
+      "capa": "capas/8d5c0c380a714313e7aaf73bd82fd753.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=Shroud+Adrian+Tchaikovsky&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Shroud+Adrian+Tchaikovsky"
+    },
+    {
+      "id": "melhor-2026-livro-lugar-ensolarado",
+      "tipo": "livro",
+      "titulo": "Um lugar ensolarado para gente sombria",
+      "titulo_original": "Un lugar soleado para gente sombría",
+      "autor": "Mariana Enriquez",
+      "pais": "Argentina",
+      "ano": 2026,
+      "editora": "Intrínseca (trad. Elisa Menezes)",
+      "genero": "Contos · Horror contemporâneo",
+      "listas": [
+        {
+          "veiculo": "Quatro Cinco Um",
+          "destaque": "1º lugar · Literatura Estrangeira 2026"
+        }
+      ],
+      "chamada": "Eleito o melhor livro estrangeiro do ano no Brasil, os 12 contos de Mariana Enriquez fundem o gótico urbano latino-americano com a política e o mal-estar do presente.",
+      "sintese_criticas": "Primeiro colocado na categoria Literatura Estrangeira da Quatro Cinco Um, o volume reafirma Mariana Enriquez como a voz mais influente do terror literário em língua espanhola. A crítica brasileira elogiou o equilíbrio entre o susto visceral e o comentário social: fantasmas, casas decadentes e obsessões corporais surgem sempre enraizados na desigualdade, na memória da ditadura e na precariedade urbana.",
+      "sobre_autor_obra": "Jornalista cultural portenha e autora do monumental Nossa parte de noite, Mariana Enriquez retorna aqui ao formato curto que a lançou internacionalmente (As coisas que perdemos no fogo). A tradução brasileira de Elisa Menezes preserva a cadência nervosa e coloquial do original.",
+      "contexto": "O sucesso no Brasil confirma o protagonismo do novo gótico sul-americano — ao lado de Samanta Schweblin e Giovana Madalosso — como linguagem privilegiada para narrar crises econômicas, violências de gênero e traumas coletivos.",
+      "guia_apreciacao": [
+        "Como livro de contos, funciona muito bem lido em doses — um ou dois relatos à noite permitem saborear o efeito residual de cada final aberto.",
+        "Repare no conto-título, passado em Los Angeles, que conversa com o verdadeiro crime do Hotel Cecil sem cair no sensacionalismo.",
+        "Observe como o sobrenatural nunca é gratuito: ele quase sempre materializa uma ferida histórica ou psicológica concreta."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Quatro Cinco Um",
+          "nota": "1º lugar · Lit. Estrangeira 2026",
+          "citacao": "Mariana Enriquez reafirma seu domínio absoluto da fronteira entre o real e o macabro, sem jamais perder o pulso político."
+        },
+        {
+          "veiculo": "Folha / Crítica Cultural",
+          "nota": "Destaque 2026",
+          "citacao": "Contos que perturbam menos pelo susto fácil do que pela naturalidade com que o horror se instala na vida ordinária."
+        }
+      ],
+      "capa": "capas/fa2ecb0be36d1cefbe8b7d12a2f68a15.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=Um+lugar+ensolarado+para+gente+sombria+Mariana+Enriquez&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Um+lugar+ensolarado+para+gente+sombria+Mariana+Enriquez",
+      "genero_cat": "horror-fantastico",
+      "genero_nome": "Horror & Fantástico"
+    },
+    {
+      "id": "melhor-2026-livro-buffalo-hunter-hunter",
+      "tipo": "livro",
+      "titulo": "The Buffalo Hunter Hunter",
+      "titulo_original": "The Buffalo Hunter Hunter",
+      "autor": "Stephen Graham Jones",
+      "pais": "EUA",
+      "ano": 2026,
+      "editora": "Gallery / Saga Press",
+      "genero": "Horror histórico · Gótico indígena americano",
+      "genero_cat": "horror-fantastico",
+      "genero_nome": "Horror & Fantástico",
+      "listas": [
+        {
+          "veiculo": "Nebula Awards 2026",
+          "destaque": "Vencedor · Melhor Romance (Best Novel)"
+        },
+        {
+          "veiculo": "Bram Stoker Awards 2026",
+          "destaque": "Vencedor · Melhor Romance"
+        },
+        {
+          "veiculo": "Locus Awards 2026",
+          "destaque": "Vencedor · Melhor Romance de Horror"
+        }
+      ],
+      "chamada": "Tríplice coroa absoluta do gênero em 2026 (Nebula, Bram Stoker e Locus): confissões de um vampiro Blackfeet de 1912 revelam a brutalidade da fronteira americana.",
+      "sintese_criticas": "Raríssima unanimidade entre escritores de ficção científica/fantasia (Nebula) e mestres do terror (Bram Stoker), The Buffalo Hunter Hunter foi aclamado como um clássico imediato do gótico americano. A crítica celebrou o uso de diários históricos e vozes não confiáveis para recontar o massacre dos bisões e dos povos indígenas como mito vampírico implacável.",
+      "sobre_autor_obra": "Escritor de origem Blackfeet e professor de literatura, Stephen Graham Jones consolida com esta obra o topo de sua carreira iniciada em The Only Good Indians, reimaginando o folclore do terror clássico europeu dentro da história violenta das Grandes Planícies.",
+      "contexto": "Lido muito além do nicho de terror — figurando também em listas notáveis da imprensa geral americana —, o romance marca a ascensão definitiva do horror histórico indígena no centro do cânone literário.",
+      "guia_apreciacao": [
+        "Preste atenção na moldura narrativa de 2012 abrindo um diário de 1912: o horror cresce na discrepância entre o pastor e seu confidente.",
+        "O vocabulário e a cosmologia Blackfeet dão sentido próprio às regras de sangue e vingança do livro.",
+        "Não pule as notas de abertura: cada registro aparentemente burocrático guarda uma pista decisiva."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Bram Stoker Awards 2026",
+          "nota": "Superior Achievement in a Novel",
+          "citacao": "Um épico gótico visceral e inesquecível que transforma a ferida colonial americana em grande literatura de terror."
+        },
+        {
+          "veiculo": "The New York Times",
+          "nota": "Notable Book 2026",
+          "citacao": "Jones escreve uma obra-prima de vingança e luto que reinventa o romance vampírico desde Drácula."
+        }
+      ],
+      "capa": "capas/208de46952f44f4338e553b217991296.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=The+Buffalo+Hunter+Hunter+Stephen+Graham+Jones&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=The+Buffalo+Hunter+Hunter+Stephen+Graham+Jones"
+    },
+    {
+      "id": "melhor-2026-livro-bat-eater",
+      "tipo": "livro",
+      "titulo": "Bat Eater and Other Names for Cora Zeng",
+      "titulo_original": "Bat Eater and Other Names for Cora Zeng",
+      "autor": "Kylie Lee Baker",
+      "pais": "EUA",
+      "ano": 2026,
+      "editora": "Hanover Square Press",
+      "genero": "Horror psicológico · Gótico urbano",
+      "genero_cat": "horror-fantastico",
+      "genero_nome": "Horror & Fantástico",
+      "listas": [
+        {
+          "veiculo": "Shirley Jackson Awards 2026",
+          "destaque": "Vencedor · Melhor Romance"
+        },
+        {
+          "veiculo": "Listas de Horror 2026",
+          "destaque": "Consenso da crítica"
+        }
+      ],
+      "chamada": "Vencedor do Shirley Jackson Award 2026: limpadora de cenas de crime em Chinatown enfrenta luto, xenofobia pandêmica e entidades que exigem rituais de oferenda.",
+      "sintese_criticas": "Premiado com o troféu dedicado ao terror psicológico, ao estranho e ao suspense literário no espírito de Shirley Jackson, o romance de Kylie Lee Baker foi elogiado pela capacidade de transformar o cotidiano precário de uma trabalhadora da Nova York pandêmica em pesadelo sensorial claustrofóbico.",
+      "sobre_autor_obra": "Kylie Lee Baker constrói em Cora Zeng uma protagonista atravessada por TOC, trauma familiar e agressões racistas, usando elementos do folclore funerário cantonês dos Fantasmas Famintos para dar forma concreta ao medo urbano.",
+      "contexto": "Destaca-se na safra de 2026 como um dos mais agudos romances de horror social da década, ancorando o sobrenatural na memória recente de 2020.",
+      "guia_apreciacao": [
+        "Repare na alternância entre a descrição clínica das cenas de crime limpas por Cora e as intrusões crescentes do delírio.",
+        "Os rituais do Mês dos Fantasmas estruturam a progressão dramática e moral da narrativa.",
+        "Leitura curta e cortante, recomendada para quem admira a linha de horror psicológico de Paul Tremblay e Carmen Maria Machado."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Shirley Jackson Awards",
+          "nota": "2026 Best Novel Winner",
+          "citacao": "Perturbador e implacável: Baker extrai horror genuíno tanto do sobrenatural quanto da crueldade ordinária da cidade."
+        },
+        {
+          "veiculo": "Publishers Weekly",
+          "nota": "Starred Review",
+          "citacao": "Um estudo feroz sobre luto e alienação em forma de thriller sombrio impossível de largar."
+        }
+      ],
+      "capa": "capas/9c84b563e47dae8e71613e6a71d0c0ec.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=Bat+Eater+and+Other+Names+for+Cora+Zeng+Kylie+Lee+Baker&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Bat+Eater+and+Other+Names+for+Cora+Zeng+Kylie+Lee+Baker"
+    },
+    {
+      "id": "melhor-2026-livro-once-was-willem",
+      "tipo": "livro",
+      "titulo": "Once Was Willem",
+      "titulo_original": "Once Was Willem",
+      "autor": "M.R. Carey",
+      "pais": "Reino Unido",
+      "ano": 2026,
+      "editora": "Orbit",
+      "genero": "Fantasia sombria · Folclore medieval",
+      "genero_cat": "horror-fantastico",
+      "genero_nome": "Horror & Fantástico",
+      "listas": [
+        {
+          "veiculo": "World Fantasy Award 2026",
+          "destaque": "Vencedor · Melhor Romance"
+        },
+        {
+          "veiculo": "The Guardian",
+          "destaque": "Destaque de fantasia 2026"
+        }
+      ],
+      "chamada": "Vencedor do World Fantasy Award 2026, uma fábula medieval sombria sobre um menino trazido de volta dos mortos no século XII inglês.",
+      "sintese_criticas": "Laureado com o World Fantasy Award de Melhor Romance em 2026, M.R. Carey (autor de A Menina que Tinha Dons) surpreendeu a crítica ao abandonar a ficção pós-apocalíptica pela textura suja, supersticiosa e comovente da Inglaterra feudal, em um relato conduzido em primeira pessoa por uma criatura remendada entre a vida e a morte.",
+      "sobre_autor_obra": "Ambientado na pequena vila de Cosham por volta de 1150, o livro combina crônica medieval, feitiçaria popular e conflito de classes entre camponeses e um senhor local obcecado por poder oculto.",
+      "contexto": "Reafirma a vitalidade da fantasia literária britânica de matriz folclórica, distante do escapismo convencional e próxima das fábulas morais.",
+      "guia_apreciacao": [
+        "Deixe-se levar pela voz arcaica, mas surpreendentemente calorosa e bem-humorada, do narrador Willem.",
+        "Observe o papel das criaturas folclóricas como metáforas concretas dos pactos e abusos do mundo feudal.",
+        "Excelente opção para quem gostou da atmosfera de O Enterrado Gigante, de Kazuo Ishiguro."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "World Fantasy Award 2026",
+          "nota": "Best Novel Winner",
+          "citacao": "Uma joia rara de fantasia folclórica: sombria, inventiva na linguagem e profundamente compassiva."
+        },
+        {
+          "veiculo": "Locus Magazine",
+          "nota": "Crítica 2026",
+          "citacao": "Carey cria um conto medieval que soa simultaneamente antigo como uma balada e urgente como um romance moderno."
+        }
+      ],
+      "capa": "capas/3205d018b9044b67b06463f577d1a656.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=Once+Was+Willem+M.R.+Carey&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Once+Was+Willem+M.R.+Carey"
+    },
+    {
+      "id": "melhor-2026-livro-the-rouse",
+      "tipo": "livro",
+      "titulo": "The Rouse",
+      "titulo_original": "The Rouse",
+      "autor": "China Miéville",
+      "pais": "Reino Unido",
+      "ano": 2026,
+      "editora": "Picador",
+      "genero": "Weird fiction · Horror monumental",
+      "genero_cat": "horror-fantastico",
+      "genero_nome": "Horror & Fantástico",
+      "listas": [
+        {
+          "veiculo": "The Guardian",
+          "destaque": "Melhores Livros de Horror e Weird de 2026"
+        },
+        {
+          "veiculo": "Imprensa Literária UK",
+          "destaque": "Evento editorial do ano"
+        }
+      ],
+      "chamada": "Depois de uma década longe dos grandes romances, China Miéville retorna com um calhamaço de mais de mil páginas de weird fiction inspirado em M.R. James.",
+      "sintese_criticas": "Um dos eventos editoriais mais comentados de 2026 na imprensa britânica, The Rouse foi celebrado pelo The Guardian pela ambição monumental: mais de 1.200 páginas construindo uma teia de assombrações acadêmicas, arquivos ocultos e transformações corporais que homenageia e explode a tradição inglesa das histórias de fantasmas.",
+      "sobre_autor_obra": "Autor de Perdido Street Station e A Cidade e a Cidade, China Miéville passa da especulação urbana para o terror erudito e atmosférico, mobilizando todo o seu virtuosismo lexical em torno de entidades que acordam através de objetos e manuscritos.",
+      "contexto": "Seu retorno ao romance solo consolidou 2026 como um ano excepcional para o horror literário de alto fôlego intelectual.",
+      "guia_apreciacao": [
+        "Não tenha pressa: o livro opera por acumulação atmosférica e pistas cruzadas entre séculos.",
+        "Note como Miéville trabalha a erudição apócrifa à la Borges e M.R. James sem perder o suspense físico.",
+        "Para leitores que apreciam grandes catedrais narrativas de literatura fantástica."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "The Guardian",
+          "nota": "Best Fiction / Horror 2026",
+          "citacao": "Um retorno colossal de Miéville: estranho, enciclopédico e atravessado por um pavor que permanece por dias."
+        },
+        {
+          "veiculo": "Literary Review",
+          "nota": "Resenha de destaque",
+          "citacao": "Poucos escritores vivos conseguem sustentar mil páginas de mistério macabro com tamanha energia de estilo."
+        }
+      ],
+      "capa": "capas/301a16948bfa26b727357cb0abae2a35.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=The+Rouse+China+Mi%C3%A9ville&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=The+Rouse+China+Mi%C3%A9ville"
+    },
     {
       "id": "melhor-2026-livro-cool-machine",
       "tipo": "livro",
@@ -64,134 +579,9 @@
       ],
       "capa": "capas/3898a4a4c4d096671a9429892f6d4906.jpg",
       "google_books_url": "https://play.google.com/store/search?q=Cool+Machine+Colson+Whitehead&c=books",
-      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Cool+Machine+Colson+Whitehead"
-    },
-    {
-      "id": "melhor-2026-livro-os-imortais",
-      "tipo": "livro",
-      "titulo": "Os imortais",
-      "titulo_original": "Os imortais",
-      "autor": "Paulliny Tort",
-      "pais": "Brasil",
-      "ano": 2026,
-      "editora": "Fósforo",
-      "genero": "Literatura brasileira · Romance",
-      "listas": [
-        {
-          "veiculo": "Quatro Cinco Um",
-          "destaque": "1º lugar · Literatura Brasileira 2026"
-        }
-      ],
-      "chamada": "Vencedor absoluto na eleição da Quatro Cinco Um, o romance de Paulliny Tort confirma a força imaginativa da nova ficção brasileira.",
-      "sintese_criticas": "Eleito o melhor livro de literatura brasileira de 2026 na tradicional votação de colaboradores da revista Quatro Cinco Um, Os imortais impressionou a crítica pela combinação de fôlego narrativo, domínio formal e imaginação política. Resenhistas ressaltam como a autora escapa do realismo estreito ao construir uma narrativa de travessia e memória que ecoa tanto a tradição sertaneja quanto dilemas contemporâneos do país.",
-      "sobre_autor_obra": "Escritora e jornalista brasiliense, Paulliny Tort já havia se destacado com Allegro ma non troppo e Erva brava (finalista do Jabuti e vencedor do Prêmio da Biblioteca Nacional). Em Os imortais, publicado pela Fósforo, ela amplia sua escala ficcional sem perder a concisão e a oralidade que marcam sua prosa.",
-      "contexto": "O triunfo do livro simboliza o excelente momento das editoras independentes brasileiras (Fósforo, Todavia, Relicário) e a consolidação de uma geração de autoras que dominou tanto a crítica quanto os prêmios literários do país em 2026.",
-      "guia_apreciacao": [
-        "Observe o ritmo da frase de Paulliny Tort: frases curtas e cortantes se alternam com imagens de grande alcance simbólico.",
-        "Leia sem pressa a construção dos vínculos familiares e territoriais — o livro trabalha a ideia de permanência e ruína em múltiplas camadas.",
-        "Excelente porta de entrada para a ficção brasileira mais vibrante publicada fora do eixo Rio–São Paulo."
-      ],
-      "analises_criticas": [
-        {
-          "veiculo": "Quatro Cinco Um",
-          "nota": "1º lugar · Lit. Brasileira 2026",
-          "citacao": "Um romance de grande fôlego imaginativo e raro controle estilístico, que se impôs com folga na votação dos colaboradores da revista."
-        },
-        {
-          "veiculo": "Crítica Literária Brasileira",
-          "nota": "Destaque 2026",
-          "citacao": "Paulliny Tort consolida uma voz própria na literatura nacional, capaz de entrelaçar intimidade, território e fabulação."
-        }
-      ],
-      "capa": "capas/187d1b1e52327436e9994714a72bc62f.jpg",
-      "google_books_url": "https://play.google.com/store/search?q=Os+imortais+Paulliny+Tort&c=books",
-      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Os+imortais+Paulliny+Tort"
-    },
-    {
-      "id": "melhor-2026-livro-the-end-of-everything",
-      "tipo": "livro",
-      "titulo": "The End of Everything",
-      "titulo_original": "The End of Everything",
-      "autor": "M. John Harrison",
-      "pais": "Reino Unido",
-      "ano": 2026,
-      "editora": "Serpent's Tail (Reino Unido)",
-      "genero": "Ficção especulativa · Romance literário",
-      "listas": [
-        {
-          "veiculo": "The Guardian",
-          "destaque": "Melhores Livros de 2026"
-        },
-        {
-          "veiculo": "Booker Prize 2026",
-          "destaque": "Vencedor"
-        }
-      ],
-      "chamada": "Vencedor do Booker Prize 2026, o romance visionário de M. John Harrison retrata um litoral inglês tentando manter a normalidade em meio a uma invasão alienígena.",
-      "sintese_criticas": "Destaque central na lista do The Guardian e vencedor do Booker Prize 2026, The End of Everything consagrou tardiamente um dos estilistas mais radicais da literatura britânica. A crítica celebrou a recusa de Harrison em entregar o espetáculo catastrófico convencional: em vez de explosões, o livro acompanha o cotidiano teimoso, melancólico e estranhamente cômico de moradores costeiros diante do incompreensível.",
-      "sobre_autor_obra": "Aos 80 anos, M. John Harrison passou décadas na fronteira entre a ficção científica de vanguarda (trilogia Kefahuchi Tract, Viriconium) e o romance literário (Climbers, The Sunken Land Begins to Rise Again). Esta obra sintetiza toda a sua obsessão por paisagens periféricas inglesas, negação psicológica e linguagem cristalina.",
-      "contexto": "A premiação no Booker 2026 marcou a quebra definitiva da barreira entre ficção especulativa e alta literatura no Reino Unido, refletindo uma era de ansiedade climática e geopolítica em que a normalidade cotidiana coexiste com a sensação de colapso iminente.",
-      "guia_apreciacao": [
-        "Não espere explicações científicas ou soluções heroicas: o fascínio do livro está justamente na ambiguidade e no que os personagens escolhem ignorar.",
-        "Preste atenção às descrições da paisagem costeira britânica — o mar, o concreto úmido e os cafés vazios são o coração atmosférico da narrativa.",
-        "Ideal para quem aprecia Kazuo Ishiguro, J.G. Ballard e a estranheza silenciosa de Jeff VanderMeer."
-      ],
-      "analises_criticas": [
-        {
-          "veiculo": "The Guardian",
-          "nota": "Best Books of 2026",
-          "citacao": "Uma fantasia visionária e perturbadoramente familiar sobre a teimosia britânica em preservar a rotina enquanto o mundo se desfaz."
-        },
-        {
-          "veiculo": "Júri do Booker Prize 2026",
-          "nota": "Vencedor",
-          "citacao": "Prosa de precisão hipnótica que reinventa o romance apocalíptico a partir do detalhe mínimo e da ironia contida."
-        }
-      ],
-      "capa": "capas/c2f2702bf897f3a71a4d30722eb15b6c.jpg",
-      "google_books_url": "https://play.google.com/store/search?q=The+End+of+Everything+M.+John+Harrison&c=books",
-      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=The+End+of+Everything+M.+John+Harrison"
-    },
-    {
-      "id": "melhor-2026-livro-lugar-ensolarado",
-      "tipo": "livro",
-      "titulo": "Um lugar ensolarado para gente sombria",
-      "titulo_original": "Un lugar soleado para gente sombría",
-      "autor": "Mariana Enriquez",
-      "pais": "Argentina",
-      "ano": 2026,
-      "editora": "Intrínseca (trad. Elisa Menezes)",
-      "genero": "Contos · Horror contemporâneo",
-      "listas": [
-        {
-          "veiculo": "Quatro Cinco Um",
-          "destaque": "1º lugar · Literatura Estrangeira 2026"
-        }
-      ],
-      "chamada": "Eleito o melhor livro estrangeiro do ano no Brasil, os 12 contos de Mariana Enriquez fundem o gótico urbano latino-americano com a política e o mal-estar do presente.",
-      "sintese_criticas": "Primeiro colocado na categoria Literatura Estrangeira da Quatro Cinco Um, o volume reafirma Mariana Enriquez como a voz mais influente do terror literário em língua espanhola. A crítica brasileira elogiou o equilíbrio entre o susto visceral e o comentário social: fantasmas, casas decadentes e obsessões corporais surgem sempre enraizados na desigualdade, na memória da ditadura e na precariedade urbana.",
-      "sobre_autor_obra": "Jornalista cultural portenha e autora do monumental Nossa parte de noite, Mariana Enriquez retorna aqui ao formato curto que a lançou internacionalmente (As coisas que perdemos no fogo). A tradução brasileira de Elisa Menezes preserva a cadência nervosa e coloquial do original.",
-      "contexto": "O sucesso no Brasil confirma o protagonismo do novo gótico sul-americano — ao lado de Samanta Schweblin e Giovana Madalosso — como linguagem privilegiada para narrar crises econômicas, violências de gênero e traumas coletivos.",
-      "guia_apreciacao": [
-        "Como livro de contos, funciona muito bem lido em doses — um ou dois relatos à noite permitem saborear o efeito residual de cada final aberto.",
-        "Repare no conto-título, passado em Los Angeles, que conversa com o verdadeiro crime do Hotel Cecil sem cair no sensacionalismo.",
-        "Observe como o sobrenatural nunca é gratuito: ele quase sempre materializa uma ferida histórica ou psicológica concreta."
-      ],
-      "analises_criticas": [
-        {
-          "veiculo": "Quatro Cinco Um",
-          "nota": "1º lugar · Lit. Estrangeira 2026",
-          "citacao": "Mariana Enriquez reafirma seu domínio absoluto da fronteira entre o real e o macabro, sem jamais perder o pulso político."
-        },
-        {
-          "veiculo": "Folha / Crítica Cultural",
-          "nota": "Destaque 2026",
-          "citacao": "Contos que perturbam menos pelo susto fácil do que pela naturalidade com que o horror se instala na vida ordinária."
-        }
-      ],
-      "capa": "capas/fa2ecb0be36d1cefbe8b7d12a2f68a15.jpg",
-      "google_books_url": "https://play.google.com/store/search?q=Um+lugar+ensolarado+para+gente+sombria+Mariana+Enriquez&c=books",
-      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Um+lugar+ensolarado+para+gente+sombria+Mariana+Enriquez"
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Cool+Machine+Colson+Whitehead",
+      "genero_cat": "policial-thriller",
+      "genero_nome": "Policial, Noir & Thriller"
     },
     {
       "id": "melhor-2026-livro-the-disappearers",
@@ -232,7 +622,150 @@
       ],
       "capa": "capas/dd7ec9105d86a2b75ecf6cdd97309fc8.jpg",
       "google_books_url": "https://play.google.com/store/search?q=The+Disappearers+Marlon+James&c=books",
-      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=The+Disappearers+Marlon+James"
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=The+Disappearers+Marlon+James",
+      "genero_cat": "policial-thriller",
+      "genero_nome": "Policial, Noir & Thriller"
+    },
+    {
+      "id": "melhor-2026-livro-the-big-empty",
+      "tipo": "livro",
+      "titulo": "The Big Empty",
+      "titulo_original": "The Big Empty",
+      "autor": "Robert Crais",
+      "pais": "EUA",
+      "ano": 2026,
+      "editora": "G.P. Putnam's Sons",
+      "genero": "Policial · Noir contemporâneo",
+      "genero_cat": "policial-thriller",
+      "genero_nome": "Policial, Noir & Thriller",
+      "listas": [
+        {
+          "veiculo": "Edgar Awards 2026",
+          "destaque": "Vencedor · Melhor Romance (Best Novel)"
+        },
+        {
+          "veiculo": "Mystery Writers of America",
+          "destaque": "Grande prêmio do gênero"
+        }
+      ],
+      "chamada": "Vencedor do Edgar Award 2026 de Melhor Romance: Elvis Cole e Joe Pike buscam uma jovem desaparecida no deserto californiano contra máfias locais.",
+      "sintese_criticas": "Premiado pelos Mystery Writers of America como o melhor romance policial do ano nos Estados Unidos, The Big Empty provou a longevidade criativa de Robert Crais. O júri do Edgar ressaltou o equilíbrio exemplar entre ação seca, paisagem desértica opressiva e vulnerabilidade psicológica de seus veteranos investigadores.",
+      "sobre_autor_obra": "Há mais de três décadas no centro do romance policial de Los Angeles na linhagem de Raymond Chandler e Ross Macdonald, Crais leva aqui Elvis Cole e Joe Pike para além da cidade, às comunidades isoladas e zonas cinzentas da Califórnia interior.",
+      "contexto": "Num ano de suspenses digitais acelerados, o prêmio ao livro de Crais celebrou a força clássica da investigação passo a passo e da construção de caráter.",
+      "guia_apreciacao": [
+        "Repare na dinâmica silenciosa entre Cole (irônico, empático) e Pike (lacônico, implacável) — poucos duos do gênero funcionam tão bem.",
+        "A geografia árida fora de Los Angeles reforça o isolamento moral das testemunhas.",
+        "Funciona perfeitamente mesmo para quem nunca leu outros volumes da série."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Edgar Awards 2026",
+          "nota": "Best Novel Winner",
+          "citacao": "Mestria narrativa do primeiro ao último capítulo: Crais entrega um noir californiano de pulso firme e coração inesperado."
+        },
+        {
+          "veiculo": "Los Angeles Times",
+          "nota": "Crítica policial",
+          "citacao": "Ninguém escreve Los Angeles e suas bordas desérticas com tanto conhecimento humano quanto Robert Crais."
+        }
+      ],
+      "capa": "capas/3af2965180e83bba10d66f81089648a6.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=The+Big+Empty+Robert+Crais&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=The+Big+Empty+Robert+Crais"
+    },
+    {
+      "id": "melhor-2026-livro-the-death-of-us",
+      "tipo": "livro",
+      "titulo": "The Death of Us",
+      "titulo_original": "The Death of Us",
+      "autor": "Abigail Dean",
+      "pais": "Reino Unido",
+      "ano": 2026,
+      "editora": "Hemlock Press / HarperCollins",
+      "genero": "Thriller psicológico · Crime britânico",
+      "genero_cat": "policial-thriller",
+      "genero_nome": "Policial, Noir & Thriller",
+      "listas": [
+        {
+          "veiculo": "CWA Gold Dagger 2026",
+          "destaque": "Vencedor · Melhor Romance Policial do Ano"
+        },
+        {
+          "veiculo": "The Guardian",
+          "destaque": "Destaque crime & thriller 2026"
+        }
+      ],
+      "chamada": "Vencedor do CWA Gold Dagger 2026, o maior troféu do romance criminal britânico, investiga as ruínas emocionais de um casal décadas após um ataque brutal.",
+      "sintese_criticas": "Laureado pela Crime Writers' Association com o prestigioso Gold Dagger de 2026, The Death of Us foi saudado como um thriller de profunda arquitetura emocional. Mais interessada nas consequências de longo prazo da violência e no julgamento público do que em truques de enredo fáceis, Abigail Dean disseca um reencontro no tribunal entre sobreviventes e agressor.",
+      "sobre_autor_obra": "Após o fenômeno internacional de Girl A, a escritora britânica — ex-advogada — usa seu domínio dos procedimentos de justiça criminal do Reino Unido para explorar memória traumática, vergonha e a impossibilidade de justiça completa.",
+      "contexto": "A escolha do Gold Dagger 2026 reflete a consolidação do chamado domestic/psychological crime britânico no patamar de alta literatura.",
+      "guia_apreciacao": [
+        "Observe as quebras temporais entre o passado da invasão e o presente do julgamento: cada versão revela o que um ocultou do outro.",
+        "A tensão vem menos de perseguições do que de conversas aparentemente banais dentro de casa.",
+        "Para leitores que valorizam precisão jurídica e profundidade psicológica acima de reviravoltas artificiais."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "CWA Gold Dagger 2026",
+          "nota": "Winner",
+          "citacao": "Um thriller devastador e admiravelmente contido sobre sobrevivência, ressentimento e o custo silencioso da verdade."
+        },
+        {
+          "veiculo": "The Times",
+          "nota": "Crime Book of the Month",
+          "citacao": "Abigail Dean escreve com bisturi emocional: cada página aumenta o aperto sem jamais parecer sensacionalista."
+        }
+      ],
+      "capa": "capas/5c866ab69f24909170754b2dc849d5d6.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=The+Death+of+Us+Abigail+Dean&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=The+Death+of+Us+Abigail+Dean"
+    },
+    {
+      "id": "melhor-2026-livro-the-end-of-everything",
+      "tipo": "livro",
+      "titulo": "The End of Everything",
+      "titulo_original": "The End of Everything",
+      "autor": "M. John Harrison",
+      "pais": "Reino Unido",
+      "ano": 2026,
+      "editora": "Serpent's Tail (Reino Unido)",
+      "genero": "Ficção especulativa · Romance literário",
+      "listas": [
+        {
+          "veiculo": "Booker Prize 2026",
+          "destaque": "Vencedor (Winner)"
+        },
+        {
+          "veiculo": "The Guardian",
+          "destaque": "Melhores Livros de 2026"
+        }
+      ],
+      "chamada": "Vencedor do Booker Prize 2026, o romance visionário de M. John Harrison retrata um litoral inglês tentando manter a normalidade em meio a uma invasão alienígena.",
+      "sintese_criticas": "Destaque central na lista do The Guardian e vencedor do Booker Prize 2026, The End of Everything consagrou tardiamente um dos estilistas mais radicais da literatura britânica. A crítica celebrou a recusa de Harrison em entregar o espetáculo catastrófico convencional: em vez de explosões, o livro acompanha o cotidiano teimoso, melancólico e estranhamente cômico de moradores costeiros diante do incompreensível.",
+      "sobre_autor_obra": "Aos 80 anos, M. John Harrison passou décadas na fronteira entre a ficção científica de vanguarda (trilogia Kefahuchi Tract, Viriconium) e o romance literário (Climbers, The Sunken Land Begins to Rise Again). Esta obra sintetiza toda a sua obsessão por paisagens periféricas inglesas, negação psicológica e linguagem cristalina.",
+      "contexto": "A premiação no Booker 2026 marcou a quebra definitiva da barreira entre ficção especulativa e alta literatura no Reino Unido, refletindo uma era de ansiedade climática e geopolítica em que a normalidade cotidiana coexiste com a sensação de colapso iminente.",
+      "guia_apreciacao": [
+        "Não espere explicações científicas ou soluções heroicas: o fascínio do livro está justamente na ambiguidade e no que os personagens escolhem ignorar.",
+        "Preste atenção às descrições da paisagem costeira britânica — o mar, o concreto úmido e os cafés vazios são o coração atmosférico da narrativa.",
+        "Ideal para quem aprecia Kazuo Ishiguro, J.G. Ballard e a estranheza silenciosa de Jeff VanderMeer."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "The Guardian",
+          "nota": "Best Books of 2026",
+          "citacao": "Uma fantasia visionária e perturbadoramente familiar sobre a teimosia britânica em preservar a rotina enquanto o mundo se desfaz."
+        },
+        {
+          "veiculo": "Júri do Booker Prize 2026",
+          "nota": "Vencedor",
+          "citacao": "Prosa de precisão hipnótica que reinventa o romance apocalíptico a partir do detalhe mínimo e da ironia contida."
+        }
+      ],
+      "capa": "capas/c2f2702bf897f3a71a4d30722eb15b6c.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=The+End+of+Everything+M.+John+Harrison&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=The+End+of+Everything+M.+John+Harrison",
+      "genero_cat": "ficcao-literaria",
+      "genero_nome": "Ficção Literária Internacional"
     },
     {
       "id": "melhor-2026-livro-departures",
@@ -273,7 +806,9 @@
       ],
       "capa": "capas/577efc8e2ba013b1436b579c2127299d.jpg",
       "google_books_url": "https://play.google.com/store/search?q=Departure%28s%29+Julian+Barnes&c=books",
-      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Departure%28s%29+Julian+Barnes"
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Departure%28s%29+Julian+Barnes",
+      "genero_cat": "ficcao-literaria",
+      "genero_nome": "Ficção Literária Internacional"
     },
     {
       "id": "melhor-2026-livro-transcription",
@@ -314,48 +849,283 @@
       ],
       "capa": "capas/57a8a5531fea7ecd75cd998b23d31d86.jpg",
       "google_books_url": "https://play.google.com/store/search?q=Transcription+Ben+Lerner&c=books",
-      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Transcription+Ben+Lerner"
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Transcription+Ben+Lerner",
+      "genero_cat": "ficcao-literaria",
+      "genero_nome": "Ficção Literária Internacional"
     },
     {
-      "id": "melhor-2026-livro-pato-amado",
+      "id": "melhor-2026-livro-taiwan-travelogue",
       "tipo": "livro",
-      "titulo": "Um pato amado é assado: ensaios práticos sobre práticas de escrita",
-      "titulo_original": "Essays One / Two (seleção)",
-      "autor": "Lydia Davis",
+      "titulo": "Taiwan Travelogue",
+      "titulo_original": "Taiwan Travelogue",
+      "autor": "Yáng Shuāng-zǐ",
+      "pais": "Taiwan",
+      "ano": 2026,
+      "editora": "Graywolf Press (trad. Lin King)",
+      "genero": "Romance histórico · Metaficção pós-colonial",
+      "genero_cat": "ficcao-literaria",
+      "genero_nome": "Ficção Literária Internacional",
+      "listas": [
+        {
+          "veiculo": "International Booker Prize 2026",
+          "destaque": "Vencedor (Winner)"
+        },
+        {
+          "veiculo": "The New York Times",
+          "destaque": "Destaque de ficção traduzida"
+        }
+      ],
+      "chamada": "Vencedor do International Booker Prize 2026: em 1938, duas mulheres viajam de trem por Taiwan provando quitutes enquanto escondem assimetrias coloniais.",
+      "sintese_criticas": "Premiado com o International Booker Prize de 2026 (com tradução magistral do mandarim taiwanês para o inglês por Lin King), Taiwan Travelogue conquistou o júri ao construir uma falsa obra descoberta em 1938, completa com prefácios e notas de tradução que desmascaram gradualmente o olhar imperial japonês da narradora.",
+      "sobre_autor_obra": "Historiadora e romancista, Yáng Shuāng-zǐ recria com minúcia arquivística as ferrovias, mercados e mesas da ilha sob domínio colonial japonês, transformando gastronomia e afeto entre mulheres em campo de disputa política.",
+      "contexto": "Representa um marco para a literatura taiwanesa traduzida no circuito global após seu triunfo anterior também nos EUA.",
+      "guia_apreciacao": [
+        "Leia o prefácio e as notas de rodapé com a mesma atenção dada à narrativa principal — fazem parte da engrenagem ficcional.",
+        "Os banquetes e pratos de rua descritos em detalhe carregam hierarquias de língua, classe e identidade taiwanesa.",
+        "Preste atenção nos silêncios e desencontros de Chizuru e Chizuko (interpretada por Aoyama e Chizuru/Chizuko)."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "International Booker Prize Jury",
+          "nota": "2026 Winner",
+          "citacao": "Uma obra astuta e sedutora que entrelaça comida, desejo e memória pós-colonial em camadas inesquecíveis."
+        },
+        {
+          "veiculo": "The Guardian",
+          "nota": "Resenha destaque",
+          "citacao": "Sob a superfície encantadora de um diário de viagem ferroviária e culinária, esconde-se uma crítica aguda ao poder colonial."
+        }
+      ],
+      "capa": "capas/e689c59d8111ff39ccd2b7a6db266ce6.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=Taiwan+Travelogue+Y%C3%A1ng+Shu%C4%81ng-z%C7%90&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Taiwan+Travelogue+Y%C3%A1ng+Shu%C4%81ng-z%C7%90"
+    },
+    {
+      "id": "melhor-2026-livro-paradiso-17",
+      "tipo": "livro",
+      "titulo": "Paradiso 17",
+      "titulo_original": "Paradiso 17",
+      "autor": "Hannah Lillith Assadi",
       "pais": "EUA",
       "ano": 2026,
-      "editora": "WMF Martins Fontes (trad. Camila von Holdefer)",
-      "genero": "Não ficção · Ensaios sobre literatura e tradução",
+      "editora": "Alfred A. Knopf",
+      "genero": "Romance literário · Memória e exílio",
+      "genero_cat": "ficcao-literaria",
+      "genero_nome": "Ficção Literária Internacional",
+      "listas": [
+        {
+          "veiculo": "National Book Award 2026",
+          "destaque": "Vencedor · Ficção (Fiction Winner)"
+        },
+        {
+          "veiculo": "The New York Times",
+          "destaque": "Destaque da crítica americana"
+        }
+      ],
+      "chamada": "Vencedor do National Book Award de Ficção 2026: uma mulher acompanha a vida inteira do pai imigrante palestino entre o deserto do Arizona, o Oriente Médio e o câncer.",
+      "sintese_criticas": "Agraciado com o National Book Award de Ficção de 2026, Paradiso 17 foi celebrado pela crítica norte-americana como uma elegia feroz e luminosa sobre paternidade, deslocamento e identidade híbrida. Assadi evita o registro sociológico seco para criar uma prosa altamente musical, quase alucinatória.",
+      "sobre_autor_obra": "Filha de pai palestino nascido em Kfar Yassif e mãe judia americana, Hannah Lillith Assadi retorna após Sonora para construir o retrato íntimo de Sami — entre empregos incertos no Arizona, memórias fragmentadas da diáspora e o confronto final com a doença.",
+      "contexto": "A vitória no National Book Award coroa um ano em que romances intimistas sobre memória familiar e fronteiras geopolíticas dominaram a ficção literária americana.",
+      "guia_apreciacao": [
+        "Aprecie a cadência poética da prosa, que transita entre o calor árido do Sudoeste americano e lembranças mediterrâneas.",
+        "Repare na maneira como as contradições morais do pai permanecem vivas sem idealização.",
+        "Leitura comovente que conversa bem com romances recentes de Ocean Vuong e Hisham Matar."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "National Book Foundation",
+          "nota": "2026 Fiction Winner",
+          "citacao": "Um romance de lirismo incandescente que transforma uma história íntima de exílio e perda em grande literatura americana."
+        },
+        {
+          "veiculo": "The Atlantic",
+          "nota": "Crítica literária 2026",
+          "citacao": "Assadi escreve sobre amor filial e raízes arrancadas com beleza cortante e nenhuma concessão sentimental."
+        }
+      ],
+      "capa": "capas/4b2c7e350c0497f1c557e9d6d3b4d756.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=Paradiso+17+Hannah+Lillith+Assadi&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Paradiso+17+Hannah+Lillith+Assadi"
+    },
+    {
+      "id": "melhor-2026-livro-os-imortais",
+      "tipo": "livro",
+      "titulo": "Os imortais",
+      "titulo_original": "Os imortais",
+      "autor": "Paulliny Tort",
+      "pais": "Brasil",
+      "ano": 2026,
+      "editora": "Fósforo",
+      "genero": "Literatura brasileira · Romance",
       "listas": [
         {
           "veiculo": "Quatro Cinco Um",
-          "destaque": "1º lugar · Não Ficção 2026"
+          "destaque": "1º lugar · Literatura Brasileira 2026"
         }
       ],
-      "chamada": "Eleito o melhor livro de não ficção do ano no Brasil, abre a oficina de escrita, leitura e tradução de uma das mentes mais precisas da literatura atual.",
-      "sintese_criticas": "Primeiro lugar em Não Ficção na eleição da Quatro Cinco Um, o volume de ensaios de Lydia Davis encantou escritores, tradutores e leitores comuns. A crítica destacou o caráter deliciosamente concreto do livro: sem jargão acadêmico, Davis examina frase por frase como nasce um conto, como traduzir Flaubert ou Proust e como a observação minuciosa do cotidiano alimenta a literatura.",
-      "sobre_autor_obra": "Vencedora do Man Booker International Prize, Lydia Davis é célebre por seus microcontos de duas linhas e por traduções monumentais do francês. A edição brasileira da WMF Martins Fontes, traduzida por Camila von Holdefer, traz uma curadoria certeira de suas reflexões práticas sobre o ofício.",
-      "contexto": "Em uma época saturada de textos automatizados e fórmulas rasas de escrita criativa, a atenção artesanal de Lydia Davis a cada vírgula e escolha lexical ressoa como manifesto silencioso em favor da leitura lenta.",
+      "chamada": "Vencedor absoluto na eleição da Quatro Cinco Um, o romance de Paulliny Tort confirma a força imaginativa da nova ficção brasileira.",
+      "sintese_criticas": "Eleito o melhor livro de literatura brasileira de 2026 na tradicional votação de colaboradores da revista Quatro Cinco Um, Os imortais impressionou a crítica pela combinação de fôlego narrativo, domínio formal e imaginação política. Resenhistas ressaltam como a autora escapa do realismo estreito ao construir uma narrativa de travessia e memória que ecoa tanto a tradição sertaneja quanto dilemas contemporâneos do país.",
+      "sobre_autor_obra": "Escritora e jornalista brasiliense, Paulliny Tort já havia se destacado com Allegro ma non troppo e Erva brava (finalista do Jabuti e vencedor do Prêmio da Biblioteca Nacional). Em Os imortais, publicado pela Fósforo, ela amplia sua escala ficcional sem perder a concisão e a oralidade que marcam sua prosa.",
+      "contexto": "O triunfo do livro simboliza o excelente momento das editoras independentes brasileiras (Fósforo, Todavia, Relicário) e a consolidação de uma geração de autoras que dominou tanto a crítica quanto os prêmios literários do país em 2026.",
       "guia_apreciacao": [
-        "Não precisa ler em ordem linear: escolha os ensaios pelo tema (tradução, diários, Flaubert, ritmo) e mantenha um lápis à mão.",
-        "O ensaio que dá título ao livro é uma aula memorável sobre como erros, desvios e surpresas na língua geram sentido.",
-        "Companheiro ideal de cabeceira para quem gosta de pensar sobre livros e linguagem."
+        "Observe o ritmo da frase de Paulliny Tort: frases curtas e cortantes se alternam com imagens de grande alcance simbólico.",
+        "Leia sem pressa a construção dos vínculos familiares e territoriais — o livro trabalha a ideia de permanência e ruína em múltiplas camadas.",
+        "Excelente porta de entrada para a ficção brasileira mais vibrante publicada fora do eixo Rio–São Paulo."
       ],
       "analises_criticas": [
         {
           "veiculo": "Quatro Cinco Um",
-          "nota": "1º lugar · Não Ficção 2026",
-          "citacao": "Um guia luminoso e prático sobre a oficina literária, escrito com a inteligência cristalina que marca toda a obra de Lydia Davis."
+          "nota": "1º lugar · Lit. Brasileira 2026",
+          "citacao": "Um romance de grande fôlego imaginativo e raro controle estilístico, que se impôs com folga na votação dos colaboradores da revista."
         },
         {
-          "veiculo": "Crítica Editorial BR",
+          "veiculo": "Crítica Literária Brasileira",
           "nota": "Destaque 2026",
-          "citacao": "Camila von Holdefer entrega uma tradução à altura da precisão cirúrgica da autora."
+          "citacao": "Paulliny Tort consolida uma voz própria na literatura nacional, capaz de entrelaçar intimidade, território e fabulação."
         }
       ],
-      "capa": "capas/8b533a2b73d9c0a797ae06ac18e57b64.jpg",
-      "google_books_url": "https://play.google.com/store/search?q=Um+pato+amado+%C3%A9+assado%3A+ensaios+pr%C3%A1ticos+sobre+pr%C3%A1ticas+de+escrita+Lydia+Davis&c=books",
-      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Um+pato+amado+%C3%A9+assado%3A+ensaios+pr%C3%A1ticos+sobre+pr%C3%A1ticas+de+escrita+Lydia+Davis"
+      "capa": "capas/187d1b1e52327436e9994714a72bc62f.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=Os+imortais+Paulliny+Tort&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Os+imortais+Paulliny+Tort",
+      "genero_cat": "literatura-brasileira",
+      "genero_nome": "Literatura Brasileira & Lusófona"
+    },
+    {
+      "id": "melhor-2026-livro-embora",
+      "tipo": "livro",
+      "titulo": "Embora",
+      "titulo_original": "Embora",
+      "autor": "Paulo Henriques Britto",
+      "pais": "Brasil",
+      "ano": 2026,
+      "editora": "Companhia das Letras",
+      "genero": "Poesia brasileira",
+      "listas": [
+        {
+          "veiculo": "Quatro Cinco Um",
+          "destaque": "1º lugar · Poesia 2026"
+        }
+      ],
+      "chamada": "Eleito o melhor livro de poesia de 2026 no Brasil, reúne a dicção rigorosa, melancólica e ironicamente lúcida de Paulo Henriques Britto.",
+      "sintese_criticas": "Vencedor da categoria Poesia na votação da Quatro Cinco Um, Embora confirma Paulo Henriques Britto como o maior artesão contemporâneo do verso em língua portuguesa no Brasil. Os críticos destacaram o título de duplo sentido — conjunção concessiva ('apesar de') e advérbio de partida ('ir embora') — como chave para poemas que meditam sobre o tempo, o corpo e a precariedade sem jamais cair no pieguismo.",
+      "sobre_autor_obra": "Poeta carioca, professor da PUC-Rio e um dos maiores tradutores literários do país (Elizabeth Bishop, Thomas Pynchon, Philip Roth), Britto construiu desde Liturgia da matéria uma poesia de métrica impecável, humor seco e inteligência filosófica.",
+      "contexto": "Em um ano de renovado interesse editorial pela poesia brasileira, Embora se impôs pela maturidade de um autor em pleno domínio técnico, dialogando com a tradição de Drummond e João Cabral em chave contemporânea.",
+      "guia_apreciacao": [
+        "Leia alguns poemas em voz alta: a métrica e as rimas discretas de Britto trabalham a serviço da fala natural, nunca soam artificiais.",
+        "Repare no jogo constante entre rigor formal e desencanto irônico — é da tensão entre os dois que nasce a emoção.",
+        "Um livro para voltar várias vezes ao longo do ano."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Quatro Cinco Um",
+          "nota": "1º lugar · Poesia 2026",
+          "citacao": "Rigor formal, ironia cortante e uma lucidez comovente sobre a passagem do tempo colocam Embora no topo da poesia brasileira de 2026."
+        },
+        {
+          "veiculo": "Crítica de Poesia BR",
+          "nota": "Destaque",
+          "citacao": "Britto prova mais uma vez que a contenção e a música do verso podem ser mais devastadoras do que qualquer excesso confessional."
+        }
+      ],
+      "capa": "capas/a7dec2ccdee5684b47c35f01ace29907.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=Embora+Paulo+Henriques+Britto&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Embora+Paulo+Henriques+Britto",
+      "genero_cat": "literatura-brasileira",
+      "genero_nome": "Literatura Brasileira & Lusófona"
+    },
+    {
+      "id": "melhor-2026-livro-meridiana",
+      "tipo": "livro",
+      "titulo": "Meridiana",
+      "titulo_original": "Meridiana",
+      "autor": "Eliana Alves Cruz",
+      "pais": "Brasil",
+      "ano": 2026,
+      "editora": "Companhia das Letras",
+      "genero": "Literatura brasileira · Romance histórico e familiar",
+      "genero_cat": "literatura-brasileira",
+      "genero_nome": "Literatura Brasileira & Lusófona",
+      "listas": [
+        {
+          "veiculo": "Prêmio Jabuti 2026",
+          "destaque": "Vencedor · Romance Literário"
+        },
+        {
+          "veiculo": "Quatro Cinco Um",
+          "destaque": "Destaques de ficção brasileira"
+        }
+      ],
+      "chamada": "Vencedor do Jabuti 2026 de Romance Literário: Eliana Alves Cruz entrelaça gerações, saberes ancestrais e silêncios familiares na história negra do Brasil.",
+      "sintese_criticas": "Consagrada com o Prêmio Jabuti 2026 na disputadíssima categoria Romance Literário, Meridiana reafirma Eliana Alves Cruz como uma das vozes mais potentes da ficção brasileira contemporânea. A crítica elogiou a tessitura entre arquivo histórico, oralidade afetiva e o protagonismo de mulheres negras atravessando séculos de apagamento.",
+      "sobre_autor_obra": "Autora de Água de barrela e Solitária, Eliana Alves Cruz aprofunda em Meridiana sua pesquisa histórica de fôlego para revelar tramas íntimas de resistência, afeto e reconstrução de memória no Brasil profundo.",
+      "contexto": "Sua vitória no Jabuti consolida um ciclo de grande renovação do romance histórico brasileiro voltado às linhagens afro-brasileiras.",
+      "guia_apreciacao": [
+        "Observe como nomes, receitas e objetos cotidianos funcionam como documentos históricos vivos entre gerações.",
+        "Acompanhe a mudança de ritmo entre as cenas íntimas de família e os grandes abalos sociais do país.",
+        "Ótima ponte para ler em paralelo com Um defeito de cor e Torto Arado."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Prêmio Jabuti 2026",
+          "nota": "1º Lugar · Romance Literário",
+          "citacao": "Uma obra de grande fôlego estético e histórico que restitui memória, complexidade e beleza a histórias silenciadas."
+        },
+        {
+          "veiculo": "Quatro Cinco Um",
+          "nota": "Resenha crítica",
+          "citacao": "Eliana Alves Cruz confirma domínio raro sobre o tempo longo da narrativa brasileira."
+        }
+      ],
+      "capa": "capas/80e7042d2dd2747d03e9ac7414598001.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=Meridiana+Eliana+Alves+Cruz&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Meridiana+Eliana+Alves+Cruz"
+    },
+    {
+      "id": "melhor-2026-livro-boris-e-marina",
+      "tipo": "livro",
+      "titulo": "Boris e Marina",
+      "titulo_original": "Boris e Marina",
+      "autor": "Alberto Martins",
+      "pais": "Brasil",
+      "ano": 2026,
+      "editora": "Companhia das Letras",
+      "genero": "Poesia brasileira · Narrativa em verso",
+      "genero_cat": "literatura-brasileira",
+      "genero_nome": "Literatura Brasileira & Lusófona",
+      "listas": [
+        {
+          "veiculo": "Prêmio Jabuti 2026",
+          "destaque": "Vencedor · Poesia"
+        },
+        {
+          "veiculo": "Quatro Cinco Um",
+          "destaque": "Seleção poesia 2026"
+        }
+      ],
+      "chamada": "Vencedor do Jabuti 2026 de Poesia: Alberto Martins narra em versos depurados o encontro amoroso e intelectual de Boris Pasternak e Marina Tsvetáieva.",
+      "sintese_criticas": "Distinguido com o Prêmio Jabuti 2026 de Poesia, Boris e Marina foi saudado pela crítica brasileira pela originalidade de transformar correspondência histórica, exílio e criação poética na Rússia revolucionária em uma suíte lírica de rigor plástico e ritmo contido.",
+      "sobre_autor_obra": "Poeta, gravador e editor, Alberto Martins traz sua sensibilidade visual e contida para dar voz à paixão epistolar entre dois gigantes da poesia russa do século XX, atravessados pela censura, pela miséria e pela distância.",
+      "contexto": "Num ano em que a poesia brasileira se destacou tanto no Jabuti quanto no Oceanos (com Edimilson de Almeida Pereira), o livro marca o encontro fértil entre poesia contemporânea e história literária.",
+      "guia_apreciacao": [
+        "Leia em voz alta para sentir a economia rítmica e as pausas quase gráficas dos versos.",
+        "Não é preciso ser especialista em literatura russa: a emoção de duas vidas mantidas por cartas se sustenta sozinha.",
+        "Vale buscar os poemas finais de diálogo com a morte e a persistência da palavra escrita."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Prêmio Jabuti 2026",
+          "nota": "Vencedor · Poesia",
+          "citacao": "Versos enxutos e luminosos que transformam correspondência histórica em experiência poética viva e universal."
+        },
+        {
+          "veiculo": "Folha de S.Paulo",
+          "nota": "Crítica literária",
+          "citacao": "Alberto Martins alcança depuração rara ao encenar a poesia como último refúgio diante da tragédia política."
+        }
+      ],
+      "capa": "capas/91f42bc075b6590f661ce85bc161ebca.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=Boris+e+Marina+Alberto+Martins&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Boris+e+Marina+Alberto+Martins"
     },
     {
       "id": "melhor-2026-livro-a-world-appears",
@@ -400,48 +1170,334 @@
       ],
       "capa": "capas/a64a5efbeff57b0e8b6e445f0ad506b9.jpg",
       "google_books_url": "https://play.google.com/store/search?q=A+World+Appears+Michael+Pollan&c=books",
-      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=A+World+Appears+Michael+Pollan"
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=A+World+Appears+Michael+Pollan",
+      "genero_cat": "ciencia-ideias",
+      "genero_nome": "Ciência, Tecnologia & Ideias"
     },
     {
-      "id": "melhor-2026-livro-embora",
+      "id": "melhor-2026-livro-the-age-of-alchemy",
       "tipo": "livro",
-      "titulo": "Embora",
-      "titulo_original": "Embora",
-      "autor": "Paulo Henriques Britto",
-      "pais": "Brasil",
+      "titulo": "The Age of Alchemy",
+      "titulo_original": "The Age of Alchemy: How Early Innovators Shaped Modern Chemistry",
+      "autor": "Kit Chapman",
+      "pais": "Reino Unido",
       "ano": 2026,
-      "editora": "Companhia das Letras",
-      "genero": "Poesia brasileira",
+      "editora": "Oneworld",
+      "genero": "História da ciência · Química",
+      "genero_cat": "ciencia-ideias",
+      "genero_nome": "Ciência, Tecnologia & Ideias",
+      "listas": [
+        {
+          "veiculo": "Royal Society Science Book Prize 2026",
+          "destaque": "Vencedor (Winner)"
+        },
+        {
+          "veiculo": "Nature / New Scientist",
+          "destaque": "Destaques de ciência 2026"
+        }
+      ],
+      "chamada": "Vencedor do Royal Society Trivedi Science Book Prize 2026: como alquimistas e experimentadores esquecidos lançaram as bases empíricas da química moderna.",
+      "sintese_criticas": "Eleito o melhor livro de divulgação científica de 2026 pela Royal Society britânica, The Age of Alchemy derruba a caricatura dos alquimistas como meros charlatães místicos. O júri destacou a verve narrativa de Kit Chapman ao resgatar laboratórios, fornos, vidrarias e descobertas químicas reais escondidas sob metáforas secretas.",
+      "sobre_autor_obra": "Doutor em química e jornalista científico premiado, Kit Chapman viaja por bibliotecas e antigos laboratórios europeus, asiáticos e árabes para demonstrar como a experimentação sistemática nasceu dentro das buscas alquímicas por remédios, pigmentos e metais.",
+      "contexto": "A escolha da Royal Society em 2026 valorizou uma obra que combina rigor histórico-experimental com prazer de leitura quase policial.",
+      "guia_apreciacao": [
+        "Repare nas descrições práticas de aparelhos como retortas e alambiques — são a pré-história concreta do laboratório moderno.",
+        "Observe o papel muitas vezes omitido de tradutores árabes e de mulheres experimentadoras na Idade Média e Renascimento.",
+        "Leitura excelente para entender como método científico e imaginação conviviam antes da especialização disciplinar."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Royal Society Trivedi Prize 2026",
+          "nota": "Winner",
+          "citacao": "História da ciência eletrizante, acessível e cheia de descobertas humanas sobre as origens reais da química."
+        },
+        {
+          "veiculo": "Nature",
+          "nota": "Books of the Year 2026",
+          "citacao": "Chapman devolve carne, fumaça e engenho experimental a personagens que a ciência moderna havia relegado ao folclore."
+        }
+      ],
+      "capa": "capas/ef6ff6d86618d49b93b031ee7de38691.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=The+Age+of+Alchemy%3A+How+Early+Innovators+Shaped+Modern+Chemistry+Kit+Chapman&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=The+Age+of+Alchemy+Kit+Chapman"
+    },
+    {
+      "id": "melhor-2026-livro-the-infinity-machine",
+      "tipo": "livro",
+      "titulo": "The Infinity Machine",
+      "titulo_original": "The Infinity Machine: Demis Hassabis, DeepMind, and the Quest for Superintelligence",
+      "autor": "Sebastian Mallaby",
+      "pais": "Reino Unido / EUA",
+      "ano": 2026,
+      "editora": "Penguin Press",
+      "genero": "Tecnologia · Inteligência artificial · Biografia corporativa",
+      "genero_cat": "ciencia-ideias",
+      "genero_nome": "Ciência, Tecnologia & Ideias",
+      "listas": [
+        {
+          "veiculo": "The Economist",
+          "destaque": "Melhores Livros de Ciência e Tecnologia de 2026"
+        },
+        {
+          "veiculo": "Financial Times",
+          "destaque": "Destaques negócios e tecnologia 2026"
+        }
+      ],
+      "chamada": "Eleito pelo The Economist entre os melhores livros de tecnologia de 2026, Mallaby narra por dentro a trajetória de Demis Hassabis e a corrida pela inteligência artificial.",
+      "sintese_criticas": "Incluído na seleção de ciência e tecnologia de 2026 do The Economist e muito discutido no Financial Times, The Infinity Machine oferece a primeira reconstituição histórica de fôlego da DeepMind, do prodígio do xadrez Demis Hassabis ao AlphaFold e à corrida bilionária pela superinteligência.",
+      "sobre_autor_obra": "Autor de biografias aclamadas sobre Alan Greenspan e o mercado de venture capital, Sebastian Mallaby teve acesso raro a cientistas, investidores e bastidores de Londres e do Vale do Silício para mapear a fronteira entre descoberta científica genuína (como o dobramento de proteínas) e competição geopolítica.",
+      "contexto": "É o livro-chave de 2026 para compreender os bastidores humanos, científicos e financeiros da revolução atual da IA fora dos slogans de marketing.",
+      "guia_apreciacao": [
+        "Note a divisão clara entre o projeto científico de pesquisa básica (AlphaGo, AlphaFold) e a pressão comercial posterior com LLMs.",
+        "Observe o contraste cultural entre a origem britânica acadêmica de Hassabis e a lógica agressiva da Califórnia.",
+        "Boa leitura complementar aos debates sobre política científica e concentração de poder computacional."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "The Economist",
+          "nota": "Best Science & Tech Books 2026",
+          "citacao": "Uma reportagem magistral sobre a mente científica mais singular da corrida pela IA e o dilema ético de sua criação."
+        },
+        {
+          "veiculo": "Financial Times",
+          "nota": "Resenha destaque",
+          "citacao": "Mallaby transforma algoritmos complexos e disputas societárias em drama humano de altíssima clareza."
+        }
+      ],
+      "capa": "capas/6e93e3478b852052d86829f844cbdd84.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=The+Infinity+Machine%3A+Demis+Hassabis%2C+DeepMind%2C+and+the+Quest+for+Superintelligence+Sebastian+Mallaby&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=The+Infinity+Machine+Sebastian+Mallaby"
+    },
+    {
+      "id": "melhor-2026-livro-on-the-equality-of-all-things",
+      "tipo": "livro",
+      "titulo": "On the Equality of All Things",
+      "titulo_original": "On the Equality of All Things",
+      "autor": "Carlo Rovelli",
+      "pais": "Itália / Reino Unido",
+      "ano": 2026,
+      "editora": "Allen Lane / Riverhead",
+      "genero": "Física teórica · Filosofia da ciência",
+      "genero_cat": "ciencia-ideias",
+      "genero_nome": "Ciência, Tecnologia & Ideias",
       "listas": [
         {
           "veiculo": "Quatro Cinco Um",
-          "destaque": "1º lugar · Poesia 2026"
+          "destaque": "Ensaios científicos de destaque"
+        },
+        {
+          "veiculo": "Imprensa Internacional",
+          "destaque": "Recepção ensaística 2026"
         }
       ],
-      "chamada": "Eleito o melhor livro de poesia de 2026 no Brasil, reúne a dicção rigorosa, melancólica e ironicamente lúcida de Paulo Henriques Britto.",
-      "sintese_criticas": "Vencedor da categoria Poesia na votação da Quatro Cinco Um, Embora confirma Paulo Henriques Britto como o maior artesão contemporâneo do verso em língua portuguesa no Brasil. Os críticos destacaram o título de duplo sentido — conjunção concessiva ('apesar de') e advérbio de partida ('ir embora') — como chave para poemas que meditam sobre o tempo, o corpo e a precariedade sem jamais cair no pieguismo.",
-      "sobre_autor_obra": "Poeta carioca, professor da PUC-Rio e um dos maiores tradutores literários do país (Elizabeth Bishop, Thomas Pynchon, Philip Roth), Britto construiu desde Liturgia da matéria uma poesia de métrica impecável, humor seco e inteligência filosófica.",
-      "contexto": "Em um ano de renovado interesse editorial pela poesia brasileira, Embora se impôs pela maturidade de um autor em pleno domínio técnico, dialogando com a tradição de Drummond e João Cabral em chave contemporânea.",
+      "chamada": "Carlo Rovelli cruza física quântica, filosofia antiga e pensamento asiático para propor uma visão relacional da realidade em pequenos ensaios luminosos.",
+      "sintese_criticas": "Recebido com entusiasmo pela crítica de divulgação científica e pelas revistas culturais europeias em 2026, o novo livro de Carlo Rovelli aprofunda sua interpretação relacional da mecânica quântica colocada agora em diálogo com pensadores como Zhuangzi e Demócrito.",
+      "sobre_autor_obra": "Físico teórico italiano conhecido mundialmente por Sete Breves Lições de Física e Helgoland, Rovelli escreve ensaios curtos que recusam o jargão matemático sem baratear as questões filosóficas sobre tempo, causalidade e interdependência.",
+      "contexto": "Dialoga diretamente com o interesse crescente por livros curtos de filosofia da ciência em um momento de aceleração tecnológica.",
       "guia_apreciacao": [
-        "Leia alguns poemas em voz alta: a métrica e as rimas discretas de Britto trabalham a serviço da fala natural, nunca soam artificiais.",
-        "Repare no jogo constante entre rigor formal e desencanto irônico — é da tensão entre os dois que nasce a emoção.",
-        "Um livro para voltar várias vezes ao longo do ano."
+        "Leia devagar, um capítulo curto por vez: cada texto funciona como uma meditação filosófica a partir de um conceito físico.",
+        "Repare na ponte que Rovelli constrói entre mecânica quântica relacional e tradição filosófica chinesa.",
+        "Ideal para leitura de fim de semana sem exigir formação prévia em física."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Financial Times",
+          "nota": "Science & Ideas 2026",
+          "citacao": "Rovelli permanece o mais elegante estilista da física contemporânea, capaz de fazer da incerteza fonte de assombro."
+        },
+        {
+          "veiculo": "The Times Literary Supplement",
+          "nota": "Resenha",
+          "citacao": "Um convite sereno e radical a pensar o universo não como soma de objetos isolados, mas de relações."
+        }
+      ],
+      "capa": "capas/6e17298c234b8071a23ae75d60921a74.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=On+the+Equality+of+All+Things+Carlo+Rovelli&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=On+the+Equality+of+All+Things+Carlo+Rovelli"
+    },
+    {
+      "id": "melhor-2026-livro-pato-amado",
+      "tipo": "livro",
+      "titulo": "Um pato amado é assado: ensaios práticos sobre práticas de escrita",
+      "titulo_original": "Essays One / Two (seleção)",
+      "autor": "Lydia Davis",
+      "pais": "EUA",
+      "ano": 2026,
+      "editora": "WMF Martins Fontes (trad. Camila von Holdefer)",
+      "genero": "Não ficção · Ensaios sobre literatura e tradução",
+      "listas": [
+        {
+          "veiculo": "Quatro Cinco Um",
+          "destaque": "1º lugar · Não Ficção 2026"
+        }
+      ],
+      "chamada": "Eleito o melhor livro de não ficção do ano no Brasil, abre a oficina de escrita, leitura e tradução de uma das mentes mais precisas da literatura atual.",
+      "sintese_criticas": "Primeiro lugar em Não Ficção na eleição da Quatro Cinco Um, o volume de ensaios de Lydia Davis encantou escritores, tradutores e leitores comuns. A crítica destacou o caráter deliciosamente concreto do livro: sem jargão acadêmico, Davis examina frase por frase como nasce um conto, como traduzir Flaubert ou Proust e como a observação minuciosa do cotidiano alimenta a literatura.",
+      "sobre_autor_obra": "Vencedora do Man Booker International Prize, Lydia Davis é célebre por seus microcontos de duas linhas e por traduções monumentais do francês. A edição brasileira da WMF Martins Fontes, traduzida por Camila von Holdefer, traz uma curadoria certeira de suas reflexões práticas sobre o ofício.",
+      "contexto": "Em uma época saturada de textos automatizados e fórmulas rasas de escrita criativa, a atenção artesanal de Lydia Davis a cada vírgula e escolha lexical ressoa como manifesto silencioso em favor da leitura lenta.",
+      "guia_apreciacao": [
+        "Não precisa ler em ordem linear: escolha os ensaios pelo tema (tradução, diários, Flaubert, ritmo) e mantenha um lápis à mão.",
+        "O ensaio que dá título ao livro é uma aula memorável sobre como erros, desvios e surpresas na língua geram sentido.",
+        "Companheiro ideal de cabeceira para quem gosta de pensar sobre livros e linguagem."
       ],
       "analises_criticas": [
         {
           "veiculo": "Quatro Cinco Um",
-          "nota": "1º lugar · Poesia 2026",
-          "citacao": "Rigor formal, ironia cortante e uma lucidez comovente sobre a passagem do tempo colocam Embora no topo da poesia brasileira de 2026."
+          "nota": "1º lugar · Não Ficção 2026",
+          "citacao": "Um guia luminoso e prático sobre a oficina literária, escrito com a inteligência cristalina que marca toda a obra de Lydia Davis."
         },
         {
-          "veiculo": "Crítica de Poesia BR",
-          "nota": "Destaque",
-          "citacao": "Britto prova mais uma vez que a contenção e a música do verso podem ser mais devastadoras do que qualquer excesso confessional."
+          "veiculo": "Crítica Editorial BR",
+          "nota": "Destaque 2026",
+          "citacao": "Camila von Holdefer entrega uma tradução à altura da precisão cirúrgica da autora."
         }
       ],
-      "capa": "capas/a7dec2ccdee5684b47c35f01ace29907.jpg",
-      "google_books_url": "https://play.google.com/store/search?q=Embora+Paulo+Henriques+Britto&c=books",
-      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Embora+Paulo+Henriques+Britto"
+      "capa": "capas/8b533a2b73d9c0a797ae06ac18e57b64.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=Um+pato+amado+%C3%A9+assado%3A+ensaios+pr%C3%A1ticos+sobre+pr%C3%A1ticas+de+escrita+Lydia+Davis&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Um+pato+amado+%C3%A9+assado%3A+ensaios+pr%C3%A1ticos+sobre+pr%C3%A1ticas+de+escrita+Lydia+Davis",
+      "genero_cat": "historia-nao-ficcao",
+      "genero_nome": "História, Biografia & Ensaios"
+    },
+    {
+      "id": "melhor-2026-livro-trincheira-tropical",
+      "tipo": "livro",
+      "titulo": "Trincheira Tropical",
+      "titulo_original": "Trincheira Tropical: a Segunda Guerra Mundial no Rio",
+      "autor": "Ruy Castro",
+      "pais": "Brasil",
+      "ano": 2026,
+      "editora": "Companhia das Letras",
+      "genero": "História do Brasil · Crônica e reportagem",
+      "genero_cat": "historia-nao-ficcao",
+      "genero_nome": "História, Biografia & Ensaios",
+      "listas": [
+        {
+          "veiculo": "Prêmio Jabuti 2026",
+          "destaque": "Livro do Ano & 1º Lugar · Biografia e Reportagem"
+        },
+        {
+          "veiculo": "Quatro Cinco Um",
+          "destaque": "Destaque não ficção 2026"
+        }
+      ],
+      "chamada": "Feito inédito no Jabuti: bicampeão consecutivo de Livro do Ano em 2026, Ruy Castro reconstitui o Rio de Janeiro durante a Segunda Guerra Mundial.",
+      "sintese_criticas": "Ao vencer o troféu máximo de Livro do Ano do Prêmio Jabuti pelo segundo ano seguido — feito histórico inédito —, Trincheira Tropical confirmou o alcance popular e historiográfico da pesquisa de Ruy Castro. A crítica elogiou o rigor de arquivo aliado ao ritmo irresistível de reportagem sobre espionagem, racionamento, samba, imprensa e diplomacia no Rio dos anos 1940.",
+      "sobre_autor_obra": "Autor de biografias definitivas sobre Nelson Rodrigues, Garrincha e a Bossa Nova, Ruy Castro examina como a capital federal se tornou ponto estratégico da Aliança Atlântica entre 1939 e 1945, transformando costumes urbanos e o próprio Estado Novo.",
+      "contexto": "Sua consagração dupla no Jabuti coroa uma fase madura em que a micro-história urbana do Rio de Janeiro serve de lente para o Brasil e a geopolítica global.",
+      "guia_apreciacao": [
+        "Acompanhe os perfis de personagens secundários — diplomatas, radialistas, espiões de cassino e compositores.",
+        "Repare na transformação da imprensa carioca e da cultura noturna entre a neutralidade inicial e a entrada do Brasil na guerra.",
+        "Livro-banquete para ler em paralelo com crônicas e jornais da época."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Prêmio Jabuti 2026",
+          "nota": "Livro do Ano",
+          "citacao": "Um feito inédito que consagra a pesquisa rigorosa e a prosa vibrante de um dos maiores cronistas da história urbana brasileira."
+        },
+        {
+          "veiculo": "O Globo",
+          "nota": "Crítica 2026",
+          "citacao": "Ruy Castro devolve temperatura, humor e tensão geopolítica ao Rio dos anos de guerra como se estivéssemos lá."
+        }
+      ],
+      "capa": "capas/ef811d13a5a2e6284ec33daa6aafcec2.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=Trincheira+Tropical%3A+a+Segunda+Guerra+Mundial+no+Rio+Ruy+Castro&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Trincheira+Tropical+Ruy+Castro"
+    },
+    {
+      "id": "melhor-2026-livro-alexander-god-king-man",
+      "tipo": "livro",
+      "titulo": "Alexander: God, King, Man",
+      "titulo_original": "Alexander: God, King, Man",
+      "autor": "Edmund Richardson",
+      "pais": "Reino Unido",
+      "ano": 2026,
+      "editora": "Bloomsbury",
+      "genero": "História antiga · Biografia",
+      "genero_cat": "historia-nao-ficcao",
+      "genero_nome": "História, Biografia & Ensaios",
+      "listas": [
+        {
+          "veiculo": "Baillie Gifford Prize 2026",
+          "destaque": "Vencedor (Winner)"
+        },
+        {
+          "veiculo": "The Guardian",
+          "destaque": "História e Biografia 2026"
+        }
+      ],
+      "chamada": "Vencedor do Baillie Gifford Prize 2026 — o principal prêmio britânico de não ficção — renova a biografia de Alexandre, o Grande, pelas ruínas e vozes dos povos conquistados.",
+      "sintese_criticas": "Consagrado pelo júri do Baillie Gifford Prize 2026, Edmund Richardson conquistou unanimidade ao retirar Alexandre da vitrine asséptica do helenismo clássico para imergir na poeira arqueológica da Ásia Central, revelando um conquistador vulnerável, instável e frequentemente confrontado pelos impérios que invadia.",
+      "sobre_autor_obra": "Classicista de Durham University e especialista em história colonial na Ásia, Richardson combina fontes gregas, babilônicas e escavações recentes do Afeganistão à Índia numa narrativa veloz e literária.",
+      "contexto": "Mostra como a melhor historiografia contemporânea devolve agência às fontes orientais e locais no relato da Antiguidade.",
+      "guia_apreciacao": [
+        "Observe o peso dado às cidades fundadas por Alexandre que seguiram vidas próprias muito além da Macedônia.",
+        "Repare na desmontagem dos mitos posteriores construídos ainda em vida por seus generais e cronistas.",
+        "Ritmo envolvente de romance histórico sem abrir mão da documentação acadêmica."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Baillie Gifford Prize 2026",
+          "nota": "Non-Fiction Winner",
+          "citacao": "História narrativa em estado puro: Richardson transforma um mito desgastado em estudo vertiginoso sobre poder e delírio."
+        },
+        {
+          "veiculo": "The Sunday Times",
+          "nota": "History Book of the Year",
+          "citacao": "A mais viva e surpreendente biografia de Alexandre escrita nesta geração."
+        }
+      ],
+      "capa": "capas/b184290d0cbba1fa06781f72b66cb9ea.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=Alexander%3A+God%2C+King%2C+Man+Edmund+Richardson&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Alexander%3A+God%2C+King%2C+Man+Edmund+Richardson"
+    },
+    {
+      "id": "melhor-2026-livro-we-the-people",
+      "tipo": "livro",
+      "titulo": "We the People",
+      "titulo_original": "We the People: A History of the U.S. Constitution",
+      "autor": "Jill Lepore",
+      "pais": "EUA",
+      "ano": 2026,
+      "editora": "Liveright",
+      "genero": "História constitucional · Ensaio político",
+      "genero_cat": "historia-nao-ficcao",
+      "genero_nome": "História, Biografia & Ensaios",
+      "listas": [
+        {
+          "veiculo": "Pulitzer Prize 2026",
+          "destaque": "Vencedor · História (History Winner)"
+        },
+        {
+          "veiculo": "The New York Times",
+          "destaque": "Notável de não ficção 2026"
+        }
+      ],
+      "chamada": "Vencedor do Pulitzer de História 2026: Jill Lepore conta a história das tentativas — vencidas e derrotadas — de emendar a Constituição americana.",
+      "sintese_criticas": "Premiada com o Pulitzer de História de 2026, Jill Lepore muda radicalmente o foco da história constitucional ao deixar os gabinetes da Suprema Corte em segundo plano para recuperar milhares de propostas populares de emenda apresentadas por cidadãos comuns desde 1787.",
+      "sobre_autor_obra": "Historiadora de Harvard e colunista da The New Yorker, Lepore combina erudição de arquivo com clareza jornalística para mostrar como a Constituição nunca foi texto congelado no século XVIII, mas campo constante de disputa sobre democracia, trabalho, raça e gênero.",
+      "contexto": "Em um ciclo de aguda crise institucional americana, o livro se impôs como referência obrigatória sobre o passado e os impasses da democracia constitucional.",
+      "guia_apreciacao": [
+        "Não espere tratado jurídico árido: o livro se estrutura em histórias surpreendentes de petições e movimentos esquecidos.",
+        "Observe como propostas rejeitadas muitas vezes moldaram o debate político décadas depois.",
+        "Leitura indispensável para quem acompanha política americana contemporânea e teoria constitucional."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Pulitzer Prizes 2026",
+          "nota": "History Winner",
+          "citacao": "Uma história abrangente e profundamente humana que revela o quanto a Constituição pertence à luta cotidiana por direitos."
+        },
+        {
+          "veiculo": "The New Yorker",
+          "nota": "Destaque ensaístico",
+          "citacao": "Lepore ilumina o arquivo das emendas perdidas para explicar por que o sistema político americano trava hoje."
+        }
+      ],
+      "capa": "capas/165984298b4bbee02b21872cbdbe0426.jpg",
+      "google_books_url": "https://play.google.com/store/search?q=We+the+People%3A+A+History+of+the+U.S.+Constitution+Jill+Lepore&c=books",
+      "estante_url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=We+the+People+Jill+Lepore"
     },
     {
       "id": "melhor-2026-filme-all-of-a-sudden",
@@ -455,15 +1511,15 @@
       "listas": [
         {
           "veiculo": "Sight & Sound",
-          "destaque": "Topo da votação anual 2026"
+          "destaque": "2º lugar · Melhores Filmes de 2026"
+        },
+        {
+          "veiculo": "Cahiers du Cinéma",
+          "destaque": "7º lugar · Top 10 de 2026"
         },
         {
           "veiculo": "The New York Times",
           "destaque": "Melhores Filmes de 2026"
-        },
-        {
-          "veiculo": "Cahiers du Cinéma",
-          "destaque": "Seleção anual 2026"
         }
       ],
       "chamada": "Consenso entre Sight & Sound, NYT e Cahiers du Cinéma, o novo filme de Hamaguchi aprofunda sua investigação sobre acaso, conversa e deslocamento emocional.",
@@ -504,11 +1560,11 @@
       "listas": [
         {
           "veiculo": "Sight & Sound",
-          "destaque": "Topo do Top 50 · 2026"
+          "destaque": "1º lugar · Melhores Filmes de 2026"
         },
         {
           "veiculo": "The New York Times",
-          "destaque": "Melhores Filmes de 2026"
+          "destaque": "Lista anual Manohla Dargis & Alissa Wilkinson"
         }
       ],
       "chamada": "O aguardado retorno de Paweł Pawlikowski após Guerra Fria une rigor plástico, exílio europeu e a sombra da história sobre a vida íntima.",
@@ -550,7 +1606,7 @@
       "listas": [
         {
           "veiculo": "Sight & Sound",
-          "destaque": "Topo do Top 50 · 2026"
+          "destaque": "3º lugar · Melhores Filmes de 2026"
         },
         {
           "veiculo": "IndieWire",
@@ -599,7 +1655,7 @@
       "listas": [
         {
           "veiculo": "Cahiers du Cinéma",
-          "destaque": "1º lugar · Top 15 de 2026"
+          "destaque": "1º lugar · Top 10 de 2026"
         }
       ],
       "chamada": "Eleito o melhor filme de 2026 pela Cahiers du Cinéma, Emmanuel Marre radiografa as contradições morais e afetivas da Europa atual.",
@@ -681,11 +1737,11 @@
       "listas": [
         {
           "veiculo": "Cahiers du Cinéma",
-          "destaque": "4º lugar · Top 15 de 2026"
+          "destaque": "4º lugar · Top 10 de 2026"
         },
         {
           "veiculo": "IndieWire",
-          "destaque": "Top 25 de 2026"
+          "destaque": "Seleção crítica 2026"
         }
       ],
       "chamada": "Kelly Reichardt subverte o filme de assalto com sua assinatura minimalista, acompanhando um roubo de arte atrapalhado na América dos anos 1970.",
@@ -767,7 +1823,7 @@
       "listas": [
         {
           "veiculo": "Cahiers du Cinéma",
-          "destaque": "2º lugar · Top 15 de 2026"
+          "destaque": "2º lugar · Top 10 de 2026"
         }
       ],
       "chamada": "Vice-campeão na lista da Cahiers du Cinéma, Alain Gomis cria uma sinfonia visual entre a França e a África Ocidental sobre memória, herança e corpo.",
@@ -807,12 +1863,16 @@
       "genero": "Thriller político · Drama histórico",
       "listas": [
         {
-          "veiculo": "Imprensa Brasileira (Folha / O Globo / Omelete)",
-          "destaque": "Grande filme brasileiro nas listas de 2026"
+          "veiculo": "Sight & Sound",
+          "destaque": "23º lugar · Melhores Filmes de 2026"
         },
         {
-          "veiculo": "Circuito Internacional",
-          "destaque": "Repercussão crítica e prêmios"
+          "veiculo": "Imprensa Brasileira (Folha / O Globo / Omelete)",
+          "destaque": "Destaque nacional"
+        },
+        {
+          "veiculo": "Prêmios Platino / Circuito Internacional",
+          "destaque": "Reconhecimento internacional"
         }
       ],
       "chamada": "Estrelado por Wagner Moura no Recife de 1977, o thriller político de Kleber Mendonça Filho dominou o debate cultural brasileiro e internacional.",
@@ -886,6 +1946,460 @@
       "justwatch_url": "https://www.justwatch.com/br/busca?q=Hamnet+Chlo%C3%A9+Zhao",
       "stremio_url": "https://web.stremio.com/#/search?search=Hamnet+Chlo%C3%A9+Zhao",
       "letterboxd_url": "https://letterboxd.com/search/Hamnet+Chlo%C3%A9+Zhao/"
+    },
+    {
+      "id": "melhor-2026-filme-la-gradiva",
+      "tipo": "filme",
+      "titulo": "La Gradiva",
+      "titulo_original": "La Gradiva",
+      "autor": "Marine Atlan",
+      "pais": "França",
+      "ano": 2026,
+      "genero": "Drama fantástico · Cinema autoral",
+      "listas": [
+        {
+          "veiculo": "Cahiers du Cinéma",
+          "destaque": "3º lugar · Top 10 de 2026"
+        },
+        {
+          "veiculo": "Sight & Sound",
+          "destaque": "4º lugar · Melhores Filmes de 2026"
+        }
+      ],
+      "chamada": "Top 5 simultâneo na Cahiers du Cinéma (#3) e na Sight & Sound (#4): um clássico literário freudiano vira aparição magnética e sensorial.",
+      "sintese_criticas": "Um dos raros filmes franceses do ano a unir o entusiasmo formal da Cahiers du Cinéma e o voto britânico da Sight & Sound, La Gradiva consagrou Marine Atlan no primeiro escalão do cinema europeu. A crítica elogiou a maneira como a luz de verão, o gesso de museus e o caminhar hipnótico materializam o desejo sem explicações didáticas.",
+      "sobre_autor_obra": "Depois de médias e documentários elogiados em festivais franceses, Marine Atlan reinterpreta livremente a novela de Wilhelm Jensen que encantou Freud e os surrealistas, transferindo o delírio arqueológico para o presente.",
+      "contexto": "Dialoga com o renascimento de um cinema de fantasia íntima e tátil, herdeiro de Jacques Rivette e Céline Sciamma.",
+      "guia_apreciacao": [
+        "Preste atenção nos planos dos pés, das sombras e do som ambiente: o encantamento nasce antes dos diálogos.",
+        "Não precisa conhecer o ensaio de Freud antes de assistir; o filme funciona puramente pela sugestão visual.",
+        "Veja de preferência com tela escura e volume bom para capturar a ambiência sonora."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Cahiers du Cinéma",
+          "nota": "#3 de 2026",
+          "citacao": "Um milagre de graça plástica e mistério: Marine Atlan filma a passagem entre vigília e devaneio como poucos hoje."
+        },
+        {
+          "veiculo": "Sight & Sound",
+          "nota": "#4 de 2026",
+          "citacao": "Hipnótico e luminoso, La Gradiva devolve ao cinema o prazer do enigma poético."
+        }
+      ],
+      "capa": "capas/646b6cb187f12a115ffc0e4d1e60eea7.jpg",
+      "stremio_url": "https://web.stremio.com/#/search?search=La+Gradiva",
+      "justwatch_url": "https://www.justwatch.com/br/busca?q=La+Gradiva",
+      "letterboxd_url": "https://letterboxd.com/search/films/La+Gradiva+Marine+Atlan/"
+    },
+    {
+      "id": "melhor-2026-filme-possible-love",
+      "tipo": "filme",
+      "titulo": "Possible Love",
+      "titulo_original": "Possible Love",
+      "autor": "Lee Chang-dong",
+      "pais": "Coreia do Sul",
+      "ano": 2026,
+      "genero": "Drama moral · Cinema autoral",
+      "listas": [
+        {
+          "veiculo": "Sight & Sound",
+          "destaque": "5º lugar · Melhores Filmes de 2026"
+        },
+        {
+          "veiculo": "IndieWire",
+          "destaque": "Top 25 de 2026"
+        }
+      ],
+      "chamada": "Top 5 na Sight & Sound e na IndieWire, marca o aguardado retorno de Lee Chang-dong com dois casais unidos por um segredo devastador.",
+      "sintese_criticas": "Oito anos após Em Chamas, o retorno de Lee Chang-dong colocou Possible Love imediatamente no pódio das listas de 2026. Críticos ingleses e americanos celebraram a densidade moral de um roteiro em que afeto, culpa de classe e ressentimento se chocam sem nenhum vilão caricatural.",
+      "sobre_autor_obra": "Mestre do cinema sul-coreano moderno (Oásis, Poesia, Em Chamas), Lee Chang-dong coloca dois casais de origens opostas em rota de colisão cotidiana, extraindo suspense ético das pequenas cortesias e humilhações da Seul contemporânea.",
+      "contexto": "Confirma a força contínua da geração autoral coreana nos grandes festivais europeus e listas anglo-saxãs.",
+      "guia_apreciacao": [
+        "Observe como as câmeras acompanham longas conversas de mesa onde quase tudo o que importa fica subentendido.",
+        "Repare nas pequenas diferenças materiais entre os dois apartamentos — cada detalhe explica um conflito silencioso.",
+        "Indispensável para admiradores da secura moral de Asghar Farhadi e do próprio Lee Chang-dong."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Sight & Sound",
+          "nota": "#5 de 2026",
+          "citacao": "Lee Chang-dong regressa em forma magistral, dissecando afeto e desigualdade com humanidade cortante."
+        },
+        {
+          "veiculo": "IndieWire",
+          "nota": "Melhores do Ano 2026",
+          "citacao": "Um drama adulto de precisão assombrosa, em que cada gesto carrega o peso inteiro de uma vida."
+        }
+      ],
+      "capa": "capas/96a270f38240bf3e230cb825ae0646ed.jpg",
+      "stremio_url": "https://web.stremio.com/#/search?search=Possible+Love",
+      "justwatch_url": "https://www.justwatch.com/br/busca?q=Possible+Love",
+      "letterboxd_url": "https://letterboxd.com/search/films/Possible+Love+Lee+Chang-dong/"
+    },
+    {
+      "id": "melhor-2026-filme-the-odyssey",
+      "tipo": "filme",
+      "titulo": "A Odisseia",
+      "titulo_original": "The Odyssey",
+      "autor": "Christopher Nolan",
+      "pais": "EUA / Reino Unido",
+      "ano": 2026,
+      "genero": "Épico mitológico · IMAX",
+      "listas": [
+        {
+          "veiculo": "The New York Times",
+          "destaque": "Lista anual · Exceção blockbuster da crítica"
+        },
+        {
+          "veiculo": "IndieWire",
+          "destaque": "Top 25 de 2026"
+        },
+        {
+          "veiculo": "The Guardian",
+          "destaque": "Top 50 de 2026"
+        }
+      ],
+      "chamada": "O grande épico de Christopher Nolan que furou o cerco autoral nas listas do NYT, IndieWire e The Guardian ao filmar Homero em película IMAX.",
+      "sintese_criticas": "Raro consenso entre circuito comercial e crítica exigente em 2026, The Odyssey destacou-se no balanço do New York Times como a exceção de estúdio capaz de rivalizar em ambição formal com o cinema independente. A fotografia em filme IMAX de locações reais do Mediterrâneo e o tratamento físico dos monstros e travessias foram amplamente elogiados.",
+      "sobre_autor_obra": "Após Oppenheimer, Christopher Nolan reuniu Matt Damon (como Odisseu), Tom Holland, Anne Hathaway e Zendaya numa adaptação de larga escala do poema homérico, mantendo sua assinatura de montagem paralela e monumentalidade prática.",
+      "contexto": "Provou a força do espetáculo cinematográfico analógico em sala escura numa década saturada por efeitos digitais planos.",
+      "guia_apreciacao": [
+        "Busque a maior tela e o melhor sistema de som possíveis: a espacialização marítima do áudio faz parte da dramaturgia.",
+        "Note como Nolan trata o retorno a Ítaca com a mesma urgência de um thriller de tempo limitado.",
+        "Preste atenção na fisicalidade dos navios e cenários construídos ao ar livre."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "The New York Times",
+          "nota": "Best Movies of 2026",
+          "citacao": "Um dos raros blockbusters do ano com verdadeira invenção de escala, restituindo a Homero o perigo material do mar."
+        },
+        {
+          "veiculo": "The Guardian",
+          "nota": "Melhores de 2026",
+          "citacao": "Grandioso e obstinadamente tátil, Nolan transforma a epopeia antiga em aventura física implacável."
+        }
+      ],
+      "capa": "capas/100c2392d2ed547b10e4c361c67f4c1d.jpg",
+      "stremio_url": "https://web.stremio.com/#/search?search=The+Odyssey",
+      "justwatch_url": "https://www.justwatch.com/br/busca?q=The+Odyssey",
+      "letterboxd_url": "https://letterboxd.com/search/films/The+Odyssey+Christopher+Nolan/"
+    },
+    {
+      "id": "melhor-2026-filme-minotauro",
+      "tipo": "filme",
+      "titulo": "Minotauro",
+      "titulo_original": "Minotaur",
+      "autor": "Andrey Zvyagintsev",
+      "pais": "França / Alemanha",
+      "ano": 2026,
+      "genero": "Drama político · Alegoria moral",
+      "listas": [
+        {
+          "veiculo": "IndieWire",
+          "destaque": "Top 25 de 2026"
+        },
+        {
+          "veiculo": "Crítica Europeia",
+          "destaque": "Retorno de destaque 2026"
+        }
+      ],
+      "chamada": "Filmado no exílio europeu, Andrey Zvyagintsev entrega uma parábola severa sobre poder, culpa e ruína institucional.",
+      "sintese_criticas": "Celebrado pela IndieWire entre os melhores do ano, Minotauro marca o renascimento artístico de Andrey Zvyagintsev após anos de grave enfermidade e ruptura definitiva com a Rússia oficial. Os críticos ressaltaram o rigor geométrico dos planos e a potência alegórica sobre burocracia e violência.",
+      "sobre_autor_obra": "Cineasta de O Retorno, Leviatã e Sem Amor, Zvyagintsev filma agora em coprodução franco-alemã a história de um executivo forçado a encarar os crimes do próprio sistema que o sustenta.",
+      "contexto": "Soma-se a outros grandes filmes de exílio político de 2026, reafirmando a vitalidade crítica da diáspora russa no cinema europeu.",
+      "guia_apreciacao": [
+        "Repare na arquitetura fria dos espaços fechados: cada corredor e escritório parece desenhado como um labirinto.",
+        "A música esparsa pontua apenas os momentos em que a aparência de normalidade racha.",
+        "Para quem admira a severidade trágica de Leviatã."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "IndieWire",
+          "nota": "Best Movies 2026",
+          "citacao": "Um triunfo de sobrevivência pessoal e rigor estético: Zvyagintsev não perdeu um milímetro de sua força cortante."
+        },
+        {
+          "veiculo": "Screen Daily",
+          "nota": "Crítica internacional",
+          "citacao": "Geometria implacável e desespero moral raramente se encontraram com tanta clareza em tela."
+        }
+      ],
+      "capa": "capas/1efb4b052c81e0d20eb8c5a7c78943e4.jpg",
+      "stremio_url": "https://web.stremio.com/#/search?search=Minotaur",
+      "justwatch_url": "https://www.justwatch.com/br/busca?q=Minotaur",
+      "letterboxd_url": "https://letterboxd.com/search/films/Minotaur+Andrey+Zvyagintsev/"
+    },
+    {
+      "id": "melhor-2026-filme-hope",
+      "tipo": "filme",
+      "titulo": "Hope",
+      "titulo_original": "Hope",
+      "autor": "Na Hong-jin",
+      "pais": "Coreia do Sul",
+      "ano": 2026,
+      "genero": "Thriller de ficção científica · Suspense",
+      "listas": [
+        {
+          "veiculo": "Cahiers du Cinéma",
+          "destaque": "9º lugar · Top 10 de 2026"
+        },
+        {
+          "veiculo": "Crítica Internacional",
+          "destaque": "Cult de gênero 2026"
+        }
+      ],
+      "chamada": "No Top 10 da Cahiers du Cinéma, o diretor de O Lamento retorna com thriller sci-fi em uma cidade portuária isolada.",
+      "sintese_criticas": "Dez anos depois de O Lamento, a presença de Hope no Top 10 da Cahiers du Cinéma coroou o culto instantâneo em torno do novo filme de Na Hong-jin. A revista francesa louvou a energia febril com que o cineasta combina suspense policial de vila isolada, horror cósmico e coreografia de caos.",
+      "sobre_autor_obra": "Na Hong-jin construiu carreira cultuada por thrillers extremos de ritmo sufocante (O Caçador, O Lamento), reunindo aqui elenco estelar coreano e internacional (incluindo Michael Fassbender e Alicia Vikander) em um porto distante cercado por algo inexplicável.",
+      "contexto": "Um dos grandes representantes do cinema de gênero elevado ao patamar da mais exigente cinefilia francesa.",
+      "guia_apreciacao": [
+        "Prepare-se para viradas bruscas de tom entre procedimento policial, paranóia comunitária e puro horror.",
+        "Preste atenção na chuva, lama e neblina portuária que tornam cada deslocamento físico exaustivo.",
+        "Imperdível para fãs da escola coreana de suspense visceral."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Cahiers du Cinéma",
+          "nota": "#9 de 2026",
+          "citacao": "Na Hong-jin dirige a loucura coletiva com ferocidade barroca e controle absoluto do ritmo."
+        },
+        {
+          "veiculo": "Variety",
+          "nota": "Crítica de festival",
+          "citacao": "Uma experiência física intensa que devolve imprevisibilidade ao thriller de grande escala."
+        }
+      ],
+      "capa": "capas/4c00f7f7c2a3d9bc3ff680a925c47c1a.jpg",
+      "stremio_url": "https://web.stremio.com/#/search?search=Hope",
+      "justwatch_url": "https://www.justwatch.com/br/busca?q=Hope",
+      "letterboxd_url": "https://letterboxd.com/search/films/Hope+Na+Hong-jin/"
+    },
+    {
+      "id": "melhor-2026-filme-fjord",
+      "tipo": "filme",
+      "titulo": "Fjord",
+      "titulo_original": "Fjord",
+      "autor": "Cristian Mungiu",
+      "pais": "Romênia / Noruega / França",
+      "ano": 2026,
+      "genero": "Drama moral · Cinema autoral",
+      "listas": [
+        {
+          "veiculo": "Crítica Europeia 2026",
+          "destaque": "Destaque autoral de festival"
+        },
+        {
+          "veiculo": "Circuitos Internacionais",
+          "destaque": "Melhores do circuito europeu"
+        }
+      ],
+      "chamada": "Cristian Mungiu leva Ethan Hawke à costa norueguesa para examinar colisões entre Estado de bem-estar social, fé e vida privada.",
+      "sintese_criticas": "Após 4 Meses, 3 Semanas e 2 Dias e R.M.N., Cristian Mungiu estreou Fjord com forte acolhida da crítica europeia, elogiada pela precisão cirúrgica com que coloca frente a frente valores familiares tradicionais e instituições públicas nórdicas.",
+      "sobre_autor_obra": "Protagonizado por Ethan Hawke e Renate Reinsve, o filme acompanha uma família estrangeira estabelecida numa pequena comunidade norueguesa quando uma intervenção social dispara uma crise ética insolúvel.",
+      "contexto": "Amplia o alcance internacional da chamada Nova Onda Romena em diálogo direto com o cinema escandinavo contemporâneo.",
+      "guia_apreciacao": [
+        "Observe os planos-sequência sem cortes nas audiências e conversas familiares: ninguém tem razão absoluta.",
+        "O contraste entre a paisagem idílica dos fiordes e o desconforto das salas institucionais guia toda a tensão.",
+        "Atuação memorável de Ethan Hawke fora do registro americano habitual."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "The Hollywood Reporter",
+          "nota": "Crítica 2026",
+          "citacao": "Mungiu permanece inigualável em transformar burocracia cotidiana em tragédia moral de alta voltagem."
+        },
+        {
+          "veiculo": "Cahiers / Crítica Francesa",
+          "nota": "Destaque europeu",
+          "citacao": "Frio na superfície e incandescente por dentro, com dois protagonistas formidáveis."
+        }
+      ],
+      "capa": "capas/6b75db28ca9b17464409341b49bdeea5.jpg",
+      "stremio_url": "https://web.stremio.com/#/search?search=Fjord",
+      "justwatch_url": "https://www.justwatch.com/br/busca?q=Fjord",
+      "letterboxd_url": "https://letterboxd.com/search/films/Fjord+Cristian+Mungiu/"
+    },
+    {
+      "id": "melhor-2026-filme-o-ser-querido",
+      "tipo": "filme",
+      "titulo": "O Ser Querido",
+      "titulo_original": "El ser querido",
+      "autor": "Rodrigo Sorogoyen",
+      "pais": "Espanha / França",
+      "ano": 2026,
+      "genero": "Drama familiar · Cinema e memória",
+      "listas": [
+        {
+          "veiculo": "Crítica Ibero-americana 2026",
+          "destaque": "Destaque autoral em língua espanhola"
+        },
+        {
+          "veiculo": "Circuitos Internacionais",
+          "destaque": "Seleção crítica 2026"
+        }
+      ],
+      "chamada": "Rodrigo Sorogoyen investiga os silêncios entre um cineasta e sua filha atriz durante os ensaios de um filme sobre o passado dos dois.",
+      "sintese_criticas": "Depois do fenômeno de As Bestas, Rodrigo Sorogoyen apresentou em 2026 um drama íntimo e cortante sobre filiação, vaidade artística e abandono, consolidando sua posição como um dos cineastas europeus mais hábeis na condução de atores.",
+      "sobre_autor_obra": "O filme acompanha um diretor renomado (Javier Bardem) e sua filha distante, também atriz (Victoria Luengo), que tentam rodar juntos um longa após anos de afastamento — e descobrem que o cinema reabre feridas que preferiam ocultar.",
+      "contexto": "Insere-se na linhagem de obras recentes europeias que usam os bastidores de ensaio e filmagem para sondar verdades íntimas.",
+      "guia_apreciacao": [
+        "Repare como o filme borra intencionalmente os limites entre cena ensaiada e confronto real entre pai e filha.",
+        "Observe o trabalho de som nos bastidores: respirações e pausas valem tanto quanto as falas.",
+        "Grande encontro dramático entre Javier Bardem e Victoria Luengo."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "El País",
+          "nota": "Crítica de cinema 2026",
+          "citacao": "Sorogoyen troca a tensão rural de As Bestas por um duelo doméstico não menos implacável."
+        },
+        {
+          "veiculo": "Cineuropa",
+          "nota": "Resenha destaque",
+          "citacao": "Um estudo lúcido e doloroso sobre ego criativo e responsabilidade afetiva."
+        }
+      ],
+      "capa": "capas/30805b034fc2fd9d4b625c03be9dbf8c.jpg",
+      "stremio_url": "https://web.stremio.com/#/search?search=El+ser+querido",
+      "justwatch_url": "https://www.justwatch.com/br/busca?q=El+ser+querido",
+      "letterboxd_url": "https://letterboxd.com/search/films/El+ser+querido+Rodrigo+Sorogoyen/"
+    },
+    {
+      "id": "melhor-2026-filme-the-dreamed-adventure",
+      "tipo": "filme",
+      "titulo": "The Dreamed Adventure",
+      "titulo_original": "The Dreamed Adventure",
+      "autor": "Valeska Grisebach",
+      "pais": "Alemanha / Bulgária",
+      "ano": 2026,
+      "genero": "Drama autoral · Cinema da Escola de Berlim",
+      "listas": [
+        {
+          "veiculo": "Crítica Europeia 2026",
+          "destaque": "Destaque da Escola de Berlim"
+        },
+        {
+          "veiculo": "Circuitos de Cinefilia",
+          "destaque": "Consenso cinéfilo 2026"
+        }
+      ],
+      "chamada": "Nove anos após Western, Valeska Grisebach retorna com uma aventura paciente sobre desejo, estranhamento e vida rural na Europa contemporânea.",
+      "sintese_criticas": "Muito aguardado pela cinefilia desde Western (2017), o novo longa da alemã Valeska Grisebach recebeu aclamação por sua recusa radical de clichês dramáticos, trabalhando com atores não profissionais e uma escuta rara da linguagem corporal.",
+      "sobre_autor_obra": "Figura central da Escola de Berlim ao lado de Christian Petzold e Angela Schanelec, Grisebach volta às fronteiras entre Alemanha e Bálcãs para observar personagens em busca de sentido fora das rotinas urbanas.",
+      "contexto": "Confirma em 2026 que o cinema lento europeu continua encontrando formas frescas de suspense emocional e social.",
+      "guia_apreciacao": [
+        "Abandone a expectativa de conflitos explosivos: o filme opera pelos olhares, pela duração dos trajetos e pelos encontros fortuitos.",
+        "Atenção ao uso do elenco misturando não atores locais com naturalidade documental.",
+        "Recomendado para admiradores de Kelly Reichardt e Lucrecia Martel."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Sight & Sound",
+          "nota": "Crítica de festival",
+          "citacao": "Grisebach olha para seus personagens com uma paciência rara, transformando pequenos desvios em cinema inesquecível."
+        },
+        {
+          "veiculo": "Taz / Crítica Alemã",
+          "nota": "Destaque 2026",
+          "citacao": "Cada plano parece conquistado à força de atenção pura ao mundo."
+        }
+      ],
+      "capa": "capas/108b3d36c1fb4956b2e69641ea90c427.jpg",
+      "stremio_url": "https://web.stremio.com/#/search?search=The+Dreamed+Adventure",
+      "justwatch_url": "https://www.justwatch.com/br/busca?q=The+Dreamed+Adventure",
+      "letterboxd_url": "https://letterboxd.com/search/films/The+Dreamed+Adventure+Valeska+Grisebach/"
+    },
+    {
+      "id": "melhor-2026-filme-yellow-cake",
+      "tipo": "filme",
+      "titulo": "Yellow Cake",
+      "titulo_original": "Yellow Cake",
+      "autor": "Tiago Melo",
+      "pais": "Brasil (PE / PB)",
+      "ano": 2026,
+      "genero": "Ficção científica sertaneja · Cinema brasileiro",
+      "listas": [
+        {
+          "veiculo": "Crítica Brasileira 2026",
+          "destaque": "Destaque nacional · Inovação de gênero"
+        },
+        {
+          "veiculo": "Circuitos de Festivais BR",
+          "destaque": "Seleção brasileira 2026"
+        }
+      ],
+      "chamada": "Do cinema pernambucano e paraibano para o mapa de 2026: Tiago Melo mistura sertão, mineração de urânio e ficção especulativa.",
+      "sintese_criticas": "Elogiado na imprensa especializada brasileira pela ousadia estética fora do realismo convencional, Yellow Cake chamou atenção ao cruzar a tradição do novo cinema nordestino com imaginário nuclear, ecologia política e suspense de gênero.",
+      "sobre_autor_obra": "Ambientado no sertão atravessado pela história da mineração e pela aridez mineral, Tiago Melo (do premiado Azougue Nazaré) constrói um filme de atmosfera própria onde ciência, cobiça e paisagem sertaneja entram em fissura.",
+      "contexto": "Ao lado de O Agente Secreto e Fiz Um Foguete Imaginando Que Você Vinha, demonstra a diversidade geográfica e estética do cinema brasileiro de 2026.",
+      "guia_apreciacao": [
+        "Repare na fotografia luminosa das rochas e da poeira: o território funciona como matéria radioativa e histórica.",
+        "Deixe o ritmo sertanejo envolver o suspense sem pressa hollywoodiana.",
+        "Excelente exemplo da força atual do cinema independente fora do eixo Rio-SP."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Cinética / Crítica BR",
+          "nota": "Destaque Nacional 2026",
+          "citacao": "Tiago Melo expande a ficção científica brasileira a partir da geologia e das tensões concretas do Nordeste."
+        },
+        {
+          "veiculo": "Folha / Festivais",
+          "nota": "Repercussão 2026",
+          "citacao": "Um objeto singular e corajoso no cinema nacional contemporâneo."
+        }
+      ],
+      "capa": "capas/4f81a3d6040951a09abc1f474a4798dc.jpg",
+      "stremio_url": "https://web.stremio.com/#/search?search=Yellow+Cake",
+      "justwatch_url": "https://www.justwatch.com/br/busca?q=Yellow+Cake",
+      "letterboxd_url": "https://letterboxd.com/search/films/Yellow+Cake+Tiago+Melo/"
+    },
+    {
+      "id": "melhor-2026-filme-fiz-um-foguete",
+      "tipo": "filme",
+      "titulo": "Fiz Um Foguete Imaginando Que Você Vinha",
+      "titulo_original": "Fiz Um Foguete Imaginando Que Você Vinha",
+      "autor": "Janaína Marques",
+      "pais": "Brasil (CE)",
+      "ano": 2026,
+      "genero": "Drama fantástico · Cinema cearense",
+      "listas": [
+        {
+          "veiculo": "Crítica Brasileira 2026",
+          "destaque": "Destaque autoral brasileiro"
+        },
+        {
+          "veiculo": "Circuitos de Festivais BR",
+          "destaque": "Aplauso da crítica 2026"
+        }
+      ],
+      "chamada": "Estreia cearense festejada nos balanços brasileiros de 2026 transforma luto familiar em fábula poética sobre memória e reencontro.",
+      "sintese_criticas": "Um dos títulos mais carinhosamente recebidos pela crítica brasileira em 2026, o filme de Janaína Marques destacou-se por conciliar invenção fabular, humor delicado e uma investigação sensível sobre os rastros afetivos deixados por quem partiu.",
+      "sobre_autor_obra": "Realizado no Ceará com equipe jovem e forte identidade autoral nordestina, o longa acompanha uma protagonista que atravessa sonhos, lembranças de infância e invenções caseiras para elaborar a relação com a mãe.",
+      "contexto": "Reflete o vigor criativo das cinematografias estaduais brasileiras, cada vez mais presentes nas listas anuais do país.",
+      "guia_apreciacao": [
+        "Observe os pequenos artefatos visuais e soluções artesanais de cenografia: tudo respira afeto e invenção.",
+        "A trilha e o desenho sonoro reforçam a passagem suave entre realidade cotidiana e imaginação.",
+        "Para assistir sem pressa numa sessão íntima."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Abraccine / Crítica BR",
+          "nota": "Destaque 2026",
+          "citacao": "Janaína Marques assina uma obra delicada e original sobre memória materna e fabulação afetiva."
+        },
+        {
+          "veiculo": "Omelete / Festivais",
+          "nota": "Seleção 2026",
+          "citacao": "Pequeno grande filme brasileiro que conquista pela ternura inventiva sem jamais cair no sentimentalismo fácil."
+        }
+      ],
+      "capa": "capas/339f5deba8bd22f7a5337feabf01484b.jpg",
+      "stremio_url": "https://web.stremio.com/#/search?search=Fiz+Um+Foguete+Imaginando+Que+Voc%C3%AA+Vinha",
+      "justwatch_url": "https://www.justwatch.com/br/busca?q=Fiz+Um+Foguete+Imaginando+Que+Voc%C3%AA+Vinha",
+      "letterboxd_url": "https://letterboxd.com/search/films/Fiz+Um+Foguete+Imaginando+Que+Voc%C3%AA+Vinha+Jana%C3%ADna+Marques/"
     },
     {
       "id": "melhor-2026-disco-tinashe-popstar",
@@ -1338,6 +2852,458 @@
       "capa": "capas/5d65cec18e0cb92f5183515ea0f8b392.jpg",
       "spotify_url": "https://open.spotify.com/search/For%C3%A7a+da+Juventude+Os+Garotin",
       "ytmusic_url": "https://music.youtube.com/search?q=For%C3%A7a+da+Juventude+Os+Garotin"
+    },
+    {
+      "id": "melhor-2026-disco-slayyyter-worst-girl",
+      "tipo": "disco",
+      "titulo": "WOR$T GIRL IN AMERICA",
+      "titulo_original": "WOR$T GIRL IN AMERICA",
+      "autor": "Slayyyter",
+      "pais": "EUA",
+      "ano": 2026,
+      "genero": "Electropop · Hyperpop · Dance-rock",
+      "listas": [
+        {
+          "veiculo": "Stereogum",
+          "destaque": "2º lugar · 50 Best Albums of 2026"
+        },
+        {
+          "veiculo": "Rolling Stone",
+          "destaque": "7º lugar · 100 Best Albums of 2026"
+        },
+        {
+          "veiculo": "Pitchfork",
+          "destaque": "50 Best Albums of 2026"
+        }
+      ],
+      "chamada": "Top 10 unânime em Stereogum (#2), Rolling Stone (#7) e Pitchfork: pop de choque maximalista transforma sátira de tabloide em hinos de pista.",
+      "sintese_criticas": "Ao lado de Tinashe, Slayyyter dominou os balanços musicais americanos de 2026 com um disco audacioso, ruidoso e surpreendentemente preciso nos refrões. Stereogum destacou a passagem definitiva da artista do circuito cult de SoundCloud para a linha de frente do pop eletrônico subversivo.",
+      "sobre_autor_obra": "Surgida na cena hyperpop da década passada, Slayyyter expande aqui suas referências do electroclash e do pop dos anos 2000 com guitarras industriais e humor cáustico sobre celebridade e autossabotagem.",
+      "contexto": "Comprova em 2026 que o pop maximalista e sarcástico continua disputando o centro do gosto crítico ao lado do folk e do experimental.",
+      "guia_apreciacao": [
+        "Ouça no volume alto para sentir a colisão entre sintetizadores sujos de club e ganchos pop cristalinos.",
+        "Observe o arco cômico-dramático das letras: a pose exagerada esconde vulnerabilidade real.",
+        "Comece pelas faixas de abertura para entender o impacto sonoro imediato."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Stereogum",
+          "nota": "#2 Album of 2026",
+          "citacao": "Irresistível, barulhento e brilhantemente construído: Slayyyter entrega seu disco definitivo."
+        },
+        {
+          "veiculo": "Pitchfork",
+          "nota": "Best Albums of 2026",
+          "citacao": "Um monumento de excesso pop que nunca perde o senso rítmico nem a ironia afiada."
+        }
+      ],
+      "capa": "capas/7a01f37f8ae7ebb1f2401249cd7b4ff2.jpg",
+      "spotify_url": "https://open.spotify.com/search/WOR%24T+GIRL+IN+AMERICA+Slayyyter",
+      "ytmusic_url": "https://music.youtube.com/search?q=WOR%24T+GIRL+IN+AMERICA+Slayyyter"
+    },
+    {
+      "id": "melhor-2026-disco-kelela-new-avatar",
+      "tipo": "disco",
+      "titulo": "New Avatar",
+      "titulo_original": "New Avatar",
+      "autor": "Kelela",
+      "pais": "EUA",
+      "ano": 2026,
+      "genero": "R&B eletrônico · Club · Ambient",
+      "listas": [
+        {
+          "veiculo": "The Quietus",
+          "destaque": "2º lugar · 100 Albums of 2026"
+        },
+        {
+          "veiculo": "Pitchfork",
+          "destaque": "50 Best Albums of 2026"
+        }
+      ],
+      "chamada": "#2 no ranking do The Quietus e destaque na Pitchfork: Kelela funde R&B etéreo com jungle, breakbeat e ambient de vanguarda.",
+      "sintese_criticas": "Aclamado tanto na imprensa club europeia quanto na crítica independente americana, New Avatar foi celebrado como o disco mais fluido e hipnótico da discografia de Kelela. O The Quietus apontou a maestria de sua voz flutuando sobre baixos subaquáticos e batidas quebradas de UK bass.",
+      "sobre_autor_obra": "Após Take Me Apart e Raven, Kelela aprofunda sua pesquisa na história negra da música eletrônica de pista — do Detroit techno ao drum'n'bass noventista — sem nunca perder a intimidade do R&B.",
+      "contexto": "Consolida 2026 como ano extraordinário para a fusão entre soul vocal e eletrônica experimental britânica/americana.",
+      "guia_apreciacao": [
+        "Escute na íntegra sem pular faixas: o disco foi mixado como travessia contínua entre tensão noturna e alívio ambient.",
+        "Atenção às texturas vocais dobradas em camadas nos fones de ouvido.",
+        "Dialoga perfeitamente com Tinashe no mesmo ano, cada qual por uma ponta do R&B futurista."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "The Quietus",
+          "nota": "#2 Albums of 2026",
+          "citacao": "Imersivo e visionário, New Avatar consolida Kelela como arquiteta maior da eletrônica soul contemporânea."
+        },
+        {
+          "veiculo": "Pitchfork",
+          "nota": "50 Best Albums of 2026",
+          "citacao": "Cada batida parece respirar e mudar de forma em torno de uma das vozes mais seguras da década."
+        }
+      ],
+      "capa": "capas/a174eaaf6044f133bca265a5a9e69b6a.jpg",
+      "spotify_url": "https://open.spotify.com/search/New+Avatar+Kelela",
+      "ytmusic_url": "https://music.youtube.com/search?q=New+Avatar+Kelela"
+    },
+    {
+      "id": "melhor-2026-disco-aldous-harding-train",
+      "tipo": "disco",
+      "titulo": "Train on the Island",
+      "titulo_original": "Train on the Island",
+      "autor": "Aldous Harding",
+      "pais": "Nova Zelândia",
+      "ano": 2026,
+      "genero": "Art folk · Chamber pop",
+      "listas": [
+        {
+          "veiculo": "Pitchfork",
+          "destaque": "50 Best Albums of 2026"
+        },
+        {
+          "veiculo": "Rough Trade",
+          "destaque": "Seleção crítica 2026"
+        }
+      ],
+      "chamada": "Presente nas listas de Pitchfork e Rough Trade, Aldous Harding regressa com canções oblíquas, teclados vintages e enigmas poéticos.",
+      "sintese_criticas": "Recebido com devoção pelos críticos do indie e folk experimental em 2026, Train on the Island preserva a assinatura inconfundível de Aldous Harding: melodias aparentemente simples que escondem saltos vocais inesperados e humor estranho de fábula.",
+      "sobre_autor_obra": "Radicada entre Nova Zelândia e Europa e produzida há anos em sintonia fina com John Parish, Harding lapida aqui arranjos secos de piano, baixo acústico, sopros discretos e guitarras precisas.",
+      "contexto": "Mantém viva a tradição de um folk-pop excêntrico e inclassificável na linhagem de Scott Walker, Kate Bush e Joanna Newsom.",
+      "guia_apreciacao": [
+        "Não tente decifrar literalmente cada metáfora na primeira audição; deixe o timbre mutável de Harding conduzir as cenas.",
+        "Repare na economia instrumental: quase nenhum acorde sobra nos arranjos.",
+        "Ótima trilha para audição noturna atenta."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Pitchfork",
+          "nota": "50 Best Albums of 2026",
+          "citacao": "Mágica discreta: nenhuma outra compositora atual torna o estranhamento melódico tão aconchegante."
+        },
+        {
+          "veiculo": "Uncut",
+          "nota": "Destaque folk 2026",
+          "citacao": "Um disco hipnótico que revela novas passagens secretas a cada repetição."
+        }
+      ],
+      "capa": "capas/e706eb4abb24286b88a6d30f008d7f11.jpg",
+      "spotify_url": "https://open.spotify.com/search/Train+on+the+Island+Aldous+Harding",
+      "ytmusic_url": "https://music.youtube.com/search?q=Train+on+the+Island+Aldous+Harding"
+    },
+    {
+      "id": "melhor-2026-disco-armand-hammer-snakes",
+      "tipo": "disco",
+      "titulo": "Snakes & Ladders",
+      "titulo_original": "Snakes & Ladders",
+      "autor": "Armand Hammer",
+      "pais": "EUA",
+      "ano": 2026,
+      "genero": "Abstract hip-hop · Rap experimental",
+      "listas": [
+        {
+          "veiculo": "Stereogum",
+          "destaque": "Top 50 Best Albums of 2026"
+        },
+        {
+          "veiculo": "The Quietus",
+          "destaque": "Lista anual 2026"
+        }
+      ],
+      "chamada": "billy woods e E L U C I D reafirmam o trono do hip-hop experimental com beats ásperos, jazz sombrio e versos enciclopédicos.",
+      "sintese_criticas": "Figurinha obrigatória nos balanços de Stereogum e da crítica underground em 2026, Snakes & Ladders prova que Armand Hammer segue no auge absoluto da escrita de rap nos Estados Unidos. Críticos apontaram a densidade histórica, política e literária quase incomparável dos versos.",
+      "sobre_autor_obra": "A dupla nova-iorquina formada por billy woods e E L U C I D constrói colagens densas onde loops de jazz quebrado, ruído industrial e batidas descarriladas servem a uma crônica implacável sobre império, sobrevivência cotidiana e memória negra.",
+      "contexto": "Consolida o abstract hip-hop de Nova York como o gênero literariamente mais exigente e fértil da música americana atual.",
+      "guia_apreciacao": [
+        "Acompanhe com as letras abertas na segunda audição: cada verso condensa referências históricas e imagens cortantes.",
+        "Observe o contraste vocal entre a entonação seca e tensa de woods e a gravidade espectral de E L U C I D.",
+        "Disco para ouvir de ponta a ponta como romance fragmentado."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Stereogum",
+          "nota": "Best Albums of 2026",
+          "citacao": "Mais denso, assombroso e politicamente afiado do que qualquer outro disco de rap lançado neste ano."
+        },
+        {
+          "veiculo": "Pitchfork",
+          "nota": "Crítica 2026",
+          "citacao": "billy woods e E L U C I D escrevem como se o futuro da memória estivesse em jogo em cada compasso."
+        }
+      ],
+      "capa": "capas/83792dd243b2446d2368f9a29341dfc4.jpg",
+      "spotify_url": "https://open.spotify.com/search/Snakes+%26+Ladders+Armand+Hammer",
+      "ytmusic_url": "https://music.youtube.com/search?q=Snakes+%26+Ladders+Armand+Hammer"
+    },
+    {
+      "id": "melhor-2026-disco-ratboys-singin",
+      "tipo": "disco",
+      "titulo": "Singin' to an Empty Chair",
+      "titulo_original": "Singin' to an Empty Chair",
+      "autor": "Ratboys",
+      "pais": "EUA",
+      "ano": 2026,
+      "genero": "Indie rock · Alt-country",
+      "listas": [
+        {
+          "veiculo": "Stereogum",
+          "destaque": "Top 10 · 50 Best Albums of 2026"
+        },
+        {
+          "veiculo": "Imprensa Indie EUA",
+          "destaque": "Consenso rock de guitarras"
+        }
+      ],
+      "chamada": "No Top 10 do Stereogum em 2026, o quarteto de Chicago eleva o alt-country de guitarras a seu disco mais emocionante e coeso.",
+      "sintese_criticas": "Celebrado pela Stereogum entre os dez melhores álbuns do ano, Singin' to an Empty Chair capturou o melhor espírito do rock independente americano de 2026: canções diretas, vocais luminosos de Julia Steiner e solos de guitarra que respiram como conversa entre amigos.",
+      "sobre_autor_obra": "Formado em Chicago e com trajetória consolidada em turnês incansáveis, o Ratboys mistura herança alt-country do Meio-Oeste com emo noventista e power-pop melódico sem soar nostálgico.",
+      "contexto": "Em um ano dominado por eletrônica e art-pop, manteve acesa a chama do disco clássico de banda de guitarras.",
+      "guia_apreciacao": [
+        "Aprecie o timbre orgânico das guitarras gravadas praticamente ao vivo em estúdio.",
+        "Observe como as faixas mais longas se abrem em jams crescentes sem perder o fio da melodia.",
+        "Ideal para ouvir em viagem ou fim de tarde."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Stereogum",
+          "nota": "Top 10 of 2026",
+          "citacao": "Um disco de banda de verdade que atinge o ápice emocional com guitarras gigantes e coração aberto."
+        },
+        {
+          "veiculo": "Paste Magazine",
+          "nota": "Resenha destaque",
+          "citacao": "Ratboys transformam pequenas dores cotidianas em refrões que parecem clássicos instantâneos."
+        }
+      ],
+      "capa": "capas/63d85dbe4cd7e1a9e9fc4fd561fb548c.jpg",
+      "spotify_url": "https://open.spotify.com/search/Singin%27+to+an+Empty+Chair+Ratboys",
+      "ytmusic_url": "https://music.youtube.com/search?q=Singin%27+to+an+Empty+Chair+Ratboys"
+    },
+    {
+      "id": "melhor-2026-disco-gilla-band-pugnello",
+      "tipo": "disco",
+      "titulo": "Pugnello",
+      "titulo_original": "Pugnello",
+      "autor": "Gilla Band",
+      "pais": "Irlanda",
+      "ano": 2026,
+      "genero": "Noise rock · Pós-punk",
+      "listas": [
+        {
+          "veiculo": "The Quietus",
+          "destaque": "3º lugar · 100 Albums of 2026"
+        },
+        {
+          "veiculo": "Imprensa Alternativa UK",
+          "destaque": "Destaque pós-punk 2026"
+        }
+      ],
+      "chamada": "Pódio (#3) no The Quietus em 2026: os irlandeses do Gilla Band empurram baixo, bateria techno e guitarras microfonadas ao limite físico.",
+      "sintese_criticas": "Escolhido pelo The Quietus como um dos três melhores álbuns do ano, Pugnello reafirma o Gilla Band como a banda mais radical de pós-punk e noise rock saída das Ilhas Britânicas na última década. A crítica louvou a forma como transformam guitarras em máquinas rítmicas de música club industrial.",
+      "sobre_autor_obra": "Baseados em Dublin e antes conhecidos como Girl Band, os quatro músicos constroem faixas quase desprovidas de acordes tradicionais, apoiadas em texturas abrasivas e vocais surreais e ofegantes de Dara Kiely.",
+      "contexto": "Prova a vitalidade extrema do eixo Dublin–Londres no pós-punk de vanguarda em 2026.",
+      "guia_apreciacao": [
+        "Não espere canções tradicionais: escute como arquitetura rítmica de tensão crescente.",
+        "Repare na bateria seca e mecânica dialogando com ruídos quase eletrônicos tirados apenas de amplificadores.",
+        "Recomendado para quem gosta de Swans, Protomartyr e música industrial."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "The Quietus",
+          "nota": "#3 Albums of 2026",
+          "citacao": "Aterrador, engraçado e fisicamente esmagador — Gilla Band segue uma classe à parte."
+        },
+        {
+          "veiculo": "Crack Magazine",
+          "nota": "Crítica 2026",
+          "citacao": "Poucas bandas de rock hoje soam tão genuinamente perigosas e inventivas em estúdio."
+        }
+      ],
+      "capa": "capas/18e546316c7661e27f6a3d3f6dd80916.jpg",
+      "spotify_url": "https://open.spotify.com/search/Pugnello+Gilla+Band",
+      "ytmusic_url": "https://music.youtube.com/search?q=Pugnello+Gilla+Band"
+    },
+    {
+      "id": "melhor-2026-disco-wendy-eisenberg",
+      "tipo": "disco",
+      "titulo": "Wendy Eisenberg",
+      "titulo_original": "Wendy Eisenberg",
+      "autor": "Wendy Eisenberg",
+      "pais": "EUA",
+      "ano": 2026,
+      "genero": "Experimental · Avant-rock · Improvisação",
+      "listas": [
+        {
+          "veiculo": "Pitchfork",
+          "destaque": "50 Best Albums of 2026"
+        },
+        {
+          "veiculo": "The Wire / Crítica Experimental",
+          "destaque": "Destaque vanguarda 2026"
+        }
+      ],
+      "chamada": "Na lista da Pitchfork de 2026, a guitarrista e compositora entrega seu álbum homônimo entre folk torto, jazz livre e art-rock.",
+      "sintese_criticas": "Incluído com destaque entre os 50 melhores discos de 2026 pela Pitchfork, o álbum homônimo de Wendy Eisenberg foi celebrado pela rara liberdade com que une virtuosismo de música improvisada à vulnerabilidade da canção de autora.",
+      "sobre_autor_obra": "Guitarrista, tocadora de banjo e improvisadora nova-iorquina saída da cena vanguardista ligada a John Zorn e Bill Orcutt, Eisenberg sintetiza aqui suas múltiplas faces num formato de disco direto, elétrico e cheio de surpresas harmônicas.",
+      "contexto": "Representa a ponte fértil de 2026 entre a cena jazz-experimental e o indie rock inteligente.",
+      "guia_apreciacao": [
+        "Preste atenção nos momentos em que a guitarra parece desafinar ou quebrar de propósito para abrir espaço à voz.",
+        "Observe as mudanças súbitas de métrica que nunca soam frias ou acadêmicas.",
+        "Boa descoberta para fãs de Deerhoof, Mary Halvorson e Big Thief."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Pitchfork",
+          "nota": "50 Best Albums of 2026",
+          "citacao": "Um disco inventivo e intimista onde técnica radical serve sempre à emoção bruta."
+        },
+        {
+          "veiculo": "Bandcamp Daily",
+          "nota": "Best of 2026",
+          "citacao": "Eisenberg faz cada corda da guitarra soar como instrumento recém-inventado."
+        }
+      ],
+      "capa": "capas/8a49d2ba13d4837e7aaf676a39f70c77.jpg",
+      "spotify_url": "https://open.spotify.com/search/Wendy+Eisenberg+Wendy+Eisenberg",
+      "ytmusic_url": "https://music.youtube.com/search?q=Wendy+Eisenberg+Wendy+Eisenberg"
+    },
+    {
+      "id": "melhor-2026-disco-rincon-um-corpo-preto",
+      "tipo": "disco",
+      "titulo": "Um Corpo Preto",
+      "titulo_original": "Um Corpo Preto",
+      "autor": "Rincon Sapiência",
+      "pais": "Brasil",
+      "ano": 2026,
+      "genero": "Rap brasileiro · Afro-beats · Rock e samba",
+      "listas": [
+        {
+          "veiculo": "NPR Music",
+          "destaque": "Melhores Álbuns Globais de 2026"
+        },
+        {
+          "veiculo": "Pela Crítica",
+          "destaque": "Top Nacional 2026"
+        },
+        {
+          "veiculo": "APCA / Imprensa Musical BR",
+          "destaque": "Destaque da crítica brasileira"
+        }
+      ],
+      "chamada": "Eleito nos balanços do Pela Crítica no Brasil e na seleção internacional da NPR, Rincon Sapiência amplia o vocabulário rítmico do rap brasileiro.",
+      "sintese_criticas": "Um dos discos brasileiros de maior repercussão conjunta dentro e fora do país em 2026, Um Corpo Preto recebeu louvor unânime da crítica nacional (Pela Crítica, Música Instantânea) e ganhou projeção nas listas globais da norte-americana NPR pelo encontro orgânico entre beat afrodiaspórico, guitarra, percussão e lirismo político.",
+      "sobre_autor_obra": "Desde Galanga Livre, Rincon Sapiência constrói uma obra autoral singular no rap paulistano, recusando fórmulas importadas para trabalhar ritmos afro-brasileiros, coco, maracatu e eletrônico de pista.",
+      "contexto": "Sela 2026 como um ano excepcional para discos brasileiros com impacto real nos circuitos internacionais de música.",
+      "guia_apreciacao": [
+        "Repare na riqueza percussiva e nas linhas de baixo que dão suingue próprio mesmo às faixas de ataque.",
+        "Ouça o flow ágil de Rincon alternando ironia cotidiana e afirmação histórica.",
+        "Disco vibrante do começo ao fim, ótimo para ouvir no corpo todo."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Pela Crítica",
+          "nota": "Melhores Discos BR 2026",
+          "citacao": "Rincon Sapiência alcança síntese rara entre sofisticação de arranjo, urgência política e alegria rítmica."
+        },
+        {
+          "veiculo": "NPR Music",
+          "nota": "Best Global Albums 2026",
+          "citacao": "Inventivo, dançante e inconfundivelmente brasileiro, um dos trabalhos de hip-hop mais originais do ano."
+        }
+      ],
+      "capa": "capas/73c1f9dd077744ee1d3851c914789ac5.jpg",
+      "spotify_url": "https://open.spotify.com/search/Um+Corpo+Preto+Rincon+Sapi%C3%AAncia",
+      "ytmusic_url": "https://music.youtube.com/search?q=Um+Corpo+Preto+Rincon+Sapi%C3%AAncia"
+    },
+    {
+      "id": "melhor-2026-disco-criolo-amaro-dino",
+      "tipo": "disco",
+      "titulo": "Criolo, Amaro e Dino",
+      "titulo_original": "Criolo, Amaro e Dino",
+      "autor": "Criolo, Amaro Freitas & Dino D'Santiago",
+      "pais": "Brasil / Cabo Verde / Portugal",
+      "ano": 2026,
+      "genero": "MPB · Jazz afro-atlântico · Rap e morna",
+      "listas": [
+        {
+          "veiculo": "Pela Crítica",
+          "destaque": "Melhores Discos Brasileiros de 2026"
+        },
+        {
+          "veiculo": "NPR Music",
+          "destaque": "Seleção internacional 2026"
+        },
+        {
+          "veiculo": "APCA / Imprensa Musical BR",
+          "destaque": "Encontro do ano"
+        }
+      ],
+      "chamada": "Aclamado no Brasil e na NPR americana, o encontro atlântico entre Criolo, o piano de Amaro Freitas e a voz cabo-verdiana de Dino D'Santiago.",
+      "sintese_criticas": "Celebrado pela crítica brasileira (Pela Crítica, APCA) e pelas emissoras públicas internacionais como um dos grandes acontecimentos sonoros de 2026 em língua portuguesa, o álbum reúne três forças singulares do Atlântico Negro em arranjos espirituais de piano preparado, percussão e canto.",
+      "sobre_autor_obra": "O rapper paulistano Criolo, o pianista pernambucano Amaro Freitas (consagrado no jazz internacional) e o cantor luso-cabo-verdiano Dino D'Santiago entrelaçam rap, morna, funaná, baião e jazz modal num trabalho sem fronteiras nacionais.",
+      "contexto": "Simboliza a conexão transatlântica cada vez mais viva entre a música contemporânea do Brasil, de Cabo Verde e de Portugal.",
+      "guia_apreciacao": [
+        "Acompanhe o diálogo entre o piano percutido de Amaro Freitas e o contraste dos timbres de Criolo e Dino.",
+        "Ouça sem rótulos: é simultaneamente disco de canção, rap e música instrumental de concerto.",
+        "Excelente ponte entre a música brasileira e a tradição cabo-verdiana."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Pela Crítica",
+          "nota": "Destaques 2026",
+          "citacao": "Um disco monumental sobre o Atlântico em língua portuguesa, livre de clichês de mercado."
+        },
+        {
+          "veiculo": "Rolling Stone Brasil",
+          "nota": "Crítica 2026",
+          "citacao": "Três artistas no auge transformam encontro improvável em obra de beleza espiritual."
+        }
+      ],
+      "capa": "capas/09c70957cf64c5829e0084608d77e386.jpg",
+      "spotify_url": "https://open.spotify.com/search/Criolo%2C+Amaro+e+Dino+Criolo%2C+Amaro+Freitas+%26+Dino+D%27Santiago",
+      "ytmusic_url": "https://music.youtube.com/search?q=Criolo%2C+Amaro+e+Dino+Criolo%2C+Amaro+Freitas+%26+Dino+D%27Santiago"
+    },
+    {
+      "id": "melhor-2026-disco-black-pantera-continental",
+      "tipo": "disco",
+      "titulo": "Continental",
+      "titulo_original": "Continental",
+      "autor": "Black Pantera",
+      "pais": "Brasil",
+      "ano": 2026,
+      "genero": "Hardcore · Crossover metal · Rock brasileiro",
+      "listas": [
+        {
+          "veiculo": "Pela Crítica",
+          "destaque": "Melhores Discos Brasileiros de 2026"
+        },
+        {
+          "veiculo": "Scream & Yell / Imprensa BR",
+          "destaque": "Destaque rock/metal 2026"
+        }
+      ],
+      "chamada": "Presente nos balanços do Pela Crítica e da imprensa de rock em 2026, o trio mineiro entrega riffs demolidores e fúria política sem concessões.",
+      "sintese_criticas": "Após a consagração de Ascensão e Perpétuo, o Black Pantera manteve lugar cativo nas listas de melhores discos brasileiros de 2026 com Continental. A crítica ressaltou a evolução de produção e a amplitude musical do trio de Uberaba, incorporando cadências rítmicas brasileiras ao peso direto do hardcore e do thrash.",
+      "sobre_autor_obra": "Formado por Charles Gama, Chaene da Gama e Rodrigo Pancho, o grupo mineiro consolidou-se nos últimos anos como a principal força do rock pesado brasileiro em palcos nacionais e internacionais.",
+      "contexto": "Ao lado de Deafkids e Papangu, comprova a pujança extraordinária da música pesada e experimental brasileira em 2026.",
+      "guia_apreciacao": [
+        "Sinta o peso conjunto da cozinha baixo-bateria na abertura do disco: o groove nunca desaparece sob a distorção.",
+        "Preste atenção na força direta das letras e nos vocais compartilhados da banda.",
+        "Para ouvir alto do começo ao fim."
+      ],
+      "analises_criticas": [
+        {
+          "veiculo": "Pela Crítica",
+          "nota": "Melhores de 2026",
+          "citacao": "Peso, técnica e discurso cirúrgico: Black Pantera entrega mais um marco do rock brasileiro contemporâneo."
+        },
+        {
+          "veiculo": "Tenho Mais Discos Que Amigos!",
+          "nota": "Resenha destaque",
+          "citacao": "Continental soa ainda maior e mais ambicioso sem perder a urgência visceral das ruas de Uberaba."
+        }
+      ],
+      "capa": "capas/6ed4761083091c652b2c47a48701615b.jpg",
+      "spotify_url": "https://open.spotify.com/search/Continental+Black+Pantera",
+      "ytmusic_url": "https://music.youtube.com/search?q=Continental+Black+Pantera"
     }
   ]
 }
