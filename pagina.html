@@ -347,6 +347,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .jr-jornal a { text-decoration: underline var(--sec); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .jr-jornal a:hover { color: var(--ink); }
 .jr-jornal i { font-style: normal; color: var(--muted); }
+.jr-ed-data { font-size: 10px; padding: 1px 6px; border: 1px solid var(--rule); background: var(--card); color: var(--muted); border-radius: 2px; letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; }
 .jr-capas b { font: 800 20px/1.12 var(--f-display); font-stretch: 75%; }
 .jr-capas small { color: var(--muted); font-size: var(--fs-s); line-height: 1.35; }
 .jr-contraste, .jr-leitura { margin-top: var(--sp-4); max-width: 760px; }
@@ -1238,6 +1239,19 @@ footer p { max-width: 80ch; margin: 0 0 var(--sp-1); }
 .sync-btn { border: var(--bw) solid var(--ink); background: var(--paper); color: var(--ink); padding: 5px 12px; font: 600 var(--fs-xs) var(--f-mono); text-transform: uppercase; letter-spacing: .04em; cursor: pointer; border-radius: 0; }
 .sync-btn:hover, .sync-btn:focus-visible { background: var(--ink); color: var(--paper); }
 .sync-msg.erro { color: var(--sec, var(--ink)); font-weight: 600; }
+.sync-acoes { display: flex; flex-wrap: wrap; gap: 8px; margin-top: var(--sp-1); align-items: center; }
+.sync-alt { background: none; border: none; padding: 0; color: var(--muted); font: 500 var(--fs-xs) var(--f-mono); text-decoration: underline; cursor: pointer; margin-top: 6px; display: inline-block; }
+.sync-alt:hover, .sync-alt:focus-visible { color: var(--ink); }
+.sync-dlg { max-width: 480px; width: min(92vw, 480px); padding: 24px; }
+.sync-dlg h3 { font: 900 26px/1.05 var(--f-display); margin: 0 0 8px; }
+.sync-dlg p { margin: 0 0 12px; font-size: var(--fs-s); color: var(--muted); line-height: 1.5; }
+.sync-qr-wrap { background: #FFFFFF; border: var(--bw) solid var(--ink); padding: 14px; display: flex; justify-content: center; align-items: center; margin: 14px 0; }
+.sync-qr-wrap svg { display: block; width: min(260px, 68vw); height: auto; shape-rendering: crispEdges; }
+.sync-aviso { border-left: 3px solid var(--ink); padding: 8px 12px; background: rgba(0,0,0,0.03); font-size: var(--fs-xs); color: var(--ink); margin: 12px 0; line-height: 1.45; }
+.sync-dlg-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 8px; }
+.sync-dlg-fechar { border: var(--bw) solid var(--ink); background: var(--paper); color: var(--ink); width: 32px; height: 32px; font: 700 18px/1 var(--f-mono); cursor: pointer; flex: 0 0 auto; }
+.sync-dlg-fechar:hover, .sync-dlg-fechar:focus-visible { background: var(--ink); color: var(--paper); }
+.sync-json-out { width: 100%; min-height: 92px; border: var(--bw) solid var(--ink); background: var(--paper); color: var(--ink); font: 400 12px/1.35 var(--f-mono); padding: 8px; box-sizing: border-box; margin: 8px 0; }
 
 @media (max-width: 900px) {
   .capa, .capa.capa-obra, .spread .wrap, .l-hero, .l-corpo, .b-in { grid-template-columns: minmax(0, 1fr); }
@@ -1756,6 +1770,7 @@ dialog.texto.convite-dlg {
 <dialog class="texto ida-dlg" id="dlg-ida" aria-labelledby="dlg-ida-tit"></dialog>
 <dialog class="texto convite-dlg" id="dlg-convite" aria-labelledby="dlg-convite-tit"></dialog>
 <dialog class="texto" id="dlg-foto" lang="pt-BR" aria-label="Foto do diário"></dialog>
+<dialog class="texto sync-dlg" id="dlg-sync" aria-labelledby="dlg-sync-tit"></dialog>
 <div class="fo-toast" id="fo-toast" role="status" aria-live="polite" hidden></div>
 
 <aside class="dock" id="dock" hidden aria-label="Player">
@@ -3394,6 +3409,17 @@ dialog.texto.convite-dlg {
     return `${LEITOR_URL}#${q.toString()}`;
   }
 
+  function dataEdicaoRealJornal(m, j) {
+    const dPdf = str(m && m.pdf_privado && m.pdf_privado.data).slice(0, 10);
+    const dBol = str(j && j.data_edicao).slice(0, 10);
+    if (/^\d{4}-\d{2}-\d{2}$/.test(dPdf) && (!dBol || dPdf !== dBol)) return dPdf;
+    return null;
+  }
+  function rotuloCurtoData(iso) {
+    const m = str(iso).match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    return m ? `${m[3]}/${m[2]}` : str(iso);
+  }
+
   function abrirJornalCompleto(m, j, scrollIdx = null) {
     aplicarLeitorPrefs();
     const t = document.getElementById("texto");
@@ -3423,6 +3449,8 @@ dialog.texto.convite-dlg {
     const capaSrc = safeUrl(m.imagem || m.capa);
     const pdfHref = safeUrl(m.url_pdf);
     const leitorPdfCapa = urlPdfNoLeitor(m, j, 1) || pdfHref;
+    const dtReal = !isRevista ? dataEdicaoRealJornal(m, j) : null;
+    const dtCurta = dtReal ? rotuloCurtoData(dtReal) : "";
     const colsEd = arr(m.colunistas);
     const cadsEd = arr(m.cadernos_lidos);
     const resumoEd = Array.isArray(m.resumo_edicao) && m.resumo_edicao.length
@@ -3433,7 +3461,7 @@ dialog.texto.convite-dlg {
       h("div", { class: "lt-bar" },
         h("span", { class: "mono" }, isRevista ? `Modo Leitor · Revista · ${nomePub}` : `Modo Leitor · Edição do Dia · ${nomePub}`),
         h("div", { style: "display:flex;align-items:center;gap:8px;flex-wrap:wrap;" },
-          leitorPdfCapa ? h("a", { class: "btn-pdf-doc", href: leitorPdfCapa, target: "_blank", rel: "noopener", title: `Abrir o PDF completo de ${nomePub} na página 1 dentro do app Leitor` }, "📄 Abrir PDF no Leitor (p. 1) ↗") : null,
+          leitorPdfCapa ? h("a", { class: "btn-pdf-doc", href: leitorPdfCapa, target: "_blank", rel: "noopener", title: `Abrir o PDF completo de ${nomePub} na página 1 dentro do app Leitor` }, dtCurta ? `📄 Abrir PDF (${dtCurta}) no Leitor (p. 1) ↗` : "📄 Abrir PDF no Leitor (p. 1) ↗") : null,
           h("button", { class: "l-btn", type: "button", onclick: () => t.close(), "aria-label": "Fechar" }, "Fechar ×"))),
       barraControlesLeitor(redesenhar),
       h("div", { style: "display:flex;gap:18px;align-items:flex-start;margin:10px 0 18px;flex-wrap:wrap;" },
@@ -3441,12 +3469,12 @@ dialog.texto.convite-dlg {
         h("div", { style: "flex:1;min-width:220px;" },
           h("div", { class: "lt-meta mono", style: "margin-bottom:6px;" },
             h("b", null, nomePub),
-            [m.pais, m.periodicidade, m.edicao_vigente || m.edicao_rotulo || (j && j.data_edicao ? fmtData(j.data_edicao) : ""), m.total_paginas ? `${m.total_paginas} págs.` : ""].filter(Boolean).join(" · ")),
+            [m.pais, m.periodicidade, m.edicao_vigente || m.edicao_rotulo || (dtReal ? `Edição de ${fmtData(dtReal)}` : (j && j.data_edicao ? fmtData(j.data_edicao) : "")), m.total_paginas ? `${m.total_paginas} págs.` : ""].filter(Boolean).join(" · ")),
           h("h2", { class: "lt-tit", style: "margin:4px 0 10px;line-height:1.16;" }, str(m.manchete)),
           m.manchete_original && m.manchete_original !== m.manchete ? h("p", { class: "d-nota-subtit-orig mono", style: "margin:0 0 8px;font-size:13px;" }, `Manchete original: “${str(m.manchete_original)}”`) : null,
           h("div", { style: "display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:6px;" },
             ehInt ? h("span", { class: "badge-int mono" }, "🌍 Edição Internacional Traduzida na Íntegra") : null,
-            leitorPdfCapa ? h("a", { class: "btn-pdf-doc", href: leitorPdfCapa, target: "_blank", rel: "noopener" }, "📄 Abrir PDF no Leitor (p. 1) ↗") : null,
+            leitorPdfCapa ? h("a", { class: "btn-pdf-doc", href: leitorPdfCapa, target: "_blank", rel: "noopener" }, dtCurta ? `📄 Abrir PDF (${dtCurta}) no Leitor (p. 1) ↗` : "📄 Abrir PDF no Leitor (p. 1) ↗") : null,
             (pdfHref && leitorPdfCapa !== pdfHref) ? h("a", { class: "lt-orig-btn mono", href: pdfHref, target: "_blank", rel: "noopener" }, "Ver no Drive ↗") : null
           ),
           cadsEd.length ? h("p", { class: "mono", style: "margin:8px 0 0;font-size:11px;color:var(--lt-muted);" }, `Cadernos cobertos: ${cadsEd.join(" · ")}`) : null
@@ -3528,7 +3556,7 @@ dialog.texto.convite-dlg {
 
       (leitorPdfCapa || safeUrl(m.site)) ? h("div", { class: "lt-link-rodape", style: "margin-top:28px;padding-top:16px;border-top:1px solid var(--lt-rule, var(--rule));display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;" },
         h("div", { style: "display:flex;gap:10px;align-items:center;flex-wrap:wrap;" },
-          leitorPdfCapa ? h("a", { class: "btn-pdf-doc", href: leitorPdfCapa, target: "_blank", rel: "noopener" }, `📄 Abrir PDF de ${nomePub} no Leitor (p. 1) ↗`) : null,
+          leitorPdfCapa ? h("a", { class: "btn-pdf-doc", href: leitorPdfCapa, target: "_blank", rel: "noopener" }, dtCurta ? `📄 Abrir PDF de ${nomePub} (${dtCurta}) no Leitor (p. 1) ↗` : `📄 Abrir PDF de ${nomePub} no Leitor (p. 1) ↗`) : null,
           safeUrl(m.site) ? h("a", { class: "lt-orig-btn mono", href: safeUrl(m.site), target: "_blank", rel: "noopener" }, `Visitar portal de ${nomePub} ↗`) : null
         ),
         h("span", { class: "mono lt-aviso" }, "PDF original integrado ao app Leitor com seleção de páginas e Gemini")) : null
@@ -3561,6 +3589,9 @@ dialog.texto.convite-dlg {
       arr(j.manchetes).length ? h("ol", { class: "jr-capas" }, arr(j.manchetes).map((m) => {
         const img = safeUrl(m.imagem), reps = arr(m.reportagens);
         const abrir = () => abrirJornalCompleto(m, j, null);
+        const dtReal = dataEdicaoRealJornal(m, j);
+        const dtCurta = dtReal ? rotuloCurtoData(dtReal) : "";
+        const ehRssSemPdf = !urlPdfNoLeitor(m, j, 1) && !safeUrl(m.url_pdf) && /rss/i.test(str(m.metodo_extracao));
         return h("li", { class: img ? null : "sem-img", onclick: abrir, style: "cursor:pointer" },
           img ? h("button", { type: "button", class: "jr-thumb-a", onclick: (e) => { e.stopPropagation(); abrir(); }, title: `Ler destaques e reportagens de ${str(m.jornal)} no Modo Leitor`, style: "padding:0;border:none;background:none;cursor:pointer;" },
             h("img", { class: "jr-thumb", src: img, alt: `Capa de ${str(m.jornal)}`, loading: "lazy", decoding: "async", width: "68", height: "96", ...capaResponsiva(img, "68px", true) })) : null,
@@ -3568,6 +3599,7 @@ dialog.texto.convite-dlg {
             h("span", { class: "jr-jornal mono" },
               h("button", { type: "button", class: "fl-ler", onclick: (e) => { e.stopPropagation(); abrir(); } }, str(m.jornal)),
               m.pais ? h("i", null, ` (${str(m.pais)})`) : null,
+              dtReal ? h("span", { class: "jr-ed-data mono", title: `Última edição impressa disponível no arquivo: ${fmtData(dtReal)}` }, `ed. ${dtCurta}`) : (ehRssSemPdf ? h("span", { class: "jr-ed-data mono", title: "Edição montada a partir do portal digital (sem PDF impresso no arquivo)" }, "edição digital") : null),
               reps.length ? h("span", { style: "color:var(--sec);font-size:11px;margin-left:4px;" }, `· ${reps.length} reportagens`) : null),
             h("b", null, str(m.manchete)),
             m.manchete_original && m.manchete_original !== m.manchete ? h("small", { class: "mono", style: "font-size:11px;color:var(--muted);display:block;" }, `Original: “${str(m.manchete_original)}”`) : null,
@@ -3586,7 +3618,7 @@ dialog.texto.convite-dlg {
             ) : null,
             h("div", { style: "margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;", onclick: (e) => e.stopPropagation() },
               h("button", { type: "button", class: "ler", onclick: abrir }, reps.length ? `📖 Ler análise aqui (${reps.length} matérias)` : "📖 Ler destaques aqui"),
-              (urlPdfNoLeitor(m, j, 1) || safeUrl(m.url_pdf)) ? h("a", { class: "btn-pdf-doc", href: urlPdfNoLeitor(m, j, 1) || safeUrl(m.url_pdf), target: "_blank", rel: "noopener", title: `Abrir PDF original de ${str(m.jornal)} na página 1 dentro do Leitor` }, "📄 Abrir PDF no Leitor ↗") : null
+              (urlPdfNoLeitor(m, j, 1) || safeUrl(m.url_pdf)) ? h("a", { class: "btn-pdf-doc", href: urlPdfNoLeitor(m, j, 1) || safeUrl(m.url_pdf), target: "_blank", rel: "noopener", title: dtCurta ? `Abrir PDF original de ${str(m.jornal)} (ed. ${dtCurta}) na página 1 dentro do Leitor` : `Abrir PDF original de ${str(m.jornal)} na página 1 dentro do Leitor` }, dtCurta ? `📄 Abrir PDF (${dtCurta}) no Leitor ↗` : "📄 Abrir PDF no Leitor ↗") : null
             )
           ));
       })) : null,
@@ -6125,7 +6157,10 @@ dialog.texto.convite-dlg {
   // por aparelho e guardado só no localStorage dele. A fusão é por chave e vence o lado mais recente (marcas_em,
   // em, atualizadoEm, salvo_em), então dois aparelhos não apagam o trabalho um do outro. O mesmo arquivo alimenta
   // a curadoria: tools/baixar_estado.py o baixa e o tools/sync_radar.py o recebe em --estado.
-  const SYNC = { repo: "fabiomg-pixel/faixa-oculta-estado", arq: "estado.json", timer: null, rodando: null, denovo: false, msg: "", erro: false, ultimo: 0 };
+  const SYNC = { repo: "fabiomg-pixel/faixa-oculta-estado", arq: "estado.json", timer: null, rodando: null, denovo: false, msg: "", erro: false, ultimo: 0, cofre: null, cofreCarregado: false, modoManual: false };
+  const TOKEN_RE = /^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/;
+  const COFRE_ARQ = "data/sync_cofre.json";
+  const COFRE_ITER = 600000;
   const tokenSync = () => { try { return localStorage.getItem("fo-sync-token") || ""; } catch (e) { return ""; } };
   const objOu = (v) => (v && typeof v === "object" && !Array.isArray(v) ? v : {});
   function canon(v) {
@@ -6224,23 +6259,572 @@ dialog.texto.convite-dlg {
     clearTimeout(SYNC.timer);
     SYNC.timer = setTimeout(sincronizar, 1500);
   }
+  function b64ParaBytes(b64) {
+    return Uint8Array.from(atob(str(b64).replace(/\s/g, "")), (c) => c.charCodeAt(0));
+  }
+  function bytesParaB64(bytes) {
+    let bin = "";
+    for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+    return btoa(bin);
+  }
+  async function derivarChavePin(pin, saltBytes, iter) {
+    if (!globalThis.crypto || !crypto.subtle) throw new Error("Este navegador não suporta criptografia Web Crypto para o PIN.");
+    const keyMat = await crypto.subtle.importKey("raw", new TextEncoder().encode(pin), "PBKDF2", false, ["deriveKey"]);
+    return crypto.subtle.deriveKey(
+      { name: "PBKDF2", salt: saltBytes, iterations: iter, hash: "SHA-256" },
+      keyMat,
+      { name: "AES-GCM", length: 256 },
+      false,
+      ["encrypt", "decrypt"]
+    );
+  }
+  async function decifrarCofrePin(cofre, pin) {
+    if (!cofre || cofre.v !== 1 || !cofre.salt || !cofre.iv || !cofre.ct) throw new Error("Cofre de PIN inválido ou ausente.");
+    const chave = await derivarChavePin(pin, b64ParaBytes(cofre.salt), Number(cofre.iter) || COFRE_ITER);
+    let plain;
+    try {
+      plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64ParaBytes(cofre.iv) }, chave, b64ParaBytes(cofre.ct));
+    } catch (e) {
+      throw new Error("PIN incorreto. Tente novamente.");
+    }
+    const obj = JSON.parse(new TextDecoder().decode(plain));
+    if (!obj || !TOKEN_RE.test(str(obj.t))) throw new Error("O cofre decifrado não contém um token válido.");
+    return str(obj.t);
+  }
+  async function cifrarCofrePin(token, pin, repo = SYNC.repo, iter = COFRE_ITER) {
+    if (!TOKEN_RE.test(str(token).trim())) throw new Error("Token inválido.");
+    if (str(pin).length < 6) throw new Error("O PIN precisa ter pelo menos 6 caracteres.");
+    const salt = crypto.getRandomValues(new Uint8Array(16));
+    const iv = crypto.getRandomValues(new Uint8Array(12));
+    const chave = await derivarChavePin(pin, salt, iter);
+    const payload = new TextEncoder().encode(JSON.stringify({ t: str(token).trim(), r: repo }));
+    const ct = new Uint8Array(await crypto.subtle.encrypt({ name: "AES-GCM", iv }, chave, payload));
+    return {
+      v: 1,
+      alg: "AES-256-GCM",
+      kdf: "PBKDF2-SHA256",
+      iter,
+      salt: bytesParaB64(salt),
+      iv: bytesParaB64(iv),
+      ct: bytesParaB64(ct),
+      repo,
+      criado_em: new Date().toISOString().replace(/\.\d{3}Z$/, "Z"),
+    };
+  }
+  async function carregarCofreSync() {
+    if (S.modo !== "site" || SYNC.cofreCarregado) return;
+    SYNC.cofreCarregado = true;
+    try {
+      const r = await fetch(`${COFRE_ARQ}?v=${encodeURIComponent(S.versao || Math.floor(Date.now() / 60000))}`, { cache: "no-store" });
+      if (!r.ok) return;
+      const d = await r.json();
+      if (d && d.v === 1 && d.salt && d.iv && d.ct) {
+        SYNC.cofre = d;
+        desenharSync();
+      }
+    } catch (e) {}
+  }
+
+  // Gerador local de QR Code ISO/IEC 18004 (Byte mode, ECC Level M, versoes 1..14) — zero rede externa.
+  function gerarQrSvg(texto) {
+    const bytes = new TextEncoder().encode(str(texto));
+    const EC_POR_BLOCO = [10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24];
+    const BLOCOS_M = [
+      [1, 16, 0, 0], [1, 28, 0, 0], [1, 44, 0, 0], [2, 32, 0, 0], [2, 43, 0, 0],
+      [4, 27, 0, 0], [4, 31, 0, 0], [2, 38, 2, 39], [3, 36, 2, 37], [4, 43, 1, 44],
+      [1, 50, 4, 51], [6, 36, 2, 37], [8, 37, 1, 38], [4, 40, 5, 41],
+    ];
+    const ALINH = [
+      [], [6, 18], [6, 22], [6, 26], [6, 30], [6, 34], [6, 22, 38],
+      [6, 24, 42], [6, 26, 46], [6, 28, 50], [6, 30, 54], [6, 32, 58], [6, 34, 62], [6, 26, 46, 66],
+    ];
+    let ver = 0;
+    for (let v = 1; v <= 14; v++) {
+      const [g1n, g1d, g2n, g2d] = BLOCOS_M[v - 1];
+      const capBits = (g1n * g1d + g2n * g2d) * 8;
+      const headerBits = 4 + (v >= 10 ? 16 : 8);
+      if (headerBits + bytes.length * 8 <= capBits) { ver = v; break; }
+    }
+    if (!ver) throw new Error("Link longo demais para o QR Code.");
+
+    const GF_EXP = new Uint8Array(512);
+    const GF_LOG = new Uint8Array(256);
+    for (let i = 0, x = 1; i < 255; i++) {
+      GF_EXP[i] = x;
+      GF_LOG[x] = i;
+      x <<= 1;
+      if (x & 0x100) x ^= 0x11d;
+    }
+    for (let i = 255; i < 512; i++) GF_EXP[i] = GF_EXP[i - 255];
+    const gfMul = (a, b) => (a === 0 || b === 0 ? 0 : GF_EXP[GF_LOG[a] + GF_LOG[b]]);
+    const rsDivisor = (deg) => {
+      let poly = [1];
+      for (let i = 0; i < deg; i++) {
+        const next = new Array(poly.length + 1).fill(0);
+        const root = GF_EXP[i];
+        for (let j = 0; j < poly.length; j++) {
+          next[j] ^= poly[j];
+          next[j + 1] ^= gfMul(poly[j], root);
+        }
+        poly = next;
+      }
+      return poly;
+    };
+    const rsResto = (data, ecLen) => {
+      const gen = rsDivisor(ecLen);
+      const res = new Uint8Array(ecLen);
+      for (let i = 0; i < data.length; i++) {
+        const factor = data[i] ^ res[0];
+        res.copyWithin(0, 1);
+        res[ecLen - 1] = 0;
+        for (let j = 0; j < ecLen; j++) res[j] ^= gfMul(gen[j + 1], factor);
+      }
+      return res;
+    };
+
+    const [g1n, g1d, g2n, g2d] = BLOCOS_M[ver - 1];
+    const totalData = g1n * g1d + g2n * g2d;
+    const bits = [];
+    const pushBits = (val, n) => { for (let i = n - 1; i >= 0; i--) bits.push((val >>> i) & 1); };
+    pushBits(0b0100, 4);
+    pushBits(bytes.length, ver >= 10 ? 16 : 8);
+    for (const b of bytes) pushBits(b, 8);
+    for (let i = 0; i < 4 && bits.length < totalData * 8; i++) bits.push(0);
+    while (bits.length % 8 !== 0) bits.push(0);
+    const dataBytes = new Uint8Array(totalData);
+    for (let i = 0; i < bits.length / 8; i++) {
+      let v = 0;
+      for (let b = 0; b < 8; b++) v = (v << 1) | bits[i * 8 + b];
+      dataBytes[i] = v;
+    }
+    for (let i = bits.length / 8, pad = 0; i < totalData; i++, pad ^= 1) dataBytes[i] = pad ? 0x11 : 0xec;
+
+    const ecLen = EC_POR_BLOCO[ver - 1];
+    const blocosData = [];
+    const blocosEc = [];
+    let pos = 0;
+    for (let i = 0; i < g1n; i++) {
+      const blk = dataBytes.subarray(pos, pos + g1d);
+      blocosData.push(blk);
+      blocosEc.push(rsResto(blk, ecLen));
+      pos += g1d;
+    }
+    for (let i = 0; i < g2n; i++) {
+      const blk = dataBytes.subarray(pos, pos + g2d);
+      blocosData.push(blk);
+      blocosEc.push(rsResto(blk, ecLen));
+      pos += g2d;
+    }
+
+    const codewords = [];
+    const maxDataLen = Math.max(g1d, g2d);
+    for (let i = 0; i < maxDataLen; i++) for (const blk of blocosData) if (i < blk.length) codewords.push(blk[i]);
+    for (let i = 0; i < ecLen; i++) for (const blk of blocosEc) codewords.push(blk[i]);
+
+    const size = ver * 4 + 17;
+    const mod = Array.from({ length: size }, () => new Uint8Array(size));
+    const func = Array.from({ length: size }, () => new Uint8Array(size));
+    const setFunc = (r, c, v) => {
+      if (r >= 0 && r < size && c >= 0 && c < size) {
+        mod[r][c] = v ? 1 : 0;
+        func[r][c] = 1;
+      }
+    };
+    const drawFinder = (r0, c0) => {
+      for (let dr = -1; dr <= 7; dr++) {
+        for (let dc = -1; dc <= 7; dc++) {
+          const dist = Math.max(Math.abs(dr - 3), Math.abs(dc - 3));
+          setFunc(r0 + dr, c0 + dc, dist !== 2 && dist !== 4);
+        }
+      }
+    };
+    drawFinder(0, 0);
+    drawFinder(0, size - 7);
+    drawFinder(size - 7, 0);
+
+    const ap = ALINH[ver - 1];
+    for (let i = 0; i < ap.length; i++) {
+      for (let j = 0; j < ap.length; j++) {
+        if ((i === 0 && j === 0) || (i === 0 && j === ap.length - 1) || (i === ap.length - 1 && j === 0)) continue;
+        const r0 = ap[i], c0 = ap[j];
+        for (let dr = -2; dr <= 2; dr++) {
+          for (let dc = -2; dc <= 2; dc++) {
+            setFunc(r0 + dr, c0 + dc, Math.max(Math.abs(dr), Math.abs(dc)) !== 1);
+          }
+        }
+      }
+    }
+    for (let i = 8; i < size - 8; i++) {
+      setFunc(6, i, i % 2 === 0);
+      setFunc(i, 6, i % 2 === 0);
+    }
+    setFunc(4 * ver + 9, 8, 1);
+
+    // Reserva area de format info e version info antes de colocar os dados
+    for (let i = 0; i < 9; i++) {
+      if (i !== 6) { setFunc(8, i, 0); setFunc(i, 8, 0); }
+    }
+    for (let i = 0; i < 8; i++) {
+      setFunc(8, size - 1 - i, 0);
+      if (i < 7) setFunc(size - 1 - i, 8, 0);
+    }
+    if (ver >= 7) {
+      let rem = ver << 12;
+      for (let i = 17; i >= 12; i--) if ((rem >>> i) & 1) rem ^= 0x1f25 << (i - 12);
+      const verBits = (ver << 12) | rem;
+      for (let k = 0; k < 18; k++) {
+        const bit = (verBits >>> k) & 1;
+        const a = Math.floor(k / 3), b = size - 11 + (k % 3);
+        setFunc(a, b, bit);
+        setFunc(b, a, bit);
+      }
+    }
+
+    let bitIdx = 0;
+    const totalBits = codewords.length * 8;
+    for (let right = size - 1; right >= 1; right -= 2) {
+      if (right === 6) right = 5;
+      for (let vert = 0; vert < size; vert++) {
+        const up = (((right + 1) & 2) === 0);
+        const r = up ? size - 1 - vert : vert;
+        for (let j = 0; j < 2; j++) {
+          const c = right - j;
+          if (!func[r][c]) {
+            let bit = 0;
+            if (bitIdx < totalBits) {
+              bit = (codewords[bitIdx >>> 3] >>> (7 - (bitIdx & 7))) & 1;
+              bitIdx++;
+            }
+            mod[r][c] = bit;
+          }
+        }
+      }
+    }
+
+    const maskCond = (m, r, c) => {
+      switch (m) {
+        case 0: return (r + c) % 2 === 0;
+        case 1: return r % 2 === 0;
+        case 2: return c % 3 === 0;
+        case 3: return (r + c) % 3 === 0;
+        case 4: return (Math.floor(r / 2) + Math.floor(c / 3)) % 2 === 0;
+        case 5: return ((r * c) % 2) + ((r * c) % 3) === 0;
+        case 6: return (((r * c) % 2) + ((r * c) % 3)) % 2 === 0;
+        default: return (((r + c) % 2) + ((r * c) % 3)) % 2 === 0;
+      }
+    };
+    const aplicarFormat = (grid, m) => {
+      const data = m; // ECC Level M = 00
+      let rem = data << 10;
+      for (let i = 14; i >= 10; i--) if ((rem >>> i) & 1) rem ^= 0x537 << (i - 10);
+      const bitsFmt = ((data << 10) | rem) ^ 0x5412;
+      for (let i = 0; i <= 5; i++) {
+        const b = (bitsFmt >>> i) & 1;
+        grid[i][8] = b;
+        grid[8][size - 1 - i] = b;
+      }
+      grid[7][8] = (bitsFmt >>> 6) & 1;
+      grid[8][size - 7] = (bitsFmt >>> 6) & 1;
+      grid[8][8] = (bitsFmt >>> 7) & 1;
+      grid[8][size - 8] = (bitsFmt >>> 7) & 1;
+      grid[8][7] = (bitsFmt >>> 8) & 1;
+      grid[size - 7][8] = (bitsFmt >>> 8) & 1;
+      for (let i = 9; i <= 14; i++) {
+        const b = (bitsFmt >>> i) & 1;
+        grid[8][14 - i] = b;
+        grid[size - 15 + i][8] = b;
+      }
+    };
+    const penalidade = (grid) => {
+      let pen = 0;
+      for (let r = 0; r < size; r++) {
+        let runColor = grid[r][0], runLen = 1;
+        for (let c = 1; c < size; c++) {
+          if (grid[r][c] === runColor) runLen++;
+          else { if (runLen >= 5) pen += 3 + (runLen - 5); runColor = grid[r][c]; runLen = 1; }
+        }
+        if (runLen >= 5) pen += 3 + (runLen - 5);
+      }
+      for (let c = 0; c < size; c++) {
+        let runColor = grid[0][c], runLen = 1;
+        for (let r = 1; r < size; r++) {
+          if (grid[r][c] === runColor) runLen++;
+          else { if (runLen >= 5) pen += 3 + (runLen - 5); runColor = grid[r][c]; runLen = 1; }
+        }
+        if (runLen >= 5) pen += 3 + (runLen - 5);
+      }
+      for (let r = 0; r < size - 1; r++) {
+        for (let c = 0; c < size - 1; c++) {
+          const v = grid[r][c];
+          if (v === grid[r][c + 1] && v === grid[r + 1][c] && v === grid[r + 1][c + 1]) pen += 3;
+        }
+      }
+      const p1 = "10111010000", p2 = "00001011101";
+      for (let r = 0; r < size; r++) {
+        const rowS = Array.from(grid[r]).join("");
+        for (let c = 0; c <= size - 11; c++) if (rowS.startsWith(p1, c) || rowS.startsWith(p2, c)) pen += 40;
+      }
+      for (let c = 0; c < size; c++) {
+        let colS = "";
+        for (let r = 0; r < size; r++) colS += grid[r][c];
+        for (let r = 0; r <= size - 11; r++) if (colS.startsWith(p1, r) || colS.startsWith(p2, r)) pen += 40;
+      }
+      let dark = 0;
+      for (let r = 0; r < size; r++) for (let c = 0; c < size; c++) if (grid[r][c]) dark++;
+      const pct = (dark * 100) / (size * size);
+      pen += Math.floor(Math.abs(pct - 50) / 5) * 10;
+      return pen;
+    };
+
+    let bestGrid = null, bestPen = Infinity;
+    for (let m = 0; m < 8; m++) {
+      const cand = mod.map((row, r) => row.map((v, c) => (!func[r][c] && maskCond(m, r, c)) ? (v ^ 1) : v));
+      aplicarFormat(cand, m);
+      const p = penalidade(cand);
+      if (p < bestPen) { bestPen = p; bestGrid = cand; }
+    }
+
+    const q = 4;
+    const S_TOT = size + q * 2;
+    let d = "";
+    for (let r = 0; r < size; r++) {
+      let c = 0;
+      while (c < size) {
+        if (!bestGrid[r][c]) { c++; continue; }
+        let cEnd = c + 1;
+        while (cEnd < size && bestGrid[r][cEnd]) cEnd++;
+        d += `M${c + q} ${r + q}h${cEnd - c}v1h-${cEnd - c}z`;
+        c = cEnd;
+      }
+    }
+    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("xmlns", "http://www.w3.org/2000/svg");
+    svg.setAttribute("viewBox", `0 0 ${S_TOT} ${S_TOT}`);
+    svg.setAttribute("role", "img");
+    svg.setAttribute("aria-label", "QR Code para conectar outro aparelho");
+    const bg = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+    bg.setAttribute("width", String(S_TOT));
+    bg.setAttribute("height", String(S_TOT));
+    bg.setAttribute("fill", "#FFFFFF");
+    const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    path.setAttribute("fill", "#111111");
+    path.setAttribute("d", d);
+    svg.appendChild(bg);
+    svg.appendChild(path);
+    return svg;
+  }
+
+  function fecharDlgSync() {
+    const dlg = document.getElementById("dlg-sync");
+    if (!dlg) return;
+    if (dlg.open) dlg.close();
+    dlg.replaceChildren();
+  }
+  function cabecalhoDlgSync(titulo) {
+    return h("div", { class: "sync-dlg-head" },
+      h("h3", { id: "dlg-sync-tit" }, titulo),
+      h("button", { type: "button", class: "sync-dlg-fechar", "aria-label": "Fechar", onclick: fecharDlgSync }, "×"));
+  }
+  function abrirDlgParearQR() {
+    const tok = tokenSync();
+    const dlg = document.getElementById("dlg-sync");
+    if (!tok || !dlg) return;
+    const urlParear = `${location.origin}${location.pathname}#parear=${encodeURIComponent(tok)}`;
+    let qrEl;
+    try { qrEl = gerarQrSvg(urlParear); } catch (e) { qrEl = h("p", { class: "sync-msg erro" }, e.message); }
+    const btnCopiar = h("button", {
+      type: "button", class: "sync-btn", onclick: async () => {
+        try {
+          await navigator.clipboard.writeText(urlParear);
+          mostrarToast("Link de pareamento copiado.");
+        } catch (e) {
+          mostrarToast("Não foi possível copiar automaticamente.");
+        }
+      }
+    }, "Copiar link de pareamento");
+    dlg.replaceChildren(
+      cabecalhoDlgSync("Conectar outro aparelho"),
+      h("p", null, "Aponte a câmera do celular ou iPad para este QR Code. O aparelho novo abre a Faixa Oculta já conectado (e libera também o app Leitor)."),
+      h("div", { class: "sync-qr-wrap" }, qrEl),
+      h("div", { class: "sync-aviso" }, "Segurança: este QR Code contém sua chave privada. Não compartilhe nem fotografe; ao abrir no outro aparelho, o token é limpo da barra de endereço na hora."),
+      h("div", { class: "sync-acoes" }, btnCopiar, h("button", { type: "button", class: "sync-btn", onclick: fecharDlgSync }, "Fechar"))
+    );
+    if (!dlg.open) dlg.showModal();
+  }
+  function abrirDlgCriarPin() {
+    const tok = tokenSync();
+    const dlg = document.getElementById("dlg-sync");
+    if (!tok || !dlg) return;
+    const p1 = h("input", { type: "password", autocomplete: "new-password", placeholder: "Escolha um PIN (mín. 6 caracteres)", "aria-label": "Escolha um PIN" });
+    const p2 = h("input", { type: "password", autocomplete: "new-password", placeholder: "Confirme o PIN", "aria-label": "Confirme o PIN" });
+    const status = h("p", { class: "sync-msg", role: "status" });
+    const saidaBox = h("div", { hidden: true });
+    const form = h("form", {
+      class: "sync-form", onsubmit: async (ev) => {
+        ev.preventDefault();
+        const v1 = p1.value, v2 = p2.value;
+        if (v1.length < 6) { status.className = "sync-msg erro"; status.textContent = "O PIN precisa ter pelo menos 6 caracteres."; return; }
+        if (v1 !== v2) { status.className = "sync-msg erro"; status.textContent = "Os dois PINs não coincidem."; return; }
+        status.className = "sync-msg"; status.textContent = "Criptografando (PBKDF2 600.000 iterações)…";
+        try {
+          const cofre = await cifrarCofrePin(tok, v1);
+          const jsonTxt = JSON.stringify(cofre, null, 2) + "\n";
+          SYNC.cofre = cofre;
+          const area = h("textarea", { class: "sync-json-out", readonly: true, "aria-label": "JSON do cofre criptografado" }, jsonTxt);
+          const btnBaixar = h("button", {
+            type: "button", class: "sync-btn", onclick: () => {
+              const blob = new Blob([jsonTxt], { type: "application/json" });
+              const u = URL.createObjectURL(blob);
+              const a = document.createElement("a");
+              a.href = u; a.download = "sync_cofre.json"; a.click();
+              setTimeout(() => URL.revokeObjectURL(u), 2000);
+            }
+          }, "Baixar sync_cofre.json");
+          const btnCopiar = h("button", {
+            type: "button", class: "sync-btn", onclick: async () => {
+              try { await navigator.clipboard.writeText(jsonTxt); mostrarToast("JSON do cofre copiado."); } catch (e) {}
+            }
+          }, "Copiar JSON");
+          saidaBox.hidden = false;
+          saidaBox.replaceChildren(
+            h("div", { class: "sync-aviso" }, "Salve este arquivo em ", h("code", null, "data/sync_cofre.json"), " e publique no GitHub (ou rode ", h("code", null, "python3 tools/configurar_pin_sync.py"), " no Mac). Ele é criptografado com AES-256-GCM e seguro em repositório público."),
+            h("div", { class: "sync-acoes" }, btnBaixar, btnCopiar),
+            area
+          );
+          status.textContent = "Cofre gerado!";
+        } catch (e) {
+          status.className = "sync-msg erro"; status.textContent = e.message;
+        }
+      }
+    }, p1, p2, h("button", { type: "submit", class: "sync-btn" }, "Gerar cofre criptografado"));
+    dlg.replaceChildren(
+      cabecalhoDlgSync("Cofre por PIN curto"),
+      h("p", null, "Crie um arquivo criptografado (", h("code", null, "data/sync_cofre.json"), ") para destravar novos aparelhos digitando só um PIN curto, sem precisar procurar o token do GitHub."),
+      form, status, saidaBox
+    );
+    if (!dlg.open) dlg.showModal();
+  }
+  function abrirDlgDesbloquearPin(urlLeitorPendente) {
+    const dlg = document.getElementById("dlg-sync");
+    if (!dlg || !SYNC.cofre) return;
+    const campo = h("input", { type: "password", autocomplete: "current-password", placeholder: "Seu PIN da Faixa Oculta", "aria-label": "Seu PIN da Faixa Oculta" });
+    const status = h("p", { class: "sync-msg", role: "status" });
+    const form = h("form", {
+      class: "sync-form", onsubmit: async (ev) => {
+        ev.preventDefault();
+        const pin = campo.value;
+        if (!pin) { status.className = "sync-msg erro"; status.textContent = "Digite o seu PIN."; return; }
+        status.className = "sync-msg"; status.textContent = "Verificando PIN…";
+        try {
+          const tok = await decifrarCofrePin(SYNC.cofre, pin);
+          localStorage.setItem("fo-sync-token", tok);
+          SYNC.erro = false; SYNC.modoManual = false;
+          desenharSync();
+          sincronizar();
+          if (urlLeitorPendente) {
+            const w = window.open(urlLeitorPendente, "_blank", "noopener");
+            if (w) {
+              fecharDlgSync();
+              mostrarToast("Aparelho liberado! Abrindo PDF no Leitor…");
+            } else {
+              dlg.replaceChildren(
+                cabecalhoDlgSync("Aparelho liberado"),
+                h("p", null, "Faixa Oculta e Leitor já estão conectados neste aparelho. Toque abaixo para abrir o PDF:"),
+                h("div", { class: "sync-acoes" },
+                  h("a", { class: "sync-btn", href: urlLeitorPendente, target: "_blank", rel: "noopener", onclick: () => setTimeout(fecharDlgSync, 150) }, "Abrir PDF no Leitor ↗"),
+                  h("button", { type: "button", class: "sync-btn", onclick: fecharDlgSync }, "Fechar"))
+              );
+            }
+          } else {
+            fecharDlgSync();
+            mostrarToast("Aparelho conectado! Faixa Oculta e Leitor liberados.");
+          }
+        } catch (e) {
+          status.className = "sync-msg erro"; status.textContent = e.message || "PIN incorreto.";
+        }
+      }
+    }, campo, h("button", { type: "submit", class: "sync-btn" }, "Desbloquear"));
+    dlg.replaceChildren(
+      cabecalhoDlgSync("Desbloquear Faixa Oculta e Leitor"),
+      h("p", null, "Digite seu PIN curto para conectar este aparelho agora e baixar o PDF completo direto no app Leitor."),
+      form, status,
+      h("div", { class: "sync-acoes" },
+        urlLeitorPendente ? h("a", { class: "sync-alt", href: urlLeitorPendente, target: "_blank", rel: "noopener", onclick: () => setTimeout(fecharDlgSync, 100) }, "Abrir no Leitor sem PIN ↗") : null,
+        h("button", { type: "button", class: "sync-alt", onclick: () => { SYNC.modoManual = true; fecharDlgSync(); desenharSync(); document.getElementById("sync-estado")?.scrollIntoView({ behavior: "smooth" }); } }, "Usar token do GitHub"))
+    );
+    if (!dlg.open) dlg.showModal();
+    setTimeout(() => campo.focus(), 40);
+  }
+  function consumirHashPareamento() {
+    const hsh = location.hash || "";
+    if (!hsh.startsWith("#parear=")) return false;
+    let tok = "";
+    try { tok = decodeURIComponent(hsh.slice("#parear=".length)).trim(); } catch (e) { tok = hsh.slice("#parear=".length).trim(); }
+    try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+    if (TOKEN_RE.test(tok)) {
+      try {
+        localStorage.setItem("fo-sync-token", tok);
+        SYNC.erro = false; SYNC.modoManual = false;
+        desenharSync();
+        sincronizar();
+        mostrarToast("Aparelho conectado! Faixa Oculta e Leitor liberados.");
+      } catch (e) {
+        SYNC.erro = true; SYNC.msg = "Este navegador não deixa guardar o token.";
+        desenharSync();
+      }
+    } else {
+      mostrarToast("Link de pareamento inválido ou incompleto.");
+    }
+    return true;
+  }
+
   function desenharSync() {
     const alvo = document.getElementById("sync-estado");
     if (!alvo || S.modo !== "site") return;
     if (tokenSync()) {
-      alvo.replaceChildren(h("p", { class: "sync-linha" },
-        h("b", null, SYNC.erro ? "Sincronização das marcações com problema: " : "Marcações sincronizadas entre aparelhos. "),
-        h("span", { class: SYNC.erro ? "sync-msg erro" : "sync-msg", role: "status" }, SYNC.msg || "Conectado."), " ",
-        h("button", { type: "button", class: "sync-btn", onclick: () => sincronizar() }, "Sincronizar agora"), " ",
-        h("button", { type: "button", class: "sync-btn", onclick: () => { try { localStorage.removeItem("fo-sync-token"); } catch (e) {} SYNC.msg = ""; SYNC.erro = false; desenharSync(); } }, "Desconectar este aparelho")));
+      alvo.replaceChildren(
+        h("p", { class: "sync-linha" },
+          h("b", null, SYNC.erro ? "Sincronização das marcações com problema: " : "Marcações sincronizadas entre aparelhos. "),
+          h("span", { class: SYNC.erro ? "sync-msg erro" : "sync-msg", role: "status" }, SYNC.msg || "Conectado.")),
+        h("div", { class: "sync-acoes" },
+          h("button", { type: "button", class: "sync-btn", onclick: () => sincronizar() }, "Sincronizar agora"),
+          h("button", { type: "button", class: "sync-btn", onclick: abrirDlgParearQR }, "Conectar outro aparelho (QR)"),
+          h("button", { type: "button", class: "sync-btn", onclick: abrirDlgCriarPin }, "Cofre por PIN"),
+          h("button", { type: "button", class: "sync-btn", onclick: () => { try { localStorage.removeItem("fo-sync-token"); } catch (e) {} SYNC.msg = ""; SYNC.erro = false; desenharSync(); } }, "Desconectar este aparelho")));
+      return;
+    }
+    if (SYNC.cofre && !SYNC.modoManual) {
+      const campoPin = h("input", { id: "sync-pin", type: "password", autocomplete: "current-password", placeholder: "Seu PIN da Faixa Oculta", "aria-label": "PIN da Faixa Oculta" });
+      const entrarPin = async (ev) => {
+        ev.preventDefault();
+        const pin = campoPin.value;
+        if (!pin) { SYNC.erro = true; SYNC.msg = "Digite o seu PIN."; desenharSync(); return; }
+        SYNC.erro = false; SYNC.msg = "Verificando PIN…"; desenharSync();
+        try {
+          const tok = await decifrarCofrePin(SYNC.cofre, pin);
+          localStorage.setItem("fo-sync-token", tok);
+          SYNC.erro = false;
+          sincronizar();
+          mostrarToast("Aparelho conectado! Faixa Oculta e Leitor liberados.");
+        } catch (e) {
+          SYNC.erro = true; SYNC.msg = e.message || "PIN incorreto."; desenharSync();
+        }
+      };
+      alvo.replaceChildren(h("details", { class: "sync-box", open: true },
+        h("summary", null, "Sincronizar marcações e liberar o Leitor de PDFs"),
+        h("p", null, "Digite seu PIN curto para conectar este aparelho (libera automaticamente suas marcações e o app Leitor neste navegador)."),
+        h("form", { class: "sync-form", onsubmit: entrarPin }, campoPin, h("button", { type: "submit", class: "sync-btn" }, "Desbloquear")),
+        SYNC.msg ? h("p", { class: SYNC.erro ? "sync-msg erro" : "sync-msg", role: "status" }, SYNC.msg) : null,
+        h("button", { type: "button", class: "sync-alt", onclick: () => { SYNC.modoManual = true; SYNC.msg = ""; SYNC.erro = false; desenharSync(); } }, "ou colar o token do GitHub")));
       return;
     }
     const campo = h("input", { id: "sync-token", type: "password", autocomplete: "off", spellcheck: "false", placeholder: "github_pat_…", "aria-label": "Token do GitHub para sincronizar" });
     const conectar = (ev) => {
       ev.preventDefault();
       const t = campo.value.trim();
-      if (!/^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/.test(t)) { SYNC.erro = true; SYNC.msg = "Isso não parece um token do GitHub (começa com github_pat_)."; desenharSync(); return; }
+      if (!TOKEN_RE.test(t)) { SYNC.erro = true; SYNC.msg = "Isso não parece um token do GitHub (começa com github_pat_)."; desenharSync(); return; }
       try { localStorage.setItem("fo-sync-token", t); } catch (e) { SYNC.erro = true; SYNC.msg = "Este navegador não deixa guardar o token."; desenharSync(); return; }
+      SYNC.modoManual = false;
       sincronizar();
     };
     alvo.replaceChildren(h("details", { class: "sync-box", open: SYNC.erro ? true : null },
@@ -6248,13 +6832,17 @@ dialog.texto.convite-dlg {
       h("p", null, "Sem isso, 👍 👎 ✓, comentários, idas e notícias salvas ficam só neste navegador. Com um token do GitHub restrito ao repositório privado ",
         h("code", null, SYNC.repo), " (permissão Contents: leitura e escrita), tudo passa a ser guardado lá e chega à curadoria."),
       h("form", { class: "sync-form", onsubmit: conectar }, campo, h("button", { type: "submit", class: "sync-btn" }, "Conectar")),
-      SYNC.msg ? h("p", { class: SYNC.erro ? "sync-msg erro" : "sync-msg", role: "status" }, SYNC.msg) : null));
+      SYNC.msg ? h("p", { class: SYNC.erro ? "sync-msg erro" : "sync-msg", role: "status" }, SYNC.msg) : null,
+      SYNC.cofre ? h("button", { type: "button", class: "sync-alt", onclick: () => { SYNC.modoManual = false; SYNC.msg = ""; SYNC.erro = false; desenharSync(); } }, "Voltar para entrada com PIN") : null));
   }
   function iniciarSync() {
+    consumirHashPareamento();
     desenharSync();
-    if (!tokenSync()) return;
-    sincronizar();
-    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && Date.now() - SYNC.ultimo > 60000) sincronizar(); });
+    if (!tokenSync()) carregarCofreSync();
+    if (tokenSync()) {
+      sincronizar();
+      document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && Date.now() - SYNC.ultimo > 60000) sincronizar(); });
+    }
   }
 
   // Per-viewer marks: one write at a time.
@@ -6313,6 +6901,18 @@ dialog.texto.convite-dlg {
   try { let hsh = location.hash.slice(1); if (hsh === "temas") hsh = "noticias"; if (ABAS.some(([k]) => k === hsh)) { S.aba = hsh; S.hashLido = true; } } catch (e) {}
   renderAbas();
   document.getElementById("dlg-ida").addEventListener("close", aposFecharEditor);
+  document.getElementById("dlg-sync").addEventListener("close", () => {
+    const d = document.getElementById("dlg-sync");
+    if (d) d.replaceChildren();
+  });
+  document.addEventListener("click", (ev) => {
+    if (S.modo !== "site" || tokenSync() || !SYNC.cofre) return;
+    if (ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+    const a = ev.target && ev.target.closest ? ev.target.closest(`a[href^="${LEITOR_URL}#abrir-pdf="]`) : null;
+    if (!a) return;
+    ev.preventDefault();
+    abrirDlgDesbloquearPin(a.href);
+  });
   document.getElementById("dlg-foto").addEventListener("keydown", (e) => {
     if (!fotoAberta) return;
     if (e.key === "ArrowLeft") {
@@ -6330,7 +6930,7 @@ dialog.texto.convite-dlg {
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && dlg.open) { e.preventDefault(); fecharLeitura(); } });
   let colsAgora = nColsAgenda();
   window.addEventListener("resize", () => { const n = nColsAgenda(); if (n !== colsAgora) { colsAgora = n; if (S.aba === "agenda") render(); } });
-  window.addEventListener("hashchange", () => { let k = location.hash.slice(1); if (k.startsWith("convite=")) { checarDeepLinkConvite(); return; } if (k === "temas") k = "noticias"; if (k !== S.aba && ABAS.some(([a]) => a === k)) { if (S.aberto) fecharLeitura(); trocarAba(k); } });
+  window.addEventListener("hashchange", () => { if (consumirHashPareamento()) return; let k = location.hash.slice(1); if (k.startsWith("convite=")) { checarDeepLinkConvite(); return; } if (k === "temas") k = "noticias"; if (k !== S.aba && ABAS.some(([a]) => a === k)) { if (S.aberto) fecharLeitura(); trocarAba(k); } });
   document.getElementById("dock-fechar").addEventListener("click", () => {
     tocando.url = null;
     playlistSeq.ativa = false;

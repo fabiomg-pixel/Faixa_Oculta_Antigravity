@@ -72,13 +72,14 @@ def _localizar_pdf(veiculo, data_iso, perfil="diario"):
         cand = os.path.join(PDF_ARCHIVE_DIR, pasta_tipo, dt_s, f"{nome_safe} - {dt_s}.pdf")
         if os.path.exists(cand) and os.path.getsize(cand) > 10240:
             return cand, dt_s
-    # Fallback pelo arquivo mais recente do veículo dentro da pasta correspondente
-    padrao = os.path.join(PDF_ARCHIVE_DIR, pasta_tipo, "*", f"{nome_safe} - *.pdf")
-    achados = sorted(glob.glob(padrao), reverse=True)
-    for cand in achados:
-        if os.path.getsize(cand) > 10240:
-            dt_dir = os.path.basename(os.path.dirname(cand))
-            return cand, dt_dir
+    # Fallback pelo arquivo mais recente do veículo apenas para revistas semanais/mensais
+    if perfil == "semana":
+        padrao = os.path.join(PDF_ARCHIVE_DIR, pasta_tipo, "*", f"{nome_safe} - *.pdf")
+        achados = sorted(glob.glob(padrao), reverse=True)
+        for cand in achados:
+            if os.path.getsize(cand) > 10240:
+                dt_dir = os.path.basename(os.path.dirname(cand))
+                return cand, dt_dir
     return None, None
 
 
@@ -204,8 +205,14 @@ def main():
             nome = m.get("jornal") or ""
             if not nome:
                 continue
+            metodo = str(m.get("metodo_extracao") or "").lower()
+            if "rss" in metodo:
+                m.pop("pdf_privado", None)
+                m.pop("url_pdf", None)
+                continue
             src, dt_real = _localizar_pdf(nome, dt_ed, perfil="diario")
             if not src:
+                m.pop("pdf_privado", None)
                 continue
             dt_slug = dt_real or dt_ed
             rel_repo = f"jornais/{dt_slug}/{_slug(nome)}.pdf"
