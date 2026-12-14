@@ -60,6 +60,7 @@ def main():
     idas = ler(os.path.join(a.radar, "idas"))
     rodadas = sorted(ler(os.path.join(a.radar, "rodadas")).values(), key=lambda r: str(r.get("em") or ""))
     playlists = ler(os.path.join(a.radar, "playlists")).get("atual")
+    locais = ler(os.path.join(a.radar, "locais")) if os.path.isdir(os.path.join(a.radar, "locais")) else {}
 
     agenda = {
         "eventos": [{**d, "id": k} for k, d in eventos.items()],
@@ -67,6 +68,7 @@ def main():
         "perfil": {k: perfil[k] for k in PERFIL if k in perfil},
         "notas": sorted(({"id": k, "texto": str(d.get("texto") or ""), "em": str(d.get("em") or "")} for k, d in notas.items()), key=lambda n: n["em"], reverse=True),
         "idas": [{**d, "id": k} for k, d in idas.items()],
+        "locais": locais,
         "rodada": rodadas[-1] if rodadas else None,
         "playlists": playlists,
         "radar_url": "https://claude.ai/artifact/TyWptAvjgeNdjpqoKie5hb",
@@ -115,15 +117,22 @@ def main():
             atual = idas.get(iid, {})
             if atual and str(atual.get("atualizadoEm", "")) >= str(ida.get("atualizadoEm", "")):
                 continue
-            idas_vindas[iid] = {k: v for k, v in ida.items() if k != "id"}
+            nova = {k: v for k, v in ida.items() if k != "id"}
+            if atual.get("fotos") and not nova.get("fotos"):
+                nova["fotos"] = list(atual["fotos"])
+            idas_vindas[iid] = nova
         idas_del = sorted(i for i in (est.get("idas_del", {}) or {}) if i in idas)
         for n in (est.get("notas_novas", []) or []):
             if isinstance(n, dict) and n.get("id") and str(n.get("texto", "")).strip() and n["id"] not in notas:
                 notas_vindas[n["id"]] = {"texto": str(n["texto"]).strip(), "em": n.get("em", "")}
+        pedidos_vindos = [p for p in (est.get("pedidos_eventos") or []) if isinstance(p, dict) and p.get("id") and p.get("url")]
+    else:
+        pedidos_vindos = []
     json.dump(vindos, open(os.path.join(a.saida, "radar_retorno.json"), "w", encoding="utf-8"), ensure_ascii=False)
     json.dump(idas_vindas, open(os.path.join(a.saida, "radar_idas.json"), "w", encoding="utf-8"), ensure_ascii=False)
     json.dump(idas_del, open(os.path.join(a.saida, "radar_idas_del.json"), "w", encoding="utf-8"), ensure_ascii=False)
     json.dump(notas_vindas, open(os.path.join(a.saida, "radar_notas.json"), "w", encoding="utf-8"), ensure_ascii=False)
+    json.dump(pedidos_vindos, open(os.path.join(a.saida, "radar_pedidos.json"), "w", encoding="utf-8"), ensure_ascii=False)
 
     nomes = set()
     for e in agenda["eventos"]:

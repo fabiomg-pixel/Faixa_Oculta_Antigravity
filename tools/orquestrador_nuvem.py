@@ -44,15 +44,15 @@ def main():
     print("=================================================================")
 
     # 1. BOLETIM DIÁRIO (Roda sempre: manhã e noite)
-    print("\n[1/6] Verificando Boletim Diário (Notícias Clássicas Nacionais + Internacionais)...")
+    print("\n[1/9] Verificando Boletim Diário (Notícias Clássicas Nacionais + Internacionais)...")
     rodar_script("tools/boletim_nuvem.py", extra_args)
 
     # 2. JORNAIS DO DIA NO MODO LEITOR (Roda APÓS o boletim para injetar destaques, editoriais e reportagens na edição criada)
-    print("\n[2/6] Processando Jornais do Dia para o Modo Leitor (Beeper / Multi-Caderno + Drive PDF)...")
+    print("\n[2/9] Processando Jornais do Dia para o Modo Leitor (Beeper / Multi-Caderno + Drive PDF)...")
     rodar_script("tools/processar_jornais_beeper.py", ["--perfil", "diario", "--pages", "64"])
 
     # 3. ÁUDIO DO BOLETIM DIÁRIO (Gera narração em áudio da edição integral do turno atual)
-    print("\n[3/8] Gerando/Verificando Áudio Narrado do Boletim Diário...")
+    print("\n[3/9] Gerando/Verificando Áudio Narrado do Boletim Diário...")
     if 5 <= hora < 17:
         turno_id = data_iso
     elif hora >= 17:
@@ -73,31 +73,40 @@ def main():
     # 4. REVISTA DA SEMANA (Quinta à noite >= 18h ou Sexta-feira)
     eh_janela_semanal = (dia_semana == 3 and hora >= 18) or (dia_semana == 4)
     if eh_janela_semanal or forcar:
-        print("\n[4/8] Janela da Revista da Semana ativa! Processando revistas semanais e compilação...")
+        print("\n[4/9] Janela da Revista da Semana ativa! Processando revistas semanais e compilação...")
         rodar_script("tools/processar_jornais_beeper.py", ["--perfil", "semana", "--pages", "64"])
         rodar_script("tools/revista_semanal.py", extra_args)
     else:
-        print("\n[4/8] Revista da Semana: fora da janela de quinta à noite / sexta (mantendo edição atual).")
+        print("\n[4/9] Revista da Semana: fora da janela de quinta à noite / sexta (mantendo edição atual).")
 
     # 5. CULTURA MENSAL (Todo dia 01 do mês ou se o mês atual ainda não existir em edicoes)
     falta_mes_atual = mes_iso not in db.get("edicoes", {})
     if dia_mes == 1 or falta_mes_atual:
-        print(f"\n[5/8] Janela da Cultura Mensal ({mes_iso}) ativa! Verificando safra de Música, Cinema, Livros e Agenda...")
+        print(f"\n[5/9] Janela da Cultura Mensal ({mes_iso}) ativa! Verificando safra de Música, Cinema, Livros e Agenda...")
         rodar_script("tools/processar_jornais_beeper.py", ["--perfil", "cultura", "--pages", "12"])
         rodar_script("tools/cultura_mensal.py", extra_args)
     else:
-        print(f"\n[5/8] Cultura Mensal ({mes_iso}): edição do mês já publicada e íntegra.")
+        print(f"\n[5/9] Cultura Mensal ({mes_iso}): edição do mês já publicada e íntegra.")
 
-    # 6. PLAYLISTS DA AGENDA DO RIO (Início da semana [segunda-feira] e início do mês [dia 01])
+    # 6. PONTE DO RADAR CULTURAL & PLAYLISTS DA AGENDA DO RIO
+    # A ponte roda em todo boletim da noite (>= 17h BRT); a coleta expandida roda às segundas e quintas (ou --forcar).
+    if hora >= 17 or dia_semana in (0, 3) or forcar:
+        ponte_args = ["--coletar"] if (dia_semana in (0, 3) or forcar) else []
+        print("\n[6/9] Executando Ponte do Radar Cultural (idas, fotos, locais, pedidos e coleta de eventos)...")
+        rodar_script("tools/ponte_radar.py", ponte_args)
+    else:
+        print("\n[6/9] Ponte do Radar: fora do boletim da noite e da rotina seg/qui.")
+
+    # 7. PLAYLISTS DA AGENDA DO RIO (Início da semana [segunda-feira] e início do mês [dia 01])
     if dia_semana == 0 or dia_mes == 1 or forcar:
-        print("\n[6/8] Atualizando Playlists da Agenda Cultural do Rio (cadência oficial de início de semana/mês)...")
+        print("\n[7/9] Atualizando Playlists da Agenda Cultural do Rio (cadência oficial de início de semana/mês)...")
         modo_pl = "forcar" if forcar else "auto"
         rodar_script("tools/atualizar_playlists_agenda.py", ["--modo", modo_pl])
     else:
-        print("\n[6/8] Playlists da Agenda: mantendo playlists da semana e do mês atuais.")
+        print("\n[7/9] Playlists da Agenda: mantendo playlists da semana e do mês atuais.")
 
-    # 7. Padronização e compressão de mídias (capas MD5 <=1000px JPEG progressivo e limpeza de órfãos)
-    print("\n[7/9] Otimizando e padronizando capas e mídias (tools/otimizar_midias.py)...")
+    # 8. Padronização e compressão de mídias (capas MD5 <=1000px JPEG progressivo e limpeza de órfãos)
+    print("\n[8/9] Otimizando e padronizando capas e mídias (tools/otimizar_midias.py)...")
     rodar_script("tools/otimizar_midias.py")
 
     # 8. Sincronização garantida de index.html a partir de pagina.html ANTES do Quality Gate
@@ -111,15 +120,15 @@ def main():
         print(f"Erro ao sincronizar index.html: {e}")
         sys.exit(1)
 
-    # 9. PARTICIONAMENTO DE DADOS V2.1 (Gera data/boot.json <= 150 KB + data/arquivo_index.json + shards)
-    print("\n[8/9] Gerando Manifesto de Boot Rápido (data/boot.json), Índice do Arquivo e Shards v2.1...")
+    # 9. PARTICIONAMENTO DE DADOS V2.1 (Gera data/boot.json <= 150 KB + data/agenda.json + arquivo_index.json + shards)
+    print("\n[9/9] Gerando Manifesto de Boot Rápido, Agenda e Shards v2.1...")
     ok_part = rodar_script("tools/particionar_dados_v2.py")
     if not ok_part:
         print("Erro crítico no particionamento de dados v2.1. Abortando.")
         sys.exit(1)
 
     # 10. QUALITY GATE PRÉ-PUBLICAÇÃO (Valida 100% dos critérios editoriais e estruturais; bloqueia push se reprovado)
-    print("\n[9/9] Executando Quality Gate Pré-Publicação (tools/validar_edicao.py)...")
+    print("\n[10/10] Executando Quality Gate Pré-Publicação (tools/validar_edicao.py)...")
     ok_val = rodar_script("tools/validar_edicao.py")
     if not ok_val:
         print("❌ Quality Gate reprovou a edição atual! Publicação bloqueada para correção.")

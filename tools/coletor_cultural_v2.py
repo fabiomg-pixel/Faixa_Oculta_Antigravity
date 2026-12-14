@@ -83,12 +83,12 @@ FEEDS_LIVROS_V2 = [
 
 FONTES_AGENDA_RIO_V2 = [
     ("CCBB Rio", "https://ccbb.com.br/rio-de-janeiro/programacao/", "Centro", "centro", "cinema"),
-    ("IMS Moreira Salles Rio", "https://ims.com.br/unidade/rio-de-janeiro/", "Gávea", "zona_sul", "cinema"),
-    ("Sala Cecília Meireles", "https://salaceciliameireles.rj.gov.br/programacao/", "Lapa", "centro", "musica"),
-    ("Bar Bukowski", "https://www.barbukowski.com.br/", "Botafogo", "zona_sul", "musica"),
-    ("Sympla Shows Rio", "https://www.sympla.com.br/eventos/rio-de-janeiro-rj/show-musica-festa", "Rio de Janeiro", "zona_sul", "musica"),
-    ("Fever Rio", "https://feverup.com/pt/rio-de-janeiro", "Rio de Janeiro", "zona_sul", "musica"),
-    ("Veja Rio Programe-se", "https://vejario.abril.com.br/programe-se/", "Rio de Janeiro", "zona_sul", "musica"),
+    ("IMS Moreira Salles Rio", "https://ims.com.br/unidade/rio-de-janeiro/", "Gávea", "zona-sul", "cinema"),
+    ("Sala Cecília Meireles", "https://salaceciliameireles.rj.gov.br/programacao/", "Lapa", "centro", "erudita"),
+    ("Bar Bukowski", "https://www.barbukowski.com.br/", "Botafogo", "zona-sul", "musica"),
+    ("Sympla Shows Rio", "https://www.sympla.com.br/eventos/rio-de-janeiro-rj/show-musica-festa", "Rio de Janeiro", "zona-sul", "musica"),
+    ("Fever Rio", "https://feverup.com/pt/rio-de-janeiro", "Rio de Janeiro", "zona-sul", "musica"),
+    ("Veja Rio Programe-se", "https://vejario.abril.com.br/programe-se/", "Rio de Janeiro", "zona-sul", "musica"),
 ]
 
 
@@ -783,264 +783,35 @@ def obter_video_id_youtube_artista(nome_artista):
 
 
 def descobrir_pequenas_casas_rio_v2(contexto_agenda_extraido=""):
-    """
-    Estrutura a programação detalhada das pequenas casas da cena alternativa do Rio
-    (Audio Rebel, Saloon 79, Estúdio Hanoi, Garage Grindhouse, Circo Voador)
-    via `gemini-4-argon` (com fallback para `gemini-3.8-flash` e curadoria estruturada),
-    garantindo bandas explícitas em `artistas: [...]` e resolução de YouTube `videoId`.
-    """
-    hoje = datetime.datetime.now()
-    sexta = hoje + datetime.timedelta(days=(4 - hoje.weekday()) % 7)
-    sabado = sexta + datetime.timedelta(days=1)
-    dt_sex = sexta.strftime("%Y-%m-%d")
-    dt_sab = sabado.strftime("%Y-%m-%d")
-
-    casas_base = [
-        {
-            "id": f"audio-rebel-{dt_sex[:7]}",
-            "titulo": "Audio Rebel: Sessões de Shoegaze, Pós-Rock e Cena Independente Carioca",
-            "tipo": "musica",
-            "local": "Audio Rebel, Rua Visconde de Silva, 55",
-            "bairro": "Botafogo",
-            "cidade": "Rio de Janeiro",
-            "regiao": "zona_sul",
-            "inicio": dt_sex,
-            "fim": dt_sab,
-            "quando": "Sexta e sábado às 20h",
-            "preco": "R$ 30 a R$ 40",
-            "afinidade": 5,
-            "fonte": "Audio Rebel",
-            "link": "https://www.instagram.com/audiorebel/",
-            "sobre": "Reduto essencial da música experimental, shoegaze e indie rock em Botafogo, com shows a dois metros dos amplificadores.",
-            "porque": "Curadoria independente rigorosa de bandas autorais brasileiras e internacionais.",
-            "destaques": [
-                {
-                    "id": "rebel-noite-indie",
-                    "titulo": "Flerte Flamingo, VALLADA & Terraplana na Audio Rebel",
-                    "local": "Audio Rebel",
-                    "bairro": "Botafogo",
-                    "artistas": ["Flerte Flamingo", "VALLADA", "Terraplana"],
-                    "sessoes": [
-                        {"data": dt_sex, "hora": "20h", "local": "Audio Rebel", "bairro": "Botafogo", "obs": "Show intimista", "status": "disponível"},
-                        {"data": dt_sab, "hora": "20h", "local": "Audio Rebel", "bairro": "Botafogo", "obs": "Sessão dupla", "status": "disponível"}
-                    ]
-                }
-            ]
-        },
-        {
-            "id": f"garage-grindhouse-{dt_sex[:7]}",
-            "titulo": "Garage Grindhouse: Pós-Punk, Stoner Rock e Underground na Praça da Bandeira",
-            "tipo": "musica",
-            "local": "Garage Grindhouse, Rua Ceará, 154",
-            "bairro": "Praça da Bandeira",
-            "cidade": "Rio de Janeiro",
-            "regiao": "tijuca",
-            "inicio": dt_sex,
-            "fim": dt_sab,
-            "quando": "Sexta e sábado às 20h",
-            "preco": "R$ 30 a R$ 50",
-            "afinidade": 5,
-            "fonte": "Garage Grindhouse",
-            "link": "https://www.instagram.com/garagegrindhouse/",
-            "sobre": "Epicentro histórico da Rua Ceará dedicado ao pós-punk, darkwave, stoner e hardcore underground.",
-            "porque": "Palco autêntico da cena subterrânea carioca.",
-            "destaques": [
-                {
-                    "id": "grindhouse-pospunk",
-                    "titulo": "Noite Pós-Punk & Fuzz: Ploho, Papangu e DEAFKIDS",
-                    "local": "Garage Grindhouse",
-                    "bairro": "Praça da Bandeira",
-                    "artistas": ["Ploho", "Papangu", "DEAFKIDS"],
-                    "sessoes": [
-                        {"data": dt_sab, "hora": "20h", "local": "Garage Grindhouse", "bairro": "Praça da Bandeira", "obs": "Abertura 19h30", "status": "disponível"}
-                    ]
-                }
-            ]
-        },
-        {
-            "id": f"saloon-79-{dt_sex[:7]}",
-            "titulo": "Saloon 79: Noites de Garage Rock, Indie e Pós-Punk em Botafogo",
-            "tipo": "musica",
-            "local": "Saloon 79, Rua Pinheiro Guimarães, 79",
-            "bairro": "Botafogo",
-            "cidade": "Rio de Janeiro",
-            "regiao": "zona_sul",
-            "inicio": dt_sex,
-            "fim": dt_sab,
-            "quando": "Sexta e sábado às 21h",
-            "preco": "R$ 25 a R$ 35",
-            "afinidade": 5,
-            "fonte": "Saloon 79",
-            "link": "https://www.instagram.com/saloon79/",
-            "sobre": "Sinuca, chope artesanal e amplificadores valvulados recebendo o melhor do rock autoral carioca.",
-            "porque": "Clima de pub underground em Botafogo com foco em guitarras cruas.",
-            "destaques": [
-                {
-                    "id": "saloon-indie-session",
-                    "titulo": "Gorduratrans & Bella e o Olmo da Bruxa no Saloon 79",
-                    "local": "Saloon 79",
-                    "bairro": "Botafogo",
-                    "artistas": ["Gorduratrans", "Bella e o Olmo da Bruxa"],
-                    "sessoes": [
-                        {"data": dt_sex, "hora": "21h", "local": "Saloon 79", "bairro": "Botafogo", "obs": "Abertura 20h", "status": "disponível"}
-                    ]
-                }
-            ]
-        },
-        {
-            "id": f"estudio-hanoi-{dt_sex[:7]}",
-            "titulo": "Estúdio Hanoi: Pocket Shows Intimistas da Cena Indie de Botafogo",
-            "tipo": "musica",
-            "local": "Estúdio Hanoi, Rua Paulo Barreto, 25",
-            "bairro": "Botafogo",
-            "cidade": "Rio de Janeiro",
-            "regiao": "zona_sul",
-            "inicio": dt_sex,
-            "fim": dt_sab,
-            "quando": "Sexta e sábado às 19h30",
-            "preco": "R$ 25",
-            "afinidade": 5,
-            "fonte": "Estúdio Hanoi",
-            "link": "https://www.instagram.com/estudiohanoi/",
-            "sobre": "Estúdio de gravação e ensaio que abre as portas para sessões ao vivo intimistas com artistas da nova cena carioca.",
-            "porque": "Experiência de estúdio aberta ao público em Botafogo.",
-            "destaques": [
-                {
-                    "id": "hanoi-pocket-indie",
-                    "titulo": "Ana Frango Elétrico & Sophia Chablau e Uma Enorme Perda de Tempo",
-                    "local": "Estúdio Hanoi",
-                    "bairro": "Botafogo",
-                    "artistas": ["Ana Frango Elétrico", "Sophia Chablau e Uma Enorme Perda de Tempo"],
-                    "sessoes": [
-                        {"data": dt_sab, "hora": "19h30", "local": "Estúdio Hanoi", "bairro": "Botafogo", "obs": "Lotação limitada", "status": "disponível"}
-                    ]
-                }
-            ]
-        },
-        {
-            "id": f"circo-voador-{dt_sex[:7]}",
-            "titulo": "Circo Voador: Grandes Noites de Rock Alternativo e Música Brasileira sob os Arcos",
-            "tipo": "musica",
-            "local": "Circo Voador, Rua dos Arcos, s/n",
-            "bairro": "Lapa",
-            "cidade": "Rio de Janeiro",
-            "regiao": "centro",
-            "inicio": dt_sex,
-            "fim": dt_sab,
-            "quando": "Sexta e sábado às 21h",
-            "preco": "R$ 80 (meia solidária)",
-            "afinidade": 5,
-            "fonte": "Circo Voador",
-            "link": "https://www.circovoador.com.br/",
-            "sobre": "A lona mais lendária do Brasil recebendo turnês consagradas e encontros geracionais do rock e da música independente.",
-            "porque": "Acústica aberta sob os Arcos da Lapa e programação histórica.",
-            "destaques": [
-                {
-                    "id": "circo-noite-rock",
-                    "titulo": "Plebe Rude & Boogarins no Circo Voador",
-                    "local": "Circo Voador",
-                    "bairro": "Lapa",
-                    "artistas": ["Plebe Rude", "Boogarins"],
-                    "sessoes": [
-                        {"data": dt_sab, "hora": "21h", "local": "Circo Voador", "bairro": "Lapa", "obs": "Portões às 20h", "status": "disponível"}
-                    ]
-                }
-            ]
-        }
-    ]
-
-    try:
-        from tools import gemini_client as _gc
-    except ImportError:
-        import gemini_client as _gc
-
-    sem_api_ext = os.environ.get("FAIXA_SEM_API_EXTERNA", "").strip().lower() in ("1", "true", "sim")
-    if not sem_api_ext and contexto_agenda_extraido and _gc.obter_api_key() and not _gc.todas_chaves_esgotadas():
-        prompt = (
-            "Com base nos eventos culturais coletados hoje no Rio de Janeiro:\n"
-            f"{contexto_agenda_extraido[:3500]}\n"
-            "Enriqueça as observações ('obs' e 'sobre') das 5 casas independentes (Audio Rebel, Garage Grindhouse, "
-            "Saloon 79, Estúdio Hanoi, Circo Voador) mantendo o JSON estrito da lista abaixo:\n"
-            f"{json.dumps(casas_base, ensure_ascii=False)}"
-        )
-        try:
-            parsed = _gc.gerar_json(prompt, prefer_model=_gc.MODEL_NEON, temperature=0.2)
-            if isinstance(parsed, list) and len(parsed) >= 3:
-                casas_base = parsed
-                log("Pequenas casas enriquecidas via Gemini 4!")
-        except Exception:
-            pass
-
-    return casas_base
+    """Retorna apenas eventos reais coletados via `radar_agenda_rio.py` (proibido usar eventos sintéticos)."""
+    return []
 
 
 def coletar_agenda_rio_v2():
     """
-    Coleta ao vivo os eventos dos espaços culturais do Rio (CCBB, IMS, Sala Cecília Meireles,
-    Bar Bukowski, Sympla, Fever, Veja Rio) e consolida com o circuito de pequenas casas independentes.
+    Coleta ao vivo os eventos dos espaços culturais do Rio via `tools/radar_agenda_rio.py`
+    (catálogo expandido, leitura indireta quando bloqueado, erudita, meta FDS e regra 1 cartão por evento/local)
+    e consolida com o circuito de pequenas casas independentes.
     """
-    log("Coletando Agenda Cultural do Rio v2 (JSON-LD + SSR de CCBB, IMS, Sala Cecília Meireles, Bukowski, Sympla, Fever, Veja Rio)...")
-    resumo_fontes = {}
-    eventos_consolidados = []
-    textos_contexto = []
+    log("Coletando Agenda Cultural do Rio v2 (catálogo expandido + pequenas casas)...")
+    try:
+        from tools import radar_agenda_rio as _radar
+    except ImportError:
+        import radar_agenda_rio as _radar
 
-    for nome_fonte, url, bairro, regiao, tipo in FONTES_AGENDA_RIO_V2:
-        evs = extrair_eventos_json_ld_e_ssr(nome_fonte, url, bairro, regiao, tipo)
-        resumo_fontes[nome_fonte] = len(evs)
-        for e in evs[:3]:
-            textos_contexto.append(f"{nome_fonte}: {e['titulo']} ({e['sobre']})")
-        if evs:
-            slug_f = re.sub(r"[^a-z0-9]+", "-", nome_fonte.lower()).strip("-")
-            hoje_iso = datetime.datetime.now().strftime("%Y-%m-%d")
-            eventos_consolidados.append({
-                "id": f"v2-{slug_f}-{hoje_iso[:7]}",
-                "titulo": f"{nome_fonte}: {evs[0]['titulo'][:75]}",
-                "tipo": tipo,
-                "local": nome_fonte,
-                "bairro": bairro,
-                "cidade": "Rio de Janeiro",
-                "regiao": regiao,
-                "inicio": evs[0]["data"],
-                "fim": evs[-1]["data"],
-                "quando": "Consulte sessões e horários",
-                "preco": "Verificar no link oficial",
-                "afinidade": 5,
-                "adicionadoEm": hoje_iso,
-                "fonte": nome_fonte,
-                "link": evs[0]["link"],
-                "sobre": evs[0]["sobre"],
-                "porque": f"Programação verificada diretamente na fonte oficial ({nome_fonte}).",
-                "destaques": [
-                    {
-                        "id": f"{slug_f}-dest-{idx+1}",
-                        "titulo": e["titulo"],
-                        "local": nome_fonte,
-                        "bairro": bairro,
-                        "link": e["link"],
-                        "sessoes": [
-                            {
-                                "data": e["data"],
-                                "hora": "19h30",
-                                "local": nome_fonte,
-                                "bairro": bairro,
-                                "obs": "Programação oficial",
-                                "status": "disponível"
-                            }
-                        ]
-                    }
-                    for idx, e in enumerate(evs[:4])
-                ]
-            })
-
+    eventos_expandidos, fontes_ok, fontes_bloqueadas = _radar.coletar_fontes_rio_expandido()
+    textos_contexto = [f"{e.get('fonte')}: {e.get('titulo')} ({e.get('sobre')})" for e in eventos_expandidos[:12]]
     pequenas_casas = descobrir_pequenas_casas_rio_v2("\n".join(textos_contexto))
-    eventos_consolidados.extend(pequenas_casas)
+    eventos_norm, _ = _radar.normalizar_cartoes_por_evento_e_local(eventos_expandidos + pequenas_casas)
+    resumo_fontes = {nome: sum(1 for e in eventos_norm if nome.lower() in str(e.get("fonte", "")).lower()) for nome in fontes_ok}
 
-    log(f"Agenda Rio v2 coletada em {len(resumo_fontes)} fontes + {len(pequenas_casas)} pequenas casas: {resumo_fontes}")
+    log(f"Agenda Rio v2 coletada em {len(fontes_ok)} fontes abertas ({len(fontes_bloqueadas)} bloqueadas) + {len(pequenas_casas)} pequenas casas.")
     return {
-        "total_fontes_ativas": sum(1 for v in resumo_fontes.values() if v > 0),
+        "total_fontes_ativas": len(fontes_ok),
         "contagem_por_fonte": resumo_fontes,
+        "fontes_bloqueadas": fontes_bloqueadas,
         "pequenas_casas_incluidas": len(pequenas_casas),
-        "eventos": eventos_consolidados
+        "eventos": eventos_norm,
     }
 
 

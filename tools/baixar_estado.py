@@ -37,12 +37,18 @@ APROVEITADAS = {"ouvi", "fui"}
 def baixar():
     for gh in ("gh", "/opt/homebrew/bin/gh", "/usr/local/bin/gh"):
         try:
-            r = subprocess.run([gh, "api", f"repos/{REPO}/contents/estado.json"], capture_output=True, text=True, timeout=60)
+            r = subprocess.run(
+                [gh, "api", "-H", "Accept: application/vnd.github.raw", f"repos/{REPO}/contents/estado.json"],
+                capture_output=True, text=True, timeout=60
+            )
         except FileNotFoundError:
             continue
         if r.returncode != 0:
             sys.exit(f"Falha ao ler {REPO}: {r.stderr.strip()}")
-        return json.loads(base64.b64decode(json.loads(r.stdout)["content"]).decode("utf-8") or "{}")
+        data = json.loads(r.stdout or "{}")
+        if isinstance(data, dict) and "data" in data and "version" in data:
+            return data["data"] or {}
+        return data
     sys.exit("gh não encontrado; instale o GitHub CLI e rode `gh auth login`.")
 
 
@@ -52,7 +58,8 @@ COLECOES = {"itens": "musica", "cine_itens": "cinema", "livro_itens": "livros", 
 def catalogo():
     """id da obra -> (eixo, ficha curta) a partir de data/revista.json."""
     try:
-        db = json.load(open(os.path.join(ROOT, "data", "revista.json"), encoding="utf-8"))
+        with open(os.path.join(ROOT, "data", "revista.json"), encoding="utf-8") as f:
+            db = json.load(f)
     except (OSError, ValueError):
         return {}
     out = {}
@@ -81,6 +88,7 @@ def resumir(est):
         "por_eixo": por_eixo,
         "comentarios": est.get("comentarios") or {},
         "notas_de_gosto": est.get("notas_novas") or [],
+        "pedidos_eventos": est.get("pedidos_eventos") or [],
         "noticias_salvas": [
             {"chave": k, "titulo": (n.get("nota") or {}).get("titulo", ""), "boletim": n.get("data_boletim", "")}
             for k, n in (est.get("noticias_salvas") or {}).items() if isinstance(n, dict)
@@ -91,13 +99,15 @@ def resumir(est):
 def main():
     est = baixar()
     os.makedirs(os.path.dirname(SAIDA_ESTADO), exist_ok=True)
-    json.dump(est, open(SAIDA_ESTADO, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    with open(SAIDA_ESTADO, "w", encoding="utf-8") as f:
+        json.dump(est, f, ensure_ascii=False, indent=1)
     perfil = resumir(est)
-    json.dump(perfil, open(SAIDA_PERFIL, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    with open(SAIDA_PERFIL, "w", encoding="utf-8") as f:
+        json.dump(perfil, f, ensure_ascii=False, indent=1)
     print(f"Estado de {perfil['atualizado'] or 'sem data'}: {sum(perfil['totais'].values())} marcações {perfil['totais']}")
     for e, grupos in sorted(perfil["por_eixo"].items()):
         print(f"  {e:10s} " + " · ".join(f"{g} {len(v)}" for g, v in grupos.items()))
-    print(f"  comentários {len(perfil['comentarios'])} · notas de gosto {len(perfil['notas_de_gosto'])} · notícias salvas {len(perfil['noticias_salvas'])}")
+    print(f"  comentários {len(perfil['comentarios'])} · notas de gosto {len(perfil['notas_de_gosto'])} · pedidos de eventos {len(perfil['pedidos_eventos'])} · notícias salvas {len(perfil['noticias_salvas'])}")
     print(f"Gravado: {os.path.relpath(SAIDA_ESTADO, ROOT)} e {os.path.relpath(SAIDA_PERFIL, ROOT)}")
 
 

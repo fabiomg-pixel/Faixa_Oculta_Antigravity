@@ -38,8 +38,8 @@
   --backdrop: rgba(22, 20, 18, .55); --shadow: rgba(0, 0, 0, .32); --shadow-2: rgba(0, 0, 0, .18);
   /* Agenda types: printing inks as fills (white text) and as lines/text (--tl-*) */
   --on-t: #FFFFFF;
-  --t-musica: #9A3B26; --t-cinema: #2F4F6F; --t-artes: #8C6420; --t-teatro: #6B2E3A; --t-festival: #3E5F4A; --t-livros: #6E4B2A; --t-outros: #4F4A66;
-  --tl-musica: #9A3B26; --tl-cinema: #2F4F6F; --tl-artes: #8C6420; --tl-teatro: #6B2E3A; --tl-festival: #3E5F4A; --tl-livros: #6E4B2A; --tl-outros: #4F4A66;
+  --t-musica: #9A3B26; --t-cinema: #2F4F6F; --t-artes: #8C6420; --t-teatro: #6B2E3A; --t-festival: #3E5F4A; --t-erudita: #5B3A6E; --t-livros: #6E4B2A; --t-outros: #4F4A66;
+  --tl-musica: #9A3B26; --tl-cinema: #2F4F6F; --tl-artes: #8C6420; --tl-teatro: #6B2E3A; --tl-festival: #3E5F4A; --tl-erudita: #5B3A6E; --tl-livros: #6E4B2A; --tl-outros: #4F4A66;
   /* Current section (neutral by default: hoje, semana, arquivo) */
   --sec: var(--ink); --sec-f: var(--ink); --on-sec: var(--paper); --sec-d: var(--band-fg);
   /* Type */
@@ -76,8 +76,8 @@
     --ph-glow: rgba(255, 255, 255, .11); --ph-rule: rgba(255, 255, 255, .4);
     --b-fill: rgba(237, 230, 216, .14);
     --backdrop: rgba(0, 0, 0, .6); --shadow: rgba(0, 0, 0, .5); --shadow-2: rgba(0, 0, 0, .3);
-    --t-musica: #8E3A26; --t-cinema: #2C4560; --t-artes: #6E5320; --t-teatro: #5A2832; --t-festival: #34503F; --t-livros: #5E4128; --t-outros: #47425C;
-    --tl-musica: #E0907A; --tl-cinema: #8FB0D2; --tl-artes: #D9AE5B; --tl-teatro: #D08A97; --tl-festival: #8DB89A; --tl-livros: #C9A27E; --tl-outros: #ABA5D4;
+    --t-musica: #8E3A26; --t-cinema: #2C4560; --t-artes: #6E5320; --t-teatro: #5A2832; --t-festival: #34503F; --t-erudita: #4D3060; --t-livros: #5E4128; --t-outros: #47425C;
+    --tl-musica: #E0907A; --tl-cinema: #8FB0D2; --tl-artes: #D9AE5B; --tl-teatro: #D08A97; --tl-festival: #8DB89A; --tl-erudita: #C3A0DA; --tl-livros: #C9A27E; --tl-outros: #ABA5D4;
     --sec: var(--ink); --sec-f: var(--ink); --on-sec: var(--paper); --sec-d: var(--band-fg);
     color-scheme: dark;
   }
@@ -93,8 +93,8 @@
   --ph-glow: rgba(255, 255, 255, .11); --ph-rule: rgba(255, 255, 255, .4);
   --b-fill: rgba(237, 230, 216, .14);
   --backdrop: rgba(0, 0, 0, .6); --shadow: rgba(0, 0, 0, .5); --shadow-2: rgba(0, 0, 0, .3);
-  --t-musica: #8E3A26; --t-cinema: #2C4560; --t-artes: #6E5320; --t-teatro: #5A2832; --t-festival: #34503F; --t-livros: #5E4128; --t-outros: #47425C;
-  --tl-musica: #E0907A; --tl-cinema: #8FB0D2; --tl-artes: #D9AE5B; --tl-teatro: #D08A97; --tl-festival: #8DB89A; --tl-livros: #C9A27E; --tl-outros: #ABA5D4;
+  --t-musica: #8E3A26; --t-cinema: #2C4560; --t-artes: #6E5320; --t-teatro: #5A2832; --t-festival: #34503F; --t-erudita: #4D3060; --t-livros: #5E4128; --t-outros: #47425C;
+  --tl-musica: #E0907A; --tl-cinema: #8FB0D2; --tl-artes: #D9AE5B; --tl-teatro: #D08A97; --tl-festival: #8DB89A; --tl-erudita: #C3A0DA; --tl-livros: #C9A27E; --tl-outros: #ABA5D4;
   --sec: var(--ink); --sec-f: var(--ink); --on-sec: var(--paper); --sec-d: var(--band-fg);
   color-scheme: dark;
 }
@@ -102,7 +102,7 @@
 [data-sec="musica"] { --sec: var(--ocre-t); --sec-f: var(--ocre-f); --on-sec: var(--on-ocre); --sec-d: var(--ocre-d); }
 [data-sec="filmes"] { --sec: var(--anil); --sec-f: var(--anil-f); --on-sec: var(--on-anil); --sec-d: var(--anil-d); }
 [data-sec="livros"] { --sec: var(--vinho); --sec-f: var(--vinho-f); --on-sec: var(--on-vinho); --sec-d: var(--vinho-d); }
-[data-sec="agenda"] { --sec: var(--verde); --sec-f: var(--verde-f); --on-sec: var(--on-verde); --sec-d: var(--verde-d); }
+[data-sec="agenda"], [data-sec="diario"] { --sec: var(--verde); --sec-f: var(--verde-f); --on-sec: var(--on-verde); --sec-d: var(--verde-d); }
 /* Spreads, banner and player sit on the graphite band: the page tokens are re-pointed to it. */
 .banner, .spread, .dock {
   --paper: var(--band); --card: var(--band); --ink: var(--band-fg); --muted: var(--band-muted); --rule: var(--band-rule);
@@ -588,6 +588,62 @@ a.ag-ref:hover, a.ag-ref:focus-visible { background: var(--ink); color: var(--pa
 .ag-nota button.sec { background: transparent; color: var(--ink); border-color: var(--ink); }
 .ag-salvo { margin: 0; font-size: var(--fs-s); color: var(--muted); font-style: italic; }
 .ag-disp { padding-block: var(--sp-1) 4px; display: grid; gap: var(--sp-2); }
+.ag-secao { margin: 0 0 var(--sp-3); padding: var(--sp-2) var(--sp-3); border-left: var(--bw-rule) solid var(--t-erudita); background: var(--card); font-size: var(--fs-s); max-width: 72ch; }
+.ag-cred { margin: 0; font: 500 11px/1.35 var(--f-mono); text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
+.ag-sess-ev { margin-top: 2px; }
+.ag-badge-ind { display: inline-block; font: 500 10px/1.3 var(--f-mono); text-transform: uppercase; letter-spacing: .04em; border: 1px dashed var(--muted); color: var(--muted); padding: 1px 6px; margin-right: 6px; }
+/* Agenda: mandar um evento */
+.ag-pedir { border: var(--bw) solid var(--ink); background: var(--card); padding: 10px var(--sp-2) var(--sp-2); margin-bottom: 12px; }
+.ag-pedir h3 { margin: 0; font: 900 var(--fs-l)/.95 var(--f-display); font-stretch: 62%; text-transform: lowercase; }
+.ag-pedir > p { margin: 2px 0 6px; color: var(--muted); font-style: italic; font-size: var(--fs-s); }
+.es-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 10px 14px; margin: 10px 0; }
+.es-campo { display: grid; gap: 3px; min-width: 0; }
+.es-campo .mono { color: var(--muted); }
+.es-campo input, .es-campo select, .es-campo textarea { font: 400 16px var(--f-body); border: var(--bw) solid var(--ink); background: var(--paper); color: var(--ink); padding: 6px 8px; border-radius: 0; min-width: 0; width: 100%; }
+.ag-pedir .es-form { margin: 6px 0; }
+.ped-lista { list-style: none; margin: 8px 0 0; padding: 0; }
+.ped-lista li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; border-top: 1px solid var(--rule); padding-block: 6px; font-size: var(--fs-s); min-width: 0; overflow-wrap: anywhere; }
+.ped-lista small { flex-basis: 100%; color: var(--muted); }
+.ped-feito .pill { background: var(--sec-f); color: var(--on-sec); border-color: var(--sec-f); }
+.ped-nao-deu .pill { border-color: var(--red-t); color: var(--red-t); }
+.pill { display: inline-block; border: var(--bw) solid var(--sec); color: var(--sec); border-radius: var(--pill); padding: 1px 8px; font: 500 var(--fs-xs) var(--f-mono); text-transform: uppercase; letter-spacing: .04em; }
+.ob-nota { font: 500 11px var(--f-mono); color: var(--muted); }
+/* Diário: fotos, mapa, calendário e números */
+.fo-fotos { display: flex; flex-wrap: wrap; gap: 4px; margin: 4px 0; }
+.fo-foto { position: relative; width: 64px; height: 64px; padding: 0; border: 1px solid var(--rule); background: var(--card); cursor: pointer; overflow: hidden; font: 700 14px var(--f-mono); color: var(--ink); }
+.fo-foto img { width: 100%; height: 100%; object-fit: cover; }
+.fo-foto.mais { display: grid; place-items: center; }
+.fo-fotobt { display: inline-flex; }
+.fo-fotobt .btn { padding: 4px 8px; font-size: 11px; }
+.fo-x { position: absolute; top: 0; right: 0; border: 0; background: var(--ink); color: var(--paper); width: 22px; height: 22px; cursor: pointer; line-height: 1; }
+.fo-gal .fo-foto { width: 140px; height: 140px; }
+.fo-grande { display: block; max-width: 100%; max-height: 70vh; margin: 0 auto var(--sp-2); object-fit: contain; }
+.fo-mapa { height: min(60vh, 460px); min-height: 280px; border: var(--bw) solid var(--ink); margin-bottom: var(--sp-1); z-index: 0; }
+.fo-locais { list-style: none; margin: var(--sp-2) 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 0 var(--sp-3); }
+.fo-locais li { border-top: 1px solid var(--rule); padding-block: 8px; font-size: var(--fs-s); min-width: 0; overflow-wrap: anywhere; }
+.fo-locais small { display: block; color: var(--muted); }
+.fo-locais a { font: 500 11px var(--f-mono); text-transform: uppercase; letter-spacing: .04em; }
+.fo-sem h4 { margin: var(--sp-3) 0 4px; color: var(--sec); }
+.fo-pop { font: 400 13px/1.35 var(--f-body); color: #161412; }
+.cal { max-width: 560px; }
+.cal-nav { display: flex; align-items: center; gap: var(--sp-1); margin-bottom: var(--sp-1); flex-wrap: wrap; }
+.cal-nav h4 { flex: 1; text-align: center; min-width: 120px; }
+.cal-grade { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; }
+.cal-dow { text-align: center; color: var(--muted); padding-block: 2px; }
+.cal-dia, .cal-vazio { min-height: 46px; border: 1px solid var(--rule); background: transparent; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding: 4px 2px; font: 600 14px var(--f-body); color: var(--muted); }
+.cal-vazio { border-color: transparent; }
+.cal-dia.hoje { outline: 2px solid var(--red); outline-offset: -2px; }
+.cal-dia.tem { cursor: pointer; background: var(--card); color: var(--ink); border: var(--bw) solid var(--ink); }
+.cal-dia.tem.sel { background: var(--sec-f); color: var(--on-sec); border-color: var(--sec-f); }
+.cal-pts { display: flex; gap: 2px; margin-top: 4px; }
+.cal-pts i { width: 7px; height: 7px; border-radius: 50%; outline: 1px solid var(--paper); }
+.fo-num-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: var(--sp-3); margin-top: var(--sp-3); }
+.fo-num-cols h4 { margin: 0 0 6px; color: var(--sec); }
+.fo-barras { list-style: none; margin: 0; padding: 0; display: grid; gap: 5px; }
+.fo-barras li { display: grid; grid-template-columns: minmax(70px, 120px) minmax(0, 1fr) 24px; gap: 8px; align-items: center; font-size: var(--fs-s); }
+.fo-barra { display: block; height: 10px; background: var(--rule); }
+.fo-barra i { display: block; height: 100%; }
+.fo-barras b { text-align: right; font: 700 13px var(--f-mono); }
 .pls .pl-note { margin: 0; font-size: 13px; line-height: 1.4; color: var(--muted); }
 .pls .pl-old a { margin-right: 10px; }
 .pls-g { display: grid; gap: var(--sp-1); }
@@ -661,7 +717,30 @@ a.ag-ref:hover, a.ag-ref:focus-visible { background: var(--ink); color: var(--pa
 .ida li.nv b { color: var(--muted); text-decoration: line-through; }
 .ida li .tag { font: 500 11px var(--f-mono); text-transform: uppercase; border: 1px solid var(--rule); padding: 0 5px; }
 .ida li .ob { flex-basis: 100%; font-size: 13px; color: var(--muted); }
-.ida .com { margin: 0; font-size: var(--fs-s); line-height: 1.4; }
+.ida .com { margin: 2px 0; font-size: var(--fs-s); line-height: 1.48; border-left: var(--bw-rule) solid var(--rule); padding-left: 9px; font-style: italic; }
+.ida .dia em { display: block; font: 500 10px/1.1 var(--f-mono); font-style: normal; text-transform: uppercase; opacity: .88; margin-top: 2px; }
+/* Aba Diário estilizada */
+.dia-page { padding-block: var(--sp-3) var(--sp-4); display: grid; gap: var(--sp-3); }
+.dia-hero { border-bottom: var(--bw-rule) solid var(--ink); padding-bottom: var(--sp-3); display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: var(--sp-3); align-items: end; }
+.dia-hero h2 { margin: var(--sp-1) 0 var(--sp-2); font: 900 var(--fs-d3)/.9 var(--f-display); font-stretch: 62%; text-transform: lowercase; }
+.dia-hero .lede { margin: 0 0 var(--sp-2); font-size: var(--fs-lede); line-height: 1.48; color: var(--muted); max-width: 48ch; }
+.dia-kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-1); }
+.dia-kpi { border: var(--bw) solid var(--ink); background: var(--card); padding: 8px 11px; min-width: 0; }
+.dia-kpi b { display: block; font: 900 32px/.9 var(--f-display); font-stretch: 62%; color: var(--sec); }
+.dia-kpi span { display: block; margin-top: 2px; font: 500 11px var(--f-mono); text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.dia-entrada { border: var(--bw) solid var(--ink); background: var(--card); padding: var(--sp-2) var(--sp-3); display: grid; gap: var(--sp-1); }
+.dia-entrada h3 { margin: 0; font: 900 var(--fs-l)/.95 var(--f-display); font-stretch: 62%; text-transform: lowercase; }
+.dia-entrada > p { margin: 0; font-size: var(--fs-s); color: var(--muted); font-style: italic; }
+.dia-entrada-row { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 8px; align-items: center; margin-top: 4px; }
+.dia-entrada-row input { width: 100%; min-width: 0; border: var(--bw) solid var(--ink); background: var(--paper); color: var(--ink); padding: 8px 10px; font: 400 16px var(--f-body); border-radius: 0; }
+.ed-mapa-det { border: 1px solid var(--rule); background: var(--card); padding: var(--sp-1) var(--sp-2); }
+.ed-mapa-det summary { cursor: pointer; font: 500 var(--fs-xs) var(--f-mono); text-transform: uppercase; letter-spacing: .04em; color: var(--sec); padding-block: 4px; }
+.ed-mapa-box { height: 220px; border: var(--bw) solid var(--ink); margin-top: var(--sp-1); z-index: 0; }
+.ed-mapa-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 6px; }
+@media (max-width: 820px) {
+  .dia-hero { grid-template-columns: minmax(0, 1fr); }
+  .dia-entrada-row { grid-template-columns: minmax(0, 1fr); }
+}
 .ida .acts { display: flex; gap: 4px var(--sp-2); flex-wrap: wrap; align-items: center; margin-top: 1px; }
 .ida .acts a { font: 500 11px var(--f-mono); text-transform: uppercase; letter-spacing: .03em; }
 .ida .acts .btn { padding: 3px 8px; font-size: 11px; }
@@ -1130,14 +1209,14 @@ footer p { max-width: 80ch; margin: 0 0 var(--sp-1); }
 /* ========================================================
    MODO LEITOR DEFINITIVO (Tipografia, Tamanho, Temas e Contraste)
    ======================================================== */
-dialog.texto, dialog.leitura {
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto), dialog.leitura {
   background: var(--lt-bg, #F3EEE4) !important;
   color: var(--lt-fg, #1C1A17) !important;
   border-color: var(--lt-rule, #D4CBBA) !important;
   transition: background .2s ease, color .2s ease;
 }
 
-dialog.texto .lt-box,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) .lt-box,
 dialog.leitura,
 dialog.leitura .l-bar,
 dialog.leitura .l-corpo,
@@ -1149,11 +1228,17 @@ dialog.leitura .l-criticas {
 }
 
 /* Forçar TODAS as cores de texto nos modais do leitor para respeitar o tema */
-dialog.texto h1, dialog.texto h2, dialog.texto h3, dialog.texto h4,
-dialog.texto p, dialog.texto span:not(.edt):not(.mono):not(.lt-meta):not(.lt-nota),
-dialog.texto b, dialog.texto strong,
-dialog.texto li, dialog.texto blockquote,
-dialog.texto .fl-ler,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) h1,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) h2,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) h3,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) h4,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) p,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) span:not(.edt):not(.mono):not(.lt-meta):not(.lt-nota),
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) b,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) strong,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) li,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) blockquote,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) .fl-ler,
 dialog.leitura h1, dialog.leitura h2, dialog.leitura h3,
 dialog.leitura p, dialog.leitura span:not(.dot):not(.badge):not(.mono):not(.kicker):not(.l-ctx):not(.lt-nota),
 dialog.leitura b, dialog.leitura strong,
@@ -1161,12 +1246,13 @@ dialog.leitura li, dialog.leitura dd,
 dialog.leitura .l-alb, dialog.leitura .l-olho {
   color: var(--lt-fg, #1C1A17) !important;
 }
-dialog.texto[data-lt-tema="escuro"] .fl-ler:hover,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto)[data-lt-tema="escuro"] .fl-ler:hover,
 dialog.leitura[data-lt-tema="escuro"] .fl-ler:hover {
   color: #EE6A50 !important;
 }
 
-dialog.texto .mono, dialog.texto .lt-meta,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) .mono,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) .lt-meta,
 dialog.leitura .mono, dialog.leitura .kicker, dialog.leitura .l-ctx,
 dialog.leitura .ficha dt, dialog.leitura .lt-aviso {
   color: var(--lt-muted, #666055) !important;
@@ -1178,19 +1264,19 @@ dialog.leitura .l-corpo,
 dialog.leitura .ficha dt, dialog.leitura .ficha dd,
 dialog.leitura .l-criticas,
 dialog.leitura .l-criticas .lc,
-dialog.texto .lt-link-rodape {
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) .lt-link-rodape {
   border-color: var(--lt-rule, #D4CBBA) !important;
 }
 
 /* Botões nos leitores */
 dialog.leitura .l-btn,
-dialog.texto .l-btn {
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) .l-btn {
   border: var(--bw) solid var(--lt-fg, #1C1A17) !important;
   color: var(--lt-fg, #1C1A17) !important;
   background: transparent !important;
 }
 dialog.leitura .l-btn:hover:not([disabled]),
-dialog.texto .l-btn:hover:not([disabled]) {
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) .l-btn:hover:not([disabled]) {
   background: var(--lt-fg, #1C1A17) !important;
   color: var(--lt-bg, #F3EEE4) !important;
 }
@@ -1595,6 +1681,7 @@ dialog.texto.convite-dlg {
 <dialog class="texto" id="texto" aria-label="Leitura"></dialog>
 <dialog class="texto ida-dlg" id="dlg-ida" aria-labelledby="dlg-ida-tit"></dialog>
 <dialog class="texto convite-dlg" id="dlg-convite" aria-labelledby="dlg-convite-tit"></dialog>
+<dialog class="texto" id="dlg-foto" lang="pt-BR" aria-label="Foto do diário"></dialog>
 
 <aside class="dock" id="dock" hidden aria-label="Player">
   <div class="wrap">
@@ -1665,8 +1752,8 @@ dialog.texto.convite-dlg {
     },
   };
   const COLS_REV = ["cine_edicoes", "cine_itens", "cine_guias", "livro_edicoes", "livro_itens", "livro_guias", "leituras"];
-  const S = { db: null, uid: null, versao: "", edicoes: [], itens: [], guias: [], semanas: [], cultura: [], dias: [], cine_edicoes: [], cine_itens: [], cine_guias: [], livro_edicoes: [], livro_itens: [], livro_guias: [], leituras: [], arquivoIndex: null, melhores: null, melTipo: "todos", melGenero: "todos", melFonte: "todas", selRev: {}, agenda: null, agQuando: "mes", agOnde: "todos", agTipo: "todos", agQ: "", agAbertos: {}, agRasc: {}, agNota: null, agDispOpen: false, agInfo: {}, agPlInfo: false, agArtistas: {}, agArtistasYT: {}, comentarios: {}, marcasEm: {}, idasMod: {}, idasDel: {}, notasNovas: [], fIda: { ano: String(new Date().getFullYear()), tipo: "todos" }, notaMsg: "", loaded: {}, marcas: {}, sel: null, selSem: null, selDia: null, aba: "hoje", filtro: "tudo", podeMarcar: false, falhou: false, noticiasSalvas: {}, filtroSalvas: false };
-  const ABAS = [["hoje", "hoje"], ["noticias", "semana"], ["musica", "música"], ["filmes", "filmes"], ["livros", "livros"], ["melhores", "melhores 2026"], ["agenda", "agenda"], ["arquivo", "arquivo"]];
+  const S = { db: null, uid: null, versao: "", edicoes: [], itens: [], guias: [], semanas: [], cultura: [], dias: [], cine_edicoes: [], cine_itens: [], cine_guias: [], livro_edicoes: [], livro_itens: [], livro_guias: [], leituras: [], arquivoIndex: null, melhores: null, melTipo: "todos", melGenero: "todos", melFonte: "todas", selRev: {}, agenda: null, agQuando: "mes", agOnde: "todos", agTipo: "todos", agQ: "", agAbertos: {}, agRasc: {}, agNota: null, agDispOpen: false, agInfo: {}, agPlInfo: false, agArtistas: {}, agArtistasYT: {}, agPedidos: [], pedForm: { url: "", data: "", comentario: "" }, pedMsg: "", pedBusy: false, diaLink: "", diaLinkMsg: "", diaVista: "lista", diaMes: null, diaSel: null, locais: {}, fotoMsg: {}, comentarios: {}, marcasEm: {}, idasMod: {}, idasDel: {}, notasNovas: [], fIda: { ano: String(new Date().getFullYear()), tipo: "todos" }, notaMsg: "", loaded: {}, marcas: {}, sel: null, selSem: null, selDia: null, aba: "hoje", filtro: "tudo", podeMarcar: false, falhou: false, noticiasSalvas: {}, filtroSalvas: false };
+  const ABAS = [["hoje", "hoje"], ["noticias", "semana"], ["musica", "música"], ["filmes", "filmes"], ["livros", "livros"], ["melhores", "melhores 2026"], ["agenda", "agenda"], ["diario", "diário"], ["arquivo", "arquivo"]];
   const DSEM = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
 
   // DOM helper: text only, never HTML from data.
@@ -3789,7 +3876,7 @@ dialog.texto.convite-dlg {
   // Mirrors the Radar dashboard it replaces: search, Quando/Onde/O quê filters, the Radar's score, full cards
   // with picks, sessions and festival days, metrics, "Saber mais" links, artist chips that play in the dock,
   // marks (radar:<key>) and comments (S.comentarios), both synced back to the radar by tools/sync_radar.py.
-  const TIPOS_AG = { cinema: "Cinema", musica: "Música", artes: "Artes visuais", teatro: "Teatro e dança", festival: "Festival", livros: "Livros", outros: "Outros" };
+  const TIPOS_AG = { cinema: "Cinema", musica: "Música", erudita: "Música e arte erudita", artes: "Artes visuais", teatro: "Teatro e dança", festival: "Festival", livros: "Livros", outros: "Outros" };
   const REG_AG = { tijuca: "Grande Tijuca", "zona-sul": "Zona Sul", centro: "Centro", rio: "Rio, outras zonas", "estado-rj": "Estado do RJ", sp: "São Paulo" };
   const PESO_AG = { tijuca: 1, "zona-sul": 1, centro: 0.92, rio: 0.75, "estado-rj": 0.6, sp: 0.5 };
   const ONDE_AG = [["tijuca", "Só Tijuca e Grande Tijuca", ["tijuca"]], ["perto", "Perto: Tijuca, Zona Sul, Centro", ["tijuca", "zona-sul", "centro"]], ["rio", "Cidade do Rio", ["tijuca", "zona-sul", "centro", "rio"]], ["estado", "Estado do RJ", ["estado-rj"]], ["sp", "São Paulo", ["sp"]], ["todos", "Tudo", null]];
@@ -3799,6 +3886,7 @@ dialog.texto.convite-dlg {
   // Used by the semana tab and the cross-links: the next date of an event, or null when it is over.
   function datasDoEvento(ev) {
     const out = [];
+    for (const s of arr(ev.sessoes)) if (s.data) out.push({ data: s.data, hora: s.hora, local: s.local || ev.local, pick: ev });
     for (const p of arr(ev.destaques)) for (const s of arr(p.sessoes)) if (s.data) out.push({ data: s.data, hora: s.hora, local: s.local || p.local, pick: p });
     for (const d of arr(ev.dias)) if (d.data) out.push({ data: d.data, hora: d.hora, local: d.local, dia: d });
     return out.sort((a, b) => (a.data + (a.hora || "")).localeCompare(b.data + (b.hora || "")));
@@ -3830,18 +3918,22 @@ dialog.texto.convite-dlg {
   function agJanela() { const q = agF().quando; if (q === "hoje") { const t = agHoje(); return { a: t, b: t }; } return q === "fds" ? agFds() : null; }
   function agNaJanela(s) { const w = agJanela(); if (!w || !s) return true; const d = agD(s); return !!d && d >= w.a && d <= w.b; }
   function agMin(hh) { const m = str(hh).toLowerCase().match(/(\d{1,2})\s*[h:]\s*(\d{2})?/); return m ? Number(m[1]) * 60 + Number(m[2] || 0) : null; }
-  // A session still counts until three hours after it starts.
+  // A session still counts until it ends: its "ate"/"fim" time (or an "até 0h" note), else three hours after it starts.
   function agSessaoFutura(s) {
     const d = agD(s.data), t = agHoje();
     if (!d) return false; if (d > t) return true; if (d < t) return false;
     const m = agMin(s.hora); if (m == null) return true;
-    const n = new Date(); return m + 180 > n.getHours() * 60 + n.getMinutes();
+    const am = str(s.obs).match(/at[ée]\s*(?:as\s*|às\s*)?(\d{1,2}\s*h(?:\s*\d{2})?)/i);
+    let fimMin = agMin(s.ate || s.fim) ?? (am ? agMin(am[1]) : null);
+    if (fimMin != null && fimMin <= m) fimMin += 1440;
+    const n = new Date(); return (fimMin ?? m + 180) > n.getHours() * 60 + n.getMinutes();
   }
   function agProxSessao(p) { const xs = arr(p.sessoes).filter(agSessaoFutura).map((x) => agD(x.data).getTime() + (agMin(x.hora) ?? 0) * 6e4); return xs.length ? Math.min(...xs) : Infinity; }
-  function agDetalhada(ev) { return arr(ev.destaques).some((d) => arr(d.sessoes).length || d.temporada) || arr(ev.dias).length > 0; }
+  function agDetalhada(ev) { return arr(ev.sessoes).length > 0 || arr(ev.destaques).some((d) => arr(d.sessoes).length || d.temporada) || arr(ev.dias).length > 0; }
   function agSessoesNaJanela(ev) {
     const j = agJanela(), t = agHoje();
-    return arr(ev.destaques).some((d) => arr(d.sessoes).some((x) => agSessaoFutura(x) && agNaJanela(x.data)) || (d.temporada && (!d.fim || agD(d.fim) >= t) && (!d.inicio || !j || agD(d.inicio) <= j.b)))
+    return arr(ev.sessoes).some((x) => agSessaoFutura(x) && agNaJanela(x.data))
+      || arr(ev.destaques).some((d) => arr(d.sessoes).some((x) => agSessaoFutura(x) && agNaJanela(x.data)) || (d.temporada && (!d.fim || agD(d.fim) >= t) && (!d.inicio || !j || agD(d.inicio) <= j.b)))
       || arr(ev.dias).some((x) => agNaJanela(x.data) && agD(x.data) >= t);
   }
   const emTij = (t) => /tijuca|vila isabel|grajaú|grajau|maracanã|maracana|andaraí|andarai|praça da bandeira|praca da bandeira|alto da boa vista|usina/i.test(str(t));
@@ -3854,7 +3946,7 @@ dialog.texto.convite-dlg {
     for (const c of campos) { const v = x[c]; if (v == null) continue; if (Array.isArray(v)) o.push(v.map(j).join(" ")); else if (typeof v === "object") o.push(Object.values(v).map(j).join(" ")); else o.push(str(v)); }
     return agNorm(o.join(" "));
   }
-  const CAMPOS_EV = ["titulo", "local", "bairro", "cidade", "quando", "artistas", "sobre", "porque", "fonte", "tituloDestaques"];
+  const CAMPOS_EV = ["titulo", "local", "bairro", "cidade", "quando", "artistas", "sobre", "porque", "fonte", "tituloDestaques", "mostra", "diretor", "origem", "temporada"];
   const CAMPOS_PICK = ["titulo", "diretor", "ano", "origem", "mostra", "local", "artistas", "sobre", "porque", "temporada", "tituloBusca"];
   const agCasa = (txt, ts) => ts.every((t) => txt.includes(t));
   const txtEv = (ev) => `${agJuntar(ev, CAMPOS_EV)} ${agNorm(TIPOS_AG[ev.tipo])} ${agNorm(REG_AG[ev.regiao])} ${agJuntar(ev, ["reviews"])}`;
@@ -3883,7 +3975,7 @@ dialog.texto.convite-dlg {
     const t = agHoje(), fim = agD(ev.fim) || agD(ev.inicio), ini = agD(ev.inicio);
     if (fim) { const df = agDias(t, fim); if (df <= 3) s += 15; else if (df <= 7) s += 8; }
     if (ini && agDias(t, ini) > 30) s -= 10;
-    if (agDetalhada(ev)) { const prox = Math.min(...arr(ev.destaques).map(agProxSessao), Infinity); const k = prox === Infinity ? 99 : Math.floor((prox - t) / 864e5); if (k === 0) s += 40; else if (k === 1) s += 20; }
+    if (agDetalhada(ev)) { const prox = Math.min(agProxSessao(ev), ...arr(ev.destaques).map(agProxSessao), Infinity); const k = prox === Infinity ? 99 : Math.floor((prox - t) / 864e5); if (k === 0) s += 40; else if (k === 1) s += 20; }
     if (r === "quero") s += 200; if (r === "talvez") s += 20;
     return s;
   }
@@ -4059,7 +4151,7 @@ dialog.texto.convite-dlg {
       return h("div", { class: "ag-refs" }, h("span", { class: "ag-lbl" }, "Saber mais"), agRef("Buscar", AGU.web(q)),
         agRef("Goodreads", `https://www.goodreads.com/search?q=${enc(q)}`), d.local ? agRef("Mapa", AGU.mapa(`${str(d.local)}, ${cid}`)) : null);
     }
-    if (["teatro", "artes", "outros"].includes(ev.tipo)) {
+    if (["teatro", "artes", "outros", "erudita"].includes(ev.tipo)) {
       return h("div", { class: "ag-refs" }, h("span", { class: "ag-lbl" }, "Saber mais"),
         agRef("Buscar", AGU.web(`${str(d.titulo)} ${str(d.local || ev.local)} ${cid}`)), agRef("Vídeos", AGU.yt(`${str(d.titulo)} ${str(d.local)}`)),
         d.local ? agRef("Mapa", AGU.mapa(`${str(d.local)}, ${cid}`)) : null);
@@ -4071,9 +4163,10 @@ dialog.texto.convite-dlg {
     let art = ev.artistas;
     if (!art && ev.tipo === "musica" && !ev.destaques && !ev.dias && str(ev.titulo).length < 40 && !/[:(]/.test(str(ev.titulo))) art = [ev.titulo];
     const a = linhaArtistas(art); if (a) out.push(a);
+    if (ev.tipo === "cinema" && ev.refs !== false && !arr(ev.destaques).length && ev.diretor) out.push(linhaFilme(ev));
     const chips = [], buscar = () => agRef("Buscar", AGU.web(`${str(ev.titulo)} ${cidadeDe(ev)}`));
-    if (["artes", "teatro", "festival", "outros", "livros"].includes(ev.tipo) && !arr(ev.destaques).some((d) => d.refs !== false && d.titulo)) chips.push(buscar());
-    else if (["artes", "festival", "outros", "livros"].includes(ev.tipo)) chips.push(buscar());
+    if (["artes", "teatro", "festival", "outros", "livros", "erudita"].includes(ev.tipo) && !arr(ev.destaques).some((d) => d.refs !== false && d.titulo)) chips.push(buscar());
+    else if (["artes", "festival", "outros", "livros", "erudita"].includes(ev.tipo)) chips.push(buscar());
     const semMapa = ev.mapa === false || (ev.tipo === "cinema" && ev.destaques);
     const loc = typeof ev.mapa === "string" && ev.mapa ? ev.mapa : (ev.local && str(ev.local).length < 80 && !/ e |\bsalas\b|cinemas/i.test(str(ev.local)) ? `${str(ev.local)}, ${str(ev.bairro)}, ${cidadeDe(ev)}` : null);
     if (!semMapa && loc) chips.push(agRef("Mapa", AGU.mapa(loc)));
@@ -4082,13 +4175,33 @@ dialog.texto.convite-dlg {
   }
   function agRotulo(s, hora) { const d = agD(s); if (!d) return str(s); const k = agDias(agHoje(), d); return `${k === 0 ? "hoje" : k === 1 ? "amanhã" : DSEM[d.getDay()]}, ${agCurta(d)}${hora ? " " + str(hora).toLowerCase() : ""}`; }
 
+  // One session row (date, place, note, buy link, map), shared by picks and by events that carry their own `sessoes`.
+  function liSessao(ev, s) {
+    const esg = s.status === "esgotado";
+    return h("li", null,
+      h("span", { class: "d" + (esg ? " off" : "") }, agRotulo(s.data, s.hora)),
+      h("span", { class: "l" + (esg ? " off" : "") }, [s.local, s.bairro].map(str).filter(Boolean).join(", ") + (s.obs ? ` (${str(s.obs)})` : "")),
+      esg ? h("span", { class: "esg" }, "esgotado") : safeUrl(s.link) ? h("a", { href: safeUrl(s.link), target: "_blank", rel: "noopener" }, "Comprar") : null,
+      h("a", { class: "mapa", href: AGU.mapa([s.local, s.bairro, cidadeDe(ev)].map(str).filter(Boolean).join(", ")), target: "_blank", rel: "noopener", title: "Ver no mapa" }, "mapa"));
+  }
+  function sessoesDoEvento(ev) {
+    const ss = arr(ev.sessoes).filter(agSessaoFutura).filter((s) => agNaJanela(s.data)).sort((a, b) => (str(a.data) + str(a.hora)).localeCompare(str(b.data) + str(b.hora)));
+    return ss.length ? h("ul", { class: "ag-sess ag-sess-ev" }, ss.map((s) => liSessao(ev, s))) : null;
+  }
+  function credEvento(ev) {
+    if (arr(ev.destaques).length) return null;
+    const c = [ev.diretor, ev.ano, ev.origem, ev.duracao ? `${str(ev.duracao)} min`.replace(/ min min$/, " min") : null, ev.mostra].map(str).filter(Boolean).join(", ");
+    return c ? h("p", { class: "ag-cred" }, c) : null;
+  }
+
   // Picks ("O que ver para você") with their sessions, and festival days, laid out as a tight grid of rows.
   // Secondary detail (synopses, metrics, reviews, film links) waits behind the card's "Detalhes" toggle (S.agInfo).
   const PICKS_VIS = 4;
   function agDestaques(ev) {
-    const box = h("div", { class: "ag-dest" }), f = agF(), ts = f.ts, t = agHoje(), info = !!S.agInfo[ev.id];
+    const evId = ev.id || ev._id || (ev.titulo ? str(ev.titulo).toLowerCase().replace(/[^a-z0-9]+/g, "-") : "ev");
+    const box = h("div", { class: "ag-dest" }), f = agF(), ts = f.ts, t = agHoje(), info = !!S.agInfo[evId];
     if (arr(ev.destaques).length) {
-      const rank = (d) => { const r = decisaoRadar(`${ev.id}__${d.id}`); return (r === "quero" ? 100 : 0) + (r === "nao" ? -100 : 0) + (Number(d.afinidade) || 3) * 10; };
+      const rank = (d) => { const r = decisaoRadar(`${evId}__${d.id}`); return (r === "quero" ? 100 : 0) + (r === "nao" ? -100 : 0) + (Number(d.afinidade) || 3) * 10; };
       const lista = (f.onde === "tijuca" ? picksTij(ev) : arr(ev.destaques))
         .map((d) => ({ ...d, sessoes: arr(d.sessoes).filter(agSessaoFutura).filter((s) => agNaJanela(s.data)).sort((a, b) => (str(a.data) + str(a.hora)).localeCompare(str(b.data) + str(b.hora))) }))
         .filter((d) => d.sessoes.length || (d.temporada && (!d.fim || agD(d.fim) >= t)))
@@ -4098,10 +4211,10 @@ dialog.texto.convite-dlg {
           const pa = agProxSessao(a) - t < 2 * 864e5 ? 60 : 0, pb = agProxSessao(b) - t < 2 * 864e5 ? 60 : 0;
           return rank(b) + pb - (rank(a) + pa);
         });
-      const aberto = !!S.agAbertos[ev.id], corta = lista.length > PICKS_VIS + 1, mostrar = aberto || !corta ? lista : lista.slice(0, PICKS_VIS);
+      const aberto = !!S.agAbertos[evId], corta = lista.length > PICKS_VIS + 1, mostrar = aberto || !corta ? lista : lista.slice(0, PICKS_VIS);
       if (lista.length) box.append(h("h4", { class: "ag-dt" }, `${str(ev.tituloDestaques) || "O que ver para você"}`, h("span", { class: "n" }, String(lista.length))));
       for (const d of mostrar) {
-        const key = `${ev.id}__${d.id}`, r = decisaoRadar(key), comArt = Array.isArray(d.artistas);
+        const key = `${evId}__${d.id}`, r = decisaoRadar(key), comArt = Array.isArray(d.artistas);
         box.append(h("div", { class: "ag-pick" + (r ? " " + r : "") },
           h("h5", null, str(d.titulo)),
           (() => { const c = [d.diretor, d.ano, d.origem, d.duracao ? `${str(d.duracao)} min` : null, d.mostra, d.local].map(str).filter(Boolean).join(", "); return c ? h("p", { class: "cred" }, c) : null; })(),
@@ -4122,13 +4235,13 @@ dialog.texto.convite-dlg {
           (() => { const m = marcasAgenda(key, true); m.append(h("button", { type: "button", class: "ag-btn-convite mini mono", title: "Criar convite para esta atração", onclick: () => abrirConvite(ev, d) }, "✉️ Convidar")); return m; })(),
           editorNota(key, d.titulo)));
       }
-      if (corta) box.append(h("button", { class: "ag-tog ag-mais", type: "button", "aria-expanded": String(aberto), onclick: () => { S.agAbertos[ev.id] = !aberto; render(); } }, aberto ? `Mostrar só os ${PICKS_VIS} primeiros` : `Ver todos os ${lista.length} (mais ${lista.length - PICKS_VIS})`));
+      if (corta) box.append(h("button", { class: "ag-tog ag-mais", type: "button", "aria-expanded": String(aberto), onclick: () => { S.agAbertos[evId] = !aberto; render(); } }, aberto ? `Mostrar só os ${PICKS_VIS} primeiros` : `Ver todos os ${lista.length} (mais ${lista.length - PICKS_VIS})`));
     }
     const dias = arr(ev.dias).filter((x) => agD(x.data) >= t && agNaJanela(x.data)).filter((x) => !ts.length || casaDireto(ev) || agCasa(txtDia(x), ts));
     if (dias.length) {
       box.append(h("h4", { class: "ag-dt" }, "Dias do festival", h("span", { class: "n" }, String(dias.length))));
       for (const d of dias) {
-        const key = `${ev.id}__dia-${d.data}`;
+        const key = `${evId}__dia-${d.data}`;
         box.append(h("div", { class: "ag-pick dia" + (d.recomendado ? " rec" : "") + (decisaoRadar(key) ? " " + decisaoRadar(key) : "") },
           h("h5", null, agRotulo(d.data), d.recomendado ? h("span", { class: "seu" }, "o seu dia") : null),
           arr(d.atracoes).length ? h("p", { class: "cred" }, arr(d.atracoes).map(str).join(", ")) : null,
@@ -4148,7 +4261,7 @@ dialog.texto.convite-dlg {
   // Is there anything the "Detalhes" toggle would reveal on this card?
   function agTemDetalhes(ev) {
     const det = (x) => arr(x.metricas).length || (x.reviews && x.reviews.texto);
-    return !!(det(ev) || str(ev.sobre).length > 150 || arr(ev.destaques).some((d) => d.sobre || det(d) || (!Array.isArray(d.artistas) && d.refs !== false && ["cinema", "livros", "teatro", "artes", "outros"].includes(ev.tipo))));
+    return !!(det(ev) || str(ev.sobre).length > 150 || arr(ev.destaques).some((d) => d.sobre || det(d) || (!Array.isArray(d.artistas) && d.refs !== false && ["cinema", "livros", "teatro", "artes", "erudita", "outros"].includes(ev.tipo))));
   }
 
   // One event card; also used by the semana tab (where no agenda filter applies).
@@ -4175,7 +4288,12 @@ dialog.texto.convite-dlg {
         dec === "quero" ? h("span", { class: "ag-selo-status pos" }, "👍 Recomendação aprovada") : dec === "nao" ? h("span", { class: "ag-selo-status neg" }, "👎 Descartado") : null,
         h("h3", null, link ? h("a", { href: link, target: "_blank", rel: "noopener", title: "Abrir a página do evento" }, str(ev.titulo)) : str(ev.titulo)),
         onde || REG_AG[ev.regiao] ? h("p", { class: "ag-onde" }, onde, REG_AG[ev.regiao] ? h("span", { class: "reg" }, REG_AG[ev.regiao]) : null) : null,
+        credEvento(ev),
+        ev.leitura_indireta || ev.data_confirmada === false ? h("p", { class: "ag-quando" },
+          ev.leitura_indireta ? h("span", { class: "ag-badge-ind" }, "leitura indireta") : null,
+          ev.data_confirmada === false ? h("span", { class: "ag-badge-ind" }, "data a confirmar") : null) : null,
         quando ? h("p", { class: "ag-quando" }, quando) : null,
+        sessoesDoEvento(ev),
         ev.porque ? h("p", { class: "ag-porque" }, str(ev.porque)) : null,
         ev.sobre ? h("p", { class: "ag-sobre" + (info ? "" : " clamp") }, str(ev.sobre)) : null,
         info ? blocoMetricas(ev) : null,
@@ -4190,21 +4308,28 @@ dialog.texto.convite-dlg {
   
   function abrirConvite(ev, d) {
     if (!ev && !d) return;
-    const evId = d ? `${ev.id}__${d.id}` : ev.id;
+    const baseId = ev.id || ev._id || (ev.titulo ? str(ev.titulo).toLowerCase().replace(/[^a-z0-9]+/g, "-") : "ev");
+    const evId = d ? `${baseId}__${d.id}` : baseId;
     const titulo = str(d ? d.titulo : ev.titulo);
     const local = str((d && d.local) || ev.local || "Rio de Janeiro");
-    const bairro = str((d && d.sessoes && d.sessoes[0] && d.sessoes[0].bairro) || ev.bairro || "Rio de Janeiro");
     const tipo = TIPOS_AG[ev.tipo] || "evento cultural";
-    
-    let sessoes = [];
+
+    let sessoesBrutas = [];
     if (d && arr(d.sessoes).length) {
-      sessoes = arr(d.sessoes);
+      sessoesBrutas = arr(d.sessoes);
+    } else if (arr(ev.sessoes).length) {
+      sessoesBrutas = arr(ev.sessoes);
     } else if (arr(ev.destaques).length) {
       for (const pick of ev.destaques) {
-        if (arr(pick.sessoes).length) sessoes.push(...pick.sessoes);
+        if (arr(pick.sessoes).length) sessoesBrutas.push(...pick.sessoes);
       }
     }
-    
+    const sessoesOrd = [...sessoesBrutas].sort((a, b) => (str(a.data) + str(a.hora)).localeCompare(str(b.data) + str(b.hora)));
+    const sessoesFut = sessoesOrd.filter(agSessaoFutura);
+    const sessoes = sessoesFut.length ? sessoesFut : sessoesOrd;
+    const s0 = sessoes[0] || {};
+    const bairro = str(s0.bairro || (d && d.sessoes && d.sessoes[0] && d.sessoes[0].bairro) || ev.bairro || "Rio de Janeiro");
+
     let artistas = [];
     if (d && arr(d.artistas).length) {
       artistas = arr(d.artistas);
@@ -4217,10 +4342,10 @@ dialog.texto.convite-dlg {
     }
     artistas = [...new Set(artistas.map(str).filter(Boolean))];
 
-    const preco = str((d && d.sessoes && d.sessoes[0] && d.sessoes[0].obs) || d?.preco || ev.preco || "");
-    const linkIngresso = safeUrl((d && d.sessoes && d.sessoes[0] && d.sessoes[0].link) || d?.link || ev.link || "");
+    const preco = str(s0.obs || d?.preco || ev.preco || "");
+    const linkIngresso = safeUrl(s0.link || d?.link || ev.link || "");
     const linkMapa = AGU.mapa(`${local}, ${bairro}, Rio de Janeiro`);
-    const linkTrailer = safeUrl(d?.trailer || ev.trailer || "");
+    const linkTrailer = safeUrl(d?.trailer || d?.trailer_url || ev.trailer || ev.trailer_url || "");
     const reviews = d?.reviews || ev.reviews || null;
     const porque = str(d?.porque || ev.porque || ev.sobre || "");
 
@@ -4236,7 +4361,7 @@ dialog.texto.convite-dlg {
           h("span", { class: "convite-selo mono" }, `FAIXA OCULTA · CONVITE CULTURAL · ${tipo.toUpperCase()}`),
           h("button", { class: "convite-fechar", type: "button", onclick: () => dlg.close(), "aria-label": "Fechar" }, "×")),
         
-        h("h2", { class: "convite-tit" }, titulo),
+        h("h2", { class: "convite-tit", id: "dlg-convite-tit" }, titulo),
         h("p", { class: "convite-chamada" }, "Você foi convidado(a) para este evento pelo Radar Cultural Faixa Oculta"),
 
         h("div", { class: "convite-grid-info" },
@@ -4335,7 +4460,7 @@ dialog.texto.convite-dlg {
     history.replaceState(null, "", `#convite=${encodeURIComponent(evId)}`);
     dlg.onclose = () => {
       if (window.location.hash.startsWith("#convite=")) {
-        history.replaceState(null, "", window.location.pathname + window.location.search);
+        history.replaceState(null, "", `#${S.aba}`);
       }
     };
   }
@@ -4345,17 +4470,18 @@ dialog.texto.convite-dlg {
     const search = new URLSearchParams(window.location.search);
     let convId = search.get("convite");
     if (!convId && hash.startsWith("#convite=")) {
-      convId = decodeURIComponent(hash.slice(9));
+      try { convId = decodeURIComponent(hash.slice(9)); } catch (e) { convId = null; }
     }
     if (!convId || !S.agenda?.eventos) return;
 
     for (const ev of arr(S.agenda.eventos)) {
-      if (ev.id === convId) {
+      const evId = ev.id || ev._id;
+      if (evId === convId) {
         setTimeout(() => abrirConvite(ev, null), 150);
         return;
       }
       for (const d of arr(ev.destaques)) {
-        if (d.id === convId || `${ev.id}__${d.id}` === convId) {
+        if (d.id === convId || `${evId}__${d.id}` === convId) {
           setTimeout(() => abrirConvite(ev, d), 150);
           return;
         }
@@ -4445,27 +4571,29 @@ dialog.texto.convite-dlg {
       const nIdas = S.agenda ? idasTodas().length : 0;
       const ir = (id) => (e) => { e.preventDefault(); document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" }); };
       const atalhos = h("nav", { class: "ag-atalhos", "aria-label": "Nesta página" },
-        h("a", { href: "#ag-fomos", onclick: ir("ag-fomos") }, `Diário fomos${nIdas ? ` (${nIdas})` : ""}`),
+        h("a", { href: "#diario", onclick: (e) => { e.preventDefault(); trocarAba("diario"); } }, `Diário das idas${nIdas ? ` (${nIdas})` : ""}`),
+        h("a", { href: "#ag-pedir", onclick: ir("ag-pedir") }, "Mandar um evento"),
         h("a", { href: "#ag-gosto", onclick: ir("ag-gosto") }, "Seus gostos"));
       const rail = h("div", { class: "ag-rail" }, h("div", { class: "ag-top" }, h("div", { style: "min-width:0;display:grid;gap:10px" }, head, atalhos), blocoPlaylists(ag)), ctrl);
       const rotQ = (QUANDO_AG.find((q) => q[0] === S.agQuando) || [])[1] || "";
       const conta = h("p", { class: "ag-conta" }, h("b", null, String(ativos.length)), ` ${ativos.length === 1 ? "evento" : "eventos"}`,
         qOn ? ` para “${S.agQ.trim()}”` : ` · ${rotQ.toLowerCase()} · ${S.agOnde === "todos" ? "qualquer lugar" : ((ONDE_AG.find((o) => o[0] === S.agOnde) || [])[1] || "").toLowerCase()}${S.agTipo !== "todos" ? " · " + TIPOS_AG[S.agTipo].toLowerCase() : ""}`,
         h("span", null, " · na ordem do radar"));
+      const notaSecao = S.agTipo === "erudita" && !qOn ? h("p", { class: "ag-secao" }, "Música e arte erudita: concertos de orquestra, música de câmara e coral, ópera, balé e recitais no Rio. Seção pedida por você; o radar ainda não aprendeu seu gosto aqui, então a afinidade vem como média (3). Datas só são confirmadas quando vêm de página oficial ou de venda.") : null;
       const lista = ativos.length ? colunasAgenda(ativos)
         : h("p", { class: "vazio" }, qOn ? "Nada no radar com esses termos." : "Nada neste filtro. Amplie “Onde” ou “Quando” para ver mais.");
       const dispensados = disp.length ? h("div", { class: "ag-disp" },
         h("button", { class: "ler", type: "button", "aria-expanded": String(!!S.agDispOpen), onclick: () => { S.agDispOpen = !S.agDispOpen; render(); } },
           `${S.agDispOpen ? "Esconder" : "Mostrar"} ${disp.length} ${disp.length === 1 ? "item dispensado" : "itens dispensados"}`),
         S.agDispOpen ? colunasAgenda(disp) : null) : null;
-      const nPos = Object.values(S.marcas).filter((v) => v === "quero").length;
-      const nNeg = Object.values(S.marcas).filter((v) => v === "nao").length;
+      const nPos = Object.entries(S.marcas).filter(([k, v]) => k.startsWith("radar:") && v === "quero").length;
+      const nNeg = Object.entries(S.marcas).filter(([k, v]) => k.startsWith("radar:") && v === "nao").length;
       const gostoBanner = h("div", { class: "ag-gosto-banner mono" },
         h("span", null, h("b", null, "Radar Cultural de Eventos"), ` · ${nPos} recomendações curtidas 👍 · ${nNeg} descartadas 👎`),
         h("small", null, "Seus votos afinam as recomendações de rock, indie e underground no Rio."));
       const pend = qOn ? null : blocoPendentes();
-      const main = h("div", { class: "ag-main" }, gostoBanner, pend, conta, lista, dispensados);
-      return [h("section", { class: "wrap ag-layout" }, rail, main), blocoFomos(), blocoGosto(ag)];
+      const main = h("div", { class: "ag-main" }, gostoBanner, qOn ? null : blocoPedidoEvento(), pend, conta, notaSecao, lista, dispensados);
+      return [h("section", { class: "wrap ag-layout" }, rail, main), blocoGosto(ag)];
     } finally { AGF = null; }
   }
 
@@ -4474,7 +4602,7 @@ dialog.texto.convite-dlg {
   // on the site) as idas_mod {id: ida}, idas_del {id: ISO} and notas_novas [{id, texto, em}]; they are merged over the
   // radar copy here, and tools/sync_radar.py copies them into the radar on the next daily sync.
   const MESES_L = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
-  const ITEM_ROT = { musica: "Bandas e artistas", festival: "Bandas e artistas", cinema: "Filmes", teatro: "Peças e dança", artes: "Exposições", livros: "Livros e encontros", outros: "Outros" };
+  const ITEM_ROT = { musica: "Bandas e artistas", erudita: "Concertos, ópera e balé", festival: "Bandas e artistas", cinema: "Filmes", teatro: "Peças e dança", artes: "Exposições", livros: "Livros e encontros", outros: "Outros" };
   const isoDe = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
   const novoItem = (n) => ({ nome: str(n).trim(), viu: true, nota: 0, obs: "" });
   const estrelasTxt = (k) => (k ? h("span", { class: "estrelas", "aria-label": `nota ${k} de 5` }, "★".repeat(k) + "☆".repeat(5 - k)) : null);
@@ -4536,8 +4664,10 @@ dialog.texto.convite-dlg {
       const d = c.dia, nomes = arr(d.artistas).length ? arr(d.artistas) : arr(d.atracoes).length ? arr(d.atracoes) : [ev.titulo];
       return { ...comum, titulo: str(ev.titulo), local: str(d.local || ev.local), bairro: str(ev.bairro), data: d.data, hora: str(d.hora), itens: nomes.map(novoItem), sugestoes: [] };
     }
+    const ss = arr(ev.sessoes).toSorted((a, b) => (str(a.data) + str(a.hora)).localeCompare(str(b.data) + str(b.hora)));
+    const passadas = ss.filter((s) => str(s.data) <= hj), s = passadas.length ? passadas[passadas.length - 1] : (ss[0] || {});
     const nomes = arr(ev.artistas).length ? arr(ev.artistas) : [ev.titulo];
-    return { ...comum, titulo: str(ev.titulo), local: str(ev.local), bairro: str(ev.bairro), data: dataDoEvento(ev), hora: "", itens: nomes.map(novoItem), sugestoes: sugestoesDe(ev.titulo, nomes, ev.tipo) };
+    return { ...comum, titulo: str(ev.titulo), local: str(s.local || ev.local), bairro: str(s.bairro || ev.bairro), data: s.data || dataDoEvento(ev), hora: str(s.hora), itens: nomes.map(novoItem), sugestoes: sugestoesDe(ev.titulo, nomes, ev.tipo) };
   }
   function idaEmBranco() { return { titulo: "", evento: "", tipo: "musica", local: "", bairro: "", regiao: "", data: isoHoje(), hora: "", itens: [], sugestoes: [], nota: 0, com: "", comentario: "", link: "", origem: "faixa-oculta", criadoEm: new Date().toISOString() }; }
 
@@ -4556,13 +4686,15 @@ dialog.texto.convite-dlg {
   // One write with every per-viewer field (site: localStorage; claude.ai: the private estado doc).
   function persistirEstado() {
     if (S.modo === "site") {
+      let ok = true;
       try {
         localStorage.setItem("fo-marcas", JSON.stringify(S.marcas)); localStorage.setItem("fo-marcas-em", JSON.stringify(S.marcasEm));
         localStorage.setItem("fo-idas-mod", JSON.stringify(S.idasMod)); localStorage.setItem("fo-idas-del", JSON.stringify(S.idasDel));
         localStorage.setItem("fo-notas-novas", JSON.stringify(S.notasNovas));
-      } catch (e) {}
+        localStorage.setItem("fo-ag-pedidos", JSON.stringify(S.agPedidos));
+      } catch (e) { ok = false; }
       agendarSync();
-      return true;
+      return ok;
     }
     if (!S.db || !S.uid) return false;
     gravarEstado();
@@ -4595,8 +4727,15 @@ dialog.texto.convite-dlg {
         else if (c.dia) { if (str(c.dia.data) >= hj) continue; ultima = c.dia.data; titulo = c.ev.titulo; }
         else if (key === c.ev.id) {
           if (arr(c.ev.destaques).length || arr(c.ev.dias).length) continue;
-          const f = str(c.ev.fim || c.ev.inicio); if (!f || f >= hj) continue;
-          ultima = f; titulo = c.ev.titulo; sub = [c.ev.local, c.ev.bairro].map(str).filter(Boolean).join(", ");
+          const ss = arr(c.ev.sessoes);
+          if (ss.length) {
+            if (ss.some(agSessaoFutura)) continue;
+            ultima = ss.map((s) => str(s.data)).filter(Boolean).sort().pop();
+          } else {
+            const f = str(c.ev.fim || c.ev.inicio); if (!f || f >= hj) continue;
+            ultima = f;
+          }
+          titulo = c.ev.titulo; sub = [c.ev.local, c.ev.bairro].map(str).filter(Boolean).join(", ");
         } else continue;
       } else if (r.snap) { if (!r.snap.ultima || r.snap.ultima >= hj) continue; ultima = r.snap.ultima; titulo = r.snap.titulo; sub = r.snap.evento || r.snap.local || ""; }
       else continue;
@@ -4698,7 +4837,8 @@ dialog.texto.convite-dlg {
       campo("Ida (título)", inp("titulo", { placeholder: "Ex.: Black Pantera no Circo", required: true, "aria-required": "true" })),
       edit.evento && edit.evento !== edit.titulo ? h("p", { class: "dica" }, `Dentro de: ${str(edit.evento)}`) : null,
       h("div", { class: "g2" }, campo("Data", inp("data", { type: "date", required: true, "aria-required": "true" })), campo("Hora", inp("hora", { placeholder: "21h" }))),
-      h("div", { class: "g2" }, campo("Local", inp("local")), campo("Bairro ou cidade", inp("bairro"))),
+      h("div", { class: "g2" }, campo("Local", inp("local", { list: "ida-locais" })), campo("Bairro ou cidade", inp("bairro"))),
+      h("datalist", { id: "ida-locais" }, nomesDeLocais().map((n) => h("option", { value: n }))),
       h("div", { class: "g2" }, campo("Com quem", inp("com", { placeholder: "Ex.: com a Carol" })), campo("Tipo", sel)),
       h("h3", null, `O que vocês viram (${edit.itens.length})`),
       h("p", { class: "dica" }, "Cada banda, filme ou obra fica separada, com a própria nota. Desmarque “vimos” para quem vocês perderam."),
@@ -4710,6 +4850,31 @@ dialog.texto.convite-dlg {
       h("div", { class: "fld" }, h("span", null, "Nota geral"), estrelasEd(Number(edit.nota) || 0, (n) => { edit.nota = n; }, "Nota geral", "nota")),
       campo("Comentário", taCom),
       campo("Link (setlist, fotos, ingresso)", inp("link", { type: "url", placeholder: "https://", inputmode: "url" })),
+      (() => {
+        const temManual = Number.isFinite(Number(edit.lat)) && Number.isFinite(Number(edit.lng)) && edit.lat !== "" && edit.lng !== "";
+        const refLocal = !temManual && edit.local ? buscaLocal(edit.local) : null;
+        const txtCoords = temManual
+          ? `Ponto marcado: ${Number(edit.lat).toFixed(5)}, ${Number(edit.lng).toFixed(5)}`
+          : refLocal
+            ? `Usando ponto cadastrado de ${str(edit.local).split(",")[0]} (${refLocal.lat.toFixed(4)}, ${refLocal.lng.toFixed(4)})`
+            : "Clique no mapa para marcar o local exato deste evento.";
+        const det = h("details", { class: "ed-mapa-det" },
+          h("summary", null, temManual ? "📍 Ponto marcado no mapa (editar)" : "📍 Marcar ou ajustar no mapa"),
+          h("p", { class: "dica", id: "ed-mapa-lbl" }, txtCoords),
+          h("div", { id: "ed-mapa", class: "ed-mapa-box", role: "region", "aria-label": "Selecionar ponto no mapa" }),
+          h("div", { class: "ed-mapa-foot" },
+            h("span", { class: "ob-nota" }, "Toque ou clique no mapa para posicionar o marcador."),
+            temManual ? h("button", { type: "button", class: "btn", onclick: () => { delete edit.lat; delete edit.lng; redesenhar("local"); } }, "Limpar ponto manual") : null));
+        det.addEventListener("toggle", () => { if (det.open) setTimeout(montarMapaEditor, 60); });
+        return det;
+      })(),
+      h("h3", null, `Fotos (${fotosDe(edit).length})`),
+      fotosDe(edit).length ? h("div", { class: "fo-fotos" }, fotosDe(edit).map((f, ix) => h("span", { class: "fo-foto" }, h("img", { src: fotoUrl(f), alt: `Foto ${ix + 1}`, loading: "lazy" }),
+        h("button", { type: "button", class: "fo-x", "data-f": `foto${ix}-x`, "aria-label": `Tirar a foto ${ix + 1}`, onclick: () => { edit.fotos = fotosDe(edit).filter((x) => x !== f); redesenhar("add-fotos"); } }, "×")))) : null,
+      pode ? seletorFotos("Adicionar fotos", async (fs) => {
+        err.textContent = "Preparando fotos…";
+        try { const ids = await subirFotos(fs); edit.fotos = [...fotosDe(edit), ...ids]; err.textContent = ""; redesenhar("add-fotos"); } catch (e) { err.textContent = "Não consegui adicionar as fotos agora."; }
+      }, { "data-f": "add-fotos" }) : null,
       err,
       !pode ? h("p", { class: "dica" }, "Entre no claude.ai para guardar o registro.") : null,
       h("div", { class: "ed-pe" },
@@ -4733,6 +4898,13 @@ dialog.texto.convite-dlg {
     const dados = structuredClone({ ...resto, titulo, data, link, hora: str(resto.hora).trim(), local: str(resto.local).trim(), bairro: str(resto.bairro).trim(), com: str(resto.com).trim(), comentario: str(resto.comentario).trim(),
       nota: Number(resto.nota) || 0, itens: arr(resto.itens).filter((i) => str(i.nome).trim()).map((i) => ({ nome: str(i.nome).trim(), viu: i.viu !== false, nota: i.viu === false ? 0 : Number(i.nota) || 0, obs: str(i.obs).trim() })),
       criadoEm: resto.criadoEm || agora, origem: resto.origem || "faixa-oculta", atualizadoEm: agora });
+    if (Number.isFinite(Number(resto.lat)) && Number.isFinite(Number(resto.lng)) && resto.lat !== "" && resto.lng !== "") {
+      dados.lat = Number(resto.lat);
+      dados.lng = Number(resto.lng);
+    } else {
+      delete dados.lat;
+      delete dados.lng;
+    }
     const del = { ...S.idasDel }; delete del[id];
     podarLocais();
     S.idasMod = { ...S.idasMod, [id]: dados }; S.idasDel = del;
@@ -4752,9 +4924,387 @@ dialog.texto.convite-dlg {
     fecharEditor();
   }
 
-  // The diary: merged visits grouped by month, with the Radar's summary tiles and filters.
-  function blocoFomos() {
-    if (!S.agenda) return null;
+  // ---------- Fotos, mapa, calendário e números do Diário das Idas + Mandar um evento ----------
+  const normLocal = (t) => nrm(str(t).replace(/\([^)]*\)/g, "").split(",")[0]);
+  const ehFoto = (id) => /^[0-9a-f]{32}$/.test(str(id)) || /^data:image\/(jpeg|png|webp);base64,/i.test(str(id)) || /^https:\/\/.+/i.test(str(id));
+  const fotosDe = (i) => arr(i && i.fotos).filter(ehFoto);
+  const fotoUrl = (id) => (/^(data:image\/|https:\/\/)/i.test(str(id)) ? str(id) : `/_blob/${id}`);
+  function buscaLocal(nome) {
+    const k = normLocal(nome), L = S.locais || {};
+    if (!k) return null;
+    let achada = L[k] ? k : null;
+    if (!achada) for (const key of Object.keys(L)) if ((k.startsWith(key + " ") || (k.length > 3 && key.startsWith(k + " "))) && (!achada || key.length > achada.length)) achada = key;
+    const v = achada && L[achada];
+    return v && Number.isFinite(Number(v.lat)) && Number.isFinite(Number(v.lng)) ? { chave: achada, lat: Number(v.lat), lng: Number(v.lng), endereco: str(v.endereco), fonte: str(v.fonte) } : null;
+  }
+  function coordDe(i) {
+    if (Number.isFinite(Number(i.lat)) && Number.isFinite(Number(i.lng)) && i.lat !== "" && i.lng !== "") return { chave: normLocal(i.local) || str(i.id), lat: Number(i.lat), lng: Number(i.lng), endereco: str(i.local), fonte: "registro da ida" };
+    return buscaLocal(i.local);
+  }
+  function nomesDeLocais() {
+    const s = new Set();
+    for (const e of arr(S.agenda && S.agenda.eventos)) for (const g of [e, ...arr(e.destaques), ...arr(e.dias), ...arr(e.sessoes)]) { const n = str(g.local).replace(/\([^)]*\)/g, "").split(",")[0].trim(); if (n && buscaLocal(n)) s.add(n); }
+    for (const k of Object.keys(S.locais || {})) if (k) s.add(k);
+    return [...s].sort((a, b) => a.localeCompare(b, "pt-BR")).slice(0, 80);
+  }
+  async function reduzirImagemDataUrl(file) {
+    const bmp = await createImageBitmap(file), max = 900, sc = Math.min(1, max / Math.max(bmp.width, bmp.height));
+    const c = document.createElement("canvas"); c.width = Math.max(1, Math.round(bmp.width * sc)); c.height = Math.max(1, Math.round(bmp.height * sc));
+    c.getContext("2d").drawImage(bmp, 0, 0, c.width, c.height);
+    return c.toDataURL("image/jpeg", 0.72);
+  }
+  async function reduzirImagem(file) {
+    try {
+      const bmp = await createImageBitmap(file), max = 1600, sc = Math.min(1, max / Math.max(bmp.width, bmp.height));
+      if (sc === 1 && file.size < 1.2e6) return file;
+      const c = document.createElement("canvas"); c.width = Math.max(1, Math.round(bmp.width * sc)); c.height = Math.max(1, Math.round(bmp.height * sc));
+      c.getContext("2d").drawImage(bmp, 0, 0, c.width, c.height);
+      return await new Promise((r) => c.toBlob((b) => r(b || file), "image/jpeg", 0.82));
+    } catch (e) { return file; }
+  }
+  async function subirFotos(files) {
+    const ids = [];
+    for (const f of Array.from(files || [])) {
+      if (!/^image\//.test(f.type)) continue;
+      if (S.assets && S.modo !== "site") {
+        const r = await S.assets.upload(await reduzirImagem(f));
+        if (r && ehFoto(r.id)) ids.push(r.id);
+      } else {
+        const durl = await reduzirImagemDataUrl(f);
+        if (ehFoto(durl)) ids.push(durl);
+      }
+    }
+    return ids;
+  }
+  function seletorFotos(rot, aoEscolher, attrs) {
+    const inp = h("input", { type: "file", accept: "image/*", multiple: true, hidden: true, "aria-hidden": "true", tabindex: "-1" });
+    inp.addEventListener("change", () => { const fs = Array.from(inp.files || []); inp.value = ""; if (fs.length) aoEscolher(fs); });
+    return h("span", { class: "fo-fotobt" }, inp, h("button", { type: "button", class: "btn", ...(attrs || {}), onclick: () => inp.click() }, rot));
+  }
+  async function adicionarFotosIda(ida, files) {
+    if (!S.podeMarcar || !ida.id) return;
+    S.fotoMsg[ida.id] = "Preparando fotos…"; render();
+    try {
+      const novas = await subirFotos(files);
+      if (!novas.length) { S.fotoMsg[ida.id] = "Nenhuma imagem válida."; render(); return; }
+      const { id, _pend, ...base } = ida;
+      podarLocais();
+      S.idasMod = { ...S.idasMod, [id]: JSON.parse(JSON.stringify({ ...base, fotos: [...fotosDe(ida), ...novas], atualizadoEm: new Date().toISOString() })) };
+      const del = { ...S.idasDel }; delete del[id]; S.idasDel = del;
+      const salvou = persistirEstado();
+      S.fotoMsg[ida.id] = salvou ? `${novas.length} ${novas.length === 1 ? "foto guardada" : "fotos guardadas"}.` : "Espaço local do navegador cheio para salvar mais fotos.";
+    } catch (e) { S.fotoMsg[ida.id] = "Não consegui guardar agora (" + str(e && e.code || e && e.message || "erro") + ")."; }
+    render();
+  }
+  function tirarFotoIda(ida, idFoto) {
+    if (!S.podeMarcar || !ida.id) return;
+    const { id, _pend, ...base } = ida;
+    podarLocais();
+    S.idasMod = { ...S.idasMod, [id]: JSON.parse(JSON.stringify({ ...base, fotos: fotosDe(ida).filter((f) => f !== idFoto), atualizadoEm: new Date().toISOString() })) };
+    persistirEstado();
+    render();
+  }
+  let fotoAberta = null;
+  function abrirFoto(ida, ix) {
+    const fs = fotosDe(ida), d = document.getElementById("dlg-foto");
+    if (!fs.length || !d) return;
+    fotoAberta = { id: ida.id, ix: Math.max(0, Math.min(ix, fs.length - 1)) };
+    desenharFoto();
+    if (!d.open) d.showModal();
+  }
+  function desenharFoto() {
+    const d = document.getElementById("dlg-foto");
+    if (!d) return;
+    const ida = idasTodas().find((i) => i.id === (fotoAberta && fotoAberta.id));
+    if (!ida || !fotosDe(ida).length) { if (d.open) d.close(); return; }
+    const fs = fotosDe(ida), ix = Math.min(fotoAberta.ix, fs.length - 1);
+    d.replaceChildren(h("div", { class: "lt-box" },
+      h("div", { class: "lt-bar" }, h("span", { class: "mono" }, `Foto ${ix + 1} de ${fs.length}`), h("button", { class: "l-btn", type: "button", onclick: () => d.close() }, "Fechar ×")),
+      h("img", { class: "fo-grande", src: fotoUrl(fs[ix]), alt: `Foto de ${str(ida.titulo)}, ${fmtData(ida.data)}` }),
+      h("p", { class: "cred" }, [str(ida.titulo), fmtData(ida.data), str(ida.local)].filter(Boolean).join(" · ")),
+      h("div", { class: "acts" },
+        h("button", { class: "btn", type: "button", disabled: ix === 0, onclick: () => { fotoAberta.ix = ix - 1; desenharFoto(); } }, "← Anterior"),
+        h("button", { class: "btn", type: "button", disabled: ix >= fs.length - 1, onclick: () => { fotoAberta.ix = ix + 1; desenharFoto(); } }, "Próxima →"),
+        S.podeMarcar ? h("button", { class: "btn del", type: "button", onclick: () => { if (confirm("Tirar esta foto do registro?")) { tirarFotoIda(ida, fs[ix]); desenharFoto(); } } }, "Tirar do registro") : null)));
+  }
+  function gradeFotos(ida, max) {
+    const fs = fotosDe(ida);
+    if (!fs.length) return null;
+    return h("div", { class: "fo-fotos" }, fs.slice(0, max || 99).map((f, ix) =>
+      h("button", { type: "button", class: "fo-foto", "aria-label": `Abrir foto ${ix + 1} de ${fs.length}`, onclick: () => abrirFoto(ida, ix) }, h("img", { src: fotoUrl(f), alt: "", loading: "lazy" }))),
+      max && fs.length > max ? h("button", { type: "button", class: "fo-foto mais", onclick: () => abrirFoto(ida, max) }, `+${fs.length - max}`) : null);
+  }
+
+  let leafP = null, mapaAtual = null, edMapa = null;
+  function carregarLeaflet() {
+    if (window.L) return Promise.resolve(window.L);
+    if (leafP) return leafP;
+    leafP = new Promise((res, rej) => {
+      const css = document.createElement("link"); css.rel = "stylesheet"; css.href = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css"; document.head.append(css);
+      const s = document.createElement("script"); s.src = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js";
+      s.onload = () => (window.L ? res(window.L) : rej(new Error("leaflet"))); s.onerror = () => { leafP = null; rej(new Error("leaflet")); };
+      document.head.append(s);
+    });
+    return leafP;
+  }
+  async function montarMapaEditor() {
+    const el = document.getElementById("ed-mapa"), lbl = document.getElementById("ed-mapa-lbl");
+    if (!el || !edit) return;
+    if (edMapa) { try { edMapa.remove(); } catch (e) {} edMapa = null; }
+    let L;
+    try { L = await carregarLeaflet(); } catch (e) { if (lbl) lbl.textContent = "Não consegui carregar o mapa interativo agora."; return; }
+    if (!el.isConnected) return;
+    const tem = Number.isFinite(Number(edit.lat)) && Number.isFinite(Number(edit.lng)) && edit.lat !== "" && edit.lng !== "";
+    const ref = !tem && edit.local ? buscaLocal(edit.local) : null;
+    const centro = tem ? [Number(edit.lat), Number(edit.lng)] : ref ? [ref.lat, ref.lng] : [-22.925, -43.195];
+    const m = L.map(el, { scrollWheelZoom: false }).setView(centro, tem || ref ? 15 : 12);
+    edMapa = m;
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: "&copy; OpenStreetMap" }).addTo(m);
+    let pin = null;
+    const porPin = (lat, lng) => {
+      if (pin) pin.setLatLng([lat, lng]);
+      else pin = L.circleMarker([lat, lng], { radius: 9, color: "#161412", weight: 2, fillColor: "#C2361F", fillOpacity: .9 }).addTo(m);
+    };
+    if (tem || ref) porPin(centro[0], centro[1]);
+    m.on("click", (ev) => {
+      const lat = Number(ev.latlng.lat.toFixed(5)), lng = Number(ev.latlng.lng.toFixed(5));
+      edit.lat = lat; edit.lng = lng;
+      porPin(lat, lng);
+      if (lbl) lbl.textContent = `Ponto marcado: ${lat}, ${lng}`;
+    });
+    setTimeout(() => { try { m.invalidateSize(); } catch (e) {} }, 120);
+  }
+  const corTipo = (t) => (getComputedStyle(document.body).getPropertyValue(`--t-${TIPOS_AG[t] ? t : "outros"}`) || "#9A3B26").trim() || "#9A3B26";
+  async function montarMapa(pontos) {
+    const el = document.getElementById("diario-mapa"), aviso = document.getElementById("diario-mapa-aviso");
+    if (!el) return;
+    if (mapaAtual) { try { mapaAtual.remove(); } catch (e) {} mapaAtual = null; }
+    if (!pontos.length) { el.hidden = true; return; }
+    let L;
+    try { L = await carregarLeaflet(); } catch (e) { el.hidden = true; if (aviso) aviso.textContent = "Não consegui carregar o mapa nesta página. Os locais estão na lista abaixo, com link para o mapa."; return; }
+    const el2 = document.getElementById("diario-mapa");
+    if (el2 !== el || !el.isConnected) return;
+    const mapa = L.map(el, { scrollWheelZoom: false, worldCopyJump: true });
+    mapaAtual = mapa;
+    let ok = 0, falha = 0;
+    const camada = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>' });
+    camada.on("tileload", () => { ok++; }); camada.on("tileerror", () => { falha++; });
+    camada.on("load", () => { if (!ok && falha && aviso) aviso.textContent = "O mapa de fundo não carregou nesta página (bloqueio de imagens externas). Os pontos e a lista abaixo continuam valendo; cada local tem link para o mapa."; });
+    camada.addTo(mapa);
+    const lim = [];
+    for (const p of pontos) {
+      const cont = h("div", { class: "fo-pop" }, h("b", null, p.nome), h("br"), p.idas.length === 1 ? "1 ida" : `${p.idas.length} idas`, h("br"), p.idas.slice(0, 4).map((i) => h("span", null, `${fmtData(i.data)} · ${str(i.titulo).slice(0, 48)}`, h("br"))));
+      L.circleMarker([p.lat, p.lng], { radius: 7 + Math.min(8, p.idas.length * 2), color: "#161412", weight: 2, fillColor: corTipo(p.idas[0].tipo), fillOpacity: .85 }).bindPopup(cont).addTo(mapa);
+      lim.push([p.lat, p.lng]);
+    }
+    if (lim.length === 1) mapa.setView(lim[0], 15); else mapa.fitBounds(lim, { padding: [30, 30], maxZoom: 15 });
+  }
+  function listaLocais(lista) {
+    const por = new Map(), sem = new Map();
+    for (const i of lista) {
+      const nome = str(i.local).split(",")[0].trim();
+      if (!nome) continue;
+      const c = coordDe(i);
+      if (c) { const g = por.get(c.chave) || { ...c, nome, idas: [] }; g.idas.push(i); por.set(c.chave, g); }
+      else { const g = sem.get(nome) || []; g.push(i); sem.set(nome, g); }
+    }
+    return { pontos: [...por.values()].sort((a, b) => b.idas.length - a.idas.length), sem };
+  }
+  const osmLink = (p) => `https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lng}#map=16/${p.lat}/${p.lng}`;
+  function vistaMapa(lista) {
+    const { pontos, sem } = listaLocais(lista);
+    setTimeout(() => montarMapa(pontos), 0);
+    return [
+      pontos.length ? h("div", { id: "diario-mapa", class: "fo-mapa", role: "region", "aria-label": "Mapa dos locais das idas" }) : null,
+      h("p", { class: "ob-nota", id: "diario-mapa-aviso", role: "status" }, pontos.length ? "" : "Nenhum local com coordenadas neste filtro."),
+      pontos.length ? h("ul", { class: "fo-locais" }, pontos.map((p) => h("li", null,
+        h("b", null, p.nome), h("span", null, ` · ${p.idas.length} ${p.idas.length === 1 ? "ida" : "idas"}`),
+        h("small", null, [p.endereco, /aprox/.test(p.fonte) ? "posição aproximada" : ""].filter(Boolean).join(" · ")),
+        h("a", { href: osmLink(p), target: "_blank", rel: "noopener" }, "Abrir no OpenStreetMap")))) : null,
+      sem.size ? h("div", { class: "fo-sem" }, h("h4", { class: "mono" }, "Sem coordenadas ainda"),
+        h("p", { class: "ob-nota" }, "A ponte do Radar acrescenta as coordenadas de novos locais na próxima execução (boletim da noite)."),
+        h("ul", { class: "fo-locais" }, [...sem.entries()].map(([n, is]) => h("li", null, h("b", null, n), h("span", null, ` · ${is.length} ${is.length === 1 ? "ida" : "idas"}`))))) : null,
+    ];
+  }
+  function vistaCalendario(lista) {
+    const porDia = new Map();
+    for (const i of lista) { const d = str(i.data); if (d) (porDia.get(d) || porDia.set(d, []).get(d)).push(i); }
+    if (!/^\d{4}-\d{2}$/.test(str(S.diaMes))) {
+      const cand = lista[0] && /^\d{4}-\d{2}/.test(str(lista[0].data)) ? str(lista[0].data).slice(0, 7) : isoHoje().slice(0, 7);
+      S.diaMes = cand;
+    }
+    const [ano, mes] = S.diaMes.split("-").map(Number);
+    const mudar = (n) => { const d = new Date(ano, mes - 1 + n, 1); S.diaMes = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`; S.diaSel = null; render(); };
+    const primeiro = new Date(ano, mes - 1, 1), nDias = new Date(ano, mes, 0).getDate(), hj = isoHoje();
+    const cel = [];
+    for (let k = 0; k < primeiro.getDay(); k++) cel.push(h("span", { class: "cal-vazio", "aria-hidden": "true" }));
+    for (let d = 1; d <= nDias; d++) {
+      const iso = `${ano}-${String(mes).padStart(2, "0")}-${String(d).padStart(2, "0")}`, is = porDia.get(iso) || [];
+      const rot = `${d} de ${MESES_L[mes - 1]}${is.length ? `: ${is.length} ${is.length === 1 ? "ida" : "idas"}` : ""}`;
+      if (!is.length) cel.push(h("span", { class: "cal-dia" + (iso === hj ? " hoje" : ""), "aria-label": rot }, String(d)));
+      else cel.push(h("button", { type: "button", class: "cal-dia tem" + (S.diaSel === iso ? " sel" : "") + (iso === hj ? " hoje" : ""), "aria-pressed": String(S.diaSel === iso), "aria-label": rot, "data-dia": iso,
+        onclick: () => { S.diaSel = S.diaSel === iso ? null : iso; render(); } }, String(d), h("span", { class: "cal-pts" }, is.slice(0, 4).map((i) => h("i", { style: `background:var(--t-${TIPOS_AG[i.tipo] ? i.tipo : "outros"})` })))));
+    }
+    const doMes = lista.filter((i) => str(i.data).startsWith(S.diaMes));
+    const sel = S.diaSel ? porDia.get(S.diaSel) || [] : [];
+    return [h("div", { class: "cal" },
+      h("div", { class: "cal-nav" },
+        h("button", { type: "button", class: "btn", "aria-label": "Mês anterior", onclick: () => mudar(-1) }, "←"),
+        h("h4", { class: "fo-mes", style: "border:0;margin:0", "aria-live": "polite" }, `${MESES_L[mes - 1]} ${ano}`),
+        h("button", { type: "button", class: "btn", "aria-label": "Próximo mês", onclick: () => mudar(1) }, "→"),
+        h("button", { type: "button", class: "btn", onclick: () => { S.diaMes = hj.slice(0, 7); S.diaSel = null; render(); } }, "Hoje")),
+      h("div", { class: "cal-grade", role: "group", "aria-label": `Calendário de ${MESES_L[mes - 1]} de ${ano}` }, DSEM.map((d) => h("span", { class: "cal-dow mono", "aria-hidden": "true" }, d)), cel),
+      h("p", { class: "ob-nota" }, `${doMes.length} ${doMes.length === 1 ? "ida" : "idas"} neste mês. Toque num dia marcado para ver.`)),
+      sel.length ? h("div", { class: "fomos" }, sel.map(cardIda)) : null];
+  }
+  function vistaNumeros(lista, anoRot) {
+    if (!lista.length) return [h("p", { class: "vazio" }, "Sem idas neste filtro.")];
+    const porTipo = {}, casas = {}, porMes = Array(12).fill(0);
+    for (const i of lista) {
+      porTipo[i.tipo] = (porTipo[i.tipo] || 0) + 1;
+      const k = str(i.local).split(",")[0].trim(); if (k) casas[k] = (casas[k] || 0) + 1;
+      const m = Number(str(i.data).slice(5, 7)); if (m >= 1 && m <= 12) porMes[m - 1]++;
+    }
+    const itens = lista.flatMap((i) => arr(i.itens).filter((x) => x.viu !== false && x.nome).map((x) => ({ ...x, tipo: i.tipo })));
+    const nN = lista.map((i) => Number(i.nota) || 0).filter(Boolean), nI = itens.map((x) => Number(x.nota) || 0).filter(Boolean);
+    const med = (a) => (a.length ? (a.reduce((s, v) => s + v, 0) / a.length).toLocaleString("pt-BR", { maximumFractionDigits: 1 }) : "–");
+    const maxT = Math.max(...Object.values(porTipo)), maxM = Math.max(1, ...porMes), topCasas = Object.entries(casas).sort((a, b) => b[1] - a[1]).slice(0, 8);
+    const fotos = lista.reduce((s, i) => s + fotosDe(i).length, 0);
+    const barra = (rot, n, max, cor) => h("li", null, h("span", null, rot), h("span", { class: "fo-barra", "aria-hidden": "true" }, h("i", { style: `width:${Math.round((n / max) * 100)}%;background:${cor}` })), h("b", null, String(n)));
+    return [h("div", { class: "fo-resumo" },
+      h("div", { class: "fo-tile big" }, h("b", null, String(lista.length)), h("span", null, `${lista.length === 1 ? "ida" : "idas"} ${anoRot}`)),
+      h("div", { class: "fo-tile" }, h("b", null, String(itens.length)), h("span", null, "itens vistos")),
+      h("div", { class: "fo-tile" }, h("b", null, med(nN)), h("span", null, "nota média das noites")),
+      h("div", { class: "fo-tile" }, h("b", null, med(nI)), h("span", null, "nota média dos itens")),
+      h("div", { class: "fo-tile" }, h("b", null, String(Object.keys(casas).length)), h("span", null, "casas diferentes")),
+      h("div", { class: "fo-tile" }, h("b", null, String(fotos)), h("span", null, "fotos"))),
+      h("div", { class: "fo-num-cols" },
+        h("div", null, h("h4", { class: "mono" }, "Por tipo"), h("ul", { class: "fo-barras" }, Object.entries(porTipo).sort((a, b) => b[1] - a[1]).map(([t, n]) => barra(TIPOS_AG[t] || "Outros", n, maxT, `var(--t-${TIPOS_AG[t] ? t : "outros"})`)))),
+        h("div", null, h("h4", { class: "mono" }, "Casas mais frequentadas"), h("ul", { class: "fo-barras" }, topCasas.map(([k, n]) => barra(k, n, topCasas[0][1], "var(--sec-f)")))),
+        h("div", null, h("h4", { class: "mono" }, "Por mês"), h("ul", { class: "fo-barras" }, porMes.map((n, k) => (n ? barra(MESES_L[k], n, maxM, "var(--sec-f)") : null)))))];
+  }
+  function vistaFotos(lista) {
+    const todas = lista.filter((i) => fotosDe(i).length);
+    if (!todas.length) return [h("p", { class: "vazio" }, "Nenhuma foto ainda. Use “Adicionar fotos” numa ida, na lista.")];
+    return todas.map((i) => h("section", { class: "fo-gal" }, h("h4", { class: "fo-mes" }, `${str(i.titulo)} · ${fmtData(i.data)}`), gradeFotos(i)));
+  }
+
+  // ---------- Agenda: "Mandar um evento" (salvo em estado.json -> ponte_radar.py cria o cartão sem marcar quero/ida) ----------
+  const hashLink = (u) => { let a = 2166136261, b = 5381; for (const ch of u) { const c = ch.charCodeAt(0); a = Math.imul(a ^ c, 16777619) >>> 0; b = (Math.imul(b, 33) ^ c) >>> 0; } return a.toString(16).padStart(8, "0") + b.toString(16).padStart(8, "0"); };
+  function normLinkPedido(u) {
+    try {
+      const x = new URL(str(u).trim());
+      if (x.protocol !== "https:") return null;
+      for (const k of [...x.searchParams.keys()]) if (/^(utm_|fbclid$|gclid$|igshid$)/i.test(k)) x.searchParams.delete(k);
+      return x.origin.toLowerCase() + x.pathname.replace(/\/+$/, "") + x.search;
+    } catch (e) { return null; }
+  }
+  function pedidosTodos() {
+    const mapa = new Map();
+    for (const p of arr(S.agenda && S.agenda.pedidos)) if (p && p.id) mapa.set(p.id, p);
+    for (const p of arr(S.agPedidos)) if (p && p.id && !mapa.has(p.id)) mapa.set(p.id, p);
+    return [...mapa.values()].sort((a, b) => str(b.pedido_em).localeCompare(str(a.pedido_em))).slice(0, 12);
+  }
+  async function enviarPedidoEvento() {
+    const f = S.pedForm;
+    if (S.pedBusy) return;
+    const url = str(f.url).trim(), norm = normLinkPedido(url);
+    if (!url || !norm || url.length > 1500) { S.pedMsg = "Cole um link que comece com https://"; render(); document.getElementById("ped-url")?.focus(); return; }
+    S.pedBusy = true; S.pedMsg = "Enviando…"; render();
+    try {
+      const id = `ap-${hashLink(norm)}`;
+      if (pedidosTodos().some((p) => p.id === id)) {
+        S.pedMsg = "Este link já foi enviado; veja o estado na lista abaixo.";
+      } else {
+        const doc = { id, url, estado: "pedido", pedido_em: new Date().toISOString() };
+        if (/^\d{4}-\d{2}-\d{2}$/.test(str(f.data))) doc.data_sugerida = f.data;
+        if (str(f.comentario).trim()) doc.comentario = str(f.comentario).trim().slice(0, 500);
+        if (S.db) {
+          const ref = S.db.doc(`agenda_pedidos/${id}`);
+          if (!(await ref.get()).exists) await ref.set(doc);
+        } else {
+          S.agPedidos = [doc, ...arr(S.agPedidos)];
+          persistirEstado();
+        }
+        S.pedForm = { url: "", data: "", comentario: "" };
+        S.pedMsg = "Enviado. A ponte do Radar lê o link e cria o cartão na agenda (sem marcar 'quero' nem registrar ida).";
+      }
+    } catch (e) { S.pedMsg = "Não consegui enviar agora. Tente de novo em instantes."; }
+    S.pedBusy = false; render();
+  }
+  const ROT_PED = { pedido: "em processamento", feito: "feito", "nao-deu": "não deu" };
+  function verNaAgenda(evId) {
+    const ev = arr(S.agenda && S.agenda.eventos).find((e) => e.id === evId);
+    S.agQ = ev ? str(ev.titulo) : str(evId); S.agDispOpen = false; render();
+    document.getElementById("ag-q")?.scrollIntoView({ block: "center" });
+  }
+  function blocoPedidoEvento() {
+    const f = S.pedForm, lig = (el, k) => { el.addEventListener("input", () => { f[k] = el.value; }); return el; };
+    const campoEs = (rot, inp) => h("label", { class: "es-campo" }, h("span", { class: "mono" }, rot), inp);
+    const iU = lig(h("input", { id: "ped-url", type: "url", inputmode: "url", required: "", placeholder: "https://…", autocomplete: "off", value: f.url }), "url");
+    const iD = lig(h("input", { id: "ped-data", type: "date", value: f.data }), "data");
+    const iC = lig(h("input", { id: "ped-com", type: "text", maxlength: "500", placeholder: "convite, quero ir…", value: f.comentario }), "comentario");
+    const pedidos = pedidosTodos();
+    return h("div", { class: "ag-pedir", id: "ag-pedir" },
+      h("h3", null, "mandar um evento"),
+      h("p", null, "Cole o link de um show, filme, exposição, concerto ou peça. A ponte lê a página e cria o cartão na agenda, sem marcar “quero ir” nem registrar ida."),
+      h("form", { class: "es-form", novalidate: true, onsubmit: (e) => { e.preventDefault(); enviarPedidoEvento(); } },
+        campoEs("Link (https)", iU), campoEs("Data (opcional)", iD), campoEs("Comentário (opcional)", iC),
+        h("div", { class: "acts", style: "grid-column:1/-1" }, h("button", { class: "btn pri", type: "submit", disabled: S.pedBusy ? "" : null }, "Mandar"), h("span", { class: "ob-nota", role: "status" }, S.pedMsg))),
+      pedidos.length ? h("ul", { class: "ped-lista", "aria-label": "Eventos mandados" }, pedidos.map((p) => {
+        const est = ROT_PED[p.estado] ? p.estado : "pedido";
+        let host = str(p.url); try { const x = new URL(p.url); host = x.hostname.replace(/^www\./, "") + (x.pathname.length > 1 ? x.pathname.slice(0, 40) : ""); } catch (e) {}
+        return h("li", { class: "ped-" + est },
+          h("span", { class: "pill" }, ROT_PED[est]),
+          safeUrl(p.url) ? h("a", { href: safeUrl(p.url), target: "_blank", rel: "noopener" }, host) : h("span", null, host),
+          p.comentario ? h("small", null, str(p.comentario)) : null,
+          est === "feito" ? h("small", null, p.evento_id ? h("button", { type: "button", class: "ag-tog", onclick: () => verNaAgenda(str(p.evento_id)) }, "Ver o cartão na agenda") : "No radar.", p.fonte_usada ? ` · fonte: ${str(p.fonte_usada)}` : "") : null,
+          est === "nao-deu" ? h("small", null, `Motivo: ${str(p.motivo) || "não informado"}`) : null);
+      })) : null);
+  }
+
+  function tituloDeUrl(u) {
+    try {
+      const x = new URL(u);
+      const segs = x.pathname.split("/").filter(Boolean);
+      const ult = (segs.pop() || "").replace(/[-_]+/g, " ").replace(/\.[a-z0-9]+$/i, "").trim();
+      if (ult && !/^\d+$/.test(ult) && ult.length >= 3) return ult.charAt(0).toUpperCase() + ult.slice(1);
+      return x.hostname.replace(/^www\./, "");
+    } catch (e) { return ""; }
+  }
+  function abrirLinkNoDiario() {
+    const url = str(S.diaLink).trim(), norm = normLinkPedido(url);
+    if (!url || !norm || url.length > 1500) {
+      S.diaLinkMsg = "Cole um link que comece com https://";
+      render();
+      document.getElementById("dia-link")?.focus();
+      return;
+    }
+    S.diaLinkMsg = "";
+    const nova = { ...idaEmBranco(), link: url, titulo: tituloDeUrl(url) };
+    S.diaLink = "";
+    abrirEditor(nova, "nova");
+  }
+  async function mandarLinkParaAgenda() {
+    const url = str(S.diaLink).trim();
+    S.pedForm = { ...S.pedForm, url };
+    await enviarPedidoEvento();
+    if (!S.pedMsg.startsWith("Cole")) {
+      S.diaLink = "";
+      S.diaLinkMsg = S.pedMsg;
+    } else {
+      S.diaLinkMsg = S.pedMsg;
+    }
+    render();
+  }
+
+  const VISTAS_DIA = [["lista", "Lista"], ["calendario", "Calendário"], ["mapa", "Mapa"], ["fotos", "Fotos"], ["numeros", "Números"]];
+  // The diary tab: styled journal with link-based intake (past or upcoming), map pinning, photos, calendar & stats.
+  function blocoDiario() {
+    if (!S.loaded.agenda) {
+      garantirAgenda();
+      return [estado("abrindo o diário", "Carregando seus registros de idas, fotos e mapa de locais.")];
+    }
     const todas = idasTodas();
     const anos = [...new Set(todas.map((i) => str(i.data).slice(0, 4)).filter(Boolean))].sort().reverse();
     const f = S.fIda;
@@ -4764,49 +5314,75 @@ dialog.texto.convite-dlg {
     const lista = doAno.filter((i) => f.tipo === "todos" || i.tipo === f.tipo);
     const chip = (on, txt, fn, tc) => h("button", { class: "chip" + (tc ? " ag-tc" : ""), type: "button", "aria-pressed": String(on), style: tc ? `--tc:var(--t-${tc});--tcl:var(--tl-${tc})` : null, onclick: () => { fn(); render(); } }, txt);
     const tiposPres = [...new Set(doAno.map((i) => i.tipo))];
-    // Summary, as in the Radar's "Fomos" page.
-    const vistos = lista.flatMap((i) => arr(i.itens).filter((x) => x.viu !== false).map((x) => ({ ...x, tipo: i.tipo })));
-    const porCat = {}; for (const x of vistos) { const r = ITEM_ROT[x.tipo] || "Outros"; porCat[r] = (porCat[r] || 0) + 1; }
-    const casas = {}; for (const i of lista) { const k = str(i.local).split(",")[0].trim(); if (k) casas[k] = (casas[k] || 0) + 1; }
-    const topCasas = Object.entries(casas).sort((a, b) => b[1] - a[1]).slice(0, 3);
-    const rep = {}; for (const i of todas) for (const x of arr(i.itens)) if (x.viu !== false && x.nome) { const k = nrm(x.nome); (rep[k] = rep[k] || { nome: str(x.nome), n: 0 }).n++; }
-    const repetidos = Object.values(rep).filter((r) => r.n > 1).sort((a, b) => b.n - a.n).slice(0, 8);
-    const melhores = vistos.filter((x) => Number(x.nota) >= 5).map((x) => str(x.nome)).slice(0, 6);
-    const notas = lista.map((i) => Number(i.nota) || 0).filter(Boolean);
-    const media = notas.length ? (notas.reduce((a, b) => a + b, 0) / notas.length).toLocaleString("pt-BR", { maximumFractionDigits: 1 }) : null;
-    const resumo = lista.length ? h("div", { class: "fo-resumo" },
-      h("div", { class: "fo-tile big" }, h("b", null, String(lista.length)), h("span", null, lista.length === 1 ? "saída" : "saídas")),
-      Object.entries(porCat).map(([k, n]) => h("div", { class: "fo-tile" }, h("b", null, String(n)), h("span", null, k.toLowerCase()))),
-      media ? h("div", { class: "fo-tile" }, h("b", null, media), h("span", null, "nota média das noites")) : null,
-      topCasas.length ? h("div", { class: "fo-tile wide" }, h("span", { class: "ag-lbl" }, "Casas que mais apareceram"), h("p", null, topCasas.map(([k, n]) => `${k} (${n})`).join(" · "))) : null,
-      melhores.length ? h("div", { class: "fo-tile wide" }, h("span", { class: "ag-lbl" }, "Nota 5"), h("p", null, melhores.join(" · "))) : null,
-      repetidos.length ? h("div", { class: "fo-tile wide" }, h("span", { class: "ag-lbl" }, "Vistos mais de uma vez (desde o início)"), h("p", null, repetidos.map((r) => `${r.nome} (${r.n}×)`).join(" · "))) : null) : null;
-    const corpo = [];
-    let mes = "", grupo = null;
-    for (const i of lista) {
-      const dt = agD(i.data), m = dt ? `${MESES_L[dt.getMonth()]} ${dt.getFullYear()}` : "sem data";
-      if (m !== mes) { mes = m; corpo.push(h("h4", { class: "fo-mes" }, m)); grupo = h("div", { class: "fomos" }); corpo.push(grupo); }
-      grupo.append(cardIda(i));
+    const vista = VISTAS_DIA.some((v) => v[0] === S.diaVista) ? S.diaVista : "lista";
+    const locaisN = new Set(lista.map((i) => coordDe(i)).filter(Boolean).map((c) => c.chave)).size;
+    const casasSet = new Set(lista.map((i) => str(i.local).split(",")[0].trim()).filter(Boolean));
+    const notasL = lista.map((i) => Number(i.nota) || 0).filter(Boolean);
+    const mediaN = notasL.length ? (notasL.reduce((a, b) => a + b, 0) / notasL.length).toLocaleString("pt-BR", { maximumFractionDigits: 1 }) : "–";
+    const fotosN = lista.reduce((s, i) => s + fotosDe(i).length, 0);
+
+    let corpo = [];
+    if (vista === "lista") {
+      let mes = "", grupo = null;
+      for (const i of lista) {
+        const dt = agD(i.data), m = dt ? `${MESES_L[dt.getMonth()]} ${dt.getFullYear()}` : "sem data";
+        if (m !== mes) { mes = m; corpo.push(h("h4", { class: "fo-mes" }, m)); grupo = h("div", { class: "fomos" }); corpo.push(grupo); }
+        grupo.append(cardIda(i));
+      }
+      if (!corpo.length) corpo = [h("p", { class: "vazio" }, "Nada registrado ainda. Marque “Fui” num evento da agenda, cole um link acima ou clique em “Registrar uma ida”.")];
+    } else if (vista === "calendario") {
+      corpo = vistaCalendario(lista);
+    } else if (vista === "mapa") {
+      corpo = vistaMapa(lista);
+    } else if (vista === "fotos") {
+      corpo = vistaFotos(lista);
+    } else {
+      corpo = vistaNumeros(lista, f.ano === "tudo" ? "desde o início" : `em ${f.ano}`);
     }
-    return h("section", { class: "wrap secao", id: "ag-fomos" },
-      h("div", { class: "sec-head" }, h("span", { class: "num", "aria-hidden": "true" }, todas.length), h("h3", null, "fomos"),
-        h("p", null, "O diário do que vocês foram ver, com notas por banda, filme ou obra. Notas altas viram pauta na revista e prioridade no radar.")),
-      h("div", { class: "fo-bar" }, h("div", { class: "fo-top" },
-        h("button", { type: "button", class: "btn pri", id: "ag-nova-ida", "data-ida-op": "nova", disabled: !S.podeMarcar, onclick: () => abrirEditor(idaEmBranco(), "nova") }, "Registrar uma ida"),
-        !S.podeMarcar ? h("span", { class: "dica mono", style: "color:var(--muted)" }, "Entre no claude.ai para registrar") : null),
-      todas.length ? h("div", { class: "fo-filtros" },
-        h("div", { class: "ag-frow" }, h("span", { class: "mono" }, "Ano"),
-          h("div", { class: "ag-filtros", role: "group", "aria-label": "Ano" }, anos.map((a) => chip(f.ano === a, a, () => { f.ano = a; })), chip(f.ano === "tudo", "Tudo", () => { f.ano = "tudo"; }))),
-        h("div", { class: "ag-frow" }, h("span", { class: "mono" }, "O quê"),
-          h("div", { class: "ag-filtros", role: "group", "aria-label": "Tipo de ida" }, chip(f.tipo === "todos", "Tudo", () => { f.tipo = "todos"; }),
-            Object.entries(TIPOS_AG).filter(([k]) => tiposPres.includes(k)).map(([k, t]) => chip(f.tipo === k, t, () => { f.tipo = k; }, k))))) : null),
-      resumo,
-      corpo.length ? corpo : h("p", { class: "vazio" }, "Nada registrado ainda. Toque em “Fui” num evento da agenda, responda “Vocês foram?” quando aparecer, ou use “Registrar uma ida”."));
+
+    const inpLink = h("input", { id: "dia-link", type: "url", inputmode: "url", placeholder: "https://… (link de um show, exposição, filme ou peça)", autocomplete: "off", value: S.diaLink,
+      oninput: (e) => { S.diaLink = e.target.value; } });
+    const entradaLink = h("div", { class: "dia-entrada" },
+      h("h3", null, "registrar ou guardar a partir de um link"),
+      h("p", null, "Cole o link de um evento para abrir o registro no diário (se você já foi) ou enviá-lo para a agenda (se ainda vai acontecer)."),
+      h("form", { class: "dia-entrada-row", novalidate: true, onsubmit: (e) => { e.preventDefault(); abrirLinkNoDiario(); } },
+        inpLink,
+        h("button", { type: "submit", class: "btn pri", disabled: !S.podeMarcar }, "Já fui · abrir registro"),
+        h("button", { type: "button", class: "btn", disabled: S.pedBusy ? "" : null, onclick: mandarLinkParaAgenda }, "Por vir · mandar p/ agenda")),
+      S.diaLinkMsg ? h("p", { class: "ob-nota", role: "status" }, S.diaLinkMsg) : null);
+
+    return [h("section", { class: "wrap dia-page", id: "diario" },
+      h("header", { class: "dia-hero" },
+        h("div", null,
+          h("div", { class: "kicker mono" }, "Diário · Caderno de campo"),
+          h("h2", null, "diário das idas"),
+          h("p", { class: "lede" }, "Onde ficam seus shows, filmes, concertos e exposições: notas por artista ou obra, impressões da noite, fotos e os lugares marcados no mapa."),
+          h("div", { class: "fo-top" },
+            h("button", { type: "button", class: "btn pri", id: "ag-nova-ida", "data-ida-op": "nova", disabled: !S.podeMarcar, onclick: () => abrirEditor(idaEmBranco(), "nova") }, "Registrar uma ida"),
+            h("button", { type: "button", class: "btn", onclick: () => trocarAba("agenda") }, "Ir para a agenda"),
+            !S.podeMarcar ? h("span", { class: "dica mono", style: "color:var(--muted)" }, "Conecte ou entre para registrar") : null)),
+        h("div", { class: "dia-kpis" },
+          h("div", { class: "dia-kpi" }, h("b", null, String(lista.length)), h("span", null, lista.length === 1 ? "ida registrada" : "idas registradas")),
+          h("div", { class: "dia-kpi" }, h("b", null, String(casasSet.size)), h("span", null, "casas e espaços")),
+          h("div", { class: "dia-kpi" }, h("b", null, mediaN), h("span", null, "nota média das noites")),
+          h("div", { class: "dia-kpi" }, h("b", null, String(fotosN)), h("span", null, fotosN === 1 ? "foto guardada" : "fotos guardadas")))),
+      entradaLink,
+      blocoPendentes(),
+      h("div", { class: "fo-bar" },
+        h("div", { class: "fo-filtros" },
+          h("div", { class: "ag-frow" }, h("span", { class: "mono" }, "Ver"),
+            h("div", { class: "ag-filtros", role: "group", "aria-label": "Vista do diário" }, VISTAS_DIA.map(([k, t]) => chip(vista === k, k === "mapa" ? `${t} (${locaisN})` : t, () => { S.diaVista = k; })))),
+          todas.length ? h("div", { class: "ag-frow" }, h("span", { class: "mono" }, "Ano"),
+            h("div", { class: "ag-filtros", role: "group", "aria-label": "Ano" }, anos.map((a) => chip(f.ano === a, a, () => { f.ano = a; S.diaMes = null; S.diaSel = null; })), chip(f.ano === "tudo", "Tudo", () => { f.ano = "tudo"; S.diaMes = null; S.diaSel = null; }))) : null,
+          todas.length ? h("div", { class: "ag-frow" }, h("span", { class: "mono" }, "O quê"),
+            h("div", { class: "ag-filtros", role: "group", "aria-label": "Tipo de ida" }, chip(f.tipo === "todos", "Tudo", () => { f.tipo = "todos"; S.diaMes = null; S.diaSel = null; }),
+              Object.entries(TIPOS_AG).filter(([k]) => tiposPres.includes(k)).map(([k, t]) => chip(f.tipo === k, t, () => { f.tipo = k; S.diaMes = null; S.diaSel = null; }, k)))) : null)),
+      ...corpo)];
   }
   function cardIda(i) {
-    const tipo = TIPOS_AG[i.tipo] ? i.tipo : "outros", dt = agD(i.data), nota = Number(i.nota) || 0;
+    const tipo = TIPOS_AG[i.tipo] ? i.tipo : "outros", dt = agD(i.data), nota = Number(i.nota) || 0, coord = coordDe(i);
     return h("article", { class: "ida", style: `--tc:var(--t-${tipo});--tcl:var(--tl-${tipo})` },
-      h("div", { class: "dia" }, h("b", null, dt ? String(dt.getDate()) : "?"), h("span", null, dt ? DSEM[dt.getDay()] : "")),
+      h("div", { class: "dia" }, h("b", null, dt ? String(dt.getDate()) : "?"), h("span", null, dt ? DSEM[dt.getDay()] : ""), dt ? h("em", null, MESES[dt.getMonth()]) : null),
       h("div", { class: "ida-c" },
         h("h4", null, str(i.titulo || i.evento), i._pend ? tagSinc() : null),
         h("p", { class: "cred" }, [i.evento && i.evento !== i.titulo ? i.evento : null, [i.local, i.bairro].map(str).filter(Boolean).join(", "), i.hora, TIPOS_AG[tipo]].map(str).filter(Boolean).join(" · ")),
@@ -4816,8 +5392,12 @@ dialog.texto.convite-dlg {
           x.obs ? h("span", { class: "ob" }, str(x.obs)) : null, x.viu === false ? null : linkRevista(x.nome)))) : null,
         i.com ? h("p", { class: "cred" }, `Com ${str(i.com).replace(/^com\s+/i, "")}`) : null,
         i.comentario ? h("p", { class: "com" }, str(i.comentario)) : null,
+        gradeFotos(i, 6),
         h("div", { class: "acts" }, safeUrl(i.link) ? h("a", { href: safeUrl(i.link), target: "_blank", rel: "noopener" }, "Link") : null,
-          h("button", { type: "button", class: "btn", "data-ida-op": `ida:${i.id}`, onclick: () => abrirEditor(i, `ida:${i.id}`) }, "Ver e editar"))));
+          coord ? h("button", { type: "button", class: "btn", onclick: () => { S.diaVista = "mapa"; render(); setTimeout(() => document.getElementById("diario-mapa")?.scrollIntoView({ behavior: "smooth", block: "center" }), 80); } }, "📍 Ver no mapa") : null,
+          S.podeMarcar ? seletorFotos("Adicionar fotos", (fs) => adicionarFotosIda(i, fs), { "data-ida-fotos": i.id }) : null,
+          h("button", { type: "button", class: "btn", "data-ida-op": `ida:${i.id}`, onclick: () => abrirEditor(i, `ida:${i.id}`) }, "Ver e editar")),
+        S.fotoMsg[i.id] ? h("p", { class: "ob-nota", role: "status" }, S.fotoMsg[i.id]) : null));
   }
 
   // "O que o radar entende dos seus gostos": the radar's profile, its sources and the owner's notes.
@@ -5070,7 +5650,7 @@ dialog.texto.convite-dlg {
     const foco = guardarFoco();
     // The agenda's search box and comment boxes are rebuilt too: keep the caret where it was.
     const ae = document.activeElement;
-    const caret = ae && /^ag-/.test(ae.id || "") && /^(INPUT|TEXTAREA)$/.test(ae.tagName) ? { id: ae.id, a: ae.selectionStart, b: ae.selectionEnd } : null;
+    const caret = ae && /^(ag-|ped-|dia-link)/.test(ae.id || "") && /^(INPUT|TEXTAREA)$/.test(ae.tagName) ? { id: ae.id, a: ae.selectionStart, b: ae.selectionEnd } : null;
     renderTudo();
     restaurarFoco(foco);
     const alvo = caret && document.getElementById(caret.id);
@@ -5131,9 +5711,9 @@ dialog.texto.convite-dlg {
       document.getElementById("edsel-wrap").hidden = true;
       const s = semanaAtual();
       const dd = diaAtual();
-      document.getElementById("edline").textContent = S.aba === "hoje" && dd ? `Boletim de ${rotuloBoletim(dd)}` : S.aba === "melhores" ? "Melhores do Ano · 2026" : S.aba === "agenda" ? "Agenda do Rio" : S.aba === "arquivo" ? "Arquivo"
+      document.getElementById("edline").textContent = S.aba === "hoje" && dd ? `Boletim de ${rotuloBoletim(dd)}` : S.aba === "melhores" ? "Melhores do Ano · 2026" : S.aba === "agenda" ? "Agenda do Rio" : S.aba === "diario" ? "Diário das idas" : S.aba === "arquivo" ? "Arquivo"
         : (S.aba === "noticias" || S.aba === "temas") && s ? `Semana de ${fmtPeriodo(s.inicio, s.fim)}` : "Edição do mês";
-      const partes = S.aba === "hoje" ? blocoHoje() : S.aba === "melhores" ? blocoMelhores() : S.aba === "agenda" ? blocoAgenda() : S.aba === "arquivo" ? blocoArquivo() : S.aba === "noticias" ? blocoNoticias() : S.aba === "temas" ? blocoTemas()
+      const partes = S.aba === "hoje" ? blocoHoje() : S.aba === "melhores" ? blocoMelhores() : S.aba === "agenda" ? blocoAgenda() : S.aba === "diario" ? blocoDiario() : S.aba === "arquivo" ? blocoArquivo() : S.aba === "noticias" ? blocoNoticias() : S.aba === "temas" ? blocoTemas()
         : S.aba === "filmes" ? blocoRevista(REVISTAS.cinema, () => blocoCultura(["filme", "serie"], "filmes e séries", "Poucos e curtos, para caber na semana.", ["Quero ver", "Vi"]))
         : blocoRevista(REVISTAS.livros, () => blocoCultura(["livro"], "livros", "Livros curtos, de ficção e não ficção.", ["Quero ler", "Li"]));
       main.append(...partes.filter(Boolean));
@@ -5276,22 +5856,24 @@ dialog.texto.convite-dlg {
     const [noticias_salvas, noticias_salvas_em] = mesclarComCarimbo(objOu(L.noticias_salvas), objOu(R.noticias_salvas), objOu(L.noticias_salvas_em), objOu(R.noticias_salvas_em));
     const porId = (l) => Object.fromEntries(arr(l).filter((n) => n && n.id).map((n) => [n.id, n]));
     const notas = mesclarPorData(porId(L.notas_novas), porId(R.notas_novas), (n) => n.em);
+    const pedidos = mesclarPorData(porId(L.pedidos_eventos), porId(R.pedidos_eventos), (p) => p.processado_em || p.pedido_em);
     return {
       marcas, marcas_em, noticias_salvas, noticias_salvas_em,
       comentarios: mesclarPorData(objOu(L.comentarios), objOu(R.comentarios), (c) => c && c.em),
       idas_mod: mesclarPorData(objOu(L.idas_mod), objOu(R.idas_mod), (i) => i && (i.atualizadoEm || i.criadoEm)),
       idas_del: mesclarPorData(objOu(L.idas_del), objOu(R.idas_del), (t) => t),
       notas_novas: Object.values(notas).sort((a, b) => str(a.em).localeCompare(str(b.em))),
+      pedidos_eventos: Object.values(pedidos).sort((a, b) => str(b.pedido_em).localeCompare(str(a.pedido_em))).slice(0, 30),
     };
   }
   const estadoLocal = () => ({ marcas: S.marcas, marcas_em: S.marcasEm, comentarios: S.comentarios, idas_mod: S.idasMod, idas_del: S.idasDel,
-    notas_novas: S.notasNovas, noticias_salvas: S.noticiasSalvas, noticias_salvas_em: S.salvasEm });
+    notas_novas: S.notasNovas, pedidos_eventos: S.agPedidos, noticias_salvas: S.noticiasSalvas, noticias_salvas_em: S.salvasEm });
   function aplicarEstado(e) {
     S.marcas = e.marcas; S.marcasEm = e.marcas_em; S.comentarios = e.comentarios; S.idasMod = e.idas_mod; S.idasDel = e.idas_del;
-    S.notasNovas = e.notas_novas; S.noticiasSalvas = e.noticias_salvas; S.salvasEm = e.noticias_salvas_em;
+    S.notasNovas = e.notas_novas; S.agPedidos = arr(e.pedidos_eventos); S.noticiasSalvas = e.noticias_salvas; S.salvasEm = e.noticias_salvas_em;
     try {
       for (const [k, v] of [["fo-marcas", S.marcas], ["fo-marcas-em", S.marcasEm], ["fo-comentarios", S.comentarios], ["fo-idas-mod", S.idasMod],
-        ["fo-idas-del", S.idasDel], ["fo-notas-novas", S.notasNovas], ["faixa_noticias_salvas", S.noticiasSalvas], ["faixa_noticias_salvas_em", S.salvasEm]])
+        ["fo-idas-del", S.idasDel], ["fo-notas-novas", S.notasNovas], ["fo-ag-pedidos", S.agPedidos], ["faixa_noticias_salvas", S.noticiasSalvas], ["faixa_noticias_salvas_em", S.salvasEm]])
         localStorage.setItem(k, JSON.stringify(v));
     } catch (e) {}
   }
@@ -5414,7 +5996,7 @@ dialog.texto.convite-dlg {
   // The whole estado doc is written each time, so marks, comments, visits and notes never overwrite each other.
   function gravarEstado() {
     gravando = gravando.then(() => S.db.doc(`data/users/${S.uid}/estado`).set({ marcas: S.marcas, marcas_em: S.marcasEm, comentarios: S.comentarios,
-      idas_mod: S.idasMod, idas_del: S.idasDel, notas_novas: S.notasNovas, atualizado: new Date().toISOString() }))
+      idas_mod: S.idasMod, idas_del: S.idasDel, notas_novas: S.notasNovas, pedidos_eventos: S.agPedidos, atualizado: new Date().toISOString() }))
       .catch((e) => { if (e && e.code === "invalid_argument") { S.podeMarcar = false; render(); } });
   }
 
@@ -5438,7 +6020,7 @@ dialog.texto.convite-dlg {
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && dlg.open) { e.preventDefault(); fecharLeitura(); } });
   let colsAgora = nColsAgenda();
   window.addEventListener("resize", () => { const n = nColsAgenda(); if (n !== colsAgora) { colsAgora = n; if (S.aba === "agenda") render(); } });
-  window.addEventListener("hashchange", () => { let k = location.hash.slice(1); if (k === "temas") k = "noticias"; if (k !== S.aba && ABAS.some(([a]) => a === k)) { if (S.aberto) fecharLeitura(); trocarAba(k); } });
+  window.addEventListener("hashchange", () => { let k = location.hash.slice(1); if (k.startsWith("convite=")) { checarDeepLinkConvite(); return; } if (k === "temas") k = "noticias"; if (k !== S.aba && ABAS.some(([a]) => a === k)) { if (S.aberto) fecharLeitura(); trocarAba(k); } });
   document.getElementById("dock-fechar").addEventListener("click", () => {
     tocando.url = null;
     playlistSeq.ativa = false;
@@ -5576,6 +6158,21 @@ dialog.texto.convite-dlg {
       S.melhores = dados;
       if (S.aba === "melhores") render();
     }
+  }
+
+  async function garantirAgenda() {
+    if (S.modo !== "site" || S._agendaHydrated) return;
+    const ag = await _dedupFetchJson("agenda", `data/agenda.json?v=${_verQuery()}`);
+    if (!ag || typeof ag !== "object" || S._agendaHydrated) return;
+    S.agenda = ag.atual || null;
+    S.locais = ag.locais || {};
+    S.agArtistas = (ag.artistas && ag.artistas.mapa) || {};
+    S.agArtistasYT = (ag.artistas && ag.artistas.youtube) || {};
+    S.loaded.agenda = true;
+    S._agendaHydrated = true;
+    indices = null;
+    render();
+    checarDeepLinkConvite();
   }
 
   function abrirPainelMelhor(it) {
@@ -5806,11 +6403,12 @@ dialog.texto.convite-dlg {
   function garantirAbaAtiva() {
     if (S.modo !== "site") return Promise.resolve();
     if (S.aba === "hoje") return garantirDia();
-    if (S.aba === "noticias" || S.aba === "temas") return garantirSemana();
+    if (S.aba === "noticias" || S.aba === "temas") return Promise.all([garantirSemana(), garantirAgenda()]);
     if (S.aba === "musica") return S.filtro === "fila" ? Promise.all([garantirCultura("musica"), garantirFila()]) : garantirCultura("musica");
     if (S.aba === "filmes") return garantirCultura("cinema");
     if (S.aba === "livros") return garantirCultura("livros");
     if (S.aba === "melhores") return garantirMelhores();
+    if (S.aba === "agenda" || S.aba === "diario") return garantirAgenda();
     if (S.aba === "arquivo") return garantirArquivoIndex();
     return Promise.resolve();
   }
@@ -5821,7 +6419,7 @@ dialog.texto.convite-dlg {
       try { S.comentarios = JSON.parse(localStorage.getItem("fo-comentarios") || "{}") || {}; } catch (e) { S.comentarios = {}; }
       try { S.marcasEm = JSON.parse(localStorage.getItem("fo-marcas-em") || "{}") || {}; } catch (e) { S.marcasEm = {}; }
       const lerLS = (k, vazio) => { try { const v = JSON.parse(localStorage.getItem(k) || "null"); return v && typeof v === "object" && Array.isArray(v) === Array.isArray(vazio) ? v : vazio; } catch (e) { return vazio; } };
-      S.idasMod = lerLS("fo-idas-mod", {}); S.idasDel = lerLS("fo-idas-del", {}); S.notasNovas = lerLS("fo-notas-novas", []);
+      S.idasMod = lerLS("fo-idas-mod", {}); S.idasDel = lerLS("fo-idas-del", {}); S.notasNovas = lerLS("fo-notas-novas", []); S.agPedidos = lerLS("fo-ag-pedidos", []);
       try { S.marcas = JSON.parse(localStorage.getItem("fo-marcas") || "{}") || {}; } catch (e) { S.marcas = {}; }
       S.modo = "site";
       S.podeMarcar = true;
@@ -5837,9 +6435,11 @@ dialog.texto.convite-dlg {
       S.dias = lista(b.dias).sort((a, c) => chaveDia(c).localeCompare(chaveDia(a)));
       for (const c of COLS_REV) S[c] = lista(b[c]);
       S.agenda = (b.agenda && b.agenda.atual) || null;
+      S.locais = (b.agenda && b.agenda.locais) || {};
       S.agArtistas = (b.agenda && b.agenda.artistas && b.agenda.artistas.mapa) || {};
       S.agArtistasYT = (b.agenda && b.agenda.artistas && b.agenda.artistas.youtube) || {};
       for (const k of ["edicoes", "itens", "guias", "semanas", "cultura", "dias", "agenda", ...COLS_REV]) S.loaded[k] = true;
+      S._agendaHydrated = true;
       indices = null; idxLeituras = null;
       S.carregou = true;
     };
@@ -5864,22 +6464,30 @@ dialog.texto.convite-dlg {
           S.edicoes = arr(edIdx.musica).map((m) => ({ ...m, _id: m.id, _stub: true }));
           S.cine_edicoes = arr(edIdx.cinema).map((m) => ({ ...m, _id: m.id, _stub: true }));
           S.livro_edicoes = arr(edIdx.livros).map((m) => ({ ...m, _id: m.id, _stub: true }));
+          const temShardAgenda = Boolean(boot.agenda && boot.agenda._shard);
           S.agenda = (boot.agenda && boot.agenda.atual) || null;
+          S.locais = (boot.agenda && boot.agenda.locais) || {};
           S.agArtistas = (boot.agenda && boot.agenda.artistas && boot.agenda.artistas.mapa) || {};
           S.agArtistasYT = (boot.agenda && boot.agenda.artistas && boot.agenda.artistas.youtube) || {};
           S.loaded.dias = true;
-          S.loaded.agenda = true;
+          S.loaded.agenda = !temShardAgenda;
+          S._agendaHydrated = !temShardAgenda;
           if (S.semanas.length) S.loaded.semanas = true;
           if (S.edicoes.length) S.loaded.edicoes = true;
           if (S.cine_edicoes.length) S.loaded.cine_edicoes = true;
           if (S.livro_edicoes.length) S.loaded.livro_edicoes = true;
           S.carregou = true;
           render();
-          setTimeout(checarDeepLinkConvite, 120);
+          if (location.hash.startsWith("#convite=") || new URLSearchParams(location.search).get("convite")) {
+            garantirAgenda();
+          } else {
+            setTimeout(checarDeepLinkConvite, 120);
+          }
 
           await garantirAbaAtiva();
           const agendarIdle = window.requestIdleCallback || ((fn) => setTimeout(fn, 500));
           agendarIdle(() => {
+            garantirAgenda();
             garantirArquivoIndex().then(() => {
               if (S.aba === "agenda" || !S.hashLido) render();
             });
@@ -5917,6 +6525,8 @@ dialog.texto.convite-dlg {
     for (const c of COLS_REV) snapList(c, c);
     db.doc("agenda/atual").onSnapshot((d) => { S.agenda = d.exists ? d.data() : null; S.loaded.agenda = true; indices = null; render(); }, () => { S.loaded.agenda = true; render(); });
     db.doc("agenda/artistas").onSnapshot((s) => { const a = s.data() || {}; S.agArtistas = a.mapa || {}; S.agArtistasYT = a.youtube || {}; render(); }, () => {});
+    db.doc("agenda/locais").onSnapshot((d) => { S.locais = d.exists ? d.data() : {}; render(); }, () => {});
+    snapList("agenda_pedidos", "agPedidos", (a, b) => str(b.pedido_em).localeCompare(str(a.pedido_em)));
     const user = await window.claude.use("user");
     const uid = user ? await user.id() : null;
     if (uid) {

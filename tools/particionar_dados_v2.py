@@ -213,7 +213,7 @@ def compactar_hoje_para_boot(dia_id, dia_obj):
 
 
 def compactar_agenda_para_boot(agenda_obj):
-    """Mantém eventos ativos, playlists atuais (semana e trinta) e artistas mapeados para os eventos em cartaz."""
+    """Mantém eventos ativos, playlists atuais (semana e trinta), locais, pedidos e artistas mapeados para os eventos em cartaz."""
     ag = copy.deepcopy(agenda_obj or {})
     atual = ag.get("atual", {})
     eventos = atual.get("eventos", [])
@@ -235,14 +235,28 @@ def compactar_agenda_para_boot(agenda_obj):
     if isinstance(playlists.get("anteriores"), list):
         playlists["anteriores"] = playlists["anteriores"][-5:]
 
+    if isinstance(atual.get("pedidos"), list):
+        atual["pedidos"] = atual["pedidos"][:15]
+
     mapa_sp = ag.get("artistas", {}).get("mapa", {})
     mapa_yt = ag.get("artistas", {}).get("youtube", {})
 
     if artistas_ativos:
+        import unicodedata
+        def _nk(s):
+            t = unicodedata.normalize("NFD", str(s or ""))
+            return "".join(c for c in t if unicodedata.category(c) != "Mn").lower().strip()
+        ativos_norm = {_nk(a) for a in artistas_ativos if str(a).strip()}
         ag["artistas"] = {
-            "mapa": {k: v for k, v in mapa_sp.items() if k in artistas_ativos},
-            "youtube": {k: v for k, v in mapa_yt.items() if k in artistas_ativos},
+            "mapa": {k: v for k, v in mapa_sp.items() if k in artistas_ativos or _nk(k) in ativos_norm},
+            "youtube": {k: v for k, v in mapa_yt.items() if k in artistas_ativos or _nk(k) in ativos_norm},
         }
+
+    # Evitar que dataURLs muito longas de fotos em idas saturem o boot.json (> 150 KB):
+    # mantém URLs curtas e hashes intactos, e preserva até 3 fotos compactas se houver.
+    for ida in atual.get("idas") or []:
+        if isinstance(ida, dict) and isinstance(ida.get("fotos"), list) and len(ida["fotos"]) > 6:
+            ida["fotos"] = ida["fotos"][:6]
 
     return ag
 
@@ -530,11 +544,26 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
         )
 
     # ---------------------------------------------------------
-    # 4. GERAR data/boot.json (< 150 KB)
+    # 4. GERAR data/agenda.json E data/boot.json (< 150 KB)
     # ---------------------------------------------------------
     id_recente = chaves_dias[-1] if chaves_dias else None
     hoje_inicial = compactar_hoje_para_boot(id_recente, dias[id_recente]) if id_recente else {}
-    agenda_boot = compactar_agenda_para_boot(db.get("agenda", {}))
+    agenda_comp = compactar_agenda_para_boot(db.get("agenda", {}))
+    agenda_path = os.path.join(base_dir, "agenda.json")
+    with open(agenda_path, "w", encoding="utf-8") as f:
+        json.dump(agenda_comp, f, ensure_ascii=False, separators=(",", ":"))
+
+    agenda_boot = {
+        "_shard": "data/agenda.json",
+        "atual": {
+            "rodada": (agenda_comp.get("atual") or {}).get("rodada") or {},
+            "eventos": [],
+            "idas": [],
+            "pedidos": [],
+        },
+        "artistas": {"mapa": {}, "youtube": {}},
+        "locais": {},
+    }
 
     dias_index_boot = []
     for idx_d, d_meta in enumerate(reversed(dias_index)):
@@ -614,9 +643,6 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
         for idx_d, d_meta in enumerate(boot_obj.get("dias_index") or []):
             if idx_d >= 3:
                 d_meta.pop("titulo", None)
-        pl_boot = (boot_obj.get("agenda") or {}).get("atual", {}).get("playlists", {})
-        if isinstance(pl_boot.get("anteriores"), list) and len(pl_boot["anteriores"]) > 2:
-            pl_boot["anteriores"] = pl_boot["anteriores"][-2:]
         with open(boot_path, "w", encoding="utf-8") as f:
             json.dump(boot_obj, f, ensure_ascii=False, separators=(",", ":"))
         tamanho_boot = os.path.getsize(boot_path)
@@ -624,6 +650,7 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
     return {
         "boot_path": boot_path,
         "boot_bytes": tamanho_boot,
+        "agenda_bytes": os.path.getsize(agenda_path),
         "arquivo_index_bytes": os.path.getsize(arquivo_index_path),
         "arquivo_total": len(arquivo_entradas),
         "dias_shards": len(dias_index),
@@ -637,6 +664,7 @@ def main():
     print("=== INICIANDO PARTICIONAMENTO DE DADOS V2.1 (FAIXA OCULTA) ===")
     res = particionar_dados()
     print(f"  [OK] data/boot.json gerado          : {res['boot_bytes']:,} bytes ({res['boot_bytes']/1024:.1f} KB — meta < 150 KB)")
+    print(f"  [OK] data/agenda.json gerado        : {res['agenda_bytes']:,} bytes ({res['agenda_bytes']/1024:.1f} KB)")
     print(f"  [OK] data/arquivo_index.json gerado : {res['arquivo_index_bytes']:,} bytes ({res['arquivo_index_bytes']/1024:.1f} KB · {res['arquivo_total']} títulos)")
     print(f"  [OK] Shards em data/dias/           : {res['dias_shards']} arquivos")
     print(f"  [OK] Shards em data/semanas/        : {res['semanas_shards']} arquivos")

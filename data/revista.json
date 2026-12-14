@@ -184359,390 +184359,134 @@
     "atual": {
       "eventos": [
         {
-          "id": "audio-rebel-dez-2026",
-          "titulo": "Audio Rebel: Ana Lua Caiano, Liturgy (EUA), ZoinkszFest e Cena Indie em Botafogo",
+          "id": "ev-ale-02-12-victor-bertrami-quarte-abb80ec7",
+          "titulo": "Alê (02/12), Victor Bertrami Quarteto (04/12) e Azul Limão + Taurus (18/12)",
           "tipo": "musica",
           "local": "Audio Rebel, Rua Visconde de Silva, 55",
           "bairro": "Botafogo",
           "cidade": "Rio de Janeiro",
-          "regiao": "zona_sul",
+          "regiao": "zona-sul",
           "inicio": "2026-12-02",
           "fim": "2026-12-18",
-          "quando": "Datas selecionadas de dezembro, 18h às 22h",
+          "quando": "2026-12-02 às 20h30",
           "preco": "R$ 30 a R$ 80",
-          "link": "https://audiorebel.com.br/agenda",
+          "afinidade": 4,
           "fonte": "Audio Rebel",
-          "porque": "A principal sala intimista de Botafogo fecha 2026 com programação que cruza a vanguarda eletrônica portuguesa de Ana Lua Caiano, festivais de fuzz/indie carioca, o black metal transcendental dos americanos do Liturgy e clássicos do metal nacional.",
+          "link": "https://audiorebel.com.br/agenda",
           "sobre": "Palco de proximidade absoluta a poucos passos do público na Rua Visconde de Silva, com curadoria autoral voltada a música experimental, rock alternativo, jazz contemporâneo e novas bandas brasileiras.",
-          "destaques": [
+          "porque": "Arco completo de dezembro unindo canção pop autoral, homenagem instrumental ao maestro José Roberto Bertrami e celebração de 40 anos do heavy metal carioca.",
+          "artistas": [
+            "Alê",
+            "Victor Bertrami",
+            "Azul Limão",
+            "Taurus"
+          ],
+          "sessoes": [
             {
-              "id": "rebel-ana-lua-caiano-dez",
-              "titulo": "Ana Lua Caiano ('Devagar Que A Vida É Curta') + João Donato In Jazz",
-              "artistas": [
-                "Ana Lua Caiano"
-              ],
-              "sessoes": [
-                {
-                  "data": "2026-12-03",
-                  "hora": "21h30",
-                  "local": "Audio Rebel",
-                  "bairro": "Botafogo",
-                  "obs": "Sessão às 21h30 após tributo Audio Rebel Jazz às 20h",
-                  "link": "https://audiorebel.com.br/agenda",
-                  "status": "disponível"
-                }
-              ],
-              "porque": "A multi-instrumentista portuguesa une percussão tradicional ibérica, sintetizadores e loops vocais num show solo hipnótico de forte impacto cênico.",
-              "reviews": {
-                "texto": "Um dos nomes mais inventivos da nova música lusófona, transformando folclore em eletrônica experimental de palco.",
-                "fontes": [
-                  "Público",
-                  "Scream & Yell",
-                  "The Quietus"
-                ]
-              },
-              "trailer": "https://www.youtube.com/watch?v=MzFTzptMbDw"
+              "data": "2026-12-02",
+              "hora": "20h30",
+              "local": "Audio Rebel",
+              "bairro": "Botafogo",
+              "obs": "Show de encerramento de ano de Alê",
+              "link": "https://audiorebel.com.br/agenda",
+              "status": "disponível"
             },
             {
-              "id": "rebel-casa-lega-5",
-              "titulo": "Casa Lega #5: Garjio, Acauã & 1DV",
-              "artistas": [
-                "Garjio",
-                "Acauã",
-                "1DV"
-              ],
-              "sessoes": [
-                {
-                  "data": "2026-12-05",
-                  "hora": "19h",
-                  "local": "Audio Rebel",
-                  "bairro": "Botafogo",
-                  "obs": "Encontro de pós-punk, noise e rock alternativo carioca",
-                  "link": "https://audiorebel.com.br/agenda",
-                  "status": "disponível"
-                }
-              ],
-              "porque": "Reunião de três projetos autorais da cena independente fluminense em noite de guitarras densas e batidas pós-punk.",
-              "reviews": {
-                "texto": "O circuito Casa Lega consolida o intercâmbio direto de bandas novas no subsolo e nas salas pequenas do Rio.",
-                "fontes": [
-                  "Hits Perdidos",
-                  "Audio Rebel"
-                ]
-              },
-              "trailer": "https://www.youtube.com/watch?v=MOP-vZSdD14"
+              "data": "2026-12-04",
+              "hora": "20h",
+              "local": "Audio Rebel",
+              "bairro": "Botafogo",
+              "obs": "Victor Bertrami Quarteto — 'Bertrami: 80 anos'",
+              "link": "https://audiorebel.com.br/agenda",
+              "status": "disponível"
             },
             {
-              "id": "rebel-zoinkszfest-05",
-              "titulo": "ZoinkszFest #05 – O Fuzz Do Amor!: Mandacaru, Hyperfoco & Reverso Revés",
-              "artistas": [
-                "Mandacaru",
-                "Hyperfoco",
-                "Reverso Revés"
-              ],
-              "sessoes": [
-                {
-                  "data": "2026-12-06",
-                  "hora": "18h",
-                  "local": "Audio Rebel",
-                  "bairro": "Botafogo",
-                  "obs": "Sessão dominical de shoegaze, emo e guitarras em alta voltagem",
-                  "link": "https://audiorebel.com.br/agenda",
-                  "status": "disponível"
-                }
-              ],
-              "porque": "Festival independente dedicado a timbres saturados, shoegaze e rock alternativo contemporâneo em fim de tarde dominical.",
-              "reviews": {
-                "texto": "Programação de domingo que mantém vivo o circuito independente de guitarras na Zona Sul.",
-                "fontes": [
-                  "Tenho Mais Discos Que Amigos",
-                  "Audio Rebel"
-                ]
-              },
-              "trailer": "https://www.youtube.com/watch?v=wgF638kQfko"
-            },
-            {
-              "id": "rebel-liturgy-zeros-dez",
-              "titulo": "Liturgy (EUA) + zEros: Black Metal Transcendental & Art-Rock",
-              "artistas": [
-                "Liturgy",
-                "zEros"
-              ],
-              "sessoes": [
-                {
-                  "data": "2026-12-07",
-                  "hora": "20h",
-                  "local": "Audio Rebel",
-                  "bairro": "Botafogo",
-                  "obs": "Apresentação solo internacional com abertura do duo carioca zEros",
-                  "link": "https://audiorebel.com.br/agenda",
-                  "status": "disponível"
-                }
-              ],
-              "porque": "Projeto experimental nova-iorquino liderado por Haela Ravenna Hunt-Hendrix chega ao Rio em formato intimista raríssimo após turnês em festivais europeus.",
-              "reviews": {
-                "texto": "Liturgy expande os limites entre música erudita contemporânea, noise e metal experimental em experiência sonora visceral.",
-                "fontes": [
-                  "Pitchfork",
-                  "The Quietus",
-                  "Stereogum"
-                ]
-              },
-              "trailer": "https://www.youtube.com/watch?v=ENp5Ly8C5MM"
-            },
-            {
-              "id": "rebel-ale-bertrami-azul-limao",
-              "titulo": "Alê (02/12), Victor Bertrami Quarteto (04/12) e Azul Limão + Taurus (18/12)",
-              "artistas": [
-                "Alê",
-                "Victor Bertrami",
-                "Azul Limão",
-                "Taurus"
-              ],
-              "sessoes": [
-                {
-                  "data": "2026-12-02",
-                  "hora": "20h30",
-                  "local": "Audio Rebel",
-                  "bairro": "Botafogo",
-                  "obs": "Show de encerramento de ano de Alê",
-                  "link": "https://audiorebel.com.br/agenda",
-                  "status": "disponível"
-                },
-                {
-                  "data": "2026-12-04",
-                  "hora": "20h",
-                  "local": "Audio Rebel",
-                  "bairro": "Botafogo",
-                  "obs": "Victor Bertrami Quarteto — 'Bertrami: 80 anos'",
-                  "link": "https://audiorebel.com.br/agenda",
-                  "status": "disponível"
-                },
-                {
-                  "data": "2026-12-18",
-                  "hora": "20h",
-                  "local": "Audio Rebel",
-                  "bairro": "Botafogo",
-                  "obs": "40 anos do clássico 'Vingança' (Azul Limão + Taurus)",
-                  "link": "https://audiorebel.com.br/agenda",
-                  "status": "disponível"
-                }
-              ],
-              "porque": "Arco completo de dezembro unindo canção pop autoral, homenagem instrumental ao maestro José Roberto Bertrami e celebração de 40 anos do heavy metal carioca.",
-              "reviews": {
-                "texto": "Curadoria exemplar que transita entre jazz-funk brasileiro histórico e resistência underground.",
-                "fontes": [
-                  "Audio Rebel",
-                  "TocaOnde"
-                ]
-              },
-              "trailer": "https://www.youtube.com/watch?v=vo1w7ITK8Lg"
+              "data": "2026-12-18",
+              "hora": "20h",
+              "local": "Audio Rebel",
+              "bairro": "Botafogo",
+              "obs": "40 anos do clássico 'Vingança' (Azul Limão + Taurus)",
+              "link": "https://audiorebel.com.br/agenda",
+              "status": "disponível"
             }
-          ]
+          ],
+          "origem_data": "oficial",
+          "data_confirmada": true,
+          "leitura_indireta": false,
+          "reviews": {
+            "texto": "Curadoria exemplar que transita entre jazz-funk brasileiro histórico e resistência underground.",
+            "fontes": [
+              "Audio Rebel",
+              "TocaOnde"
+            ]
+          }
         },
         {
-          "id": "circo-voador-dez-2026",
-          "titulo": "Circo Voador: Zé Ibarra, Kiko Dinucci + Marcelo Cabral, Barão Vermelho e Matanza Ritual",
+          "id": "ev-roberta-sa-12-12-matanza-ritual--edbf93d4",
+          "titulo": "Roberta Sá (12/12), Matanza Ritual Fest (18/12) e Barão Vermelho + Supla (19/12)",
           "tipo": "musica",
           "local": "Circo Voador, Rua dos Arcos, s/n",
           "bairro": "Lapa",
           "cidade": "Rio de Janeiro",
           "regiao": "centro",
-          "inicio": "2026-12-04",
+          "inicio": "2026-12-12",
           "fim": "2026-12-19",
-          "quando": "Sextas e sábados de dezembro, portões às 20h",
+          "quando": "2026-12-12 às 20h",
           "preco": "R$ 80 (meia solidária) a R$ 180",
-          "link": "https://www.circovoador.com.br/",
+          "afinidade": 4,
           "fonte": "Circo Voador / Eventim",
-          "porque": "A lona da Lapa reúne em dezembro dois dos encontros mais afinados com o gosto da casa: o violão e a voz inventiva de Zé Ibarra na sexta (4) e a dupla de vanguarda paulista Kiko Dinucci + Marcelo Cabral no sábado (5), além de noites de peso e rock clássico.",
+          "link": "https://www.circovoador.com.br/",
           "sobre": "Palco histórico sob os Arcos da Lapa com ingressos na bilheteria e via Eventim (meia solidária mediante 1 kg de alimento).",
-          "destaques": [
+          "porque": "Sequência de fim de ano misturando samba-canção carioca, countrycore pesado e clássicos fundadores do rock brasileiro na Lapa.",
+          "artistas": [
+            "Roberta Sá",
+            "Matanza Ritual",
+            "Barão Vermelho",
+            "Supla"
+          ],
+          "sessoes": [
             {
-              "id": "circo-ze-ibarra-dez",
-              "titulo": "Zé Ibarra: Nova Fase Solo na Lona da Lapa",
-              "artistas": [
-                "Zé Ibarra"
-              ],
-              "sessoes": [
-                {
-                  "data": "2026-12-04",
-                  "hora": "20h",
-                  "local": "Circo Voador",
-                  "bairro": "Lapa",
-                  "obs": "Abertura dos portões 20h · Ingressos via Eventim",
-                  "link": "https://www.circovoador.com.br/",
-                  "status": "disponível"
-                }
-              ],
-              "porque": "Vocalista e violonista premiado apresenta repertório autoral intimista expandido para a energia aberta da lona do Circo Voador.",
-              "reviews": {
-                "texto": "Um dos maiores intérpretes e arranjadores da geração contemporânea carioca em diálogo entre MPB, folk e sofisticação harmônica.",
-                "fontes": [
-                  "Billboard Brasil",
-                  "Folha de S.Paulo",
-                  "O Globo"
-                ]
-              },
-              "trailer": "https://www.youtube.com/watch?v=_fm6vFKz5i0"
+              "data": "2026-12-12",
+              "hora": "20h",
+              "local": "Circo Voador",
+              "bairro": "Lapa",
+              "obs": "Roberta Sá no Circo Voador",
+              "link": "https://www.circovoador.com.br/",
+              "status": "disponível"
             },
             {
-              "id": "circo-kiko-marcelo-cabral",
-              "titulo": "Kiko Dinucci + Marcelo Cabral: Vanguarda Paulista sob os Arcos",
-              "artistas": [
-                "Kiko Dinucci",
-                "Marcelo Cabral"
-              ],
-              "sessoes": [
-                {
-                  "data": "2026-12-05",
-                  "hora": "20h",
-                  "local": "Circo Voador",
-                  "bairro": "Lapa",
-                  "obs": "Encontro de guitarras sujas, percussão e baixo experimental",
-                  "link": "https://www.circovoador.com.br/",
-                  "status": "disponível"
-                }
-              ],
-              "porque": "Parceiros de longa data no Metá Metá e Passo Torto unem afro-punk, samba torto e improvisação instrumental em noite imperdível de vanguarda brasileira.",
-              "reviews": {
-                "texto": "Dois pilares criativos da música contemporânea brasileira num formato elétrico de alta voltagem.",
-                "fontes": [
-                  "Scream & Yell",
-                  "Trabalho Sujo",
-                  "Rolling Stone"
-                ]
-              },
-              "trailer": "https://www.youtube.com/watch?v=F3TGmylhkgM"
+              "data": "2026-12-18",
+              "hora": "20h",
+              "local": "Circo Voador",
+              "bairro": "Lapa",
+              "obs": "Matanza Ritual Fest com Gangrena Vodu e Catiça",
+              "link": "https://www.circovoador.com.br/",
+              "status": "disponível"
             },
             {
-              "id": "circo-roberta-matanza-barao",
-              "titulo": "Roberta Sá (12/12), Matanza Ritual Fest (18/12) e Barão Vermelho + Supla (19/12)",
-              "artistas": [
-                "Roberta Sá",
-                "Matanza Ritual",
-                "Barão Vermelho",
-                "Supla"
-              ],
-              "sessoes": [
-                {
-                  "data": "2026-12-12",
-                  "hora": "20h",
-                  "local": "Circo Voador",
-                  "bairro": "Lapa",
-                  "obs": "Roberta Sá no Circo Voador",
-                  "link": "https://www.circovoador.com.br/",
-                  "status": "disponível"
-                },
-                {
-                  "data": "2026-12-18",
-                  "hora": "20h",
-                  "local": "Circo Voador",
-                  "bairro": "Lapa",
-                  "obs": "Matanza Ritual Fest com Gangrena Vodu e Catiça",
-                  "link": "https://www.circovoador.com.br/",
-                  "status": "disponível"
-                },
-                {
-                  "data": "2026-12-19",
-                  "hora": "20h",
-                  "local": "Circo Voador",
-                  "bairro": "Lapa",
-                  "obs": "Turnê Do Tamanho da Vida + Supla & Os Punks de Boutique",
-                  "link": "https://www.circovoador.com.br/",
-                  "status": "disponível"
-                }
-              ],
-              "porque": "Sequência de fim de ano misturando samba-canção carioca, countrycore pesado e clássicos fundadores do rock brasileiro na Lapa.",
-              "reviews": {
-                "texto": "Programação plural de encerramento da temporada 2026 do Circo Voador.",
-                "fontes": [
-                  "Eventim",
-                  "O Globo"
-                ]
-              },
-              "trailer": "https://www.youtube.com/watch?v=eGgMUZybUdY"
+              "data": "2026-12-19",
+              "hora": "20h",
+              "local": "Circo Voador",
+              "bairro": "Lapa",
+              "obs": "Turnê Do Tamanho da Vida + Supla & Os Punks de Boutique",
+              "link": "https://www.circovoador.com.br/",
+              "status": "disponível"
             }
-          ]
+          ],
+          "origem_data": "oficial",
+          "data_confirmada": true,
+          "leitura_indireta": false,
+          "reviews": {
+            "texto": "Programação plural de encerramento da temporada 2026 do Circo Voador.",
+            "fontes": [
+              "Eventim",
+              "O Globo"
+            ]
+          }
         },
         {
-          "id": "estudio-hanoi-dez-2026",
-          "titulo": "Estúdio Hanoi: Fardo, Primal, Retorika, Kão Covarde & 30 Dias em Botafogo",
-          "tipo": "musica",
-          "local": "Estúdio Hanoi, Rua Paulo Barreto, 16",
-          "bairro": "Botafogo",
-          "cidade": "Rio de Janeiro",
-          "regiao": "zona_sul",
-          "inicio": "2026-12-05",
-          "fim": "2026-12-12",
-          "quando": "Sábados de dezembro, 18h às 22h",
-          "preco": "R$ 25 a R$ 35",
-          "link": "https://shotgun.live/",
-          "fonte": "Shotgun / Estúdio Hanoi",
-          "porque": "O sobrado-estúdio de Botafogo segue como casa acolhedora de pocket shows intensos da cena emo, pós-hardcore e indie fluminense sem palco elevado nem barreiras.",
-          "sobre": "Casa de ensaios e shows intimistas em Botafogo com venda antecipada via Shotgun e lotação estrita.",
-          "destaques": [
-            {
-              "id": "hanoi-fardo-primal-dez",
-              "titulo": "Fardo (Lançamento de EP) + Primal, Se Eu Tivesse um Revólver & Holodom",
-              "artistas": [
-                "Fardo",
-                "Primal"
-              ],
-              "sessoes": [
-                {
-                  "data": "2026-12-05",
-                  "hora": "19h",
-                  "local": "Estúdio Hanoi",
-                  "bairro": "Botafogo",
-                  "obs": "Lançamento do EP 'Eu Acabei de Matar Minha Maior Fraqueza'",
-                  "link": "https://www.tasendo.com.br/",
-                  "status": "disponível"
-                }
-              ],
-              "porque": "Noite de lançamento de novo EP da cena hardcore/emo carioca com quatro bandas em sala de ensaio lotada e som direto nos amplificadores.",
-              "reviews": {
-                "texto": "Encontro de nova geração que mantém o espírito DIY pulsante nas ruas transversais de Botafogo.",
-                "fontes": [
-                  "Tá Sendo",
-                  "Shotgun"
-                ]
-              },
-              "trailer": "https://www.youtube.com/watch?v=AYeajG0Nhpc"
-            },
-            {
-              "id": "hanoi-retorika-kao-30dias",
-              "titulo": "Encontro Rio x Niterói: Retorika, Kão Covarde & 30 Dias",
-              "artistas": [
-                "Retorika",
-                "Kão Covarde",
-                "30 Dias"
-              ],
-              "sessoes": [
-                {
-                  "data": "2026-12-12",
-                  "hora": "18h",
-                  "local": "Estúdio Hanoi",
-                  "bairro": "Botafogo",
-                  "obs": "Especial de fim de ano inter-pontes",
-                  "link": "https://shotgun.live/",
-                  "status": "disponível"
-                }
-              ],
-              "porque": "Intercâmbio de guitarras alternativas entre bandas de Niterói e do Rio no fechamento de ano do Estúdio Hanoi.",
-              "reviews": {
-                "texto": "Shows curtos, energia de proximidade e cena jovem autoral sem clichês comerciais.",
-                "fontes": [
-                  "Shotgun",
-                  "Hits Perdidos"
-                ]
-              },
-              "trailer": "https://www.youtube.com/watch?v=mdfBRKSUjJE"
-            }
-          ]
-        },
-        {
-          "id": "garage-grindhouse-dez-2026",
-          "titulo": "Garage Grindhouse: Thrash Metal Clássico do Taurus e Rock Subterrâneo na Rua Ceará",
+          "id": "ev-noite-rock-subsolo-nobody-perfec-7cda45b8",
+          "titulo": "Noite Rock & Subsolo: Nobody Perfect, The Jolker & Di Suzie Q + Taurus (19/12)",
           "tipo": "musica",
           "local": "Garage Grindhouse, Rua Ceará, 154",
           "bairro": "Praça da Bandeira",
@@ -184750,50 +184494,48 @@
           "regiao": "tijuca",
           "inicio": "2026-12-04",
           "fim": "2026-12-19",
-          "quando": "Sextas e sábados selecionados, 19h",
+          "quando": "2026-12-04 às 19h",
           "preco": "R$ 30 a R$ 60",
-          "link": "https://www.instagram.com/garagegrindhouse/",
+          "afinidade": 4,
+          "adicionadoEm": "",
           "fonte": "Garage Grindhouse / Uticket",
-          "porque": "A Rua Ceará mantém a chama do subsolo tijucano com noites de punk, rock independente e o retorno dos veteranos cariocas do thrash metal Taurus.",
+          "link": "https://www.instagram.com/garagegrindhouse/",
           "sobre": "Espaço lendário de resistência underground na Grande Tijuca / Praça da Bandeira dedicado ao metal, hardcore, pós-punk e darkwave.",
-          "destaques": [
+          "porque": "Do rock garagem às tradições do thrash carioca dos anos 1980, a programação de dezembro preserva a identidade combativa da Praça da Bandeira.",
+          "artistas": [
+            "Taurus"
+          ],
+          "sessoes": [
             {
-              "id": "grindhouse-noite-dez-04",
-              "titulo": "Noite Rock & Subsolo: Nobody Perfect, The Jolker & Di Suzie Q + Taurus (19/12)",
-              "artistas": [
-                "Taurus"
-              ],
-              "sessoes": [
-                {
-                  "data": "2026-12-04",
-                  "hora": "19h",
-                  "local": "Garage Grindhouse",
-                  "bairro": "Praça da Bandeira",
-                  "obs": "Noite com Nobody Perfect, The Jolker e Di Suzie Q",
-                  "link": "https://www.tocaonde.com.br/",
-                  "status": "disponível"
-                },
-                {
-                  "data": "2026-12-19",
-                  "hora": "19h",
-                  "local": "Garage Grindhouse",
-                  "bairro": "Praça da Bandeira",
-                  "obs": "Show especial do Taurus no subsolo da Rua Ceará",
-                  "link": "https://uticket.com.br/",
-                  "status": "disponível"
-                }
-              ],
-              "porque": "Do rock garagem às tradições do thrash carioca dos anos 1980, a programação de dezembro preserva a identidade combativa da Praça da Bandeira.",
-              "reviews": {
-                "texto": "Reduto insubstituível da música pesada e alternativa na zona norte central do Rio.",
-                "fontes": [
-                  "Uticket",
-                  "TocaOnde"
-                ]
-              },
-              "trailer": "https://www.youtube.com/watch?v=gFHLO_2_THg"
+              "data": "2026-12-04",
+              "hora": "19h",
+              "local": "Garage Grindhouse",
+              "bairro": "Praça da Bandeira",
+              "obs": "Noite com Nobody Perfect, The Jolker e Di Suzie Q",
+              "link": "https://www.tocaonde.com.br/",
+              "status": "disponível"
+            },
+            {
+              "data": "2026-12-19",
+              "hora": "19h",
+              "local": "Garage Grindhouse",
+              "bairro": "Praça da Bandeira",
+              "obs": "Show especial do Taurus no subsolo da Rua Ceará",
+              "link": "https://uticket.com.br/",
+              "status": "disponível"
             }
-          ]
+          ],
+          "origem_data": "oficial",
+          "data_confirmada": true,
+          "leitura_indireta": false,
+          "trailer": "https://www.youtube.com/watch?v=gFHLO_2_THg",
+          "reviews": {
+            "texto": "Reduto insubstituível da música pesada e alternativa na zona norte central do Rio.",
+            "fontes": [
+              "Uticket",
+              "TocaOnde"
+            ]
+          }
         },
         {
           "id": "ccbb-artes-cinema-dez-2026",
@@ -184868,112 +184610,648 @@
                 ]
               }
             }
-          ]
+          ],
+          "afinidade": 4,
+          "data_confirmada": true,
+          "leitura_indireta": false
         },
         {
-          "id": "estacao-claro-gavea-rio-dez-2026",
-          "titulo": "Estação Claro Rio & Gávea: Clássicos Restaurados, Cineclube e Estreias Autorais",
-          "tipo": "cinema",
-          "local": "Estação Claro Gávea (Rua Marquês de São Vicente, 52) e Botafogo/Rio",
-          "bairro": "Gávea",
+          "id": "ev-orquestra-sinfonica-da-ufrj-conc-ec3ba45a",
+          "titulo": "Orquestra Sinfônica da UFRJ – Concerto de Natal",
+          "tipo": "erudita",
+          "local": "Sala Cecília Meireles",
+          "bairro": "Lapa",
           "cidade": "Rio de Janeiro",
-          "regiao": "zona_sul",
-          "inicio": "2026-12-02",
-          "fim": "2026-12-29",
-          "quando": "Sessões diárias e Cineclube às terças (19h30)",
-          "preco": "R$ 36 (inteira) / R$ 18 (meia)",
-          "link": "https://grupoestacao.com.br",
-          "fonte": "Grupo Estação",
-          "porque": "Com a unidade da Voluntários em reforma, a programação autoral do Grupo Estação segue viva na Gávea e no Rio com a estreia de 'Uma em Mil' (03/12), 'O Ser Querido' (Sorogoyen/Bardem) e a nova faixa mensal de Clássicos Restaurados com Cavi Borges.",
-          "sobre": "Circuito de cinema de arte da Zona Sul mantendo sessões cineclubistas às terças e pré-estreias internacionais premiadas.",
-          "destaques": [
+          "regiao": "centro",
+          "inicio": "2026-12-13",
+          "fim": "2026-12-13",
+          "quando": "2026-12-13",
+          "preco": "Consultar bilheteria",
+          "afinidade": 3,
+          "adicionadoEm": "2026-12-13",
+          "fonte": "Sala Cecília Meireles",
+          "link": "https://salaceciliameireles.rj.gov.br/programacao/orquestra-sinfonica-da-ufrj-concerto-de-natal/",
+          "sobre": "Programação em Sala Cecília Meireles (Lapa).",
+          "porque": "Seção de música e arte erudita (afinidade padrão 3; programa oficial no Rio).",
+          "origem_data": "oficial",
+          "data_confirmada": true,
+          "leitura_indireta": false,
+          "sessoes": [
             {
-              "id": "estacao-estreias-dez",
-              "titulo": "Estreias & Clássicos Restaurados: 'Uma em Mil', 'O Ser Querido' e Cineclube da Gávea",
-              "artistas": null,
-              "sessoes": [
-                {
-                  "data": "2026-12-03",
-                  "hora": "19h",
-                  "local": "Estação Claro Rio / Gávea",
-                  "bairro": "Gávea",
-                  "obs": "Estreia de 'Uma em Mil' e documentário 'Tudo Pode Ser Visto'",
-                  "link": "https://grupoestacao.com.br",
-                  "status": "disponível"
-                },
-                {
-                  "data": "2026-12-08",
-                  "hora": "19h30",
-                  "local": "Estação Claro Gávea",
-                  "bairro": "Gávea",
-                  "obs": "Cineclube semanal de terça com debate após a sessão",
-                  "link": "https://grupoestacao.com.br",
-                  "status": "disponível"
-                }
-              ],
-              "porque": "A nova faixa de clássicos brasileiros restaurados e a chegada do drama espanhol de Rodrigo Sorogoyen mantêm o cinema de arte em tela grande.",
-              "reviews": {
-                "texto": "Programação indispensável para cinéfilos cariocas enquanto a sede histórica da Voluntários passa por modernização.",
-                "fontes": [
-                  "Grupo Estação",
-                  "AdoroCinema"
-                ]
-              }
+              "data": "2026-12-13",
+              "hora": "19h",
+              "local": "Sala Cecília Meireles",
+              "bairro": "Lapa",
+              "obs": "Programação",
+              "status": "disponível"
             }
           ]
         },
         {
-          "id": "bar-bukowski-dez-2026",
-          "titulo": "Bar Bukowski: Sextas Autorais, Blues no Jardim e Noites de Rock Alternativo",
+          "id": "ev-festival-radames-gnattali-120-an-95243c6e",
+          "titulo": "Festival Radamés Gnattali 120 Anos",
+          "tipo": "erudita",
+          "local": "Sala Cecília Meireles",
+          "bairro": "Lapa",
+          "cidade": "Rio de Janeiro",
+          "regiao": "centro",
+          "inicio": "2026-12-13",
+          "fim": "2026-12-13",
+          "quando": "2026-12-13",
+          "preco": "Consultar bilheteria",
+          "afinidade": 3,
+          "adicionadoEm": "2026-12-13",
+          "fonte": "Sala Cecília Meireles",
+          "link": "https://salaceciliameireles.rj.gov.br/programacao/festival-radames-gnattali-120-anos-3/",
+          "sobre": "Programação em Sala Cecília Meireles (Lapa).",
+          "porque": "Seção de música e arte erudita (afinidade padrão 3; programa oficial no Rio).",
+          "origem_data": "oficial",
+          "data_confirmada": true,
+          "leitura_indireta": false,
+          "sessoes": [
+            {
+              "data": "2026-12-13",
+              "hora": "19h",
+              "local": "Sala Cecília Meireles",
+              "bairro": "Lapa",
+              "obs": "Programação",
+              "status": "disponível"
+            }
+          ]
+        },
+        {
+          "id": "ev-laura-valle-canta-porter-sala-ce-8282e2f7",
+          "titulo": "Laura Valle canta Porter",
+          "tipo": "erudita",
+          "local": "Sala Cecília Meireles",
+          "bairro": "Lapa",
+          "cidade": "Rio de Janeiro",
+          "regiao": "centro",
+          "inicio": "2026-12-13",
+          "fim": "2026-12-13",
+          "quando": "2026-12-13",
+          "preco": "Consultar bilheteria",
+          "afinidade": 3,
+          "adicionadoEm": "2026-12-13",
+          "fonte": "Sala Cecília Meireles",
+          "link": "https://salaceciliameireles.rj.gov.br/programacao/laura-valle-canta-porter/",
+          "sobre": "Programação em Sala Cecília Meireles (Lapa).",
+          "porque": "Seção de música e arte erudita (afinidade padrão 3; programa oficial no Rio).",
+          "origem_data": "oficial",
+          "data_confirmada": true,
+          "leitura_indireta": false,
+          "sessoes": [
+            {
+              "data": "2026-12-13",
+              "hora": "19h",
+              "local": "Sala Cecília Meireles",
+              "bairro": "Lapa",
+              "obs": "Programação",
+              "status": "disponível"
+            }
+          ]
+        },
+        {
+          "id": "ev-festival-internacional-de-piano--799bd42c",
+          "titulo": "Festival Internacional de Piano",
+          "tipo": "erudita",
+          "local": "Sala Cecília Meireles",
+          "bairro": "Lapa",
+          "cidade": "Rio de Janeiro",
+          "regiao": "centro",
+          "inicio": "2026-12-13",
+          "fim": "2026-12-13",
+          "quando": "2026-12-13",
+          "preco": "Consultar bilheteria",
+          "afinidade": 3,
+          "adicionadoEm": "2026-12-13",
+          "fonte": "Sala Cecília Meireles",
+          "link": "https://salaceciliameireles.rj.gov.br/programacao/festival-internacional-de-piano-2/",
+          "sobre": "Programação em Sala Cecília Meireles (Lapa).",
+          "porque": "Seção de música e arte erudita (afinidade padrão 3; programa oficial no Rio).",
+          "origem_data": "oficial",
+          "data_confirmada": true,
+          "leitura_indireta": false,
+          "sessoes": [
+            {
+              "data": "2026-12-13",
+              "hora": "19h",
+              "local": "Sala Cecília Meireles",
+              "bairro": "Lapa",
+              "obs": "Programação",
+              "status": "disponível"
+            }
+          ]
+        },
+        {
+          "id": "ev-orquestra-sinfonica-do-conservat-5c4a40f6",
+          "titulo": "Orquestra Sinfônica do Conservatório de Música de Sydney",
+          "tipo": "erudita",
+          "local": "Sala Cecília Meireles",
+          "bairro": "Lapa",
+          "cidade": "Rio de Janeiro",
+          "regiao": "centro",
+          "inicio": "2026-12-13",
+          "fim": "2026-12-13",
+          "quando": "2026-12-13",
+          "preco": "Consultar bilheteria",
+          "afinidade": 3,
+          "adicionadoEm": "2026-12-13",
+          "fonte": "Sala Cecília Meireles",
+          "link": "https://salaceciliameireles.rj.gov.br/programacao/orquestra-sinfonica-do-conservatorio-de-musica-de-sydney/",
+          "sobre": "Programação em Sala Cecília Meireles (Lapa).",
+          "porque": "Seção de música e arte erudita (afinidade padrão 3; programa oficial no Rio).",
+          "origem_data": "oficial",
+          "data_confirmada": true,
+          "leitura_indireta": false,
+          "sessoes": [
+            {
+              "data": "2026-12-13",
+              "hora": "19h",
+              "local": "Sala Cecília Meireles",
+              "bairro": "Lapa",
+              "obs": "Programação",
+              "status": "disponível"
+            }
+          ]
+        },
+        {
+          "id": "ev-dominique-rabello-realiza-recita-31130dd9",
+          "titulo": "Dominique Rabello realiza recital de formatura em Saxofone pela UFRJ – 14/12 – Sala Mário",
+          "tipo": "erudita",
+          "local": "Theatro Municipal",
+          "bairro": "Centro",
+          "cidade": "Rio de Janeiro",
+          "regiao": "centro",
+          "inicio": "2026-12-14",
+          "fim": "2026-12-14",
+          "quando": "2026-12-14",
+          "preco": "Consultar bilheteria",
+          "afinidade": 3,
+          "adicionadoEm": "2026-12-13",
+          "fonte": "Theatro Municipal",
+          "link": "https://theatromunicipal.rj.gov.br/dominique-rabello-realiza-recital-de-formatura-em-saxofone-pela-ufrj/",
+          "sobre": "Programação em Theatro Municipal (Centro).",
+          "porque": "Seção de música e arte erudita (afinidade padrão 3; programa oficial no Rio).",
+          "origem_data": "oficial",
+          "data_confirmada": true,
+          "leitura_indireta": false,
+          "sessoes": [
+            {
+              "data": "2026-12-14",
+              "hora": "19h",
+              "local": "Theatro Municipal",
+              "bairro": "Centro",
+              "obs": "Programação",
+              "status": "disponível"
+            }
+          ]
+        },
+        {
+          "id": "ev-dominique-rabello-realiza-recita-7ff21f31",
+          "titulo": "Dominique Rabello realiza recital de formatura em Saxofone pela UFRJ – 14/12 – Sala Mário Tavares",
+          "tipo": "erudita",
+          "local": "Theatro Municipal",
+          "bairro": "Centro",
+          "cidade": "Rio de Janeiro",
+          "regiao": "centro",
+          "inicio": "2026-12-14",
+          "fim": "2026-12-14",
+          "quando": "2026-12-14",
+          "preco": "Consultar bilheteria",
+          "afinidade": 3,
+          "adicionadoEm": "2026-12-13",
+          "fonte": "Theatro Municipal",
+          "link": "https://theatromunicipal.rj.gov.br/dominique-rabello-realiza-recital-de-formatura-em-saxofone-pela-ufrj/",
+          "sobre": "Programação em Theatro Municipal (Centro).",
+          "porque": "Seção de música e arte erudita (afinidade padrão 3; programa oficial no Rio).",
+          "origem_data": "oficial",
+          "data_confirmada": true,
+          "leitura_indireta": false,
+          "sessoes": [
+            {
+              "data": "2026-12-14",
+              "hora": "19h",
+              "local": "Theatro Municipal",
+              "bairro": "Centro",
+              "obs": "Programação",
+              "status": "disponível"
+            }
+          ]
+        },
+        {
+          "id": "ev-disciplina-pioneira-de-guitarra--b37b3789",
+          "titulo": "Disciplina pioneira de guitarra elétrica na graduação da EM/UFRJ se encerra com concerto em 17/12",
+          "tipo": "erudita",
+          "local": "Escola de Música da UFRJ",
+          "bairro": "Lapa",
+          "cidade": "Rio de Janeiro",
+          "regiao": "centro",
+          "inicio": "2026-12-17",
+          "fim": "2026-12-17",
+          "quando": "2026-12-17",
+          "preco": "Consultar bilheteria",
+          "afinidade": 3,
+          "adicionadoEm": "2026-12-13",
+          "fonte": "Escola de Música da UFRJ",
+          "link": "https://musica.ufrj.br/2026/12/09/disciplina-pioneira-de-guitarra-eletrica-na-graduacao-da-em-ufrj-se-encerra-com-concerto-em-17-12/",
+          "sobre": "Programação em Escola de Música da UFRJ (Lapa).",
+          "porque": "Seção de música e arte erudita (afinidade padrão 3; programa oficial no Rio).",
+          "origem_data": "oficial",
+          "data_confirmada": true,
+          "leitura_indireta": false,
+          "sessoes": [
+            {
+              "data": "2026-12-17",
+              "hora": "19h",
+              "local": "Escola de Música da UFRJ",
+              "bairro": "Lapa",
+              "obs": "Programação",
+              "status": "disponível"
+            }
+          ]
+        },
+        {
+          "id": "ev-grupo-de-percussao-da-ufrj-dedic-e06bef50",
+          "titulo": "Grupo de Percussão da UFRJ dedica concerto de fim de ano aos tímpanos em 16/12",
+          "tipo": "erudita",
+          "local": "Escola de Música da UFRJ",
+          "bairro": "Lapa",
+          "cidade": "Rio de Janeiro",
+          "regiao": "centro",
+          "inicio": "2026-12-16",
+          "fim": "2026-12-16",
+          "quando": "2026-12-16",
+          "preco": "Consultar bilheteria",
+          "afinidade": 3,
+          "adicionadoEm": "2026-12-13",
+          "fonte": "Escola de Música da UFRJ",
+          "link": "https://musica.ufrj.br/2026/12/07/grupo-de-percussao-da-ufrj-dedica-concerto-de-fim-de-ano-aos-timpanos-em-16-12/",
+          "sobre": "Programação em Escola de Música da UFRJ (Lapa).",
+          "porque": "Seção de música e arte erudita (afinidade padrão 3; programa oficial no Rio).",
+          "origem_data": "oficial",
+          "data_confirmada": true,
+          "leitura_indireta": false,
+          "sessoes": [
+            {
+              "data": "2026-12-16",
+              "hora": "19h",
+              "local": "Escola de Música da UFRJ",
+              "bairro": "Lapa",
+              "obs": "Programação",
+              "status": "disponível"
+            }
+          ]
+        },
+        {
+          "id": "ev-palavras-em-cena-o-cinema-que-ve-1631ffa6",
+          "titulo": "Palavras em Cena: O Cinema que Veio dos Livros",
+          "tipo": "cinema",
+          "local": "CCBB Rio",
+          "bairro": "Centro",
+          "cidade": "Rio de Janeiro",
+          "regiao": "centro",
+          "inicio": "2027-01-04",
+          "fim": "2027-01-04",
+          "quando": "2027-01-04 às 9h",
+          "preco": "Consultar bilheteria",
+          "afinidade": 4,
+          "adicionadoEm": "2026-12-13",
+          "fonte": "CCBB Rio",
+          "link": "https://ccbb.com.br/rio-de-janeiro/programacao/palavras-em-cena-o-cinema-que-veio-dos-livros/",
+          "sobre": "Palavras em Cena: O Cinema que Veio dos Livros - CCBB Rio de Janeiro Ver todos Belo Horizonte São Paulo Brasília Rio de Janeiro Salvador Programação Home Programação Serviços Sobre o CCBB CCBB Educativo Normas de Visitação A cultura no BB Programação Home Programação Serviços Sob",
+          "porque": "Programação confirmada em CCBB Rio (Centro), no circuito prioritário.",
+          "origem_data": "oficial",
+          "data_confirmada": true,
+          "leitura_indireta": false,
+          "sessoes": [
+            {
+              "data": "2027-01-04",
+              "hora": "9h",
+              "local": "CCBB Rio",
+              "bairro": "Centro",
+              "obs": "Programação",
+              "status": "disponível"
+            }
+          ]
+        },
+        {
+          "id": "ev-show-do-ale-audio-rebel-2026-12--a7ab4d7c",
+          "titulo": "Show do Alê",
           "tipo": "musica",
-          "local": "Bar Bukowski, Rua Álvaro Ramos, 270",
+          "local": "Audio Rebel",
           "bairro": "Botafogo",
           "cidade": "Rio de Janeiro",
-          "regiao": "zona_sul",
-          "inicio": "2026-12-04",
-          "fim": "2026-12-26",
-          "quando": "Sextas e sábados, a partir das 18h (happy hour) e 22h (pistas)",
-          "preco": "Entrada franca no jardim até 20h / R$ 40 a R$ 60",
-          "link": "https://barbukowski.com.br/",
-          "fonte": "Bar Bukowski",
-          "porque": "Casarão mais antigo de rock em Botafogo opera em dezembro com noites de rock autoral às sextas e sessões de blues ao vivo com Charles Zanol Trio aos sábados.",
-          "sobre": "Jardim aberto em Botafogo com duas pistas dedicadas ao pós-punk, indie rock e clássicos alternativos até a madrugada.",
-          "destaques": [
+          "regiao": "zona-sul",
+          "inicio": "2026-12-13",
+          "fim": "2026-12-13",
+          "quando": "2026-12-13 às 19h00",
+          "preco": "Consultar bilheteria",
+          "afinidade": 4,
+          "adicionadoEm": "2026-12-13",
+          "fonte": "Audio Rebel",
+          "link": "https://audiorebel.com.br/agenda/show-do-ale",
+          "sobre": "Programação em Audio Rebel (Botafogo).",
+          "porque": "Programação confirmada em Audio Rebel (Botafogo), no circuito prioritário.",
+          "origem_data": "oficial",
+          "data_confirmada": true,
+          "leitura_indireta": false,
+          "sessoes": [
             {
-              "id": "bukowski-noites-dez",
-              "titulo": "Sexta Autoral & Sábado de Blues com Charles Zanol Trio",
-              "artistas": [
-                "Plastique Noir",
-                "Gangue Morcego"
-              ],
-              "sessoes": [
-                {
-                  "data": "2026-12-04",
-                  "hora": "21h",
-                  "local": "Bar Bukowski",
-                  "bairro": "Botafogo",
-                  "obs": "Happy hour no jardim a partir de 18h + noite autoral",
-                  "link": "https://barbukowski.com.br/",
-                  "status": "disponível"
-                },
-                {
-                  "data": "2026-12-12",
-                  "hora": "22h",
-                  "local": "Bar Bukowski",
-                  "bairro": "Botafogo",
-                  "obs": "Pista de pós-punk e darkwave + blues ao vivo",
-                  "link": "https://barbukowski.com.br/",
-                  "status": "disponível"
-                }
-              ],
-              "porque": "Combinação clássica de Botafogo para ouvir rock alternativo e blues até tarde em ambiente descontraído.",
-              "reviews": {
-                "texto": "Casa tradicional da noite roqueira carioca renova sua grade com espaço para blues e repertório independente.",
-                "fontes": [
-                  "Agenda Carioca",
-                  "Bar Bukowski"
-                ]
-              }
+              "data": "2026-12-13",
+              "hora": "19h00",
+              "local": "Audio Rebel",
+              "bairro": "Botafogo",
+              "obs": "Programação",
+              "status": "disponível"
+            }
+          ]
+        },
+        {
+          "id": "ev-audio-rebel-jazz-apresenta-joao--4417c1b1",
+          "titulo": "Audio Rebel Jazz apresenta: João Donato In Jazz",
+          "tipo": "musica",
+          "local": "Audio Rebel",
+          "bairro": "Botafogo",
+          "cidade": "Rio de Janeiro",
+          "regiao": "zona-sul",
+          "inicio": "2026-12-13",
+          "fim": "2026-12-13",
+          "quando": "2026-12-13 às 20h00",
+          "preco": "Consultar bilheteria",
+          "afinidade": 4,
+          "adicionadoEm": "2026-12-13",
+          "fonte": "Audio Rebel",
+          "link": "https://audiorebel.com.br/agenda/audio-rebel-jazz-apresenta-joao-donato-in-jazz",
+          "sobre": "Programação em Audio Rebel (Botafogo).",
+          "porque": "Programação confirmada em Audio Rebel (Botafogo), no circuito prioritário.",
+          "origem_data": "oficial",
+          "data_confirmada": true,
+          "leitura_indireta": false,
+          "sessoes": [
+            {
+              "data": "2026-12-13",
+              "hora": "20h00",
+              "local": "Audio Rebel",
+              "bairro": "Botafogo",
+              "obs": "Programação",
+              "status": "disponível"
+            }
+          ]
+        },
+        {
+          "id": "ev-ana-lua-caiano-apresenta-devagar-6b45b0b5",
+          "titulo": "Ana Lua Caiano apresenta Devagar Que A Vida É Curta na Audio Rebel",
+          "tipo": "musica",
+          "local": "Audio Rebel",
+          "bairro": "Botafogo",
+          "cidade": "Rio de Janeiro",
+          "regiao": "zona-sul",
+          "inicio": "2026-12-13",
+          "fim": "2026-12-13",
+          "quando": "2026-12-13 às 21h30",
+          "preco": "Consultar bilheteria",
+          "afinidade": 4,
+          "adicionadoEm": "2026-12-13",
+          "fonte": "Audio Rebel",
+          "link": "https://audiorebel.com.br/agenda/ana-lua-caiano-apresenta-devagar-que-a-vida-e-curta-na-audio-rebel",
+          "sobre": "Programação em Audio Rebel (Botafogo).",
+          "porque": "Programação confirmada em Audio Rebel (Botafogo), no circuito prioritário.",
+          "origem_data": "oficial",
+          "data_confirmada": true,
+          "leitura_indireta": false,
+          "sessoes": [
+            {
+              "data": "2026-12-13",
+              "hora": "21h30",
+              "local": "Audio Rebel",
+              "bairro": "Botafogo",
+              "obs": "Programação",
+              "status": "disponível"
+            }
+          ]
+        },
+        {
+          "id": "ev-victor-bertrami-quarteto-apresen-0efdd8dd",
+          "titulo": "Victor Bertrami Quarteto apresenta “Bertrami: 80 anos”",
+          "tipo": "musica",
+          "local": "Audio Rebel",
+          "bairro": "Botafogo",
+          "cidade": "Rio de Janeiro",
+          "regiao": "zona-sul",
+          "inicio": "2026-12-13",
+          "fim": "2026-12-13",
+          "quando": "2026-12-13 às 20h00",
+          "preco": "Consultar bilheteria",
+          "afinidade": 4,
+          "adicionadoEm": "2026-12-13",
+          "fonte": "Audio Rebel",
+          "link": "https://audiorebel.com.br/agenda/victor-bertrami-quarteto-apresenta-bertrami-80-anos",
+          "sobre": "Programação em Audio Rebel (Botafogo).",
+          "porque": "Programação confirmada em Audio Rebel (Botafogo), no circuito prioritário.",
+          "origem_data": "oficial",
+          "data_confirmada": true,
+          "leitura_indireta": false,
+          "sessoes": [
+            {
+              "data": "2026-12-13",
+              "hora": "20h00",
+              "local": "Audio Rebel",
+              "bairro": "Botafogo",
+              "obs": "Programação",
+              "status": "disponível"
+            }
+          ]
+        },
+        {
+          "id": "ev-garjio-acaua-e-1dv-casa-lega-5-n-a1c533b9",
+          "titulo": "Garjio, Acauã e 1DV – casa lega #5 na Rebel",
+          "tipo": "musica",
+          "local": "Audio Rebel",
+          "bairro": "Botafogo",
+          "cidade": "Rio de Janeiro",
+          "regiao": "zona-sul",
+          "inicio": "2026-12-13",
+          "fim": "2026-12-13",
+          "quando": "2026-12-13 às 19h00",
+          "preco": "Consultar bilheteria",
+          "afinidade": 4,
+          "adicionadoEm": "2026-12-13",
+          "fonte": "Audio Rebel",
+          "link": "https://audiorebel.com.br/agenda/garjio-acaua-e-1dv-casa-lega-5-na-rebel",
+          "sobre": "Programação em Audio Rebel (Botafogo).",
+          "porque": "Programação confirmada em Audio Rebel (Botafogo), no circuito prioritário.",
+          "origem_data": "oficial",
+          "data_confirmada": true,
+          "leitura_indireta": false,
+          "sessoes": [
+            {
+              "data": "2026-12-13",
+              "hora": "19h00",
+              "local": "Audio Rebel",
+              "bairro": "Botafogo",
+              "obs": "Programação",
+              "status": "disponível"
+            }
+          ]
+        },
+        {
+          "id": "ev-love-sessions-festival-2026-symp-3f0205ab",
+          "titulo": "Love Sessions FESTIVAL 2026",
+          "tipo": "musica",
+          "local": "Sympla Shows Rio",
+          "bairro": "Rio de Janeiro",
+          "cidade": "Rio de Janeiro",
+          "regiao": "rio",
+          "inicio": "2026-12-13",
+          "fim": "2026-12-13",
+          "quando": "2026-12-13",
+          "preco": "Consultar bilheteria",
+          "afinidade": 2,
+          "adicionadoEm": "2026-12-13",
+          "fonte": "Sympla Shows Rio (via Sympla Shows Rio)",
+          "link": "https://www.sympla.com.br/evento/love-sessions-festival-2026/3455081",
+          "sobre": "Programação em Sympla Shows Rio (Rio de Janeiro).",
+          "porque": "Incluído com afinidade 2: data e local confirmados em Sympla Shows Rio; fora do circuito central ou de gênero secundário.",
+          "origem_data": "venda",
+          "data_confirmada": true,
+          "leitura_indireta": true,
+          "sessoes": [
+            {
+              "data": "2026-12-13",
+              "hora": "19h",
+              "local": "Sympla Shows Rio",
+              "bairro": "Rio de Janeiro",
+              "obs": "Leitura indireta",
+              "status": "disponível"
+            }
+          ]
+        },
+        {
+          "id": "ev-we-make-better-days-l-carnival-e-b23bdccf",
+          "titulo": "WE MAKE BETTER DAYS l CARNIVAL EDITION 05/02/2027",
+          "tipo": "musica",
+          "local": "Sympla Shows Rio",
+          "bairro": "Rio de Janeiro",
+          "cidade": "Rio de Janeiro",
+          "regiao": "rio",
+          "inicio": "2027-02-05",
+          "fim": "2027-02-05",
+          "quando": "2027-02-05",
+          "preco": "Consultar bilheteria",
+          "afinidade": 2,
+          "adicionadoEm": "2026-12-13",
+          "fonte": "Sympla Shows Rio (via Sympla Shows Rio)",
+          "link": "https://www.sympla.com.br/evento/we-make-better-days-l-carnival-edition-05-02-2027/3578495",
+          "sobre": "Programação em Sympla Shows Rio (Rio de Janeiro).",
+          "porque": "Incluído com afinidade 2: data e local confirmados em Sympla Shows Rio; fora do circuito central ou de gênero secundário.",
+          "origem_data": "venda",
+          "data_confirmada": true,
+          "leitura_indireta": true,
+          "sessoes": [
+            {
+              "data": "2027-02-05",
+              "hora": "19h",
+              "local": "Sympla Shows Rio",
+              "bairro": "Rio de Janeiro",
+              "obs": "Leitura indireta",
+              "status": "disponível"
+            }
+          ]
+        },
+        {
+          "id": "ev-reveillon-do-copa-2027-sympla-sh-b3ac4048",
+          "titulo": "Réveillon do Copa 2027",
+          "tipo": "musica",
+          "local": "Sympla Shows Rio",
+          "bairro": "Rio de Janeiro",
+          "cidade": "Rio de Janeiro",
+          "regiao": "rio",
+          "inicio": "2026-12-13",
+          "fim": "2026-12-13",
+          "quando": "2026-12-13 às 20h",
+          "preco": "Consultar bilheteria",
+          "afinidade": 2,
+          "adicionadoEm": "2026-12-13",
+          "fonte": "Sympla Shows Rio (via Sympla Shows Rio)",
+          "link": "https://bileto.sympla.com.br/event/122467",
+          "sobre": "Programação em Sympla Shows Rio (Rio de Janeiro).",
+          "porque": "Incluído com afinidade 2: data e local confirmados em Sympla Shows Rio; fora do circuito central ou de gênero secundário.",
+          "origem_data": "venda",
+          "data_confirmada": true,
+          "leitura_indireta": true,
+          "sessoes": [
+            {
+              "data": "2026-12-13",
+              "hora": "20h",
+              "local": "Sympla Shows Rio",
+              "bairro": "Rio de Janeiro",
+              "obs": "Leitura indireta",
+              "status": "disponível"
+            }
+          ]
+        },
+        {
+          "id": "ev-reveillon-do-copa-2027-festa-na--d4689fda",
+          "titulo": "Réveillon do Copa 2027 - Festa na piscina / Pool Party",
+          "tipo": "musica",
+          "local": "Sympla Shows Rio",
+          "bairro": "Rio de Janeiro",
+          "cidade": "Rio de Janeiro",
+          "regiao": "rio",
+          "inicio": "2026-12-13",
+          "fim": "2026-12-13",
+          "quando": "2026-12-13 às 23h",
+          "preco": "Consultar bilheteria",
+          "afinidade": 2,
+          "adicionadoEm": "2026-12-13",
+          "fonte": "Sympla Shows Rio (via Sympla Shows Rio)",
+          "link": "https://bileto.sympla.com.br/event/130902",
+          "sobre": "Programação em Sympla Shows Rio (Rio de Janeiro).",
+          "porque": "Incluído com afinidade 2: data e local confirmados em Sympla Shows Rio; fora do circuito central ou de gênero secundário.",
+          "origem_data": "venda",
+          "data_confirmada": true,
+          "leitura_indireta": true,
+          "sessoes": [
+            {
+              "data": "2026-12-13",
+              "hora": "23h",
+              "local": "Sympla Shows Rio",
+              "bairro": "Rio de Janeiro",
+              "obs": "Leitura indireta",
+              "status": "disponível"
+            }
+          ]
+        },
+        {
+          "id": "ev-reveillon-celebrare-2027-sympla--0a5c5efe",
+          "titulo": "Réveillon Celebrare 2027",
+          "tipo": "musica",
+          "local": "Sympla Shows Rio",
+          "bairro": "Rio de Janeiro",
+          "cidade": "Rio de Janeiro",
+          "regiao": "rio",
+          "inicio": "2026-12-31",
+          "fim": "2026-12-31",
+          "quando": "2026-12-31",
+          "preco": "Consultar bilheteria",
+          "afinidade": 2,
+          "adicionadoEm": "2026-12-13",
+          "fonte": "Sympla Shows Rio (leitura indireta)",
+          "link": "https://www.sympla.com.br/evento/reveillon-celebrare-2027/3459166",
+          "sobre": "Programação em Sympla Shows Rio (Rio de Janeiro).",
+          "porque": "Incluído com afinidade 2: data e local confirmados em Sympla Shows Rio; fora do circuito central ou de gênero secundário.",
+          "origem_data": "venda",
+          "data_confirmada": true,
+          "leitura_indireta": true,
+          "sessoes": [
+            {
+              "data": "2026-12-31",
+              "hora": "19h",
+              "local": "Sympla Shows Rio",
+              "bairro": "Rio de Janeiro",
+              "obs": "Leitura indireta",
+              "status": "disponível"
             }
           ]
         }
@@ -185305,18 +185583,161 @@
         }
       },
       "rodada": {
-        "em": "2026-12-01T11:45:00-03:00",
-        "novos": 7,
-        "resumo": "Agenda Cultural do Rio atualizada para dezembro de 2026: Audio Rebel (Ana Lua Caiano, Casa Lega #5, ZoinkszFest, Liturgy + zEros, Azul Limão + Taurus), Circo Voador (Zé Ibarra, Kiko Dinucci + Marcelo Cabral, Barão Vermelho), Estúdio Hanoi, Garage Grindhouse, Bar Bukowski, CCBB Rio (Cinemateca do MAM e Gordon Parks) e Estação Claro Gávea/Rio."
+        "em": "2026-12-13T19:55:05-03:00",
+        "novos": 9,
+        "total": 24,
+        "fontes_ok": [
+          "Sala Cecília Meireles",
+          "Theatro Municipal",
+          "Orquestra Sinfônica Brasileira (OSB)",
+          "Escola de Música da UFRJ",
+          "Fundação Eva Klabin",
+          "Música no Museu / Igrejas",
+          "CCBB Rio",
+          "Caixa Cultural Rio",
+          "MAR — Museu de Arte do Rio",
+          "Livraria da Travessa",
+          "Blue Note Rio",
+          "Circo Voador",
+          "Audio Rebel",
+          "Sesc RJ Programação",
+          "Estação Net Cinema",
+          "Cine Odeon",
+          "Kinoplex Rio"
+        ],
+        "fontes_bloqueadas": [
+          {
+            "nome": "Cidade das Artes",
+            "url": "https://cidadedasartes.rio.gov.br/programacao",
+            "motivo": "HTTP 502"
+          },
+          {
+            "nome": "Petrobras Sinfônica",
+            "url": "https://orquestrapetrobrassinfonica.com.br/agenda/",
+            "motivo": "HTTP 502"
+          },
+          {
+            "nome": "Casa de Rui Barbosa",
+            "url": "https://www.gov.br/casaderuibarbosa/pt-br/assuntos/programacao",
+            "motivo": "HTTP 404"
+          },
+          {
+            "nome": "Paço Imperial",
+            "url": "https://www.gov.br/iphan/pt-br/unidades-especiais/paco-imperial",
+            "motivo": "HTTP 404"
+          },
+          {
+            "nome": "Casa França-Brasil",
+            "url": "https://www.casafrancabrasil.rj.gov.br/",
+            "motivo": "HTTP 502"
+          },
+          {
+            "nome": "Oi Futuro",
+            "url": "https://oifuturo.org.br/programacao/",
+            "motivo": "The read operation timed out"
+          },
+          {
+            "nome": "Parque Lage (EAV)",
+            "url": "https://eavparquelage.rj.gov.br/programacao/",
+            "motivo": "HTTP 404"
+          },
+          {
+            "nome": "MAM Rio",
+            "url": "https://mam.rio/programacao/",
+            "motivo": "bloqueio anti-bot/CAPTCHA"
+          },
+          {
+            "nome": "Casa de Cultura Laura Alvim",
+            "url": "https://www.funarj.rj.gov.br/casa-de-cultura-laura-alvim",
+            "motivo": "HTTP 503"
+          },
+          {
+            "nome": "ArtRio",
+            "url": "https://artrio.com/agenda/",
+            "motivo": "bloqueio anti-bot/CAPTCHA"
+          },
+          {
+            "nome": "Sympla Rio",
+            "url": "https://www.sympla.com.br/eventos/rio-de-janeiro-rj/literatura",
+            "motivo": "HTTP 404"
+          },
+          {
+            "nome": "Feirinha Literária da Santa Rita",
+            "url": "https://www.instagram.com/feirinhaliterariasantarita/",
+            "motivo": "bloqueio anti-bot/CAPTCHA"
+          },
+          {
+            "nome": "Livraria Argumento",
+            "url": "https://www.livrariaargumento.com.br/",
+            "motivo": "HTTP 502"
+          },
+          {
+            "nome": "Blooks Livraria",
+            "url": "https://www.blooks.com.br/eventos/",
+            "motivo": "HTTP 403"
+          },
+          {
+            "nome": "Teatro Rival Petrobras",
+            "url": "https://www.teatrorival.com.br/programacao/",
+            "motivo": "HTTP 404"
+          },
+          {
+            "nome": "Garage Grindhouse",
+            "url": "https://www.instagram.com/garagegrindhouse/",
+            "motivo": "bloqueio anti-bot/CAPTCHA"
+          },
+          {
+            "nome": "Saloon 79",
+            "url": "https://www.instagram.com/saloon79/",
+            "motivo": "bloqueio anti-bot/CAPTCHA"
+          },
+          {
+            "nome": "Estúdio Hanoi",
+            "url": "https://www.instagram.com/estudiohanoi/",
+            "motivo": "bloqueio anti-bot/CAPTCHA"
+          },
+          {
+            "nome": "Bar Bukowski",
+            "url": "https://www.barbukowski.com.br/",
+            "motivo": "bloqueio anti-bot/CAPTCHA"
+          },
+          {
+            "nome": "Agenda Cultural do Rio",
+            "url": "https://visit.rio/en/events/",
+            "motivo": "bloqueio anti-bot/CAPTCHA"
+          },
+          {
+            "nome": "Bilheteria Digital Rio",
+            "url": "https://www.bilheteriadigital.com/rio-de-janeiro",
+            "motivo": "HTTP 404"
+          }
+        ],
+        "meta_fds": {
+          "alvo": 15,
+          "encontrados": 13,
+          "prioritarios_centro_zs_tijuca": 10,
+          "janela": [
+            "2026-12-13",
+            "2026-12-13"
+          ],
+          "atingida": false,
+          "motivo_abaixo": "Fim de semana (2026-12-13 a 2026-12-13) ficou com 13 itens (abaixo da meta de 15; 10 em Tijuca/Zona Sul/Centro) devido ao alcance das fontes abertas nesta rodada."
+        },
+        "agrupamentos_desmembrados": 3,
+        "resumo": "Rodada do Radar: 24 eventos ativos (3 agrupamentos desmembrados). Fim de semana: 13/15 itens (Tijuca/ZS/Centro: 10). Fim de semana (2026-12-13 a 2026-12-13) ficou com 13 itens (abaixo da meta de 15; 10 em Tijuca/Zona Sul/Centro) devido ao alcance das fontes abertas nesta rodada. Fontes que não abriram nesta rodada: Cidade das Artes, Petrobras Sinfônica, Casa de Rui Barbosa, Paço Imperial, Casa França-Brasil, Oi Futuro, Parque Lage (EAV), MAM Rio, Casa de Cultura Laura Alvim, ArtRio, Sympla Rio, Feirinha Literária da Santa Rita."
       },
       "fomos": [
         {
+          "atualizadoEm": "2026-10-18T18:43:38.976Z",
+          "bairro": "Botafogo",
+          "com": "Taissa",
           "comentario": "",
           "criadoEm": "2026-10-18T00:29:47.625Z",
           "data": "2026-10-17",
           "evento": "Indie de estúdio em Botafogo",
           "eventoId": "indie-botafogo-estudios-2026",
           "hora": "19h",
+          "id": "indie-botafogo-estudios-2026__hanoi__2026-10-17",
           "itens": [
             {
               "nome": "Sonho Líquido",
@@ -185353,10 +185774,300 @@
             "O Último Banco do Bar"
           ],
           "tipo": "musica",
-          "titulo": "Sonho Líquido, Sound Bullet, Cronistas e O Último Banco do Bar",
-          "id": "indie-botafogo-estudios-2026__hanoi__2026-10-17"
+          "titulo": "Sonho Líquido, Sound Bullet, Cronistas e O Último Banco do Bar"
         }
-      ]
+      ],
+      "pedidos": []
+    },
+    "locais": {
+      "audio rebel": {
+        "lat": -22.9532,
+        "lng": -43.1887,
+        "endereco": "Rua Visconde de Silva, 55, Botafogo, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "saloon 79": {
+        "lat": -22.9522,
+        "lng": -43.1859,
+        "endereco": "Rua Pinheiro Guimarães, 79, Botafogo, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "estudio hanoi": {
+        "lat": -22.9502,
+        "lng": -43.1843,
+        "endereco": "Rua Paulo Barreto, 25, Botafogo, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "garage grindhouse": {
+        "lat": -22.9122,
+        "lng": -43.2143,
+        "endereco": "Rua Ceará, 154, Praça da Bandeira, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "circo voador": {
+        "lat": -22.913,
+        "lng": -43.1795,
+        "endereco": "Rua dos Arcos, s/n, Lapa, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "fundicao progresso": {
+        "lat": -22.9133,
+        "lng": -43.1792,
+        "endereco": "Rua dos Arcos, 24, Lapa, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "bar bukowski": {
+        "lat": -22.9554,
+        "lng": -43.1921,
+        "endereco": "Rua Álvaro Ramos, 270, Botafogo, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "teatro rival": {
+        "lat": -22.9102,
+        "lng": -43.1763,
+        "endereco": "Rua Álvaro Alvim, 33, Cinelândia, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "teatro rival petrobras": {
+        "lat": -22.9102,
+        "lng": -43.1763,
+        "endereco": "Rua Álvaro Alvim, 33, Cinelândia, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "blue note rio": {
+        "lat": -22.9718,
+        "lng": -43.183,
+        "endereco": "Av. Atlântica, 1910, Copacabana, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "sala cecilia meireles": {
+        "lat": -22.9138,
+        "lng": -43.1782,
+        "endereco": "Largo da Lapa, 47, Lapa, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "theatro municipal": {
+        "lat": -22.909,
+        "lng": -43.1765,
+        "endereco": "Praça Floriano, s/n, Cinelândia, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "cidade das artes": {
+        "lat": -22.9987,
+        "lng": -43.3657,
+        "endereco": "Av. das Américas, 5300, Barra da Tijuca, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "ccbb rio": {
+        "lat": -22.9009,
+        "lng": -43.1765,
+        "endereco": "Rua Primeiro de Março, 66, Centro, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "caixa cultural rio": {
+        "lat": -22.9096,
+        "lng": -43.1788,
+        "endereco": "Av. Almirante Barroso, 25, Centro, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "paco imperial": {
+        "lat": -22.9035,
+        "lng": -43.1743,
+        "endereco": "Praça XV de Novembro, 48, Centro, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "casa franca brasil": {
+        "lat": -22.9005,
+        "lng": -43.1757,
+        "endereco": "Rua Visconde de Itaboraí, 78, Centro, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "casa franca-brasil": {
+        "lat": -22.9005,
+        "lng": -43.1757,
+        "endereco": "Rua Visconde de Itaboraí, 78, Centro, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "oi futuro": {
+        "lat": -22.931,
+        "lng": -43.1764,
+        "endereco": "Rua Dois de Dezembro, 63, Flamengo, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "parque lage": {
+        "lat": -22.96,
+        "lng": -43.2116,
+        "endereco": "Rua Jardim Botânico, 414, Jardim Botânico, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "mar": {
+        "lat": -22.8963,
+        "lng": -43.1818,
+        "endereco": "Praça Mauá, 5, Centro, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "museu de arte do rio": {
+        "lat": -22.8963,
+        "lng": -43.1818,
+        "endereco": "Praça Mauá, 5, Centro, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "mam rio": {
+        "lat": -22.9139,
+        "lng": -43.1718,
+        "endereco": "Av. Infante Dom Henrique, 85, Flamengo, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "casa de cultura laura alvim": {
+        "lat": -22.9866,
+        "lng": -43.2007,
+        "endereco": "Av. Vieira Souto, 176, Ipanema, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "fundacao eva klabin": {
+        "lat": -22.9748,
+        "lng": -43.1984,
+        "endereco": "Av. Epitácio Pessoa, 2480, Lagoa, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "casa de rui barbosa": {
+        "lat": -22.9495,
+        "lng": -43.1869,
+        "endereco": "Rua São Clemente, 134, Botafogo, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "escola de musica da ufrj": {
+        "lat": -22.9136,
+        "lng": -43.178,
+        "endereco": "Rua do Passeio, 98, Lapa, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "ims rio": {
+        "lat": -22.9817,
+        "lng": -43.2323,
+        "endereco": "Rua Marquês de São Vicente, 476, Gávea, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "ims moreira salles rio": {
+        "lat": -22.9817,
+        "lng": -43.2323,
+        "endereco": "Rua Marquês de São Vicente, 476, Gávea, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "estacao net botafogo": {
+        "lat": -22.9482,
+        "lng": -43.1823,
+        "endereco": "Rua Voluntários da Pátria, 88, Botafogo, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "estacao net rio": {
+        "lat": -22.9482,
+        "lng": -43.1823,
+        "endereco": "Rua Voluntários da Pátria, 35, Botafogo, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "estacao net gavea": {
+        "lat": -22.9756,
+        "lng": -43.2286,
+        "endereco": "Rua Marquês de São Vicente, 52, Gávea, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "estacao net cinema": {
+        "lat": -22.9482,
+        "lng": -43.1823,
+        "endereco": "Rua Voluntários da Pátria, 88, Botafogo, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "cine odeon": {
+        "lat": -22.9108,
+        "lng": -43.1763,
+        "endereco": "Praça Floriano, 7, Cinelândia, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "kinoplex tijuca": {
+        "lat": -22.9222,
+        "lng": -43.2356,
+        "endereco": "Av. Maracanã, 987, Tijuca, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "kinoplex sao luiz": {
+        "lat": -22.9317,
+        "lng": -43.1774,
+        "endereco": "Rua do Catete, 311, Largo do Machado, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "kinoplex leblon": {
+        "lat": -22.9822,
+        "lng": -43.2175,
+        "endereco": "Av. Afrânio de Melo Franco, 290, Leblon, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "sesc tijuca": {
+        "lat": -22.9277,
+        "lng": -43.2352,
+        "endereco": "Rua Barão de Mesquita, 539, Tijuca, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "sesc copacabana": {
+        "lat": -22.9679,
+        "lng": -43.1835,
+        "endereco": "Rua Domingos Ferreira, 160, Copacabana, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "sesc ginastico": {
+        "lat": -22.9073,
+        "lng": -43.1766,
+        "endereco": "Av. Graça Aranha, 187, Centro, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "livraria da travessa": {
+        "lat": -22.9845,
+        "lng": -43.2045,
+        "endereco": "Rua Visconde de Pirajá, 572, Ipanema, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "livraria argumento": {
+        "lat": -22.9846,
+        "lng": -43.2244,
+        "endereco": "Rua Dias Ferreira, 417, Leblon, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "blooks livraria": {
+        "lat": -22.9445,
+        "lng": -43.1806,
+        "endereco": "Praia de Botafogo, 316, Botafogo, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "feirinha literaria da santa rita": {
+        "lat": -22.9001,
+        "lng": -43.1806,
+        "endereco": "Largo de Santa Rita, Centro, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "mosteiro de sao bento": {
+        "lat": -22.8965,
+        "lng": -43.1779,
+        "endereco": "Rua Dom Gerardo, 68, Centro, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "vivo rio": {
+        "lat": -22.9144,
+        "lng": -43.172,
+        "endereco": "Av. Infante Dom Henrique, 85, Flamengo, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "imperator": {
+        "lat": -22.9025,
+        "lng": -43.2775,
+        "endereco": "Rua Dias da Cruz, 170, Méier, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      },
+      "marina da gloria": {
+        "lat": -22.9206,
+        "lng": -43.1695,
+        "endereco": "Av. Infante Dom Henrique, s/n, Glória, Rio de Janeiro",
+        "fonte": "cadastro faixas"
+      }
     }
   },
   "leituras": {
