@@ -612,10 +612,59 @@ def _construir_evento_canonico(raw, padrao=None):
 
 
 def _eh_ciclo_mostra_ou_festival(ev):
-    t = norm_texto(f"{ev.get('titulo','')} {ev.get('mostra','')}")
+    tit = str(ev.get("titulo", ""))
+    if len(re.findall(r"\(\d{1,2}/\d{1,2}\)", tit)) >= 2:
+        return False
+    dests = ev.get("destaques") or []
+    if len(dests) >= 2:
+        locais_d = {norm_texto(d.get("local") or (d.get("sessoes") or [{}])[0].get("local") or ev.get("local") or "") for d in dests}
+        if len(locais_d) > 1:
+            return False
+        tits_d = [norm_texto(d.get("titulo", "")) for d in dests]
+        if any("exposi" in td for td in tits_d) and not all("exposi" in td for td in tits_d):
+            return False
+    t = norm_texto(f"{tit} {ev.get('mostra','')}")
     if ev.get("tipo") == "festival":
         return True
     return any(w in t for w in ("ciclo", "mostra", "festival", "retrospectiva", "bienal", "artrio", "feirinha", "temporada"))
+
+
+_OBS_GENERICOS = {"", "programacao", "data a confirmar", "leitura indireta"}
+
+
+def _migrar_marcas_e_retorno(retorno, marcas, marcas_em, chave_antiga, novo_id):
+    if chave_antiga in retorno and novo_id not in retorno:
+        retorno[novo_id] = dict(retorno[chave_antiga])
+    mk_old = f"radar:{chave_antiga}"
+    mk_new = f"radar:{novo_id}"
+    if mk_old in marcas and mk_new not in marcas:
+        marcas[mk_new] = marcas[mk_old]
+        if mk_old in marcas_em:
+            marcas_em[mk_new] = marcas_em[mk_old]
+
+
+def _titulo_sessao_independente(titulo_pai, sessao):
+    tit = str(titulo_pai or "").strip()
+    obs = str(sessao.get("obs") or "").strip()
+    data = str(sessao.get("data") or "")
+    marcadores = re.findall(r"\(\d{1,2}/\d{1,2}\)", tit)
+    if len(marcadores) >= 2 and re.match(r"^\d{4}-\d{2}-\d{2}$", data):
+        _, mm, dd = data.split("-")
+        dd_s = str(int(dd))
+        mm_s = str(int(mm))
+        alvo_pats = (f"({dd}/{mm})", f"({dd_s}/{mm})", f"({dd}/{mm_s})", f"({dd_s}/{mm_s})")
+        partes = [p.strip() for p in re.sub(r"(\(\d{1,2}/\d{1,2}\))(?:\s*,\s*|\s+e\s+)", r"\1\n", tit).splitlines() if p.strip()]
+        for idx_p, parte in enumerate(partes):
+            if any(pat in parte for pat in alvo_pats):
+                limpo = re.sub(r"\s*\(\d{1,2}/\d{1,2}\)\s*", "", parte).strip(" ,;–-")
+                if ":" in limpo and ":" in tit and idx_p == 0:
+                    limpo = limpo.split(":", 1)[-1].strip()
+                if limpo:
+                    return limpo
+    if norm_texto(obs) not in _OBS_GENERICOS:
+        limpo_obs = re.sub(r"^Show(?: especial)? (?:d[oa]s?|de)\s+", "", obs, flags=re.IGNORECASE).strip()
+        return limpo_obs or obs
+    return tit or obs or "Evento"
 
 
 def _normalizar_campos_cartao(card):
@@ -650,6 +699,54 @@ def normalizar_cartoes_por_evento_e_local(eventos, retorno=None, marcas=None, ma
 
         dests = ev_copy.get("destaques") or []
         if not dests or _eh_ciclo_mostra_ou_festival(ev_copy):
+            if not dests and not _eh_ciclo_mostra_ou_festival(ev_copy):
+                sessoes = ev_copy.get("sessoes") or []
+                datas_unicas = {s.get("data") for s in sessoes if s.get("data")}
+                obs_unicos = {norm_texto(s.get("obs")) for s in sessoes if norm_texto(s.get("obs")) not in _OBS_GENERICOS}
+                n_marcas_data = len(re.findall(r"\(\d{1,2}/\d{1,2}\)", str(ev_copy.get("titulo", ""))))
+                eh_pacote_multiplo = len(sessoes) > 1 and len(datas_unicas) > 1 and (n_marcas_data >= 2 or len(obs_unicos) >= 2)
+                if eh_pacote_multiplo:
+                    for s in sessoes:
+                        s_data = s.get("data") or ev_copy.get("inicio")
+                        s_local = s.get("local") or ev_copy.get("local") or "Rio de Janeiro"
+                        s_bairro = s.get("bairro") or ev_copy.get("bairro") or ""
+                        s_reg = norm_regiao(ev_copy.get("regiao"), s_bairro, s_local)
+                        tit_s = _titulo_sessao_independente(ev_copy.get("titulo"), s)
+                        novo_id = slug_id("ev", f"{tit_s}|{s_local}|{s_data or ''}")
+                        _migrar_marcas_e_retorno(retorno, marcas, marcas_em, str(ev_copy.get("id") or ""), novo_id)
+                        ctx_norm = norm_texto(f"{tit_s} {s.get('obs', '')}")
+                        arts_s = [a for a in (ev_copy.get("artistas") or []) if a and norm_texto(a) in ctx_norm]
+                        card = {
+                            "id": novo_id,
+                            "titulo": tit_s,
+                            "tipo": ev_copy.get("tipo") or "musica",
+                            "local": s_local,
+                            "bairro": s_bairro,
+                            "cidade": ev_copy.get("cidade") or "Rio de Janeiro",
+                            "regiao": s_reg,
+                            "inicio": s_data,
+                            "fim": s_data,
+                            "quando": (f"{s_data} às {s.get('hora')}" if s_data and s.get("hora") else (s_data or ev_copy.get("quando", ""))),
+                            "preco": ev_copy.get("preco") or "Consultar",
+                            "afinidade": ev_copy.get("afinidade") or 4,
+                            "adicionadoEm": ev_copy.get("adicionadoEm") or "",
+                            "fonte": ev_copy.get("fonte") or s_local,
+                            "link": s.get("link") or ev_copy.get("link") or "",
+                            "sobre": ev_copy.get("sobre") or "",
+                            "porque": s.get("obs") or ev_copy.get("porque") or "",
+                            "artistas": arts_s,
+                            "sessoes": [s],
+                            "origem_data": ev_copy.get("origem_data", "oficial"),
+                            "data_confirmada": ev_copy.get("data_confirmada", True),
+                            "leitura_indireta": ev_copy.get("leitura_indireta", False),
+                        }
+                        if ev_copy.get("trailer"):
+                            card["trailer"] = ev_copy["trailer"]
+                        if ev_copy.get("trailer_url"):
+                            card["trailer_url"] = ev_copy["trailer_url"]
+                        novos.append(_normalizar_campos_cartao(card))
+                    migrados += 1
+                    continue
             if len(dests) == 1 and not ev_copy.get("sessoes") and dests[0].get("sessoes"):
                 ev_copy["sessoes"] = dests[0]["sessoes"]
                 if not ev_copy.get("artistas") and dests[0].get("artistas"):
@@ -676,25 +773,23 @@ def normalizar_cartoes_por_evento_e_local(eventos, retorno=None, marcas=None, ma
             datas_s = sorted(s.get("data") for s in ss if s.get("data"))
             d_ini = datas_s[0] if datas_s else ev_copy.get("inicio")
             d_fim = datas_s[-1] if datas_s else ev_copy.get("fim")
+            if ev_copy.get("fim") and d_fim and str(ev_copy["fim"]) > str(d_fim):
+                if any(any(tok in norm_texto(s.get("obs")) for tok in ("abertura", "ate ")) for s in ss):
+                    d_fim = ev_copy["fim"]
             d_local = d.get("local") or ev_copy.get("local") or "Rio de Janeiro"
             d_bairro = (ss[0].get("bairro") if ss else None) or ev_copy.get("bairro") or ""
             d_reg = norm_regiao(ev_copy.get("regiao"), d_bairro, d_local)
-            novo_id = slug_id("ev", f"{d.get('titulo','')}|{d_local}|{d_ini or ''}")
+            d_tit = d.get("titulo") or ev_copy.get("titulo")
+            d_tipo = "artes" if norm_texto(d_tit).startswith("exposi") else (d.get("tipo") or ev_copy.get("tipo") or "musica")
+            novo_id = slug_id("ev", f"{d_tit}|{d_local}|{d_ini or ''}")
 
             antiga_chave = f"{ev_copy.get('id')}__{d.get('id')}"
-            if antiga_chave in retorno and novo_id not in retorno:
-                retorno[novo_id] = dict(retorno[antiga_chave])
-            mk_old = f"radar:{antiga_chave}"
-            mk_new = f"radar:{novo_id}"
-            if mk_old in marcas and mk_new not in marcas:
-                marcas[mk_new] = marcas[mk_old]
-                if mk_old in marcas_em:
-                    marcas_em[mk_new] = marcas_em[mk_old]
+            _migrar_marcas_e_retorno(retorno, marcas, marcas_em, antiga_chave, novo_id)
 
             card = {
                 "id": novo_id,
-                "titulo": d.get("titulo") or ev_copy.get("titulo"),
-                "tipo": ev_copy.get("tipo") or "musica",
+                "titulo": d_tit,
+                "tipo": d_tipo,
                 "local": d_local,
                 "bairro": d_bairro,
                 "cidade": ev_copy.get("cidade") or "Rio de Janeiro",
@@ -730,7 +825,12 @@ def normalizar_cartoes_por_evento_e_local(eventos, retorno=None, marcas=None, ma
     dedup = []
     for ev in novos:
         u_ev = str(ev.get("link") or "").split("#")[0].rstrip("/")
-        eh_url_especifica = u_ev.startswith("http") and u_ev.count("/") >= 4 and "?q=" not in u_ev
+        eh_url_especifica = (
+            u_ev.startswith("http")
+            and u_ev.count("/") >= 4
+            and "?q=" not in u_ev
+            and not any(u_ev.lower().endswith(sfx) for sfx in ("/agenda", "/programacao", "/eventos", "/calendario"))
+        )
         if eh_url_especifica and u_ev in urls_especificas:
             continue
         chave = (norm_texto(ev.get("titulo")), norm_texto(ev.get("local")).split(",")[0].strip(), str(ev.get("inicio") or ""))
