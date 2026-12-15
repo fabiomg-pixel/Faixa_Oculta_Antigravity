@@ -33,9 +33,9 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 REPO_PRIVADO_URL = "https://github.com/fabiomg-pixel/faixa-oculta-estado.git"
 REPO_PRIVADO_SLUG = "fabiomg-pixel/faixa-oculta-estado"
 BRANCH_PDFS = "pdfs"
-MAX_FILE_BYTES = 45 * 1024 * 1024   # Alvo para otimizar PDFs pesados
+MAX_FILE_BYTES = 23 * 1024 * 1024   # Alvo para evitar timeout HTTP 408 no push
 HARD_MAX_BYTES = 85 * 1024 * 1024   # Folga abaixo do teto de 100 MB do GitHub
-BATCH_MAX_BYTES = 65 * 1024 * 1024  # Limite por push para evitar HTTP 502
+BATCH_MAX_BYTES = 20 * 1024 * 1024  # Limite por push para evitar timeout HTTP 408/502
 CACHE_OPT_DIR = os.path.join(tempfile.gettempdir(), "fo_pdf_opt_cache")
 
 
@@ -111,7 +111,7 @@ def _copiar_ou_comprimir_pdf(src_pdf, dest_pdf):
     os.makedirs(CACHE_OPT_DIR, exist_ok=True)
     cache_key = hashlib.md5(f"{src_pdf}|{sz}|{int(os.path.getmtime(src_pdf))}".encode("utf-8")).hexdigest()
     cache_pdf = os.path.join(CACHE_OPT_DIR, f"{cache_key}.pdf")
-    if os.path.exists(cache_pdf) and 10240 < os.path.getsize(cache_pdf) <= HARD_MAX_BYTES:
+    if os.path.exists(cache_pdf) and 10240 < os.path.getsize(cache_pdf) <= MAX_FILE_BYTES:
         shutil.copy2(cache_pdf, dest_pdf)
         return os.path.getsize(dest_pdf)
 
@@ -129,17 +129,22 @@ def _copiar_ou_comprimir_pdf(src_pdf, dest_pdf):
         n_pages = 0
         novo_sz = sz + 1
 
-    # Estágio B: rasterização com resolução limitada para PDFs com páginas gigantes em pt
+    # Estágio B: rasterização progressiva até caber abaixo de MAX_FILE_BYTES
     if novo_sz > MAX_FILE_BYTES:
         if n_pages <= 0:
             doc_tmp = fitz.open(src_pdf)
             n_pages = len(doc_tmp)
             doc_tmp.close()
-        target_px = 1350.0 if n_pages > 100 else 1550.0
-        jpg_q = 68 if n_pages > 100 else 72
-        novo_sz = _rasterizar_pdf_limitado(src_pdf, dest_pdf, target_px, jpg_q)
-        if novo_sz > HARD_MAX_BYTES:
-            novo_sz = _rasterizar_pdf_limitado(src_pdf, dest_pdf, 1100.0, 60)
+        tiers = [
+            (1350.0 if n_pages > 100 else 1550.0, 68 if n_pages > 100 else 72),
+            (1100.0, 52),
+            (960.0, 44),
+            (820.0, 38),
+        ]
+        for target_px, jpg_q in tiers:
+            novo_sz = _rasterizar_pdf_limitado(src_pdf, dest_pdf, target_px, jpg_q)
+            if novo_sz <= MAX_FILE_BYTES:
+                break
 
     if novo_sz > sz and sz <= HARD_MAX_BYTES:
         shutil.copy2(src_pdf, dest_pdf)
@@ -269,6 +274,7 @@ def main():
         subprocess.run(["git", "config", "user.email", "faixa-oculta@users.noreply.github.com"], cwd=repo_dir, check=True)
         # Configurar limites de memória e buffer para push HTTP
         subprocess.run(["git", "config", "http.postBuffer", "524288000"], cwd=repo_dir, check=True)
+        subprocess.run(["git", "config", "http.version", "HTTP/1.1"], cwd=repo_dir, check=True)
         subprocess.run(["git", "config", "pack.windowMemory", "256m"], cwd=repo_dir, check=True)
         subprocess.run(["git", "remote", "add", "origin", REPO_PRIVADO_URL], cwd=repo_dir, check=True)
 
@@ -308,13 +314,24 @@ def main():
 
         n_batches = len(batches)
         print(f"[SyncPDFsPrivados] Enviando snapshot em {n_batches} lotes para {REPO_PRIVADO_SLUG} (branch {BRANCH_PDFS})...")
+        import time
         for i, batch_files in enumerate(batches, start=1):
             batch_sz = sum(manifest.get(p, {}).get("bytes", 0) for p in batch_files)
             print(f"  -> Lote {i}/{n_batches} ({len(batch_files)} arquivos, {batch_sz/1e6:.1f} MB)...")
             subprocess.run(["git", "add", "--"] + batch_files, cwd=repo_dir, check=True)
             subprocess.run(["git", "commit", "-m", f"Snapshot PDFs vigentes (lote {i}/{n_batches})"], cwd=repo_dir, check=True, stdout=subprocess.DEVNULL)
             push_cmd = ["git", "push"] + (["--force"] if i == 1 else []) + ["origin", f"{BRANCH_PDFS}:{BRANCH_PDFS}"]
-            subprocess.run(push_cmd, cwd=repo_dir, check=True)
+            esperas = [5, 15, 30, 45, 60]
+            for tentativa in range(1, 7):
+                try:
+                    subprocess.run(push_cmd, cwd=repo_dir, check=True)
+                    break
+                except subprocess.CalledProcessError:
+                    if tentativa >= 6:
+                        raise
+                    wait_s = esperas[min(tentativa - 1, len(esperas) - 1)]
+                    print(f"     Aviso no push do lote {i}/{n_batches} (tentativa {tentativa}/6); aguardando {wait_s}s...", flush=True)
+                    time.sleep(wait_s)
 
     # Salvar revista.json atualizado com `pdf_privado` e `pagina_pdf`
     with open(rev_path, "w", encoding="utf-8") as f:
