@@ -647,6 +647,21 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
             json.dump(boot_obj, f, ensure_ascii=False, separators=(",", ":"))
         tamanho_boot = os.path.getsize(boot_path)
 
+    # Atualizar manifesto incremental para o APK Android offline (+ Leitor)
+    offline_manifest_bytes = 0
+    try:
+        try:
+            from tools.gerar_manifesto_offline import gerar_manifesto as gerar_manifesto_offline
+        except ImportError:
+            from gerar_manifesto_offline import gerar_manifesto as gerar_manifesto_offline
+        m_off = gerar_manifesto_offline()
+        offline_manifest_path = os.path.join(base_dir, "offline_manifest.json")
+        if os.path.isfile(offline_manifest_path):
+            offline_manifest_bytes = os.path.getsize(offline_manifest_path)
+        print(f"  [OK] data/offline_manifest.json     : {m_off['total_arquivos']} arquivos, {len(m_off['pdfs_privados'])} PDFs privados")
+    except Exception as e:
+        print(f"  [Aviso] offline_manifest.json não gerado: {e}")
+
     return {
         "boot_path": boot_path,
         "boot_bytes": tamanho_boot,
@@ -657,6 +672,7 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
         "semanas_shards": len(semanas_index),
         "cultura_shards": sum(len(v) for v in edicoes_index.values()),
         "criticas_embutidas": contagem_criticas_embutidas,
+        "offline_manifest_bytes": offline_manifest_bytes,
     }
 
 
