@@ -3448,7 +3448,14 @@ dialog.texto.convite-dlg {
     const ehInt = m.escopo === "internacional" || (m.pais && m.pais !== "Brasil");
     const capaSrc = safeUrl(m.imagem || m.capa);
     const pdfHref = safeUrl(m.url_pdf);
-    const leitorPdfCapa = urlPdfNoLeitor(m, j, 1) || pdfHref;
+    const leitorPdfCapaUrl = urlPdfNoLeitor(m, j, 1);
+    const leitorPdfCapa = leitorPdfCapaUrl || pdfHref;
+    const rotuloPdfCapa = leitorPdfCapaUrl
+      ? (dtCurta ? `📄 Abrir PDF (${dtCurta}) no Leitor (p. 1) ↗` : "📄 Abrir PDF no Leitor (p. 1) ↗")
+      : (dtCurta ? `📄 Abrir PDF (${dtCurta}) no Drive ↗` : "📄 Abrir PDF no Drive ↗");
+    const rotuloPdfCapaLongo = leitorPdfCapaUrl
+      ? (dtCurta ? `📄 Abrir PDF de ${nomePub} (${dtCurta}) no Leitor (p. 1) ↗` : `📄 Abrir PDF de ${nomePub} no Leitor (p. 1) ↗`)
+      : (dtCurta ? `📄 Abrir PDF de ${nomePub} (${dtCurta}) no Drive ↗` : `📄 Abrir PDF de ${nomePub} no Drive ↗`);
     const dtReal = !isRevista ? dataEdicaoRealJornal(m, j) : null;
     const dtCurta = dtReal ? rotuloCurtoData(dtReal) : "";
     const colsEd = arr(m.colunistas);
@@ -3461,7 +3468,7 @@ dialog.texto.convite-dlg {
       h("div", { class: "lt-bar" },
         h("span", { class: "mono" }, isRevista ? `Modo Leitor · Revista · ${nomePub}` : `Modo Leitor · Edição do Dia · ${nomePub}`),
         h("div", { style: "display:flex;align-items:center;gap:8px;flex-wrap:wrap;" },
-          leitorPdfCapa ? h("a", { class: "btn-pdf-doc", href: leitorPdfCapa, target: "_blank", rel: "noopener", title: `Abrir o PDF completo de ${nomePub} na página 1 dentro do app Leitor` }, dtCurta ? `📄 Abrir PDF (${dtCurta}) no Leitor (p. 1) ↗` : "📄 Abrir PDF no Leitor (p. 1) ↗") : null,
+          leitorPdfCapa ? h("a", { class: "btn-pdf-doc", href: leitorPdfCapa, target: "_blank", rel: "noopener", title: leitorPdfCapaUrl ? `Abrir o PDF completo de ${nomePub} na página 1 dentro do app Leitor` : `Abrir o PDF completo de ${nomePub} no Google Drive (sincronização pendente com o Leitor)` }, rotuloPdfCapa) : null,
           h("button", { class: "l-btn", type: "button", onclick: () => t.close(), "aria-label": "Fechar" }, "Fechar ×"))),
       barraControlesLeitor(redesenhar),
       h("div", { style: "display:flex;gap:18px;align-items:flex-start;margin:10px 0 18px;flex-wrap:wrap;" },
@@ -3474,7 +3481,7 @@ dialog.texto.convite-dlg {
           m.manchete_original && m.manchete_original !== m.manchete ? h("p", { class: "d-nota-subtit-orig mono", style: "margin:0 0 8px;font-size:13px;" }, `Manchete original: “${str(m.manchete_original)}”`) : null,
           h("div", { style: "display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:6px;" },
             ehInt ? h("span", { class: "badge-int mono" }, "🌍 Edição Internacional Traduzida na Íntegra") : null,
-            leitorPdfCapa ? h("a", { class: "btn-pdf-doc", href: leitorPdfCapa, target: "_blank", rel: "noopener" }, dtCurta ? `📄 Abrir PDF (${dtCurta}) no Leitor (p. 1) ↗` : "📄 Abrir PDF no Leitor (p. 1) ↗") : null,
+            leitorPdfCapa ? h("a", { class: "btn-pdf-doc", href: leitorPdfCapa, target: "_blank", rel: "noopener" }, rotuloPdfCapa) : null,
             (pdfHref && leitorPdfCapa !== pdfHref) ? h("a", { class: "lt-orig-btn mono", href: pdfHref, target: "_blank", rel: "noopener" }, "Ver no Drive ↗") : null
           ),
           cadsEd.length ? h("p", { class: "mono", style: "margin:8px 0 0;font-size:11px;color:var(--lt-muted);" }, `Cadernos cobertos: ${cadsEd.join(" · ")}`) : null
@@ -3495,11 +3502,12 @@ dialog.texto.convite-dlg {
         h("h4", { class: "mono", style: "margin:0 0 8px;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--anil, #2F4F6F);" }, `Colunistas, Articulistas & Opinião (${colsEd.length})`),
         h("div", { class: "lt-colunistas-grid" }, colsEd.map((c) => {
           const colPag = str(c.pagina || c.pagina_pdf || "");
-          const colHref = urlPdfNoLeitor(m, j, _paginaIntPdf(c)) || safeUrl(c.url_pdf);
+          const colLeitor = urlPdfNoLeitor(m, j, _paginaIntPdf(c));
+          const colHref = colLeitor || safeUrl(c.url_pdf);
           return h("div", { class: "lt-col-card" },
             h("div", { style: "display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;" },
               h("div", { class: "mono", style: "font-size:11px;color:var(--lt-muted);" }, [c.autor, c.caderno, colPag ? `Pág. ${colPag}` : ""].filter(Boolean).join(" · ")),
-              colHref ? h("a", { class: "btn-pdf-pag", href: colHref, target: "_blank", rel: "noopener", title: `Abrir PDF de ${nomePub} direto na página ${colPag || 1} dentro do Leitor` }, `📄 p. ${colPag || "1"} no Leitor ↗`) : null
+              colHref ? h("a", { class: "btn-pdf-pag", href: colHref, target: "_blank", rel: "noopener", title: colLeitor ? `Abrir PDF de ${nomePub} direto na página ${colPag || 1} dentro do Leitor` : `Abrir PDF de ${nomePub} no Google Drive` }, colLeitor ? `📄 p. ${colPag || "1"} no Leitor ↗` : `📄 p. ${colPag || "1"} (Drive) ↗`) : null
             ),
             h("h5", null, str(c.titulo)),
             h("p", null, str(c.tese || c.resumo || ""))
@@ -3511,7 +3519,8 @@ dialog.texto.convite-dlg {
         h("h4", { class: "mono", style: "margin:0 0 10px;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--lt-muted);" }, `Índice desta edição (${reps.length} matérias e ensaios)`),
         h("ol", { style: "margin:0;padding-left:18px;display:grid;gap:7px;" }, reps.map((r, idx) => {
           const rPag = str(r.pagina || r.pagina_pdf || "");
-          const rHref = urlPdfNoLeitor(m, j, _paginaIntPdf(r)) || safeUrl(r.url_pdf);
+          const rLeitor = urlPdfNoLeitor(m, j, _paginaIntPdf(r));
+          const rHref = rLeitor || safeUrl(r.url_pdf);
           return h("li", { style: "display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;" },
             h("button", {
               type: "button",
@@ -3519,7 +3528,7 @@ dialog.texto.convite-dlg {
               style: "text-align:left;font-weight:600;flex:1;min-width:200px;",
               onclick: () => document.getElementById(`jr-rep-${idx}`)?.scrollIntoView({ behavior: "smooth", block: "start" })
             }, `${r.caderno ? `[${str(r.caderno)}] ` : ""}${str(r.titulo)}`),
-            rHref ? h("a", { class: "btn-pdf-pag", href: rHref, target: "_blank", rel: "noopener", title: `Abrir o PDF de ${nomePub} na página ${rPag || 1} dentro do Leitor` }, `📄 p. ${rPag || "1"} no Leitor ↗`) : null
+            rHref ? h("a", { class: "btn-pdf-pag", href: rHref, target: "_blank", rel: "noopener", title: rLeitor ? `Abrir o PDF de ${nomePub} na página ${rPag || 1} dentro do Leitor` : `Abrir PDF de ${nomePub} no Google Drive` }, rLeitor ? `📄 p. ${rPag || "1"} no Leitor ↗` : `📄 p. ${rPag || "1"} (Drive) ↗`) : null
           );
         }))
       ) : null,
@@ -3529,12 +3538,13 @@ dialog.texto.convite-dlg {
         ...reps.map((r, idx) => {
           const paras = arr(r.texto_integral && r.texto_integral.length ? r.texto_integral : (r.texto && r.texto.length ? r.texto : r.resumo));
           const rPag = str(r.pagina || r.pagina_pdf || "");
-          const rHref = urlPdfNoLeitor(m, j, _paginaIntPdf(r)) || safeUrl(r.url_pdf) || leitorPdfCapa;
+          const rLeitor = urlPdfNoLeitor(m, j, _paginaIntPdf(r));
+          const rHref = rLeitor || safeUrl(r.url_pdf) || leitorPdfCapa;
           return h("article", { id: `jr-rep-${idx}`, class: "lt-fonte-bloco", style: "border-top:2px solid var(--lt-rule, var(--rule));padding:22px 0 16px;margin-top:20px;scroll-margin-top:24px;" },
             h("div", { class: "lt-meta mono", style: "margin-bottom:6px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;" },
               h("span", null, h("b", null, str(r.caderno || "Reportagem")), rPag ? ` · Pág. ${rPag}` : "", r.autor ? ` · ${str(r.autor)}` : ""),
               h("div", { style: "display:flex;align-items:center;gap:8px;flex-wrap:wrap;" },
-                rHref ? h("a", { class: "btn-pdf-pag", href: rHref, target: "_blank", rel: "noopener", title: `Abrir o PDF de ${nomePub} direto na página ${rPag || 1} dentro do app Leitor` }, `📄 Abrir p. ${rPag || "1"} do PDF no Leitor ↗`) : null,
+                rHref ? h("a", { class: "btn-pdf-pag", href: rHref, target: "_blank", rel: "noopener", title: rLeitor ? `Abrir o PDF de ${nomePub} direto na página ${rPag || 1} dentro do app Leitor` : `Abrir PDF de ${nomePub} no Google Drive` }, rLeitor ? `📄 Abrir p. ${rPag || "1"} do PDF no Leitor ↗` : `📄 Abrir PDF no Drive (p. ${rPag || "1"}) ↗`) : null,
                 h("span", { class: "badge mono", style: "font-size:10px;text-transform:uppercase;padding:2px 6px;border:1px solid var(--lt-rule, var(--rule));border-radius:2px;" }, `${nomePub} · Nº ${idx + 1}`)
               )),
             h("h3", { class: "lt-tit", style: "font-size:clamp(18px,2.3vw,23px);margin:8px 0 10px;line-height:1.22;" }, str(r.titulo)),
@@ -3556,7 +3566,7 @@ dialog.texto.convite-dlg {
 
       (leitorPdfCapa || safeUrl(m.site)) ? h("div", { class: "lt-link-rodape", style: "margin-top:28px;padding-top:16px;border-top:1px solid var(--lt-rule, var(--rule));display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;" },
         h("div", { style: "display:flex;gap:10px;align-items:center;flex-wrap:wrap;" },
-          leitorPdfCapa ? h("a", { class: "btn-pdf-doc", href: leitorPdfCapa, target: "_blank", rel: "noopener" }, dtCurta ? `📄 Abrir PDF de ${nomePub} (${dtCurta}) no Leitor (p. 1) ↗` : `📄 Abrir PDF de ${nomePub} no Leitor (p. 1) ↗`) : null,
+          leitorPdfCapa ? h("a", { class: "btn-pdf-doc", href: leitorPdfCapa, target: "_blank", rel: "noopener" }, rotuloPdfCapaLongo) : null,
           safeUrl(m.site) ? h("a", { class: "lt-orig-btn mono", href: safeUrl(m.site), target: "_blank", rel: "noopener" }, `Visitar portal de ${nomePub} ↗`) : null
         ),
         h("span", { class: "mono lt-aviso" }, "PDF original integrado ao app Leitor com seleção de páginas e Gemini")) : null
@@ -3607,18 +3617,34 @@ dialog.texto.convite-dlg {
             reps.length ? h("ul", { style: "margin:6px 0 4px;padding-left:15px;font-size:12.5px;color:var(--ink);display:grid;gap:4px;", onclick: (e) => e.stopPropagation() },
               reps.slice(0, 3).map((r, idx) => {
                 const rPag = str(r.pagina || r.pagina_pdf || "");
-                const rHref = urlPdfNoLeitor(m, j, _paginaIntPdf(r)) || safeUrl(r.url_pdf);
+                const rLeitor = urlPdfNoLeitor(m, j, _paginaIntPdf(r));
+                const rHref = rLeitor || safeUrl(r.url_pdf);
                 return h("li", { style: "display:flex;align-items:baseline;justify-content:space-between;gap:6px;" },
                   h("button", { type: "button", class: "fl-ler", style: "font-size:12.5px;text-align:left;font-weight:400;flex:1;", onclick: () => abrirJornalCompleto(m, j, idx) },
                     r.caderno ? h("b", { class: "mono", style: "font-size:10.5px;text-transform:uppercase;margin-right:4px;color:var(--muted);" }, `[${str(r.caderno)}]`) : null,
                     str(r.titulo)),
-                  rHref ? h("a", { class: "btn-pdf-pag", style: "font-size:10px;padding:2px 6px;", href: rHref, target: "_blank", rel: "noopener", title: `Abrir PDF de ${str(m.jornal)} na página ${rPag || 1} dentro do Leitor` }, `📄 p.${rPag || "1"} no Leitor ↗`) : null
+                  rHref ? h("a", { class: "btn-pdf-pag", style: "font-size:10px;padding:2px 6px;", href: rHref, target: "_blank", rel: "noopener", title: rLeitor ? `Abrir PDF de ${str(m.jornal)} na página ${rPag || 1} dentro do Leitor` : `Abrir PDF de ${str(m.jornal)} no Google Drive` }, rLeitor ? `📄 p.${rPag || "1"} no Leitor ↗` : `📄 p.${rPag || "1"} (Drive) ↗`) : null
                 );
               })
             ) : null,
             h("div", { style: "margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;", onclick: (e) => e.stopPropagation() },
               h("button", { type: "button", class: "ler", onclick: abrir }, reps.length ? `📖 Ler análise aqui (${reps.length} matérias)` : "📖 Ler destaques aqui"),
-              (urlPdfNoLeitor(m, j, 1) || safeUrl(m.url_pdf)) ? h("a", { class: "btn-pdf-doc", href: urlPdfNoLeitor(m, j, 1) || safeUrl(m.url_pdf), target: "_blank", rel: "noopener", title: dtCurta ? `Abrir PDF original de ${str(m.jornal)} (ed. ${dtCurta}) na página 1 dentro do Leitor` : `Abrir PDF original de ${str(m.jornal)} na página 1 dentro do Leitor` }, dtCurta ? `📄 Abrir PDF (${dtCurta}) no Leitor ↗` : "📄 Abrir PDF no Leitor ↗") : null
+              (() => {
+                const cLeitor = urlPdfNoLeitor(m, j, 1);
+                const cHref = cLeitor || safeUrl(m.url_pdf);
+                if (!cHref) return null;
+                return h("a", {
+                  class: "btn-pdf-doc",
+                  href: cHref,
+                  target: "_blank",
+                  rel: "noopener",
+                  title: cLeitor
+                    ? (dtCurta ? `Abrir PDF original de ${str(m.jornal)} (ed. ${dtCurta}) na página 1 dentro do Leitor` : `Abrir PDF original de ${str(m.jornal)} na página 1 dentro do Leitor`)
+                    : `Abrir PDF original de ${str(m.jornal)} no Google Drive (sincronização pendente com o Leitor)`
+                }, cLeitor
+                  ? (dtCurta ? `📄 Abrir PDF (${dtCurta}) no Leitor ↗` : "📄 Abrir PDF no Leitor ↗")
+                  : (dtCurta ? `📄 Abrir PDF (${dtCurta}) no Drive ↗` : "📄 Abrir PDF no Drive ↗"));
+              })()
             )
           ));
       })) : null,
@@ -3688,20 +3714,26 @@ dialog.texto.convite-dlg {
             reps.length ? h("ul", { style: "margin:6px 0 4px;padding-left:15px;font-size:12.5px;color:var(--ink);display:grid;gap:4px;", onclick: (e) => e.stopPropagation() },
               reps.slice(0, 3).map((r, idx) => {
                 const rPag = str(r.pagina || r.pagina_pdf || "");
-                const rHref = urlPdfNoLeitor(m, revs, _paginaIntPdf(r)) || safeUrl(r.url_pdf);
+                const rLeitor = urlPdfNoLeitor(m, revs, _paginaIntPdf(r));
+                const rHref = rLeitor || safeUrl(r.url_pdf);
                 return h("li", { style: "display:flex;align-items:baseline;justify-content:space-between;gap:6px;" },
                   h("button", { type: "button", class: "fl-ler", style: "font-size:12.5px;text-align:left;font-weight:400;flex:1;", onclick: () => abrirJornalCompleto(m, revs, idx) },
                     r.caderno ? h("b", { class: "mono", style: "font-size:10.5px;text-transform:uppercase;margin-right:4px;color:var(--muted);" }, `[${str(r.caderno)}]`) : null,
                     str(r.titulo)),
-                  rHref ? h("a", { class: "btn-pdf-pag", style: "font-size:10px;padding:2px 6px;", href: rHref, target: "_blank", rel: "noopener", title: `Abrir PDF de ${str(m.revista || m.jornal)} direto na página ${rPag || 1} dentro do Leitor` }, `📄 p.${rPag || "1"} no Leitor ↗`) : null
+                  rHref ? h("a", { class: "btn-pdf-pag", style: "font-size:10px;padding:2px 6px;", href: rHref, target: "_blank", rel: "noopener", title: rLeitor ? `Abrir PDF de ${str(m.revista || m.jornal)} direto na página ${rPag || 1} dentro do Leitor` : `Abrir PDF de ${str(m.revista || m.jornal)} no Google Drive` }, rLeitor ? `📄 p.${rPag || "1"} no Leitor ↗` : `📄 p.${rPag || "1"} (Drive) ↗`) : null
                 );
               })
             ) : null,
             h("div", { style: "margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;", onclick: (e) => e.stopPropagation() },
               h("button", { type: "button", class: "ler", onclick: abrir }, reps.length ? `📖 Ler análise aqui (${reps.length} matérias)` : "📖 Ler destaques aqui"),
-              (urlPdfNoLeitor(m, revs, 1) || safeUrl(m.url_pdf))
-                ? h("a", { class: "btn-pdf-doc", href: urlPdfNoLeitor(m, revs, 1) || safeUrl(m.url_pdf), target: "_blank", rel: "noopener", title: `Abrir PDF original de ${str(m.revista || m.jornal)} na página 1 dentro do Leitor` }, "📄 Abrir PDF no Leitor ↗")
-                : (safeUrl(m.site) ? h("a", { class: "lt-orig-btn mono", href: safeUrl(m.site), target: "_blank", rel: "noopener" }, "Site oficial ↗") : null)
+              (() => {
+                const cLeitor = urlPdfNoLeitor(m, revs, 1);
+                const cHref = cLeitor || safeUrl(m.url_pdf);
+                if (cHref) {
+                  return h("a", { class: "btn-pdf-doc", href: cHref, target: "_blank", rel: "noopener", title: cLeitor ? `Abrir PDF original de ${str(m.revista || m.jornal)} na página 1 dentro do Leitor` : `Abrir PDF original de ${str(m.revista || m.jornal)} no Google Drive` }, cLeitor ? "📄 Abrir PDF no Leitor ↗" : "📄 Abrir PDF no Drive ↗");
+                }
+                return safeUrl(m.site) ? h("a", { class: "lt-orig-btn mono", href: safeUrl(m.site), target: "_blank", rel: "noopener" }, "Site oficial ↗") : null;
+              })()
             )
           )
         );

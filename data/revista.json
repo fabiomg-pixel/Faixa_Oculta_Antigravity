@@ -215799,7 +215799,13 @@
                 "pagina_pdf": 12
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/17WKGWgR2Ti1V708z-a_FYsWrtmrChWbH/view"
+            "url_pdf": "https://drive.google.com/file/d/17WKGWgR2Ti1V708z-a_FYsWrtmrChWbH/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-22/folha-de-s-paulo.pdf",
+              "data": "2026-12-22"
+            }
           },
           {
             "jornal": "O Estado de S. Paulo",
@@ -216170,7 +216176,13 @@
                 "url_pdf": "https://drive.google.com/file/d/1VmYUrhs7IspUrO5BvuG1txLFUyeX-Wc3/view"
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1SRCMJj8D_mJrL0aHcvNvpkU_a61nJxZf/view"
+            "url_pdf": "https://drive.google.com/file/d/1SRCMJj8D_mJrL0aHcvNvpkU_a61nJxZf/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-21/o-estado-de-s-paulo.pdf",
+              "data": "2026-12-21"
+            }
           },
           {
             "jornal": "O Globo",
@@ -216529,7 +216541,13 @@
                 "pagina_pdf": 14
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/17OzXFClAFWYx5a9kGuDBAjv5c8K6hZk0/view"
+            "url_pdf": "https://drive.google.com/file/d/17OzXFClAFWYx5a9kGuDBAjv5c8K6hZk0/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-22/o-globo.pdf",
+              "data": "2026-12-22"
+            }
           },
           {
             "jornal": "Valor Econômico",
@@ -216888,7 +216906,13 @@
                 "pagina_pdf": 17
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/16zQuwS0VE61VoPOEbq5-qXNWRi-u12Ig/view"
+            "url_pdf": "https://drive.google.com/file/d/16zQuwS0VE61VoPOEbq5-qXNWRi-u12Ig/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-22/valor-economico.pdf",
+              "data": "2026-12-22"
+            }
           },
           {
             "jornal": "Financial Times",
@@ -217291,7 +217315,13 @@
                 "url_pdf": "https://drive.google.com/file/d/1dsivt9yyQsRVsDRYZEYy1UJ9EHHQJoV2/view"
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1Uql7OFKfZwUPDzMTo4hOqcSjWaFh9b5o/view"
+            "url_pdf": "https://drive.google.com/file/d/1Uql7OFKfZwUPDzMTo4hOqcSjWaFh9b5o/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-22/financial-times.pdf",
+              "data": "2026-12-22"
+            }
           },
           {
             "jornal": "The Washington Post",
@@ -217658,7 +217688,13 @@
                 "pagina_pdf": 9
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1Djz9g6Ynk-1D7ZU2h3R0KY8VfWpn3NNu/view"
+            "url_pdf": "https://drive.google.com/file/d/1Djz9g6Ynk-1D7ZU2h3R0KY8VfWpn3NNu/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-22/the-washington-post.pdf",
+              "data": "2026-12-22"
+            }
           },
           {
             "jornal": "The Guardian",
@@ -218039,7 +218075,13 @@
                 "pagina_pdf": 15
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1xhZmS_gqdRA-9QHEvnxbkZ78UUitAauL/view"
+            "url_pdf": "https://drive.google.com/file/d/1xhZmS_gqdRA-9QHEvnxbkZ78UUitAauL/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-22/the-guardian.pdf",
+              "data": "2026-12-22"
+            }
           },
           {
             "jornal": "The Times UK",
@@ -218429,7 +218471,13 @@
                 "pagina_pdf": 9
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1FfO6OSzevnrDPxi1Jh_n2W-QFrrqi3nu/view"
+            "url_pdf": "https://drive.google.com/file/d/1FfO6OSzevnrDPxi1Jh_n2W-QFrrqi3nu/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-22/the-times-uk.pdf",
+              "data": "2026-12-22"
+            }
           },
           {
             "jornal": "The New York Times",
@@ -218802,7 +218850,13 @@
                 "pagina_pdf": 10
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1h7kuFRViP3ZMCOXapzkxyqop4RLJkQEM/view"
+            "url_pdf": "https://drive.google.com/file/d/1h7kuFRViP3ZMCOXapzkxyqop4RLJkQEM/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-22/the-new-york-times.pdf",
+              "data": "2026-12-22"
+            }
           },
           {
             "jornal": "Le Monde",
@@ -220648,7 +220702,13 @@
                 "pagina_pdf": 12
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/17WKGWgR2Ti1V708z-a_FYsWrtmrChWbH/view"
+            "url_pdf": "https://drive.google.com/file/d/17WKGWgR2Ti1V708z-a_FYsWrtmrChWbH/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-22/folha-de-s-paulo.pdf",
+              "data": "2026-12-22"
+            }
           },
           {
             "jornal": "O Estado de S. Paulo",
@@ -221019,7 +221079,13 @@
                 "url_pdf": "https://drive.google.com/file/d/1VmYUrhs7IspUrO5BvuG1txLFUyeX-Wc3/view"
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1SRCMJj8D_mJrL0aHcvNvpkU_a61nJxZf/view"
+            "url_pdf": "https://drive.google.com/file/d/1SRCMJj8D_mJrL0aHcvNvpkU_a61nJxZf/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-21/o-estado-de-s-paulo.pdf",
+              "data": "2026-12-21"
+            }
           },
           {
             "jornal": "O Globo",
@@ -221378,7 +221444,13 @@
                 "pagina_pdf": 14
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/17OzXFClAFWYx5a9kGuDBAjv5c8K6hZk0/view"
+            "url_pdf": "https://drive.google.com/file/d/17OzXFClAFWYx5a9kGuDBAjv5c8K6hZk0/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-22/o-globo.pdf",
+              "data": "2026-12-22"
+            }
           },
           {
             "jornal": "Valor Econômico",
@@ -221737,7 +221809,13 @@
                 "pagina_pdf": 17
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/16zQuwS0VE61VoPOEbq5-qXNWRi-u12Ig/view"
+            "url_pdf": "https://drive.google.com/file/d/16zQuwS0VE61VoPOEbq5-qXNWRi-u12Ig/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-22/valor-economico.pdf",
+              "data": "2026-12-22"
+            }
           },
           {
             "jornal": "Financial Times",
@@ -222140,7 +222218,13 @@
                 "url_pdf": "https://drive.google.com/file/d/1dsivt9yyQsRVsDRYZEYy1UJ9EHHQJoV2/view"
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1Uql7OFKfZwUPDzMTo4hOqcSjWaFh9b5o/view"
+            "url_pdf": "https://drive.google.com/file/d/1Uql7OFKfZwUPDzMTo4hOqcSjWaFh9b5o/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-22/financial-times.pdf",
+              "data": "2026-12-22"
+            }
           },
           {
             "jornal": "The Washington Post",
@@ -222507,7 +222591,13 @@
                 "pagina_pdf": 9
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1Djz9g6Ynk-1D7ZU2h3R0KY8VfWpn3NNu/view"
+            "url_pdf": "https://drive.google.com/file/d/1Djz9g6Ynk-1D7ZU2h3R0KY8VfWpn3NNu/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-22/the-washington-post.pdf",
+              "data": "2026-12-22"
+            }
           },
           {
             "jornal": "The Guardian",
@@ -222888,7 +222978,13 @@
                 "pagina_pdf": 15
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1xhZmS_gqdRA-9QHEvnxbkZ78UUitAauL/view"
+            "url_pdf": "https://drive.google.com/file/d/1xhZmS_gqdRA-9QHEvnxbkZ78UUitAauL/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-22/the-guardian.pdf",
+              "data": "2026-12-22"
+            }
           },
           {
             "jornal": "The Times UK",
@@ -223278,7 +223374,13 @@
                 "pagina_pdf": 9
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1FfO6OSzevnrDPxi1Jh_n2W-QFrrqi3nu/view"
+            "url_pdf": "https://drive.google.com/file/d/1FfO6OSzevnrDPxi1Jh_n2W-QFrrqi3nu/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-22/the-times-uk.pdf",
+              "data": "2026-12-22"
+            }
           },
           {
             "jornal": "The New York Times",
@@ -223651,7 +223753,13 @@
                 "pagina_pdf": 10
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1h7kuFRViP3ZMCOXapzkxyqop4RLJkQEM/view"
+            "url_pdf": "https://drive.google.com/file/d/1h7kuFRViP3ZMCOXapzkxyqop4RLJkQEM/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-22/the-new-york-times.pdf",
+              "data": "2026-12-22"
+            }
           },
           {
             "jornal": "Le Monde",
@@ -225562,7 +225670,13 @@
                 "pagina_pdf": 15
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1BfO5XQ5sD83uO6P16w7AamgJ_44f1Zhf/view"
+            "url_pdf": "https://drive.google.com/file/d/1BfO5XQ5sD83uO6P16w7AamgJ_44f1Zhf/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-23/folha-de-s-paulo.pdf",
+              "data": "2026-12-23"
+            }
           },
           {
             "jornal": "O Estado de S. Paulo",
@@ -225922,7 +226036,13 @@
                 "pagina_pdf": 12
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1dd1nFeaIsABrD1qDriCH-78yuJ3g5Hbz/view"
+            "url_pdf": "https://drive.google.com/file/d/1dd1nFeaIsABrD1qDriCH-78yuJ3g5Hbz/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-23/o-estado-de-s-paulo.pdf",
+              "data": "2026-12-23"
+            }
           },
           {
             "jornal": "O Globo",
@@ -226292,7 +226412,13 @@
                 "pagina_pdf": 11
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1J7eT-pkC4O73j2G05nBMoXcqx-A45EEn/view"
+            "url_pdf": "https://drive.google.com/file/d/1J7eT-pkC4O73j2G05nBMoXcqx-A45EEn/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-23/o-globo.pdf",
+              "data": "2026-12-23"
+            }
           },
           {
             "jornal": "Valor Econômico",
@@ -226663,7 +226789,13 @@
                 "pagina_pdf": 16
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1wAvN4n49E7brzpvNRnrpSeWY0JtTHp16/view"
+            "url_pdf": "https://drive.google.com/file/d/1wAvN4n49E7brzpvNRnrpSeWY0JtTHp16/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-23/valor-economico.pdf",
+              "data": "2026-12-23"
+            }
           },
           {
             "jornal": "Financial Times",
@@ -227064,7 +227196,13 @@
                 "pagina_pdf": 12
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1aJBPr2ojVLEw3qF3T3og4ce0FH_q6E03/view"
+            "url_pdf": "https://drive.google.com/file/d/1aJBPr2ojVLEw3qF3T3og4ce0FH_q6E03/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-23/financial-times.pdf",
+              "data": "2026-12-23"
+            }
           },
           {
             "jornal": "The Washington Post",
@@ -227430,7 +227568,13 @@
                 "pagina_pdf": 10
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1GdNzy_O_Lqsc0N6BZzBpnRsRqx4qmEzv/view"
+            "url_pdf": "https://drive.google.com/file/d/1GdNzy_O_Lqsc0N6BZzBpnRsRqx4qmEzv/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-23/the-washington-post.pdf",
+              "data": "2026-12-23"
+            }
           },
           {
             "jornal": "The Guardian",
@@ -227810,7 +227954,13 @@
                 "pagina_pdf": 9
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/18lwRHj4Qp2Zv9WlNoiejjjPVJPSUtsR0/view"
+            "url_pdf": "https://drive.google.com/file/d/18lwRHj4Qp2Zv9WlNoiejjjPVJPSUtsR0/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-23/the-guardian.pdf",
+              "data": "2026-12-23"
+            }
           },
           {
             "jornal": "The Times UK",
@@ -228205,7 +228355,13 @@
                 "pagina_pdf": 13
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1gEpk07plov2vx5nPVkV3jOL6_Z-1P3xY/view"
+            "url_pdf": "https://drive.google.com/file/d/1gEpk07plov2vx5nPVkV3jOL6_Z-1P3xY/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-23/the-times-uk.pdf",
+              "data": "2026-12-23"
+            }
           },
           {
             "jornal": "The New York Times",
@@ -228595,7 +228751,13 @@
                 "pagina_pdf": 9
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1qM5KWlNiICPUsla177o356Pb-5cNpaIN/view"
+            "url_pdf": "https://drive.google.com/file/d/1qM5KWlNiICPUsla177o356Pb-5cNpaIN/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-23/the-new-york-times.pdf",
+              "data": "2026-12-23"
+            }
           },
           {
             "jornal": "Le Monde",
@@ -230250,35 +230412,40 @@
                 "pagina": "2",
                 "caderno": "Opinião",
                 "titulo": "Restabelecer conﬁança na meta ﬁscal reduz custo do ajuste",
-                "tese": "A meta oﬁcial é um superávit primário (excluídos encargos ﬁnanceiros) de R$ 73,2 bilhões, equivalentes a 0,5% do Produto Interno Bruto, e o Orçamento aprovado prevê um saldo até maior, de R$ 108,5 bilhões."
+                "tese": "A meta oﬁcial é um superávit primário (excluídos encargos ﬁnanceiros) de R$ 73,2 bilhões, equivalentes a 0,5% do Produto Interno Bruto, e o Orçamento aprovado prevê um saldo até maior, de R$ 108,5 bilhões.",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · Folha de S.Paulo",
                 "pagina": "2",
                 "caderno": "Opinião",
                 "titulo": "Em busca de solução para o impasse da BR-319",
-                "tese": "estudo para concessão da rodovia aponta danos ambientais irreversíveis com pavimentação; parceria com setor privado, que inclui serviços socioambientais, exige rigor contratual e ﬁscalização contra devastação"
+                "tese": "estudo para concessão da rodovia aponta danos ambientais irreversíveis com pavimentação; parceria com setor privado, que inclui serviços socioambientais, exige rigor contratual e ﬁscalização contra devastação",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · Folha de S.Paulo",
                 "pagina": "3",
                 "caderno": "Opinião",
                 "titulo": "Lula dará as costas para o sucesso?",
-                "tese": "Ainda que fatores exógenos, como a queda no preço das commodities, tenham ajudado, o aperto da ﬁscalização e a restrição ao crédito a desmatadores tiveram papel relevante. Os resultados colhidos não parecem ser apenas obra do acaso."
+                "tese": "Ainda que fatores exógenos, como a queda no preço das commodities, tenham ajudado, o aperto da ﬁscalização e a restrição ao crédito a desmatadores tiveram papel relevante. Os resultados colhidos não parecem ser apenas obra do acaso.",
+                "pagina_pdf": 3
               },
               {
                 "autor": "Artigo / Opinião · Folha de S.Paulo",
                 "pagina": "3",
                 "caderno": "Opinião",
                 "titulo": "O bom da inteligência artiﬁcial",
-                "tese": "Claude chegou a levantar dezenas de questões sobre alguns dos itens listados. Eram observações pertinentes. Hesito em usar a palavra ‘inteligentes’, mas foi essa a impressão que deixaram."
+                "tese": "Claude chegou a levantar dezenas de questões sobre alguns dos itens listados. Eram observações pertinentes. Hesito em usar a palavra ‘inteligentes’, mas foi essa a impressão que deixaram.",
+                "pagina_pdf": 3
               },
               {
                 "autor": "Artigo / Opinião · Folha de S.Paulo",
                 "pagina": "4",
                 "caderno": "Opinião",
                 "titulo": "Programa federal não enfrenta as causas estruturais do superendividamento, como a oferta de crédito caro e inadequado à capacidade de pagamento",
-                "tese": "O país soma 84,6 milhões de negativados, recorde após 21 meses consecutivos de alta. A principal resposta governamental tem sido o Desenrola, voltado à renegociação de dívidas. Embora proporcione alívio temporário, o programa não enfrenta as causas estruturais do superendividamento, especialmente a oferta de crédito caro e inadequado à capacidade de pagamento, feita por um exér"
+                "tese": "O país soma 84,6 milhões de negativados, recorde após 21 meses consecutivos de alta. A principal resposta governamental tem sido o Desenrola, voltado à renegociação de dívidas. Embora proporcione alívio temporário, o programa não enfrenta as causas estruturais do superendividamento, especialmente a oferta de crédito caro e inadequado à capacidade de pagamento, feita por um exér",
+                "pagina_pdf": 4
               }
             ],
             "reportagens": [
@@ -230305,7 +230472,8 @@
                   "O futuro titular da Fazenda reuniu nomes identiﬁcados com a defesa do equilíbrio ﬁscal, embora com diferentes visões sobre a condução da economia.",
                   "Trabuco deve ir a Brasília hoje para conversar com Lula.",
                   "A expectativa de pessoas próximas a ele é que a deﬁnição da equipe seja concluída na reunião."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Capa · Poder & Judiciário",
@@ -230326,7 +230494,8 @@
                   "Em um hangar do advogado foram apreendidos R$ 110 mil em espécie.",
                   "Ele negou irregularidades, e a defesa de Flávio não comentou.",
                   "Após pedido de Flávio, TSE abre investigação contra Lula e Alckmin A12."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Opinião · Pág. 3",
@@ -230359,7 +230528,8 @@
                   "Algo que funcionou bem na terceira administração do petista foi o Ministério do Meio Ambiente (MMA), comandado por Marina Silva, sempre secundada por João Paulo Capobianco.",
                   "Depois dos anos de terra arrasada sob Jair Bolsonaro, as taxas de desmatamento atingiram em 2026 as menores marcas da história, tanto na amazônia como no cerrado.",
                   "Na comparação com 2022, a redução do desﬂorestamento foi, pelos números do Inpe, de 71% no primeiro bioma e de 48% no segundo."
-                ]
+                ],
+                "pagina_pdf": 3
               },
               {
                 "caderno": "Opinião · Pág. 4",
@@ -230392,7 +230562,8 @@
                   "Empréstimos de pequeno valor seriam um instrumento de inclusão econômica e social.",
                   "Usar modalidades de crédito onerosas para ﬁnanciar o consumo cotidiano é um caminho para o superendividamento.",
                   "O acesso aos serviços ﬁnanceiros avançou: mais de 96% dos adultos brasileiros possuem conta bancária ou de pagamento."
-                ]
+                ],
+                "pagina_pdf": 5
               },
               {
                 "caderno": "Opinião · Pág. 5",
@@ -230425,7 +230596,8 @@
                   "Soldado “Soldado morre após ser preso por dormir em serviço no RS; família vê punição desumana” (Cotidiano, 22/12).",
                   "Talvez ele tenha dormido em serviço por já estar com problemas de saúde.",
                   "Nussenzveig, professor do Instituto de Física da USP."
-                ]
+                ],
+                "pagina_pdf": 5
               },
               {
                 "caderno": "Política · Pág. 8",
@@ -230458,7 +230630,8 @@
                   "“Vamos combinar que eu disputei as piores eleições do PT.",
                   "Fui candidato em 2016, no ano do impeachment.",
                   "Em 2018, com Lula preso, sobramos eu e Gleisi [Hoffmann]."
-                ]
+                ],
+                "pagina_pdf": 8
               },
               {
                 "caderno": "Destaque · Pág. 9",
@@ -230491,7 +230664,8 @@
                   "Em 2026, a 99Food viveu um ano de conquistas de novos parceiros e fortalecimento da atuação no ecossistema de entregas.",
                   "Com uma operação que já alcança 200 cidades, a perspectiva é ampliar ainda mais a capilaridade e acelerar a regionalização em 2027.",
                   "A plataforma se consolida como um motor de desenvolvimento das economias regionais graças às parcerias com restaurantes de pequeno e médio portes, além de impulsionar todo o ecossistema de entregas no país."
-                ]
+                ],
+                "pagina_pdf": 9
               },
               {
                 "caderno": "Política · Pág. 10",
@@ -230524,7 +230698,8 @@
                   "Em fevereiro de 1898, depois de uma explosão acidental que afundou o cruzador Maine no porto de Havana, parte da elite política americana inventou uma guerra com a Espanha, de quem Cuba era colônia.",
                   "Foi nessa crise que William Randolph Hearst, o magnata da imprensa (Cidadão Kane no cinema), mandou seu famoso telegrama ao pintor Frederic Remington: “Mande-me as ilustrações e eu te mando a guerra”.",
                   "Diante do furor belicista, um jovem aristocrata alistou-se, combateu os espanhóis e tomou a colina de San Juan."
-                ]
+                ],
+                "pagina_pdf": 10
               },
               {
                 "caderno": "Política · Pág. 13",
@@ -230557,10 +230732,17 @@
                   "As pastas centrais, como Casa Civil, Planejamento, Fazenda, Educação, Segurança Pública, Saúde e Mobilidade foram escolhas pessoais do governador.",
                   "Grande parte do secretariado é formada por técnicos que circularam por anos em cargos gerenciais na estrutura do estado.",
                   "É o caso da futura secretária da Casa Civil e Gestão, Maria Gabriela Bessa, que atua junto ao grupo político de Ruas desde 2021, na Prefeitura de São Gonçalo."
-                ]
+                ],
+                "pagina_pdf": 15
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1BfO5XQ5sD83uO6P16w7AamgJ_44f1Zhf/view"
+            "url_pdf": "https://drive.google.com/file/d/1BfO5XQ5sD83uO6P16w7AamgJ_44f1Zhf/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-23/folha-de-s-paulo.pdf",
+              "data": "2026-12-23"
+            }
           },
           {
             "jornal": "O Estado de S. Paulo",
@@ -230593,35 +230775,40 @@
                 "pagina": "2",
                 "caderno": "Opinião & Análise",
                 "titulo": "Coluna do Estadão COM EDUARDO BARRETTO, LETICIA FERNANDES E VERA ROSA",
-                "tese": "Tanto Haddad, ex-ministro da Fazenda, como Guimarães “esbarraram” em Camilo Santana. Hoje líder do PT no Senado, Camilo será ministro da Casa Civil e é um dos nomes cotados para a sucessão de Lula, em 2030."
+                "tese": "Tanto Haddad, ex-ministro da Fazenda, como Guimarães “esbarraram” em Camilo Santana. Hoje líder do PT no Senado, Camilo será ministro da Casa Civil e é um dos nomes cotados para a sucessão de Lula, em 2030.",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · O Estado de S. Paulo",
                 "pagina": "2",
                 "caderno": "Opinião & Análise",
                 "titulo": "Lula fortalece MDB no quarto mandato e aliados históricos do PT ficam fora do governo D",
-                "tese": "Aliados de Flávio Bolsonaro (PL-RJ) preferiram o silêncio, ontem, diante da operação da Polícia Federal que cumpriu mandados de busca e apreensão contra o senador, candidato derrotado à Presidência, e o advogado Willer Tomaz."
+                "tese": "Aliados de Flávio Bolsonaro (PL-RJ) preferiram o silêncio, ontem, diante da operação da Polícia Federal que cumpriu mandados de busca e apreensão contra o senador, candidato derrotado à Presidência, e o advogado Willer Tomaz.",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · O Estado de S. Paulo",
                 "pagina": "2",
                 "caderno": "Opinião & Análise",
                 "titulo": "Audo Faleiro, futuro ministro das Relações Exteriores",
-                "tese": "O futuro ministro das Relações Exteriores, Audo Faleiro, estranhou análises dizendo que Lula sofrerá retaliações por não ter assinado o documento final da Cúpula de Líderes do G-20, em Miami."
+                "tese": "O futuro ministro das Relações Exteriores, Audo Faleiro, estranhou análises dizendo que Lula sofrerá retaliações por não ter assinado o documento final da Cúpula de Líderes do G-20, em Miami.",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · O Estado de S. Paulo",
                 "pagina": "2",
                 "caderno": "Opinião & Análise",
                 "titulo": "Paulo Gonet Procurador-geral da República",
-                "tese": "“Qualquer nome do Republicanos que quiser entrar agora no Ministério do governo Lula, seja ele quem for, terá de se licenciar do nosso partido.” Recebeu o presidente da Conib, Luiz Kignel, e outros dirigentes, todos preocupados com o show de Roger Waters na posse de Lula e com o antissemitismo."
+                "tese": "“Qualquer nome do Republicanos que quiser entrar agora no Ministério do governo Lula, seja ele quem for, terá de se licenciar do nosso partido.” Recebeu o presidente da Conib, Luiz Kignel, e outros dirigentes, todos preocupados com o show de Roger Waters na posse de Lula e com o antissemitismo.",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · O Estado de S. Paulo",
                 "pagina": "3",
                 "caderno": "Opinião & Análise",
                 "titulo": "NOTAS E INFORMAÇÕES O obsequioso silêncio do Congresso",
-                "tese": "LUIZ CARLOS MESQUITA(1952-1970) JOSÉ VIEIRA DE CARVALHO MESQUITA (1947-1988) JULIO DE MESQUITA NETO (1948-1996) LUIZ VIEIRA DE CARVALHO MESQUITA (1947-1997) RUY MESQUITA (1947-2013) são do ministro André Mendonça, tomada a pedido da Polícia Federal (PF) e com o aval da Procuradoria Geral da República (PGR), não se viram manifestações públicas de líderes partidários expressando "
+                "tese": "LUIZ CARLOS MESQUITA(1952-1970) JOSÉ VIEIRA DE CARVALHO MESQUITA (1947-1988) JULIO DE MESQUITA NETO (1948-1996) LUIZ VIEIRA DE CARVALHO MESQUITA (1947-1997) RUY MESQUITA (1947-2013) são do ministro André Mendonça, tomada a pedido da Polícia Federal (PF) e com o aval da Procuradoria Geral da República (PGR), não se viram manifestações públicas de líderes partidários expressando ",
+                "pagina_pdf": 1
               }
             ],
             "reportagens": [
@@ -230648,7 +230835,8 @@
                   "Os nomes já receberam o aval do presidente Luiz Inácio Lula da Silva.",
                   "Com isso, os principais postos do Ministério da Fazenda já estão definidos.",
                   "Robinson Barreirinhas deve permanecer à frente da Receita Federal, assim como Anelize Almeida na Procuradoria-Geral da Fazenda Nacional."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Capa · Destaque",
@@ -230668,7 +230856,8 @@
                 "pontos": [
                   "“Antiguidade é fato do calendário; decanato é conduta” Luiz Fux, ministro do STF Em recuperação, Casas Bahia negocia empréstimo de R$ 1 bi.",
                   "Placar está em 2 a 1 a favor da iniciativa de Gilmar."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Poder & Judiciário · Pág. 3",
@@ -230701,7 +230890,8 @@
                   "As revelações que fundamentaram a abertura do inquérito já eram conhecidas quando Motta arregimentou o apoio de 15 partidos à sua reeleição à presidência da Casa.",
                   "O deputado usufruía da hospitalidade do banqueiro, que lhe franqueava o uso de sua casa em Brasília e de suas aeronaves, além de lhe custear hospedagem no exterior.",
                   "Motta também intercedeu pela concessão de um empréstimo de R$ 22 milhões a uma empresa de sua cunhada."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Destaque · Pág. 4",
@@ -230734,7 +230924,8 @@
                   "É frequente, por exemplo, a tentativa de validar um enunciado recorrendo à liberdade de opinião.",
                   "“Tenho o direito a ter minha própria opinião”, como se fosse um direito a estar certo, mesmo ignorando evidências, fatos e argumentos opostos.",
                   "Mas essa confusão de âmbitos, envolvendo a liberdade e o conhecimento, não está restrita ao ambiente geral, ao senso comum."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Destaque · Pág. 6",
@@ -230767,7 +230958,8 @@
                   "Dispõe de recursos naturais extraordinários e de uma matriz elétrica predominantemente renovável.",
                   "Desperdiçamos volumes crescentes de energia renovável, contratamos novas térmicas fósseis e entregamos eletricidade cara ao consumidor.",
                   "Não conseguimos transformar nossa vantagem na geração de energia em vantagem competitiva para a economia brasileira."
-                ]
+                ],
+                "pagina_pdf": 6
               },
               {
                 "caderno": "Destaque · Pág. 7",
@@ -230800,7 +230992,8 @@
                   "Entre os pacientes transplantados pela equipe, a sobrevida em um ano supera 90%, mesmo incluindo os casos de extrema gravidade como hepatites fulminantes.",
                   "POSSIBILIDADES DE TRATAMENTO Uma das características da cirurgia hepática moderna é a possibilidade de utilizar a capacidade de regeneração do fígado para ampliar as alternativas terapêuticas.",
                   "Nas ressecções hepáticas, por exemplo, é possível remover a região comprometida por um tumor, preservando o tecido saudável e evitando, em casos selecionados, a necessidade de um transplante."
-                ]
+                ],
+                "pagina_pdf": 7
               },
               {
                 "caderno": "Política · Pág. 8",
@@ -230833,7 +231026,8 @@
                   "Procurado pelo Estadão, Flávio não respondeu.",
                   "Em vídeo no X, o senador chamou a ação policial de “fake” e falou em “perseguição”.",
                   "Segundo ele, Moraes “se acha no direito de fazer uma busca sem absolutamente nenhum motivo para isso”."
-                ]
+                ],
+                "pagina_pdf": 8
               },
               {
                 "caderno": "Política · Pág. 9",
@@ -230866,7 +231060,8 @@
                   "“Um de vocês será o escolhido.” Diante de José Dirceu, José Genoino, Aloizio Mercadante, Marco Aurélio Garcia e Tarso Genro, Lula afirmou que seria um desgaste disputar de novo a Presidência, em 1998.",
                   "Já havia perdido duas eleições, a de 1989 para Fernando Collor e a de 1994 para Fernando Henrique Cardoso, e achava que era hora de renovação.",
                   "Eliane Cantanhêde e Fernando Schüler O presidente do Republicanos, deputado Marcos Pereira (SP), recusou o convite para ser ministro de Portos e Aero-."
-                ]
+                ],
+                "pagina_pdf": 9
               },
               {
                 "caderno": "Política · Pág. 10",
@@ -230887,10 +231082,17 @@
                   "sa capacidade de enxergar o outro com empatia e civilidade.",
                   "Não podem moldar o compromisso comum de trabalhar pelo País, especialmente diante dos tempos difíceis que se avizinham.",
                   "Jornalista Responsável: Silvia Carneiro - MTb 19.466 secovi.com.br Ano 43 Nº 2.313 - 23 de dezembro de 2026."
-                ]
+                ],
+                "pagina_pdf": 12
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1dd1nFeaIsABrD1qDriCH-78yuJ3g5Hbz/view"
+            "url_pdf": "https://drive.google.com/file/d/1dd1nFeaIsABrD1qDriCH-78yuJ3g5Hbz/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-23/o-estado-de-s-paulo.pdf",
+              "data": "2026-12-23"
+            }
           },
           {
             "jornal": "O Globo",
@@ -230923,35 +231125,40 @@
                 "pagina": "2",
                 "caderno": "Opinião",
                 "titulo": "Agentes largaram à própria sorte defensor de mulher agredida —ele foi linchado e ficou um mês no hospital",
-                "tese": "R eveladas com crueza cortante por câmeras de segurança, as agressões brutais, contínuas e covardes ao professor, ator e diretor de teatro André Luís Oliveira na região central do Rio, em 15 de novembro, chocaram o país."
+                "tese": "R eveladas com crueza cortante por câmeras de segurança, as agressões brutais, contínuas e covardes ao professor, ator e diretor de teatro André Luís Oliveira na região central do Rio, em 15 de novembro, chocaram o país.",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · O Globo",
                 "pagina": "2",
                 "caderno": "Opinião",
                 "titulo": "Votação da proposta foi adiada para 2027. Questão do direito autoral do jornalismo é basilar",
-                "tese": "A Câmara adiou a votação da regulação da Inteligência Artificial (IA) para depois do recesso, e o projeto também precisará voltar ao Senado para que referende mudanças. Qualquer que seja o texto final, é essencial que mantenha a obrigatoriedade de plataformas digitais pagarem pelo uso de conteúdos produzidos pelo jornalismo profissional."
+                "tese": "A Câmara adiou a votação da regulação da Inteligência Artificial (IA) para depois do recesso, e o projeto também precisará voltar ao Senado para que referende mudanças. Qualquer que seja o texto final, é essencial que mantenha a obrigatoriedade de plataformas digitais pagarem pelo uso de conteúdos produzidos pelo jornalismo profissional.",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · O Globo",
                 "pagina": "2",
                 "caderno": "Opinião",
                 "titulo": "É preciso investigar policiais omissos em espancamento",
-                "tese": "Depois que os policiais saíram, o grupo aproveitou para atacá-lo. Durante a entrevista, as marcas das agressões desmedidas eram visíveis. André estava abatido e falava com dificuldade."
+                "tese": "Depois que os policiais saíram, o grupo aproveitou para atacá-lo. Durante a entrevista, as marcas das agressões desmedidas eram visíveis. André estava abatido e falava com dificuldade.",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · O Globo",
                 "pagina": "2",
                 "caderno": "Opinião",
                 "titulo": "Trabuco monta o time",
-                "tese": "L uiz Carlos Trabuco vai montando um time sólido, de nomes com compromisso com responsabilidade fiscal e reputação sólida. Se dará certo, no entanto, depende menos da biografia e das intenções do ministro e de seus auxiliares e mais de quanto o projeto que apresentarem para reduzir o crescimento do gasto público no Brasil será integralmente abraçado e avalizado pelo presidente "
+                "tese": "L uiz Carlos Trabuco vai montando um time sólido, de nomes com compromisso com responsabilidade fiscal e reputação sólida. Se dará certo, no entanto, depende menos da biografia e das intenções do ministro e de seus auxiliares e mais de quanto o projeto que apresentarem para reduzir o crescimento do gasto público no Brasil será integralmente abraçado e avalizado pelo presidente ",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · O Globo",
                 "pagina": "3",
                 "caderno": "Opinião",
                 "titulo": "Trump vai atacar Cuba",
-                "tese": "C om um acervo de fracassos, Donald Trump tem uma carta na manga: atacar Cuba. Pode ser em 2027 ou em 2028. Em fevereiro de 1898, depois de uma explosão acidental que afundou o cruzador Maine no porto de Havana, parte da elite política americana inventou uma guerra com a Espanha, de quem Cuba era colônia."
+                "tese": "C om um acervo de fracassos, Donald Trump tem uma carta na manga: atacar Cuba. Pode ser em 2027 ou em 2028. Em fevereiro de 1898, depois de uma explosão acidental que afundou o cruzador Maine no porto de Havana, parte da elite política americana inventou uma guerra com a Espanha, de quem Cuba era colônia.",
+                "pagina_pdf": 3
               }
             ],
             "reportagens": [
@@ -230972,7 +231179,8 @@
                 ],
                 "pontos": [
                   "Após fontes confirmarem sua escolha, o dólar perdeu força, os juros futuros passaram a cair, e o Ibo-."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Capa · Destaque",
@@ -230995,7 +231203,8 @@
                   "Time de Trabuco é sólido, mas Lula precisa avalizar projeto PÁGINA2 Desfecho de drama cubano desafia diplomacia brasileira PÁGINA3 Polícia Federal chegou à mansão de Flávio antes do Papai Noel PÁGINA3.",
                   "Ministrosprecisamserbonspolíticos cercados por bons técnicos PÁGINA14 Ministros precisam ser bons políticos cercados por bons técnicos PÁGINA 14.",
                   "É PRECISO INVESTIGAR POLICIAIS OMISSOS EM ESPANCAMENTO PÁGINA 2."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Opinião · Pág. 3",
@@ -231028,7 +231237,8 @@
                   "Foi nessa crise que William Randolph Hearst, o magnata da imprensa (Cidadão Kane no cinema), mandou seu famoso telegrama ao pintor Frederic Remington: “Mande-me as ilustrações e eu te mando a guerra”.",
                   "Diante do furor belicista, um jovem aristocrata alistou-se, combateu os espanhóis e tomou a colina de San Juan.",
                   "Theodore Roosevelt dizia que não teria chegado à presidência dos Estados Unidos sem a fama que lhe deu o quadro do ataque que Remington (o do telegrama) pintou."
-                ]
+                ],
+                "pagina_pdf": 3
               },
               {
                 "caderno": "Política · Pág. 4",
@@ -231061,7 +231271,8 @@
                   "A ação, batizada de “Aposta Fugaz”, buscou documentos e provas sobre o caminho do dinheiro de negócios suspeitos, inclusive no escritório e na casa do senador do PL em Brasília.",
                   "Flávio e Willer negam qualquer conduta criminosa.",
                   "Amigos e parceiros em causas no Judiciário, ambos estão morando nos EUA desde que investigadores passaram a apertar o cerco das apurações."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Política · Pág. 5",
@@ -231094,7 +231305,8 @@
                   "Nas conversas com auxiliares, Vorcaro trata os pagamentos à ETC Participações, cuja proprietária era Bianca Medeiros, como prioridade absoluta.",
                   "Fica claro, ainda, que o empréstimo foi negociado diretamente com Motta pelo próprio Vorcaro.",
                   "A ETC, que tem contrato de empréstimo com o Master de R$ 66 milhões, é peça-chave da representação que levou à abertura de inquérito por determinação de André Mendonça, do Supremo Tribunal Federal."
-                ]
+                ],
+                "pagina_pdf": 5
               },
               {
                 "caderno": "Política · Pág. 8",
@@ -231127,7 +231339,8 @@
                   "Em uma manifestação repleta de críticas ao decano da Corte, que sugere limitação de decisões monocráticas, Fux argumentou que o procedimento é inadequado, aumentando a cisão no Tribunal.",
                   "O ministro André Mendonçapediuvistae suspendeu o julgamento.",
                   "Já Cristiano Zanin antecipou o voto e seguiu Gilmar."
-                ]
+                ],
+                "pagina_pdf": 8
               },
               {
                 "caderno": "Política · Pág. 9",
@@ -231160,7 +231373,8 @@
                   "O deputado Murilo Galdino (Republicanos-PB) foi indicado para o Ministério da Pesca.",
                   "— Convite não significa necessariamente um aceite.",
                   "Fui convidado e fiquei muito feliz por ter sido lembrado, mas não pude aceitar."
-                ]
+                ],
+                "pagina_pdf": 9
               },
               {
                 "caderno": "Política · Pág. 10",
@@ -231193,7 +231407,8 @@
                   "Cotado para assumir o Ministério da Educação no quarto mandato do presidente Luiz Inácio Lula da Silva (PT), ele teria que renunciar ao cargo para o qual foi reeleito em outubro.",
                   "Na última semana, ele foi diplomado para o segundo mandato no estado.",
                   "Na sequência, com 72%, aparece o governador Daniel Vilela (MDB), de Goiás, que assumiu o cargo com a saída de Ronaldo Caiado (PSD), candidato à Presidência."
-                ]
+                ],
+                "pagina_pdf": 10
               },
               {
                 "caderno": "Destaque · Pág. 11",
@@ -231226,10 +231441,17 @@
                   "Um dos presos é Pedro Paulo Assunção Silva, de 33 anos, associado ao TCP e capturado na comunidade em 10 de dezembro.",
                   "Contra ele havia um mandado expedido pela Justiça da Bahia por organização criminosa, associação para o tráfico, tráfico de drogas e lavagem de dinheiro.",
                   "O coronel foi o responsável pela operação."
-                ]
+                ],
+                "pagina_pdf": 11
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1J7eT-pkC4O73j2G05nBMoXcqx-A45EEn/view"
+            "url_pdf": "https://drive.google.com/file/d/1J7eT-pkC4O73j2G05nBMoXcqx-A45EEn/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-23/o-globo.pdf",
+              "data": "2026-12-23"
+            }
           },
           {
             "jornal": "Valor Econômico",
@@ -231263,35 +231485,40 @@
                 "pagina": "2",
                 "caderno": "Opinião & Análise",
                 "titulo": "Primeira fase de programa criado para reprimir a utilização de selos falsos tem impacto estimado em R$ 824 milhões",
-                "tese": "O problema se intensificou nos últimos anos, com a expansão das fontes eólica e solar no país, incluindo o avanço da micro e minigeração distribuída (MMGD), sobretudo por meio da instalação de painéis solares em telhados de"
+                "tese": "O problema se intensificou nos últimos anos, com a expansão das fontes eólica e solar no país, incluindo o avanço da micro e minigeração distribuída (MMGD), sobretudo por meio da instalação de painéis solares em telhados de",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · Valor Econômico",
                 "pagina": "4",
                 "caderno": "Opinião & Análise",
                 "titulo": "LEOPINHEIRO/VALOR Conjuntura Cenário atual da atividade aponta que indicador ruma para queda no ano que vem Produtividade damãodeobra recuou0,4% no3 o trimestre, aponta FGVIbre",
-                "tese": "Com a queda no Produto Interno Bruto (PIB) no terceiro trimestre, a produtividade do trabalho no Brasil caiu 0,4% no período, ante o trimestre anterior, na medida por hora efetivamente trabalhada."
+                "tese": "Com a queda no Produto Interno Bruto (PIB) no terceiro trimestre, a produtividade do trabalho no Brasil caiu 0,4% no período, ante o trimestre anterior, na medida por hora efetivamente trabalhada.",
+                "pagina_pdf": 4
               },
               {
                 "autor": "Artigo / Opinião · Valor Econômico",
                 "pagina": "4",
                 "caderno": "Opinião & Análise",
                 "titulo": "“Produtividade é cíclica; não dá para esperar ganho se tem desaceleração da economia Silvia Matos",
-                "tese": "No ano fechado de 2025, o aumento da produtividade foi de 0,6%, mas com influência de 0,8 ponto percentual da agropecuária e de -0,1 ponto percentual de serviços. “O resultado agregado de 2026 ainda é positivo, mas o setor de serviços está negativo."
+                "tese": "No ano fechado de 2025, o aumento da produtividade foi de 0,6%, mas com influência de 0,8 ponto percentual da agropecuária e de -0,1 ponto percentual de serviços. “O resultado agregado de 2026 ainda é positivo, mas o setor de serviços está negativo.",
+                "pagina_pdf": 4
               },
               {
                 "autor": "Artigo / Opinião · Valor Econômico",
                 "pagina": "4",
                 "caderno": "Opinião & Análise",
                 "titulo": "Confiançade consumidor temalívioem dezembro",
-                "tese": "Após cair 1,2 ponto em novembro, o Índice de Confiança do Consumidor (ICC) subiu 0,5 ponto, para 84 pontos, em informou na terça-feira (22) a Fundação Getulio Vargas (FGV). Porém, o retorno ao terreno positivo, do indicador não deve ser motivo de comemoração, no momento, segundo Rodolpho Tobler, economista da FGV responsável pelo índice."
+                "tese": "Após cair 1,2 ponto em novembro, o Índice de Confiança do Consumidor (ICC) subiu 0,5 ponto, para 84 pontos, em informou na terça-feira (22) a Fundação Getulio Vargas (FGV). Porém, o retorno ao terreno positivo, do indicador não deve ser motivo de comemoração, no momento, segundo Rodolpho Tobler, economista da FGV responsável pelo índice.",
+                "pagina_pdf": 4
               },
               {
                 "autor": "Artigo / Opinião · Valor Econômico",
                 "pagina": "4",
                 "caderno": "Opinião & Análise",
                 "titulo": "Resultado volta ao negativo no trimestre Produtividade do trabalho recua 0,4% no 3º tri ante 2º tri",
-                "tese": "Produtividade por hora efetivamente trabalhada, ante igual trimestre do ano anterior (variação em %) Produtividade por hora efetivamente trabalhada, em relação a trimestre anterior (variação em %) Produtividade por hora efetivamente trabalhada (variação no ano, em %)"
+                "tese": "Produtividade por hora efetivamente trabalhada, ante igual trimestre do ano anterior (variação em %) Produtividade por hora efetivamente trabalhada, em relação a trimestre anterior (variação em %) Produtividade por hora efetivamente trabalhada (variação no ano, em %)",
+                "pagina_pdf": 4
               }
             ],
             "reportagens": [
@@ -231324,7 +231551,8 @@
                   "Giordanna Neves, Estevão Taiar e Victor Rezende De Brasília e São Paulo Reformas Econômicas, enquanto o economista Bráulio Borges deverá ser o número 2 da SPE.",
                   "Os dois também são pesquisadores do FGV Ibre.",
                   "Como já era conhecido, o economista Felipe Salto será o secretário do Tesouro."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Capa · Destaque",
@@ -231349,7 +231577,8 @@
                   "O Leal tinha como cotista Fabiano Zettel, cunhado de Daniel Vorcaro.",
                   "É um patamar muito elevado, dado que na indústria de fundos como um todo estima-se que as abstenções representem 4% dos veículos.",
                   "Os casos estão concentrados em um número pequeno de administradores e de auditores, e ganharam holofo-."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Destaque · Pág. 6",
@@ -231382,7 +231611,8 @@
                   "Trabuco também confirmou a permanência de Robinson Barreirinhas no comando da Receita e de Anelize Lenzi de Almeida na Procuradoria-Geral da Fazenda Nacional (PGFN).",
                   "A manutenção de ambos é vista como relevante neste momento, diante dos desafios que virão com a implementação da reforma tributária do consumo.",
                   "Borges afirmou que o Brasil precisa fazer um esforço fiscal de pelo menos dois pontos percentuais do Produto Interno Bruto (PIB) até o fim da década."
-                ]
+                ],
+                "pagina_pdf": 6
               },
               {
                 "caderno": "Mercado & Finanças · Pág. 8",
@@ -231415,7 +231645,8 @@
                   "O primeiro é a determinação da taxa neutra de juros — a taxa fixada pelo Banco Central que mantém a economia sem pressões inflacionárias nem deflacionárias —, um fenômeno macroeconômico.",
                   "Devido à restrição de espaço, neste artigo se abordará apenas o aspecto macroeconômico.",
                   "A altíssima taxa de juros neutra brasileira é consequência de escolhas políticas que levam a economia a operar permanente em excesso de demanda."
-                ]
+                ],
+                "pagina_pdf": 8
               },
               {
                 "caderno": "Mercado & Finanças · Pág. 9",
@@ -231448,7 +231679,8 @@
                   "Em paralelo, a gestão petista prepara mudanças nas regras de defesa comercial para tornar os instrumentos mais ágeis e eficazes no combate a práticas desleais e surtos de importação.",
                   "Segundo ela, o país oferece acesso a um mercado de renda per capita elevada, no qual cerca de 90% das importações são de produtos da indústria de transformação, isto é, manufaturados.",
                   "Questionada, Prazeres não soube dizer se permanecerá no cargo na próxima gestão."
-                ]
+                ],
+                "pagina_pdf": 9
               },
               {
                 "caderno": "Mundo & Diplomacia · Pág. 12",
@@ -231481,7 +231713,8 @@
                   "Em contrapartida, Rubio disse que o visto diplomático da embaixadora do Brasil em Washington, Maria Luiza Viotti, será restaurado.",
                   "Com o pedido de destaque, a análise, que ocorria no plenário virtual, em sessão extraordinária durante o recesso, será retomado máticos entre Brasil e Estados Unidos nos últimos meses.",
                   "Perez é um político republicano, presidente da Câmara dos Representantes da Flórida e aliado do chefe do Executivo do país, Donald Trump, no Estado."
-                ]
+                ],
+                "pagina_pdf": 12
               },
               {
                 "caderno": "Política · Pág. 14",
@@ -231514,7 +231747,8 @@
                   "As manifestações ocorrem em meio a mais um episódio de tensão entre os ministros, marcado por decisões conflitantes e divergências sobre os limites da atuação individual na Corte.",
                   "Na nota sobre o julgamento, Fachin afirmou que pretende conversar com os colegas para \"colher opiniões, intercambiar ideias e construir consensos mínimos indispensáveis\".",
                   "O pedido de vista de Mendonça suspendeu a conclusão do julgamento, mas não impede que os ministros antecipem seus votos."
-                ]
+                ],
+                "pagina_pdf": 14
               },
               {
                 "caderno": "Política · Pág. 15",
@@ -231533,7 +231767,8 @@
                 ],
                 "pontos": [
                   "A operação prevê a substituição da principal dívida bancária por um financiamento em condições mais favoráveis."
-                ]
+                ],
+                "pagina_pdf": 15
               },
               {
                 "caderno": "Política · Pág. 16",
@@ -231566,10 +231801,17 @@
                   "Guimarães afirmou, na entrevista, que o quarto mandato de Lula deverá exigir lealdade e defendeu que os partidos que ocuparem espaços no Executivo assumam um compromisso integral.",
                   "\"Quem for para o governo, é para ser 100% governo.",
                   "Não é governo à noite e no outro dia está votando contra o governo no Congresso\", disse."
-                ]
+                ],
+                "pagina_pdf": 16
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1wAvN4n49E7brzpvNRnrpSeWY0JtTHp16/view"
+            "url_pdf": "https://drive.google.com/file/d/1wAvN4n49E7brzpvNRnrpSeWY0JtTHp16/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-23/valor-economico.pdf",
+              "data": "2026-12-23"
+            }
           },
           {
             "jornal": "Financial Times",
@@ -231603,35 +231845,40 @@
                 "pagina": "2",
                 "caderno": "Opinião & Análise",
                 "titulo": "Consumidores cortam poupança para gastar mais",
-                "tese": "Computadores e carros elétricos em demanda apesar da pressão no preço da energia ELPHINE STRAUSS AN Consumidores cortam savine para manter"
+                "tese": "Computadores e carros elétricos em demanda apesar da pressão no preço da energia ELPHINE STRAUSS AN Consumidores cortam savine para manter",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · Financial Times",
                 "pagina": "2",
                 "caderno": "Opinião & Análise",
                 "titulo": "Impulso conjunto com aliados explorado para construir modelos soberanos de Al",
-                "tese": "O elevado custo e a escassez de capacidade informática incentivam a procura de colaboração. Os responsáveis   governamentais estão a explorar colaborações com outros países para promover modelos soberanos de IA. em uma tentativa de resolver os grandes desafios enfrentados pelo novo impulso de Andy Burnham por mais controle sobre une techno osv."
+                "tese": "O elevado custo e a escassez de capacidade informática incentivam a procura de colaboração. Os responsáveis   governamentais estão a explorar colaborações com outros países para promover modelos soberanos de IA. em uma tentativa de resolver os grandes desafios enfrentados pelo novo impulso de Andy Burnham por mais controle sobre une techno osv.",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · Financial Times",
                 "pagina": "2",
                 "caderno": "Opinião & Análise",
                 "titulo": "Partidos da Irlanda do Norte aceitam £ 1,5 bilhão extras para acabar com o impasse orçamentário",
-                "tese": "O governo do Reino Unido disse ontem que todos os nossos executivos da par es m morunerm re anos sore mont aceitaram a sua oferta de um adicional de 1,5 mil milhões de libras ao longo de três anos para pôr fim a um impasse económico, tornando-o um \"bom negócio para todos\"."
+                "tese": "O governo do Reino Unido disse ontem que todos os nossos executivos da par es m morunerm re anos sore mont aceitaram a sua oferta de um adicional de 1,5 mil milhões de libras ao longo de três anos para pôr fim a um impasse económico, tornando-o um \"bom negócio para todos\".",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · Financial Times",
                 "pagina": "2",
                 "caderno": "Opinião & Análise",
                 "titulo": "HMRC repreendido por violação de dados que afeta 8,5 milhões de pessoas",
-                "tese": "GEORGE PARKER HM Revenue & Customs foi acusado de encobrir um aata Dreach que afetou 8,5 milhões de pessoas, enquanto o chanceler John Healey ficou sob pressão para ordenar um mqur y mto anair. O fisco foi repreendido pela Comissão de Informação (ICO), o requador oficial de dados."
+                "tese": "GEORGE PARKER HM Revenue & Customs foi acusado de encobrir um aata Dreach que afetou 8,5 milhões de pessoas, enquanto o chanceler John Healey ficou sob pressão para ordenar um mqur y mto anair. O fisco foi repreendido pela Comissão de Informação (ICO), o requador oficial de dados.",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · Financial Times",
                 "pagina": "3",
                 "caderno": "Opinião & Análise",
                 "titulo": "A mulher mais poderosa da Grã-Bretanha assume papel fundamental na revisão de gastos",
-                "tese": "O deputado de facto, PM Haigh, está preparado para trabalhar com o Tesouro, apesar de criticar a sua ortodoxia ENDON PARKER E JIM PICKARD ENNIFER WILLIAMS - MANCHESTER O Partido Trabalhista nunca teve um líder permanente permanente."
+                "tese": "O deputado de facto, PM Haigh, está preparado para trabalhar com o Tesouro, apesar de criticar a sua ortodoxia ENDON PARKER E JIM PICKARD ENNIFER WILLIAMS - MANCHESTER O Partido Trabalhista nunca teve um líder permanente permanente.",
+                "pagina_pdf": 3
               }
             ],
             "reportagens": [
@@ -231672,7 +231919,8 @@
                   "implantaram agentes internos para, se tentassem, subverter seu monitoramento e implantações internas: agentes não monitorados com amplo acesso ao entendimento interno de como funciona.",
                   "Não encontrou provas de que estivessem a tentar desactivar de forma estratégica e duradoura o controlo numan.",
                   "O relatório mostrou que \"se o seu Al estivesse realmente disposto a isso, eles poderiam facilmente cometer um desrespeito materno desonesto, disse Karnofsky."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Capa · Destaque",
@@ -231705,7 +231953,8 @@
                   "A França representa uma ameaça contínua ao euro, segundo analistas, num contexto de desconforto relativamente à sua luta contra o seu défice.",
                   "Os custos de dorrowing anuais subiram acima de 5 por cento em Outubro pela primeira vez desde 2002.",
                   "Pouco menos de 4,6 por cento, mas os juros adicionais a 10 anos que a França está a pagar cerca de 1,3 pontos percentuais, quase o dobro do valor registado no início do ano."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Destaque · Pág. 3",
@@ -231738,7 +231987,8 @@
                   "Suu Louise Haigh, a primeira secretária de Estado de Andy Burnham, tornou-se indiscutivelmente a mulher mais poderosa do país.",
                   "No próximo ano, ela assumirá uma proeminência ainda maior, com o seu recém-criado oratório, Ministro e Gabinete, assumindo um papel central numa revisão crucial da despesa pública.",
                   "Ene l'ack, principal secretário particular do chanceler John Healey e do seu antecessor Kachel Keeves, está a transferir-se para o OPMC para coordenar a revisão das despesas com o Tesouro."
-                ]
+                ],
+                "pagina_pdf": 3
               },
               {
                 "caderno": "Destaque · Pág. 4",
@@ -231771,7 +232021,8 @@
                   "pressionar para que os ricos paguem mais impostos.",
                   "Estas são batalhas difíceis\", disse ele.",
                   "Zucman, professor da Escola de Economia de Paris e da Universidade, destacou-se nos últimos dois anos à medida que as preocupações com a desigualdade de riqueza aumentaram."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Poder & Judiciário · Pág. 6",
@@ -231804,7 +232055,8 @@
                   "“Isso exigiu uma quantidade significativa de trabalho que o presidente Trump conseguiu usar em seu benefício.",
                   "A mudança começou com um número “sem precedentes” de vagas judiciais que acompanham as eleições de 2016 de Danied Rum D.",
                   "vitória do presidente, disse Robert Luther III, que ajudou a escolher os indicados do presidente para o primeiro mandato."
-                ]
+                ],
+                "pagina_pdf": 6
               },
               {
                 "caderno": "Mundo & Diplomacia · Pág. 7",
@@ -231837,7 +232089,8 @@
                   "O maior problema do presidente Javier Milei pode ser a semi-aposentadoria de Cristina Fernanaez de Sirenner.",
                   "A esquerda extremamente influente ou eu, de um novo escritório público e colocado em prisão domiciliar por uma condenação por corrupção.",
                   "Mas a proibição não acabou com a sua primazia sobre o reronismo."
-                ]
+                ],
+                "pagina_pdf": 7
               },
               {
                 "caderno": "Destaque · Pág. 9",
@@ -231870,7 +232123,8 @@
                   "Demna mudou-se para a costa oeste este ano por motivos pessoais, apenas um ano depois de assumir o controle criativo do luxo para pessoas familiarizadas com o assunto.",
                   "O estilista concordou com a mudança com a chefe da Gucci, Francesca Bellettini, que anteriormente foi vice-CEO da Kering, disse o Deo Dle.",
                   "A aprovação precedeu a chegada do obstinado executivo-chefe da Kering, Luca de Meo, acrescentaram."
-                ]
+                ],
+                "pagina_pdf": 9
               },
               {
                 "caderno": "Mundo & Diplomacia · Pág. 11",
@@ -231903,7 +232157,8 @@
                   "A fabricante de Durex e Strensils disse ontem que as receitas de seu negócio principal cresceriam entre 3 e 3,5 centavos de dólar por ano, abaixo da estimativa de outubro de até 4,5 por cento.",
                   "Em abril, esperava um crescimento de até 5%.",
                   "A revisão da Reckitt foi impulsionada pelo comércio mais fraco na China, onde constatou que houve restrições “significativas” ao conteúdo publicado em seus canais sociais de comércio eletrônico."
-                ]
+                ],
+                "pagina_pdf": 11
               },
               {
                 "caderno": "Economia & Sociedade · Pág. 12",
@@ -231936,10 +232191,17 @@
                   "Em vez de iluminar a sua habilidade como investidor, a tentativa de Icahn de atenuar o impacto dos movimentos mais amplos do mercado no seu porto tornou-se uma máscara.",
                   "Icahn, de 90 anos, perdeu mais homens em casos de mercado que podem estar de acordo com os cálculos da Fi.",
                   "drenando as cinzas do seu conglomerado cotado em bolsa e colocando-o à beira do colapso financeiro."
-                ]
+                ],
+                "pagina_pdf": 12
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1aJBPr2ojVLEw3qF3T3og4ce0FH_q6E03/view"
+            "url_pdf": "https://drive.google.com/file/d/1aJBPr2ojVLEw3qF3T3og4ce0FH_q6E03/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-23/financial-times.pdf",
+              "data": "2026-12-23"
+            }
           },
           {
             "jornal": "The Washington Post",
@@ -231972,28 +232234,32 @@
                 "pagina": "2",
                 "caderno": "Opinião & Análise",
                 "titulo": "Chefe de inteligência do Senado se prepara para atacar IA",
-                "tese": "ENTREGA DE JORNAIS Para comentários ou dúvidas sobre entrega em domicílio, entre em contato conosco em washingtonpost.com/subscriberservices ou envie-nos um e-mail para homedelivery@washpost.com ou ligue para 202-334-6100 ou 800-477-4679"
+                "tese": "ENTREGA DE JORNAIS Para comentários ou dúvidas sobre entrega em domicílio, entre em contato conosco em washingtonpost.com/subscriberservices ou envie-nos um e-mail para homedelivery@washpost.com ou ligue para 202-334-6100 ou 800-477-4679",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · The Washington Post",
                 "pagina": "2",
                 "caderno": "Opinião & Análise",
                 "titulo": "Aliados alertam que medidas de chips dos EUA ameaçam sua soberania",
-                "tese": "PIROSCHKA VAN DE WOUW/REUTERS A gigante holandesa de equipamentos de semicondutores ASML espera que a China responda por cerca de 20% de suas vendas este ano."
+                "tese": "PIROSCHKA VAN DE WOUW/REUTERS A gigante holandesa de equipamentos de semicondutores ASML espera que a China responda por cerca de 20% de suas vendas este ano.",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · The Washington Post",
                 "pagina": "3",
                 "caderno": "Opinião & Análise",
                 "titulo": "CDC traça plano de 5 pontos para reverter propagação do sarampo",
-                "tese": "Os Centros de Controlo e Prevenção de Doenças estimaram que poderá levar de três a sete anos para os Estados Unidos recuperarem o seu estatuto de nação que eliminou o sarampo. Erica Schwartz, diretora da agência, compartilhou o cronograma na terça-feira ao traçar um plano estratégico de cinco pontos para conter o pior ressurgimento do sarampo em 35 anos."
+                "tese": "Os Centros de Controlo e Prevenção de Doenças estimaram que poderá levar de três a sete anos para os Estados Unidos recuperarem o seu estatuto de nação que eliminou o sarampo. Erica Schwartz, diretora da agência, compartilhou o cronograma na terça-feira ao traçar um plano estratégico de cinco pontos para conter o pior ressurgimento do sarampo em 35 anos.",
+                "pagina_pdf": 3
               },
               {
                 "autor": "Artigo / Opinião · The Washington Post",
                 "pagina": "4",
                 "caderno": "Opinião & Análise",
                 "titulo": "Especialistas dizem que 2027 provavelmente verá um salto recorde na capacidade do data center",
-                "tese": "As empresas de tecnologia lutaram para construir mais instalações de computação para executar software de inteligência artificial. Hoje, os data centers nos Estados Unidos têm capacidade para consumir 65 gigawatts de energia – seis vezes e meia o consumo máximo da cidade de Nova Iorque."
+                "tese": "As empresas de tecnologia lutaram para construir mais instalações de computação para executar software de inteligência artificial. Hoje, os data centers nos Estados Unidos têm capacidade para consumir 65 gigawatts de energia – seis vezes e meia o consumo máximo da cidade de Nova Iorque.",
+                "pagina_pdf": 4
               }
             ],
             "reportagens": [
@@ -232018,7 +232284,8 @@
                   "“Parecia muita esperança”, disse Hayo sobre uma emoção que estava em falta para ela e seu marido, ambos na casa dos 70 anos, desde a tempestade.",
                   "“Você começa a pensar, talvez haja realmente um próximo passo...",
                   "Juntas, as empresas estão SEE MUSK ON A11."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Capa · Destaque",
@@ -232051,7 +232318,8 @@
                   "A Space X, por exemplo, promoveu recentemente pelo menos uma dúzia de cargos em assuntos governamentais – incluindo um focado em “lobby federal direto.",
                   "Quase três anos atrás, Elon Musk iniciou um Washington, D.C.",
                   "“derramamento de sangue”, desmantelando uma operação de lobby e política que tinha promovido a causa das suas empresas na capital do país."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Destaque · Pág. 3",
@@ -232084,7 +232352,8 @@
                   "\"Também sabemos que alcançar [o estatuto de eliminação do sarampo] é apenas parte do desafio.",
                   "Precisamos de sustentá-lo, e é para isso que estamos a trabalhar\", disse Schwartz na terça-feira numa teleconferência com jornalistas.",
                   "Pelo menos 22 pessoas morreram de sarampo este ano, em comparação com três no ano passado, segundo o CDC."
-                ]
+                ],
+                "pagina_pdf": 3
               },
               {
                 "caderno": "Destaque · Pág. 4",
@@ -232111,7 +232380,8 @@
                   "A capacidade dos data centers americanos está prestes a explodir.",
                   "As novas instalações programadas para entrar em operação em 2027 terão capacidade para consumir energia equivalente a quase quatro cidades de Nova York.",
                   "Os americanos não querem centros de dados, mas, de qualquer forma, estão a obtê-los, bem como às suas extensas áreas ocupadas e ao enorme consumo de energia."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Destaque · Pág. 5",
@@ -232144,7 +232414,8 @@
                   "\"A Babilónia não pode desfazer os danos que permitiu, mas pode garantir que mais estudantes não sofram.",
                   "Também estabeleceu um processo para denúncias anônimas e contratou um árbitro externo para monitorar a conformidade do distrito, disse Manza em comunicado.",
                   "O gabinete do procurador-geral do estado lançou a sua investigação em 2021, depois de ex-alunos alegarem que o distrito tinha permitido assédio sexual e aliciamento generalizados."
-                ]
+                ],
+                "pagina_pdf": 5
               },
               {
                 "caderno": "Destaque · Pág. 6",
@@ -232177,7 +232448,8 @@
                   "Dezenas de estudantes acabaram admitindo ter colado no curso, disse ele, e alguns o procuraram para pedir desculpas.",
                   "Agora Serrano, como professores de todo o mundo, está fazendo cada vez mais para proteger a integridade de suas aulas.",
                   "Ele também está incentivando as universidades a ensinar ética."
-                ]
+                ],
+                "pagina_pdf": 6
               },
               {
                 "caderno": "Mundo & Diplomacia · Pág. 7",
@@ -232210,7 +232482,8 @@
                   "“A chamada venda pela administração Trump à família Trump é a definição clássica de negociação própria corrupta.",
                   "Não vamos deixar isso assim\", escreveu ele.",
                   "A GSA disse ao Post que a transação dependia de uma autoridade legal chamada Seção 412, que o Congresso aprovou em 2005."
-                ]
+                ],
+                "pagina_pdf": 7
               },
               {
                 "caderno": "Mercado & Finanças · Pág. 8",
@@ -232239,7 +232512,8 @@
                   "Amanda Williams, cuja pequena empresa familiar perdeu uma casa alugada em Swannanoa, causou danos estimados em US$ 60 bilhões.",
                   "Ainda assim, o governador classificou a onda de aprovações de aquisições como um “desenvolvimento positivo”.",
                   "Até o momento, o estado recebeu US$ 311,5 milhões para projetos de mitigação de riscos, de acordo com um porta-voz da agência de gerenciamento de emergências da Carolina do Norte."
-                ]
+                ],
+                "pagina_pdf": 8
               },
               {
                 "caderno": "Destaque · Pág. 10",
@@ -232272,10 +232546,17 @@
                   "Dan Sullivan (R-Alasca) para confundir os eleitores.",
                   "Trump no mês passado chamou Elias de “cara muito mau” que “deveria ir para a cadeia”.",
                   "Elias recusou-se a discutir a carta-alvo, mas deixou claro que não tinha planos de abrandar as suas críticas ao presidente."
-                ]
+                ],
+                "pagina_pdf": 10
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1GdNzy_O_Lqsc0N6BZzBpnRsRqx4qmEzv/view"
+            "url_pdf": "https://drive.google.com/file/d/1GdNzy_O_Lqsc0N6BZzBpnRsRqx4qmEzv/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-23/the-washington-post.pdf",
+              "data": "2026-12-23"
+            }
           },
           {
             "jornal": "The Guardian",
@@ -232307,35 +232588,40 @@
                 "pagina": "2",
                 "caderno": "Opinião & Análise",
                 "titulo": "Opiniões e ideias",
-                "tese": "Revisão de recursos e entrevistas - Adrian Mole Herói infeliz recebe desvio de humor na nova adaptação para TV"
+                "tese": "Revisão de recursos e entrevistas - Adrian Mole Herói infeliz recebe desvio de humor na nova adaptação para TV",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · The Guardian",
                 "pagina": "2",
                 "caderno": "Opinião & Análise",
                 "titulo": "Diário, página 4",
-                "tese": "Palavras cruzadas enigmáticas Verso do diário Para seções faltantes, preencha o formulário em ced ara an comamissinosecdons Para departamentos individuais, ligue para o Guardian Para o editor dos Leitores (correções e esclarecimentos sobre conteúdo editorial específico), ligue para 020 3353 4736 para deixar uma mensagem de voz ou envie um e-mail para Guardian.readers@theguardia"
+                "tese": "Palavras cruzadas enigmáticas Verso do diário Para seções faltantes, preencha o formulário em ced ara an comamissinosecdons Para departamentos individuais, ligue para o Guardian Para o editor dos Leitores (correções e esclarecimentos sobre conteúdo editorial específico), ligue para 020 3353 4736 para deixar uma mensagem de voz ou envie um e-mail para Guardian.readers@theguardia",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · The Guardian",
                 "pagina": "2",
                 "caderno": "Opinião & Análise",
                 "titulo": "A operadora da rede elétrica pode pedir mais fundos, apesar do acréscimo de £ 1 bilhão",
-                "tese": "A operadora de rede elétrica da Grã-Bretanha disse que pode precisar de mais dinheiro em meio ao aumento dos custos, apesar de ter recebido um reforço de £ 1 bilhão em capital de giro no mês passado. O Operador Nacional do Sistema Energético (Neso) disse que “provavelmente exigirá mais fontes de liquidez” do governo ou taxas mais altas para as empresas de energia antes de abril"
+                "tese": "A operadora de rede elétrica da Grã-Bretanha disse que pode precisar de mais dinheiro em meio ao aumento dos custos, apesar de ter recebido um reforço de £ 1 bilhão em capital de giro no mês passado. O Operador Nacional do Sistema Energético (Neso) disse que “provavelmente exigirá mais fontes de liquidez” do governo ou taxas mais altas para as empresas de energia antes de abril",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · The Guardian",
                 "pagina": "3",
                 "caderno": "Opinião & Análise",
                 "titulo": "'melhores' obras de arte do período clássico",
-                "tese": "Correspondente europeu Arqueólogos que trabalham no ginásio real no norte da Grécia, onde Aristóteles ensinou Alexandre, o Grande, desenterraram um mosaico notável que as autoridades descreveram como uma das melhores obras de arte sobreviventes da era clássica."
+                "tese": "Correspondente europeu Arqueólogos que trabalham no ginásio real no norte da Grécia, onde Aristóteles ensinou Alexandre, o Grande, desenterraram um mosaico notável que as autoridades descreveram como uma das melhores obras de arte sobreviventes da era clássica.",
+                "pagina_pdf": 3
               },
               {
                 "autor": "Artigo / Opinião · The Guardian",
                 "pagina": "3",
                 "caderno": "Opinião & Análise",
                 "titulo": "Dicas de culinária para um peru úmido? Aqui está o resumo disso ...",
-                "tese": "Helena Horton À medida que as pessoas começam a preparar a ceia de Natal, o grande debate anual continua: como cozinhar um peru sem que fique seco. John Williams, o chef executivo do Ritz London, disse que todo mundo na Grã-Bretanha cozinha demais o peru."
+                "tese": "Helena Horton À medida que as pessoas começam a preparar a ceia de Natal, o grande debate anual continua: como cozinhar um peru sem que fique seco. John Williams, o chef executivo do Ritz London, disse que todo mundo na Grã-Bretanha cozinha demais o peru.",
+                "pagina_pdf": 3
               }
             ],
             "reportagens": [
@@ -232369,7 +232655,8 @@
                   "Isto acrescentaria cerca de 4 mil milhões de libras por ano ao empréstimo anual, de acordo com fontes de Whitehall, aumentando a pressão sobre o chanceler, John Healey.",
                   "Escândalos que vão desde milhões de litros de esgoto bruto despejados em rios e mares até finanças desgastadas após bilhões de libras em dividendos levaram a regras cada vez mais duras para as empresas de água.",
                   "A Agência Ambiental disse ontem que iria processar a Wessex Water por violações de sua licença como parte de uma enorme investigação criminal contra 10 empresas."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Capa · Destaque",
@@ -232390,7 +232677,8 @@
                   "Em vez disso, a unidade passaria 320 dias em \"zero, zero\" - o termo usado pelas tropas ucranianas para descrever a sua posição mais avançada - confinada à sua \"toca de coelho\", excepto em situações perigosas.",
                   "As forças russas mais próximas estavam tão próximas que Kyrylo podia ouvir o gerador.",
                   "O alívio não veio em seis semanas, ou mesmo em seis meses."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Destaque · Pág. 3",
@@ -232423,7 +232711,8 @@
                   "Descoberto em Mieza, perto da atual Naousa, o mosaico cobre 150 metros quadrados de chão e é feito de milhares de pequenas pedras naturais.",
                   "Certa vez, adornou um salão de banquetes do século IV aC, onde Aristóteles e a elite macedônia jantaram com Alexandre.",
                   "John Williams, o chef executivo do Ritz London, disse que todo mundo na Grã-Bretanha cozinha demais o peru."
-                ]
+                ],
+                "pagina_pdf": 3
               },
               {
                 "caderno": "Mundo & Diplomacia · Pág. 4",
@@ -232456,7 +232745,8 @@
                   "Uma batalha naval quase diária está em curso para impedir que petroleiros não autorizados pelo Irão passem pelo estreito.",
                   "Outro petroleiro foi relatado pelo Irã como tendo pegado fogo na parte oriental do estreito na manhã de ontem.",
                   "Os detalhes dos danos à base fortemente defendida do Kuwait não são Rebecca Bailey."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Destaque · Pág. 5",
@@ -232489,7 +232779,8 @@
                   "O correspondente político Reform UK filmou seu anúncio de Natal \"assumidamente cristão\" em uma igreja de uma vila, apesar da diocese local ter aconselhado a paróquia contra isso.",
                   "A diocese de Peterborough disse que permitir que partidos políticos filmassem em igrejas corria o risco de desviar a atenção da \"mensagem de paz e.",
                   "Eles incluem o fechamento do Museu de Hartlepool e da galeria de arte para economizar £ 540.000 por ano."
-                ]
+                ],
+                "pagina_pdf": 5
               },
               {
                 "caderno": "Destaque · Pág. 6",
@@ -232522,7 +232813,8 @@
                   "O Tesouro também parece estar alarmado com a perspectiva de a agência de notação de crédito Moody's desvalorizar todo o sector da água.",
                   "A modelagem baseada neste acordo, vista pelo Guardian, sugere que os detentores de títulos da Thames poderiam obter um retorno anual de mais de 17% sobre o seu capital como parte da proposta de aquisição.",
                   "As empresas de infra-estruturas são normalmente financiadas com uma combinação de capital próprio e dívida."
-                ]
+                ],
+                "pagina_pdf": 6
               },
               {
                 "caderno": "Mundo & Diplomacia · Pág. 7",
@@ -232555,7 +232847,8 @@
                   "\"Não vou citar nomes, mas acho que tivemos primeiros-ministros, alguns deles atrás, que queriam o cargo para o Mas qual é o sentido?\" ele disse.",
                   "V Andy Burnham usou uma aparição em podcast para detalhar detalhes de seus planos para uma câmara no Senado do Reino Unido FOTOGRAFIA: LAUREN HURLEY/DOWNING STREET.",
                   "Falando com os apresentadores do podcast."
-                ]
+                ],
+                "pagina_pdf": 7
               },
               {
                 "caderno": "Destaque · Pág. 8",
@@ -232588,7 +232881,8 @@
                   "Juiz Saini, disse que ela foi observada e gravada nada menos que 200 vezes.",
                   "Citando comentários feitos pela Agência Nacional do Crime (NCA) no início deste mês, Bergman disse que a violação assistida por drogas era “significativamente mais comum do que pensávamos anteriormente”.",
                   "organizações que organizam crimes sexuais devem divulgar todas as trocas feitas pelos perpetradores, se quisermos abordar o abuso de mulheres organizado pela Internet."
-                ]
+                ],
+                "pagina_pdf": 8
               },
               {
                 "caderno": "Destaque · Pág. 9",
@@ -232621,10 +232915,17 @@
                   "“Diz-se que a sociedade enriquece quando os velhos plantam árvores”, disse Scott Wilson, gerente geral da Radio City Association, uma instituição de caridade comunitária, acrescentando: “Plantamos uma turbina”.",
                   "A estrutura de 110 metros de altura é a primeira turbina de propriedade comunitária a operar na Escócia sem qualquer subsídio.",
                   "A empresa governamental Great British Energy está a oferecer subvenções de até 30 milhões de libras para apoiar mais de 1.000 iniciativas limpas locais ou comunitárias."
-                ]
+                ],
+                "pagina_pdf": 9
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/18lwRHj4Qp2Zv9WlNoiejjjPVJPSUtsR0/view"
+            "url_pdf": "https://drive.google.com/file/d/18lwRHj4Qp2Zv9WlNoiejjjPVJPSUtsR0/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-23/the-guardian.pdf",
+              "data": "2026-12-23"
+            }
           },
           {
             "jornal": "The Times UK",
@@ -232655,35 +232956,40 @@
                 "pagina": "2",
                 "caderno": "Opinião & Análise",
                 "titulo": "Pagamento abundante para chefe deposto de operadora de rede sitiada",
-                "tese": "Um ex-chefe do setor de eletricidade da Grã-Bretanha que renunciou devido a um susto de apagão durante o executivo-chefe do Operador Nacional do Sistema de Energia (Neso) em 2 de dezembro, receberá £ 160.680, equivalente a seis meses de seu salário, juntamente com uma linha de indenização de £ 133.700."
+                "tese": "Um ex-chefe do setor de eletricidade da Grã-Bretanha que renunciou devido a um susto de apagão durante o executivo-chefe do Operador Nacional do Sistema de Energia (Neso) em 2 de dezembro, receberá £ 160.680, equivalente a seis meses de seu salário, juntamente com uma linha de indenização de £ 133.700.",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · The Times UK",
                 "pagina": "2",
                 "caderno": "Opinião & Análise",
                 "titulo": "MPs investigam se HMRC os enganou sobre roubo de dados",
-                "tese": "Os parlamentares correspondentes para Assuntos do Consumidor devem investigar se os chefes fiscais os enganaram no ano passado sobre o roubo de dados de 8,5 milhões de pessoas em meio a alegações de um \"encobrimento\". O comitê selecionado do Tesouro expressou \"preocupações\" sobre as evidências que recebeu de HM Revenue & Customs atraindo uma audiência no ano passado em que"
+                "tese": "Os parlamentares correspondentes para Assuntos do Consumidor devem investigar se os chefes fiscais os enganaram no ano passado sobre o roubo de dados de 8,5 milhões de pessoas em meio a alegações de um \"encobrimento\". O comitê selecionado do Tesouro expressou \"preocupações\" sobre as evidências que recebeu de HM Revenue & Customs atraindo uma audiência no ano passado em que",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · The Times UK",
                 "pagina": "2",
                 "caderno": "Opinião & Análise",
                 "titulo": "Acordo 'querido' para os proprietários do Man City",
-                "tese": "Constance Kampfner Correspondente Político Os proprietários do Manchester City receberam £ 120 milhões em empréstimos financiados pelos contribuintes como parte de um acordo imobiliário \"querido\" que não conseguiu entregar uma única casa acessível, descobriu-se."
+                "tese": "Constance Kampfner Correspondente Político Os proprietários do Manchester City receberam £ 120 milhões em empréstimos financiados pelos contribuintes como parte de um acordo imobiliário \"querido\" que não conseguiu entregar uma única casa acessível, descobriu-se.",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · The Times UK",
                 "pagina": "3",
                 "caderno": "Opinião & Análise",
                 "titulo": "Papai Noel ganha vida de presente de seus ajudantes após parada cardíaca",
-                "tese": "Ted Hennessey Um Pai Natal cuja vida foi salva pela rena Rudolph depois que ele sofreu uma parada cardíaca em seu trenó estava de volta dando a sexta comemoração. Colin Calam, 47 anos, bombeiro, estava tocando bateria e dançando em um passeio de trenó beneficente em 14 de dezembro, quando seu coração parou."
+                "tese": "Ted Hennessey Um Pai Natal cuja vida foi salva pela rena Rudolph depois que ele sofreu uma parada cardíaca em seu trenó estava de volta dando a sexta comemoração. Colin Calam, 47 anos, bombeiro, estava tocando bateria e dançando em um passeio de trenó beneficente em 14 de dezembro, quando seu coração parou.",
+                "pagina_pdf": 3
               },
               {
                 "autor": "Artigo / Opinião · The Times UK",
                 "pagina": "4",
                 "caderno": "Opinião & Análise",
                 "titulo": "Mais motoristas de drogas do que bebedores são pegos na repressão de Natal",
-                "tese": "David Woode Editor Criminal A condução sob o efeito de drogas atingiu \"níveis pandémicos\" em Inglaterra e no País de Gales, com os testes de drogas positivos a ultrapassarem pela primeira vez os testes de bafômetro para conduzir sob o efeito do álcool. Os números surgiram depois que a polícia lançou a Operação Limite em 1º de dezembro, uma repressão de um mês contra a condução "
+                "tese": "David Woode Editor Criminal A condução sob o efeito de drogas atingiu \"níveis pandémicos\" em Inglaterra e no País de Gales, com os testes de drogas positivos a ultrapassarem pela primeira vez os testes de bafômetro para conduzir sob o efeito do álcool. Os números surgiram depois que a polícia lançou a Operação Limite em 1º de dezembro, uma repressão de um mês contra a condução ",
+                "pagina_pdf": 4
               }
             ],
             "reportagens": [
@@ -232721,7 +233027,8 @@
                   "por ano na década até 2025, altura em que foi reduzido para cerca de 23 milhões de libras e os pedidos individuais foram limitados a 25 000 libras.",
                   "Foi substituído no final de março pelo Fundo para a Renovação de Locais de Culto, que tem um orçamento semelhante, mas não é universal.",
                   "O fundo é administrado pela Historic England e aplica-se apenas na Inglaterra."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Destaque · Pág. 3",
@@ -232754,7 +233061,8 @@
                   "Jovens estão pedindo ajuda nas montanhas depois de se perderem após tentarem descer usando seu Ted Hennessey.",
                   "Um Pai Natal cuja vida foi salva pela rena Rudolph depois que ele sofreu uma parada cardíaca em seu trenó estava de volta entregando a saudação seis.",
                   "Colin Calam, 47 anos, bombeiro, estava tocando bateria e dançando em um passeio de trenó beneficente em 14 de dezembro, quando seu coração parou."
-                ]
+                ],
+                "pagina_pdf": 3
               },
               {
                 "caderno": "Destaque · Pág. 4",
@@ -232787,7 +233095,8 @@
                   "Os números surgiram depois que a polícia lançou a Operação Limite em 1º de dezembro, uma repressão de um mês contra a condução sob o efeito de drogas e álcool na época festiva.",
                   "Mais de metade (56 por cento) dos automobilistas que testaram positivo para drogas tinham cannabis no seu sistema e 30 por cento tinham consumido cocaína, de acordo com dados iniciais.",
                   "Quatorze por cento haviam tomado os dois medicamentos."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Destaque · Pág. 5",
@@ -232820,7 +233129,8 @@
                   "Caroline Bauer-Reiter disse aos juízes de recurso em Londres que um acordo original com o seu marido, um antigo chefe da Airbnb, era “extremamente injusto” porque a deixava “sem capital”.",
                   "Ela também argumentou que o acordo, que havia sido acordado na Alemanha, foi \"adquirido de forma injusta\" e que antes de assiná-lo, seu psiquiatra lhe deu comprimidos suficientes \"para sedar um cavalo\".",
                   "Bauer-Reiter, especialista em história cultural, casou-se com Martin Reiter, ex-executivo da Wayfair e Groupon, na Áustria, em 2012."
-                ]
+                ],
+                "pagina_pdf": 5
               },
               {
                 "caderno": "Destaque · Pág. 6",
@@ -232853,7 +233163,8 @@
                   "O primeiro-ministro relembrou uma reunião com o presidente Xi na terça-feira passada, na cimeira do G20 em Miami, e disse que era impressionante há quanto tempo a Grã-Bretanha estava sem rumo.",
                   "Foi o primeiro encontro da dupla, dois dias antes de Burnham fazer um discurso expondo a sua visão para transformar o Reino Unido na próxima década.",
                   "“Acho que posso dizer isso, estou dizendo com carinho no podcast, lançado na terça-feira."
-                ]
+                ],
+                "pagina_pdf": 6
               },
               {
                 "caderno": "Destaque · Pág. 7",
@@ -232886,7 +233197,8 @@
                   "Embora Widdicombe pudesse se identificar.",
                   "“A filha de Jack Straw estava no meu ano na universidade durante a Guerra do Iraque e não era o ideal para ela”, disse ele.",
                   "O jovem Euan Blair pode ter enfrentado dificuldades semelhantes, mas parece estar bem agora."
-                ]
+                ],
+                "pagina_pdf": 7
               },
               {
                 "caderno": "Destaque · Pág. 8",
@@ -232919,7 +233231,8 @@
                   "Sir James Cleverly, ex-ministro do Interior e ministro das Relações Exteriores que agora é o candidato conservador à prefeitura, acredita que é o homem que pode detê-lo.",
                   "Inteligentemente agora é efetivamente um grande conservador, tendo sobrevivido ao tumulto da última década de carnificina no Partido Conservador, que o viu servir sob nada menos que cinco primeiros-ministros.",
                   "Sua principal acusação é que Khan simplesmente não se importa."
-                ]
+                ],
+                "pagina_pdf": 8
               },
               {
                 "caderno": "Destaque · Pág. 9",
@@ -232952,7 +233265,8 @@
                   "“Ele me abordou no J Sheekey, um restaurante muito sofisticado do West End de Londres, para me dizer para ir me foder”, escreveu ela no X.",
                   "“Ele parecia imensamente satisfeito consigo mesmo ao dizer isso, claramente sentindo que estava sendo muito corajoso.”.",
                   "Jenkinson, que usava uma balaclava e roupas camufladas, correu atrás do Land Rover Defender de Mountbatten-Windsor e depois o perseguiu em seu próprio carro."
-                ]
+                ],
+                "pagina_pdf": 9
               },
               {
                 "caderno": "Destaque · Pág. 13",
@@ -232985,10 +233299,17 @@
                   "Mas quando todas as suas preferências foram computadas, qual versão venceu?",
                   "Um quilo a mais gasto em um coquetel de suco de laranja é mais do que um quilo a mais gasto em gás efervescente adequado?",
                   "Ou é sempre melhor não economizar no champanhe?"
-                ]
+                ],
+                "pagina_pdf": 13
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1gEpk07plov2vx5nPVkV3jOL6_Z-1P3xY/view"
+            "url_pdf": "https://drive.google.com/file/d/1gEpk07plov2vx5nPVkV3jOL6_Z-1P3xY/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-23/the-times-uk.pdf",
+              "data": "2026-12-23"
+            }
           },
           {
             "jornal": "The New York Times",
@@ -233020,35 +233341,40 @@
                 "pagina": "2",
                 "caderno": "Opinião & Análise",
                 "titulo": "Trocados no nascimento, eles formam uma aliança difícil",
-                "tese": "Nenhum membro da equipe de parto daquela época ainda trabalha no hospital, disse, saindo e seus entes queridos estão vivenciando. SURPRESA DE QUEBRADOR DE IDENTIDADE Ine num Der ou Da Dies wno nave Deei swnened em Dirth é desconhecido, atnougi studles nave sugeriu que mosu episódios são capturados antes dos recém-nascidos saírem do hospital. Eles foram pegos de surpresa em um p"
+                "tese": "Nenhum membro da equipe de parto daquela época ainda trabalha no hospital, disse, saindo e seus entes queridos estão vivenciando. SURPRESA DE QUEBRADOR DE IDENTIDADE Ine num Der ou Da Dies wno nave Deei swnened em Dirth é desconhecido, atnougi studles nave sugeriu que mosu episódios são capturados antes dos recém-nascidos saírem do hospital. Eles foram pegos de surpresa em um p",
+                "pagina_pdf": 2
               },
               {
                 "autor": "Artigo / Opinião · The New York Times",
                 "pagina": "3",
                 "caderno": "Opinião & Análise",
                 "titulo": "A explosão mortal de uma mina ocorreu após avisos",
-                "tese": "Dezenas de mortos e muitos ainda desaparecidos após a pior explosão da Índia em décadas Y SUHASINI RAJ ND PRANAV BASKAR Arjun Kumar Hazra estava no meio de seu turno de mineração de carvão no oeste da Índia, Ber •al, quando começou a sentir que não conseguia respirar."
+                "tese": "Dezenas de mortos e muitos ainda desaparecidos após a pior explosão da Índia em décadas Y SUHASINI RAJ ND PRANAV BASKAR Arjun Kumar Hazra estava no meio de seu turno de mineração de carvão no oeste da Índia, Ber •al, quando começou a sentir que não conseguia respirar.",
+                "pagina_pdf": 3
               },
               {
                 "autor": "Artigo / Opinião · The New York Times",
                 "pagina": "3",
                 "caderno": "Opinião & Análise",
                 "titulo": "EUA enviam questionário para pressionar Europa sobre migração",
-                "tese": "Pesquisa busca detalhes de políticas, mas analista acredita que a intenção é enviar mensagem POR JEANNA SMIALEK O questionário que a União Europeia recebe de mim nos EUA O impasse de novembro foi incomum, pediu a Une Doc que explicasse o que estava acontecendo para reprimir a migração e quem"
+                "tese": "Pesquisa busca detalhes de políticas, mas analista acredita que a intenção é enviar mensagem POR JEANNA SMIALEK O questionário que a União Europeia recebe de mim nos EUA O impasse de novembro foi incomum, pediu a Une Doc que explicasse o que estava acontecendo para reprimir a migração e quem",
+                "pagina_pdf": 3
               },
               {
                 "autor": "Artigo / Opinião · The New York Times",
                 "pagina": "3",
                 "caderno": "Opinião & Análise",
                 "titulo": "VIAJANDO ESTRADA HY",
-                "tese": "•ne ana ower mers onen aventuraram-se vários knômetros de profundidade para alcançar seu trabalho \"Quando exigíamos tubos para o 11, dois dias antes da explosão, alguns dos problemas de segurança eram para que a migração adicional piorasse a ameaça jihadista local da Europa, colocando em perigo todos os americanos."
+                "tese": "•ne ana ower mers onen aventuraram-se vários knômetros de profundidade para alcançar seu trabalho \"Quando exigíamos tubos para o 11, dois dias antes da explosão, alguns dos problemas de segurança eram para que a migração adicional piorasse a ameaça jihadista local da Europa, colocando em perigo todos os americanos.",
+                "pagina_pdf": 3
               },
               {
                 "autor": "Artigo / Opinião · The New York Times",
                 "pagina": "4",
                 "caderno": "Opinião & Análise",
                 "titulo": "Os russos usam IA para atrair combatentes estrangeiros",
-                "tese": "A sua investigação conjunta para um recrutamento militar russo “A operação estava a tentar enganar as pessoas para que arriscassem as suas vidas. Há uma importância humana real em emitir um aviso.\" enort ana que recebe dezenas ou milhares de pavimentos nos EUA."
+                "tese": "A sua investigação conjunta para um recrutamento militar russo “A operação estava a tentar enganar as pessoas para que arriscassem as suas vidas. Há uma importância humana real em emitir um aviso.\" enort ana que recebe dezenas ou milhares de pavimentos nos EUA.",
+                "pagina_pdf": 4
               }
             ],
             "reportagens": [
@@ -233084,7 +233410,8 @@
                   "A guerra no Irão está no seu décimo mês e a rota através e à volta do estreito continua traiçoeira.",
                   "Mais petróleo está a chegar aos mercados de exportação porque os petroleiros navegam no estreito ao longo da costa de Omã, em frente ao Irão, sob a protecção dos EUA.",
                   "o destino do filho por meio de informações informais, talvez ele esteja vivo."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Capa · Destaque",
@@ -233113,7 +233440,8 @@
                   "Ele se interessou mais por computadores do que por tratores e acabou trocando sua cidade natal de cerca de 120 habitantes por Los Angeles.",
                   "Jeremy Morrison, também de 38 anos, foi criado em um trailer de largura única em Grand Forks, Dakota do Norte, cerca de 130 quilômetros a sudeste de Mr.",
                   "Quando criança, ele pouco se importava com as piadas de que era o único da família com cabelos loiros e olhos castanhos."
-                ]
+                ],
+                "pagina_pdf": 1
               },
               {
                 "caderno": "Destaque · Pág. 3",
@@ -233146,7 +233474,8 @@
                   "\"Ou então não trabalharei aqui no dia seguinte, houve apenas uma explosão nuclear, causada pelo que omcials sala era um agrupamento de metano.",
                   "O Diast da semana passada foi o acidente de mineração mais mortal da Índia em décadas.",
                   "matando pelo menos 42 trabalhadores com dezenas de outras temidas mortes no exemplo mais recente dos problemas de segurança que afetaram."
-                ]
+                ],
+                "pagina_pdf": 3
               },
               {
                 "caderno": "Destaque · Pág. 4",
@@ -233179,7 +233508,8 @@
                   "toneladas de dólares para cada pessoa que alistou.",
                   "A Open Al também descobriu que Skala trabalhava com outros fornecedores registrados na Rússia e na Indonésia.",
                   "dade sobre como terceiros usam de forma independente tecnologias de pubnery avanadie ou sonware de uso geral."
-                ]
+                ],
+                "pagina_pdf": 4
               },
               {
                 "caderno": "Destaque · Pág. 5",
@@ -233212,7 +233542,8 @@
                   "Em vez disso, a Brimstone enfatiza que a sua refinaria de cimento também produzirá alumina juntamente com o cimento.",
                   "Os produtos são exatamente iguais, t sala cody rmike, bristone s cher exec.",
                   "Essa não é a única empresa que passou por moninas ou burocracia e incerteza financeira apenas para recuperar seu status de grande em 2024, mudando sua linguagem."
-                ]
+                ],
+                "pagina_pdf": 5
               },
               {
                 "caderno": "Destaque · Pág. 6",
@@ -233245,7 +233576,8 @@
                   "foi o comentário direto que fez com que Hood se juntasse ao movimento para polir a morte apresentada em um documentário da Rolling Stone.",
                   "ne oners mmate mrsunana accoun ou conaemnea homens choram de dor, ansiando por Dreatn e praving.",
                   "A decisão de Gavin Newsom de comutar todas as sentenças de morte na Califórnia, e ele testemunhou a execução prolongada de um presidiário do Texas."
-                ]
+                ],
+                "pagina_pdf": 6
               },
               {
                 "caderno": "Mundo & Diplomacia · Pág. 7",
@@ -233278,7 +233610,8 @@
                   "que o governo trate isso como um patrocinador da guerra.",
                   "um prêmio a ser apreendido dos adversários.",
                   "seis dias depois de destituir o presidente da Venezuela."
-                ]
+                ],
+                "pagina_pdf": 7
               },
               {
                 "caderno": "Destaque · Pág. 8",
@@ -233311,7 +233644,8 @@
                   "Moglko abre uma caixa contendo seu novo amuleto Meta Muse.",
                   "um chaveiro com tela sensível ao toque projetado para ajudar os usuários a interagir com a IA adoravelmente antropomorfizada do Con ly.",
                   "O dispositivo de US $ 299 parece um tamagotch aprimorado, moshko sala sne roana é uma ferramenta útil para verificar e-mails ou fazer compras sem ser sugado pelo vórtice que é seu telefone."
-                ]
+                ],
+                "pagina_pdf": 8
               },
               {
                 "caderno": "Destaque · Pág. 9",
@@ -233344,10 +233678,17 @@
                   "A peça tem sido crítica para os atores, a equipe e a maioria das pessoas que foram vicumizadas e meus bisavós nasceram em Viena e morreram no trabalho, tentando suas ações em Gar e no W.",
                   "Fora de questão, as pessoas mais compassivas e atenciosas do mundo inteiro, escolhemos cortar a segunda linha.",
                   "O orgulho de Bernstein em ser judeu, juntamente com uma linha que elogia as contribuições judaicas para a ciência, a indústria e as artes."
-                ]
+                ],
+                "pagina_pdf": 9
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1qM5KWlNiICPUsla177o356Pb-5cNpaIN/view"
+            "url_pdf": "https://drive.google.com/file/d/1qM5KWlNiICPUsla177o356Pb-5cNpaIN/view",
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-23/the-new-york-times.pdf",
+              "data": "2026-12-23"
+            }
           },
           {
             "jornal": "Le Monde",

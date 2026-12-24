@@ -115,36 +115,64 @@ def _copiar_ou_comprimir_pdf(src_pdf, dest_pdf):
         shutil.copy2(cache_pdf, dest_pdf)
         return os.path.getsize(dest_pdf)
 
-    # Estágio A: recompressão inline preservando camada de texto vetorial
+    # Estágio A: recompressão inline em subprocesso isolado (protege contra SIGBUS do PyMuPDF/MuPDF)
     print(f"  [Compactar PDF] {os.path.basename(src_pdf)} ({sz/1e6:.1f} MB > {MAX_FILE_BYTES/1e6:.0f} MB)...")
+    n_pages = 0
+    novo_sz = sz + 1
+    local_in = os.path.join(CACHE_OPT_DIR, f"_tmp_{cache_key}.pdf")
     try:
-        doc_a = fitz.open(src_pdf)
-        n_pages = len(doc_a)
-        doc_a.rewrite_images(dpi_threshold=115, dpi_target=96, quality=68)
-        doc_a.save(dest_pdf, garbage=4, deflate=True)
-        doc_a.close()
-        novo_sz = os.path.getsize(dest_pdf)
+        shutil.copy2(src_pdf, local_in)
+        src_work = local_in
+    except Exception:
+        src_work = src_pdf
+    try:
+        code_a = (
+            "import fitz, sys; "
+            "d = fitz.open(sys.argv[1]); "
+            "print(len(d)); "
+            "d.rewrite_images(dpi_threshold=115, dpi_target=96, quality=68); "
+            "d.save(sys.argv[2], garbage=4, deflate=True); "
+            "d.close()"
+        )
+        res_a = subprocess.run(
+            [sys.executable, "-c", code_a, src_work, dest_pdf],
+            capture_output=True, text=True, timeout=120
+        )
+        if res_a.returncode == 0 and os.path.exists(dest_pdf):
+            linhas = [ln.strip() for ln in (res_a.stdout or "").splitlines() if ln.strip().isdigit()]
+            if linhas:
+                n_pages = int(linhas[0])
+            novo_sz = os.path.getsize(dest_pdf)
+        else:
+            print(f"    Aviso Estágio A ({os.path.basename(src_pdf)}): rc={res_a.returncode} — usando fallback seguro.")
     except Exception as e:
         print(f"    Aviso Estágio A ({os.path.basename(src_pdf)}): {e}")
-        n_pages = 0
-        novo_sz = sz + 1
 
     # Estágio B: rasterização progressiva até caber abaixo de MAX_FILE_BYTES
     if novo_sz > MAX_FILE_BYTES:
-        if n_pages <= 0:
-            doc_tmp = fitz.open(src_pdf)
-            n_pages = len(doc_tmp)
-            doc_tmp.close()
-        tiers = [
-            (1350.0 if n_pages > 100 else 1550.0, 68 if n_pages > 100 else 72),
-            (1100.0, 52),
-            (960.0, 44),
-            (820.0, 38),
-        ]
-        for target_px, jpg_q in tiers:
-            novo_sz = _rasterizar_pdf_limitado(src_pdf, dest_pdf, target_px, jpg_q)
-            if novo_sz <= MAX_FILE_BYTES:
-                break
+        try:
+            if n_pages <= 0:
+                doc_tmp = fitz.open(src_work)
+                n_pages = len(doc_tmp)
+                doc_tmp.close()
+            tiers = [
+                (1350.0 if n_pages > 100 else 1550.0, 68 if n_pages > 100 else 72),
+                (1100.0, 52),
+                (960.0, 44),
+                (820.0, 38),
+            ]
+            for target_px, jpg_q in tiers:
+                novo_sz = _rasterizar_pdf_limitado(src_work, dest_pdf, target_px, jpg_q)
+                if novo_sz <= MAX_FILE_BYTES:
+                    break
+        except Exception as e:
+            print(f"    Aviso Estágio B ({os.path.basename(src_pdf)}): {e}")
+
+    if os.path.exists(local_in):
+        try:
+            os.remove(local_in)
+        except Exception:
+            pass
 
     if novo_sz > sz and sz <= HARD_MAX_BYTES:
         shutil.copy2(src_pdf, dest_pdf)
