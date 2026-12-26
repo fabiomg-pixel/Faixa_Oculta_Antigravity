@@ -2832,28 +2832,39 @@ dialog.texto.convite-dlg {
         // Seção de Reportagens Completas por Veículo (Notícias na íntegra no modo leitor)
     const secaoFontes = arr(n.fontes).map((f) => {
       const leitura = leituraDe(f.url);
-      const parasFonte = Array.isArray(f.texto_integral) && f.texto_integral.length
+      const parasFonteRaw = Array.isArray(f.texto_integral) && f.texto_integral.length
         ? f.texto_integral
-        : (leitura ? arr(leitura.texto_integral && leitura.texto_integral.length ? leitura.texto_integral : leitura.resumo) : (f.enfoque ? [f.enfoque] : []));
+        : (leitura ? arr(leitura.texto_integral && leitura.texto_integral.length ? leitura.texto_integral : leitura.resumo) : []);
+      const enfoqueNorm = str(f.enfoque || "").trim();
+      const parasFonte = parasFonteRaw.filter((p) => str(p).trim() && str(p).trim() !== enfoqueNorm);
       const pontosFonte = arr(f.pontos && f.pontos.length ? f.pontos : (leitura ? leitura.pontos : []));
       const citacaoFonte = f.citacao || (leitura ? leitura.citacao : "");
       const titFonte = f.titulo || (leitura ? leitura.titulo : `${n.titulo} — Apuração por ${f.fonte}`);
 
+      const dIdAtivo = str(S.selDia || (S.dias[0] && S.dias[0]._id) || "");
+      const diaAtivo = S.dias.find((x) => x._id === dIdAtivo) || S.dias[0];
+      const jAtivo = diaAtivo && diaAtivo.jornais;
+      const nomeJornalAlvo = str(f.jornal_ref || f.fonte || "").trim().toLowerCase();
+      const mJornal = jAtivo ? arr(jAtivo.manchetes).find((mj) => str(mj.jornal || mj.veiculo || "").trim().toLowerCase() === nomeJornalAlvo) : null;
+      const pagPdfFonte = Number.isFinite(Number(f.pagina_pdf)) && Number(f.pagina_pdf) >= 1 ? Math.floor(Number(f.pagina_pdf)) : 1;
+      const hrefPdfLeitor = mJornal ? urlPdfNoLeitor(mJornal, jAtivo, pagPdfFonte) : null;
+
       return h("div", { class: "lt-fonte-bloco", style: "border-top:2px solid var(--lt-rule, var(--rule));padding:22px 0 16px;margin-top:24px;" },
         h("div", { class: "lt-meta mono", style: "margin-bottom:6px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;" },
           h("span", null, h("b", null, str(f.fonte)), f.perfil ? ` · ${str(f.perfil)}` : "", f.autor ? ` · ${str(f.autor)}` : ""),
-          h("span", { class: "badge mono", style: "font-size:10px;text-transform:uppercase;padding:2px 6px;border:1px solid var(--lt-rule, var(--rule));border-radius:2px;" }, "Reportagem na íntegra")),
+          h("span", { class: "badge mono", style: "font-size:10px;text-transform:uppercase;padding:2px 6px;border:1px solid var(--lt-rule, var(--rule));border-radius:2px;" }, parasFonte.length ? "Texto extraído" : "Referência")),
         h("h3", { class: "lt-tit", style: "font-size:clamp(17px,2.2vw,22px);margin:8px 0 12px;line-height:1.22;" }, str(titFonte)),
-        f.enfoque && f.enfoque !== titFonte ? h("p", { class: "lt-enfoque", style: "margin:0 0 14px;font-style:italic;color:var(--lt-muted);" }, `Enfoque da apuração: ${str(f.enfoque)}`) : null,
-        h("div", { class: "lt-corpo-completo", style: "margin:14px 0;" }, parasFonte.map((p) => h("p", null, str(p)))),
+        enfoqueNorm && enfoqueNorm !== titFonte ? h("p", { class: "lt-enfoque", style: "margin:0 0 14px;font-style:italic;color:var(--lt-muted);" }, `Enfoque da apuração: ${enfoqueNorm}`) : null,
+        parasFonte.length ? h("div", { class: "lt-corpo-completo", style: "margin:14px 0;" }, parasFonte.map((p) => h("p", null, str(p)))) : null,
         pontosFonte.length ? h("div", { style: "margin:18px 0 12px;padding:12px 16px;background:var(--lt-card, var(--card));border-left:3px solid var(--sec, var(--red));" },
           h("h5", { style: "margin:0 0 8px;text-transform:uppercase;font-size:var(--fs-xs);letter-spacing:.05em;color:var(--lt-muted);" }, "Pontos centrais destacados por este veículo:"),
           h("ul", { class: "lt-pontos", style: "margin:0;padding-left:18px;" }, pontosFonte.map((x) => h("li", null, str(x))))
         ) : null,
         citacaoFonte ? h("blockquote", { class: "lt-cit", style: "margin:16px 0;padding:12px 18px;border-left:4px solid var(--ocre, #B5862C);font-style:italic;" }, `“${str(citacaoFonte)}”`) : null,
-        safeUrl(f.url) ? h("div", { style: "display:flex;align-items:center;justify-content:space-between;margin-top:14px;padding-top:10px;border-top:1px dashed var(--lt-rule, var(--rule));" },
-          h("span", { class: "mono", style: "font-size:11px;color:var(--lt-muted);" }, `Publicado originalmente em ${str(f.fonte)}`),
-          h("a", { class: "lt-orig-btn mono", href: safeUrl(f.url), target: "_blank", rel: "noopener", title: `Conferir matéria original em ${str(f.fonte)}` }, `Conferir no site original ↗`)
+        (mJornal || hrefPdfLeitor || safeUrl(f.url)) ? h("div", { style: "display:flex;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:8px;margin-top:14px;padding-top:12px;border-top:1px dashed var(--lt-rule, var(--rule));" },
+          mJornal ? h("button", { class: "btn-pdf-pag", type: "button", style: "cursor:pointer;", onclick: () => abrirJornalCompleto(mJornal, jAtivo) }, `📖 Ler ${str(f.fonte)} completo aqui`) : null,
+          hrefPdfLeitor ? h("a", { class: "btn-pdf-pag", href: hrefPdfLeitor, target: "_blank", rel: "noopener", title: `Abrir o PDF de ${str(f.fonte)} na página ${pagPdfFonte} no app Leitor` }, `📄 PDF p. ${pagPdfFonte} no Leitor ↗`) : null,
+          safeUrl(f.url) ? h("a", { class: "lt-orig-btn mono", href: safeUrl(f.url), target: "_blank", rel: "noopener", title: `Conferir matéria original em ${str(f.fonte)}` }, `Conferir no site original ↗`) : null
         ) : null
       );
     });

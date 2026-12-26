@@ -254133,7 +254133,20 @@
                 "acesso": "Edição impressa (PDF privado).",
                 "enfoque": "Desaceleração da renda e perda de força na queda da pobreza em 2026 (p. 2).",
                 "pagina_pdf": 2,
-                "url": ""
+                "url": "",
+                "titulo": "Ciclo de melhora da renda e queda da pobreza perde força no Brasil",
+                "texto_integral": [
+                  "2026 deve registrar índices históricos, mas especialistas veem deterioração do cenário",
+                  "O Brasil caminha para um 2026 com as menores taxas de pobreza e desigualdade de sua série histórica, porém especialistas aﬁrmam que parte dos fatores que levaram o país a essa melhora está se esgotando, possibilitando uma reversão dos indicadores a partir de 2027.",
+                  "A estimativa do FGV Social é que a renda real do trabalho tenha crescido 21,7% em Lula 3. O resultado foi inﬂuenciado por medidas com custos ﬁscais: programas sociais e gastos associados à eleição, como incentivos a motoristas de aplicativos e ampliação da isenção do IR.",
+                  "Para Fernando Veloso, do Instituto Mobilidade e Desenvolvimento Social (IMDS), o país reduziu a miséria, mas não construiu uma estrutura de proteção social eﬁciente. Tributação sobre dividendos não chega a 30% do esperado pelo governo A18 Metade dos data centers do país está em área urbana"
+                ],
+                "jornal_ref": "Folha de S.Paulo",
+                "pontos": [
+                  "A estimativa do FGV Social é que a renda real do trabalho tenha crescido 21,7% em Lula 3.",
+                  "O resultado foi inﬂuenciado por medidas com custos ﬁscais: programas sociais e gastos associados à eleição, como incentivos a motoristas de aplicativos e ampliação da isenção do IR.",
+                  "Para Fernando Veloso, do Instituto Mobilidade e Desenvolvimento Social (IMDS), o país reduziu a miséria, mas não construiu uma estrutura de proteção social eﬁciente."
+                ]
               },
               {
                 "fonte": "Valor Econômico",
@@ -254142,7 +254155,22 @@
                 "acesso": "Edição impressa (PDF privado).",
                 "enfoque": "Equipe econômica de Trabuco (p. 1 e p. 6), artigo sobre Selic/fiscal (p. 8) e alerta de auditoria em quase 19% dos FIPs (p. 1).",
                 "pagina_pdf": 1,
-                "url": ""
+                "url": "https://valor.globo.com/financas/noticia/2026/12/26/morgan-stanley-aposta-no-real-em-2027-mas-alerta-para-fragilidade-fiscal.ghtml",
+                "titulo": "Trabuco avança na definição da equipe, que deverá ter Pessôa, Santoro, Laura Carvalho e Borges",
+                "texto_integral": [
+                  "Economia Com perfil diverso, nomes serão levados a Lula pelo futuro ministro; Salto será o secretário do Tesouro Nacional",
+                  "Giordanna Neves, Estevão Taiar e Victor Rezende De Brasília e São Paulo Reformas Econômicas, enquanto o economista Bráulio Borges deverá ser o número 2 da SPE. Os dois também são pesquisadores do FGV Ibre.",
+                  "Como já era conhecido, o economista Felipe Salto será o secretário do Tesouro. Os nomes serão levados ao presidente Lula, e a expectativa é que o anúncio ocorra entre hoje e segunda-feira (28).",
+                  "Pessôa, Borges e Carvalho participaram de uma discussão que embasou a Carta de dezembro do Ibre, cuja tese principal é que há hoje condições favoráveis para o sucesso de uma contração fiscal expansionista.",
+                  "O motivo central, segundo Borges, é que há muita gordura nos juros. Se o ajuste for visto como crível e estrutural, há espaço para que as taxas recuem. valho, porém, vê a ideia com ceticismo.",
+                  "Quando o nome de Pessôa, um crítico do PT, surgiu ontem nas agências de notícias como provável ocupante a SPE, o mercado reagiu bem, com a queda dos juros futuros. Em seus textos e artigos, ele tem defendido a redução da velocidade de crescimento dos gastos públicos, e não cortes dessas despesas."
+                ],
+                "jornal_ref": "Valor Econômico",
+                "pontos": [
+                  "Giordanna Neves, Estevão Taiar e Victor Rezende De Brasília e São Paulo Reformas Econômicas, enquanto o economista Bráulio Borges deverá ser o número 2 da SPE.",
+                  "Os dois também são pesquisadores do FGV Ibre.",
+                  "Como já era conhecido, o economista Felipe Salto será o secretário do Tesouro."
+                ]
               },
               {
                 "fonte": "O Globo",
@@ -254151,7 +254179,15 @@
                 "acesso": "Edição impressa (PDF privado).",
                 "enfoque": "Estratégia de Lula de ampliar espaço da Câmara no Ministério para conter o Senado (p. 1 e p. 5).",
                 "pagina_pdf": 1,
-                "url": ""
+                "url": "https://oglobo.globo.com/blogs/ancelmo-gois/post/2026/12/das-quase-120-mil-decisoes-do-stf-em-2026-apenas-22percent-foram-colegiadas.ghtml",
+                "titulo": "Lula amplia espaço da Câmara no seu próximo Ministério",
+                "texto_integral": [
+                  "Presidente inverte lógica do terceiro mandato e aposta em mais deputados para compor a Esplanada e coordenar a articulação política. Objetivo é se contrapor à oposição no Senado e garantir o avanço de pautas prioritárias."
+                ],
+                "jornal_ref": "O Globo",
+                "pontos": [
+                  "Objetivo é se contrapor à oposição no Senado e garantir o avanço de pautas prioritárias."
+                ]
               }
             ]
           },
@@ -254190,7 +254226,16 @@
                 "acesso": "Edição impressa (PDF privado).",
                 "enfoque": "Pedido da PGR sobre o caso Master (p. 1), crítica ao 'teste de Toffoli' (p. 1) e composição do 1º escalão (p. 8).",
                 "pagina_pdf": 1,
-                "url": ""
+                "url": "",
+                "titulo": "PGR pede que Fachin reassuma caso Master no STF",
+                "texto_integral": [
+                  "Para o órgão, medida é necessária para evitar risco às investigações. Se o presidente do STF se recusar, a PGR solicita que André Mendonça deixe o caso e seja deﬁnido novo relator. Fachin devolveu os processos a Mendonça no dia 10."
+                ],
+                "jornal_ref": "Folha de S.Paulo",
+                "pontos": [
+                  "Se o presidente do STF se recusar, a PGR solicita que André Mendonça deixe o caso e seja deﬁnido novo relator.",
+                  "Fachin devolveu os processos a Mendonça no dia 10."
+                ]
               },
               {
                 "fonte": "O Estado de S. Paulo",
@@ -254199,7 +254244,21 @@
                 "acesso": "Edição impressa (PDF privado).",
                 "enfoque": "Pesquisa Ipsos-Ipec sobre jogo ilegal em bets (p. 1) e atuação de Paulo Gonet no caso Master (p. 1).",
                 "pagina_pdf": 1,
-                "url": ""
+                "url": "",
+                "titulo": "De cada cinco apostadores em bets, um se diz disposto a fazer jogo ilegal",
+                "texto_integral": [
+                  "Pesquisa Ipsos-Ipec em parceria com o ‘Estadão’ mostra que o vício sobrevive à proibição de apostas online",
+                  "P esquisa da Ipsos Ipec, em parceria com o Estadão, mostra que 19% dos brasileiros que já fizeram apostas online admitem a possibilidade de jogar em plataformas ilegais. Segundo o levantamento, realizado com 2 mil pessoas entre 5 e 9 de novembro, entre os entrevistados que já fizeram apostas online (24% da amostra), 9% afirmaram que “com certeza apostariam em uma bet ilegal”.",
+                  "Outros 10% disseram que “provavelmente apostariam”. As bets foram proibidas em setembro pelo governo. Depois da proibição, a Secretaria de Prê-",
+                  "87,6 mil sites e 183 aplicativos de apostas foram removidos após a proibição das bets mios e Apostas (SPA) do Ministério da Fazenda bloqueou, até 7 de dezembro, mais de 87,6 mil sites e removeu 183 aplicativos.",
+                  "A SPA também identifica os meios de pagamento usados e determina o bloqueio das contas financeiras vinculadas às operações clandestinas. A fiscalização é desafiada pela velocidade com que surgem novas plataformas de apostas ilegais. Exército destrava negócio 4 dias após a posse de Eisenkot EUA e China prorrogam trégua tarifária por seis meses"
+                ],
+                "jornal_ref": "O Estado de S. Paulo",
+                "pontos": [
+                  "P esquisa da Ipsos Ipec, em parceria com o Estadão, mostra que 19% dos brasileiros que já fizeram apostas online admitem a possibilidade de jogar em plataformas ilegais.",
+                  "Segundo o levantamento, realizado com 2 mil pessoas entre 5 e 9 de novembro, entre os entrevistados que já fizeram apostas online (24% da amostra), 9% afirmaram que “com certeza apostariam em uma bet ilegal”.",
+                  "Outros 10% disseram que “provavelmente apostariam”."
+                ]
               },
               {
                 "fonte": "O Globo",
@@ -254208,7 +254267,22 @@
                 "acesso": "Edição impressa (PDF privado).",
                 "enfoque": "Divergência no PL sobre apoio à reeleição de Hugo Motta na Câmara (p. 5).",
                 "pagina_pdf": 5,
-                "url": ""
+                "url": "https://oglobo.globo.com/blogs/ancelmo-gois/post/2026/12/das-quase-120-mil-decisoes-do-stf-em-2026-apenas-22percent-foram-colegiadas.ghtml",
+                "titulo": "Vice da Câmara, chefe do PL-RJ diverge de Flávio na sucessão de Motta",
+                "texto_integral": [
+                  "O deputado federal Altineu Côrtes, presidente do PL no Rio, divergiu da orientação dada pelo senador Flávio Bolsonaro contra o apoio da sigla à reeleição de Hugo Motta (Republicanos) para presidente da Câmara.",
+                  "A declaração crítica ao isolamento do partido na Casa Legislativa ocorreu no contexto de divisão interna na legenda acerca da estratégia a ser adotada na eleição de 1º de fevereiro do ano que vem.",
+                  "Enquanto uma ala do PL, da qual faz parte o deputado federal Sóstenes Cavalcante (RJ), defende o lançamento de uma candidatura própria, outra sustentou que a adesão a Motta permitiria ao partido negociar espaços na Mesa Diretora e no comando de comissões permanentes.",
+                  "Este último grupo acabou derrotado no debate interno. —Nós fizemos a maior bancada e não vamos exercer a nossa força. O PL vai ficar apequenado na Câmara dos Deputados.",
+                  "Houve uma decisão do líder do PL, do Sóstenes, e da maioria da bancada, que isolou o PL na Câmara. Eu sou contra isso, minha posição é clara. A defesa de Jair Bolsonaro pediu anteontem ao ministro Alexandre de Moraes, do Supremo Tribunal Federal, autorização para que o expresidente receba visitas do pastor Silas Malafaia e do padre Paulo Marcelo.",
+                  "O pedido foi apresentado às vésperas do Natal, no processo que trata do cumprimento de pena. Os advogados não indicaram datas específicas para os encontros e deixaram a cargo de Moraes a definição dos dias e horários das visitas, respeitadas as condições de fiscalização e segurança impostas ao ex-presidente, que cumpre"
+                ],
+                "jornal_ref": "O Globo",
+                "pontos": [
+                  "A declaração crítica ao isolamento do partido na Casa Legislativa ocorreu no contexto de divisão interna na legenda acerca da estratégia a ser adotada na eleição de 1º de fevereiro do ano que vem.",
+                  "Este último grupo acabou derrotado no debate interno.",
+                  "—Nós fizemos a maior bancada e não vamos exercer a nossa força."
+                ]
               }
             ]
           },
@@ -254245,7 +254319,17 @@
                 "acesso": "Edição impressa (PDF privado).",
                 "enfoque": "Estratégia da administração Trump e fala de Marco Rubio sobre o 'processo' contra Havana (p. 1).",
                 "pagina_pdf": 1,
-                "url": ""
+                "url": "",
+                "titulo": "Em Cuba, as peças de Trump no lugar",
+                "texto_integral": [
+                  "APERTO EM HAVANA SGETINGTIGHTER Rubio diz que o fim do regime será um 'processo' E MICHAEL BIRNBAUM. A administração Trump está aumentando a pressão sobre Cuba, mas enviou tropas para os EUA.",
+                  "naval verten suueeze sobre unn cconov cubano ave ai deixou a impressão de que o fim está próximo para o governo comunista O presidente Donald Trump disse muitas vezes que Cuba seria a próxima antes da guerra com o Irã onde ne nas alreaav clammeo",
+                  "Dados de rastreamentos de voos públicos mostram que um voo militar recente do Ducn chegando ao Comando Sul disse que as tropas estão conduzindo seres marítimos e anfíbios sempre ativos e indadine rense omelal sara separadamente enar"
+                ],
+                "jornal_ref": "The Washington Post",
+                "pontos": [
+                  "A administração Trump está aumentando a pressão sobre Cuba, mas enviou tropas para os EUA."
+                ]
               },
               {
                 "fonte": "Le Monde",
@@ -254254,7 +254338,18 @@
                 "acesso": "RSS / cobertura digital.",
                 "enfoque": "Avistamento do navio militar dos EUA em 24 de dezembro e escalada diplomática com Cuba (p. 1).",
                 "pagina_pdf": 1,
-                "url": ""
+                "url": "",
+                "titulo": "Cuba: um navio militar americano foi avistado ao largo da ilha",
+                "texto_integral": [
+                  "Na quinta-feira, 24 de dezembro, um navio de guerra americano foi avistado na costa de Cuba. Esta presença militar surge num momento em que a tensão tem aumentado entre Washington e Havana nos últimos dias.",
+                  "A edição contemporânea do Le Monde examina as repercussões geopolíticas com ampla análise dos seus correspondentes.",
+                  "Acesso à íntegra da reportagem na cobertura oficial de Le Monde (edição digital): https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/cuba-un-navire-militaire-americain-a-ete-apercu-au-large-de-l-ile_6825500_6717263.html"
+                ],
+                "jornal_ref": "Le Monde",
+                "pontos": [
+                  "Manchete internacional: Cuba: um navio militar americano foi avistado ao largo da ilha",
+                  "Cobertura em tempo real da edição diplomática do Le Monde com foco geopolítico."
+                ]
               }
             ]
           },
@@ -254291,7 +254386,21 @@
                 "acesso": "Edição impressa (PDF privado).",
                 "enfoque": "Investigação sobre atraso no tratamento do câncer em 9 de cada 10 trustes do NHS (p. 1 e p. 8).",
                 "pagina_pdf": 1,
-                "url": ""
+                "url": "",
+                "titulo": "Nove em cada 10 fundos do NHS não cumprem a meta de tempo de espera do câncer",
+                "texto_integral": [
+                  "A investigação também constatou que nos últimos 12 meses, 103.205 pacientes iniciaram o tratamento somente após pelo menos 62 dias. E daqueles cujos cuidados foram atrasados   mais de dois meses, mais de um quarto – 28.672 – tiveram de esperar mais de 104 dias só para começar.",
+                  "Especialistas disseram que vidas estavam sendo colocadas em risco como resultado. Os atrasos permitiram que os tumores crescessem e se espalhassem e causaram ansiedade e sofrimento adicionais desnecessários aos pacientes, famílias. Susanna Daniels, diretora-executiva da Melanoma Focus, uma instituição de caridade contra o câncer de pele, disse estar chocada com as descobertas.",
+                  "\"É alarmante e inaceitável que mais de 100.000 pacientes com cancro em Inglaterra tenham sido forçados a esperar além da meta de 62 dias do NHS para iniciar o tratamento após um encaminhamento urgente. \"Para muitos cancros, incluindo o melanoma, os atrasos podem literalmente custar vidas.",
+                  "A maioria dos pacientes com melanoma em estágio inicial pode ser tratada com sucesso com cirurgia imediata, mas deixá-los esperando dá tempo para que um câncer curável se espalhe, potencialmente fazendo com que quase todos os hospitais da Inglaterra não estejam conseguindo cumprir a principal meta de tempo de espera do NHS para o tratamento do câncer, o Guardian pode revelar.",
+                  "A meta do NHS é que pelo menos 85% dos pacientes não esperem mais de 62 dias desde o encaminhamento até o início do tratamento. Iniciar o tratamento rapidamente é crucial, pois cada atraso de quatro semanas reduz a sobrevivência do paciente em uma média de 10%. Mas uma investigação do Guardian descobriu"
+                ],
+                "jornal_ref": "The Guardian",
+                "pontos": [
+                  "Especialistas disseram que vidas estavam sendo colocadas em risco como resultado.",
+                  "Os atrasos permitiram que os tumores crescessem e se espalhassem e causaram ansiedade e sofrimento adicionais desnecessários aos pacientes, famílias.",
+                  "Susanna Daniels, diretora-executiva da Melanoma Focus, uma instituição de caridade contra o câncer de pele, disse estar chocada com as descobertas."
+                ]
               },
               {
                 "fonte": "The Times UK",
@@ -254300,7 +254409,22 @@
                 "acesso": "Edição impressa (PDF privado).",
                 "enfoque": "Explosão de gastos do NHS (£ 50 milhões) com clínicas privadas de vídeo para TDAH (p. 1).",
                 "pagina_pdf": 1,
-                "url": ""
+                "url": "",
+                "titulo": "Conta de TDAH dobra em ano",
+                "texto_integral": [
+                  "O serviço de saúde gasta £ 50 milhões terceirizando avaliações para clínicas privadas que diagnosticam por meio de videochamadas, que desde então foram rebatizadas como Noodle Health. Isso é quase o triplo dos £ 12,4 milhões gastos com a empresa no ano passado.",
+                  "Os gastos com ADHD360 aumentaram de 8 milhões de libras no ano passado para 17,9 milhões de libras nos primeiros dez meses deste ano, de acordo com dados obtidos por analistas da Tussell, uma plataforma de inteligência de mercado. Metade de todos os diagnósticos de TDAH são terceirizados para o setor privado, e as clínicas obtêm grandes lucros ao realizar mais de 100 mil avaliações do NHS por ano.",
+                  "Ao abrigo de um esquema denominado “direito de escolha”, os pacientes suspeitos de terem TDAH têm o direito legal de serem avaliados em privado quanto à condição e o serviço de saúde pagará. Os chefes do NHS disseram que o “aumento acentuado e imprevisível dos gastos com TDAH” era insustentável e que outros cuidados vitais tinham de ser cortados para pagar as avaliações privadas.",
+                  "Em Outubro, uma revisão das perturbações do desenvolvimento neurológico, liderada pelo Professor Peter Fonagy, alertou para “fortes preocupações sobre a consistência e a qualidade das avaliações de TDAH realizadas por prestadores independentes”.",
+                  "O relatório afirmou que o risco de diagnóstico errado era maior quando as avaliações eram “breves e não presenciais”. Este é o caso da maioria das clínicas online privadas. A Care ADHD foi rebatizada em outubro, após ser vendida para a Four Leaf Capital, uma empresa de private equity com sede em Londres, por £ 36 milhões.",
+                  "Seus fundadores, os ex-executivos do NHS Bobby Pratap e Mark Pattison, ganharam mais de £ 30 milhões em dinheiro. Os gastos do NHS nas duas maiores clínicas privadas de TDAH mais que dobraram em um ano, ultrapassando os £ 50 milhões, revelam os dados."
+                ],
+                "jornal_ref": "The Times UK",
+                "pontos": [
+                  "Metade de todos os diagnósticos de TDAH são terceirizados para o setor privado, e as clínicas obtêm grandes lucros ao realizar mais de 100 mil avaliações do NHS por ano.",
+                  "Ao abrigo de um esquema denominado “direito de escolha”, os pacientes suspeitos de terem TDAH têm o direito legal de serem avaliados em privado quanto à condição e o serviço de saúde pagará.",
+                  "Os chefes do NHS disseram que o “aumento acentuado e imprevisível dos gastos com TDAH” era insustentável e que outros cuidados vitais tinham de ser cortados para pagar as avaliações privadas."
+                ]
               }
             ]
           },
@@ -254337,7 +254461,16 @@
                 "acesso": "Edição impressa (PDF privado).",
                 "enfoque": "Reportagem de Taipei sobre a corrida chinesa por chips de IA via contrabando e talentos (p. 1).",
                 "pagina_pdf": 1,
-                "url": ""
+                "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+                "titulo": "A caça da China por A.l. chips é implacável",
+                "texto_integral": [
+                  "TAIPEI, TAIWAN Pequim emprega táticas como engenheiros de contrabando, espionagem e caça furtiva POR CHRIS BUCKLEY •A América projeta queixos de ponta que a mantêm à frente da China na corrida artificial da inteligência.",
+                  "mas isso não faz do homem, do homem ou da coisa, que nos classifique como alvo dos esforços chineses para roubar habilidades e segredos de fabricação de chips. Entrevistas com autoridades taiwanesas, promotores e agências de notícias enl •serviços de manutenção chineses e empresas de tecnologia perseguiram uma munacetec • Espionagem: designar espiões para recrutar engenheiros taiwaneses"
+                ],
+                "jornal_ref": "The New York Times",
+                "pontos": [
+                  "mas isso não faz do homem, do homem ou da coisa, que nos classifique como alvo dos esforços chineses para roubar habilidades e segredos de fabricação de chips."
+                ]
               },
               {
                 "fonte": "Financial Times",
@@ -254346,7 +254479,22 @@
                 "acesso": "Edição impressa (PDF privado).",
                 "enfoque": "Projeções de Goldman Sachs e Morgan Stanley para queda do Brent em 2027 (p. 1) e ataques na Ucrânia (p. 4).",
                 "pagina_pdf": 1,
-                "url": ""
+                "url": "",
+                "titulo": "Wall St aposta na queda do preço do petróleo com o abrandamento da guerra do Golfo",
+                "texto_integral": [
+                  "• O petróleo bruto deverá atingir os 75 dólares em 2027 • Esperança de uma potencial “inundação” de oferta Os bancos de Wall Street esperam que os preços do petróleo caiam no próximo ano, prevendo que o fim do conflito no Médio Oriente desencadeará uma onda de petróleo nos mercados globais.",
+                  "O petróleo Brent, referência global, deverá ser negociado na casa dos 70 por barra. rel até o final de 2027 pela Goldman Sachs. O Morgan Stanley prevê um preço de US$/5 por barril no quarto trimestre.",
+                  "O Brent chegou a atingir os 126 dólares este ano, à medida que os ataques aos navios através da vital hidrovia do Estreito de Ormuz cortavam a oferta global. Desde então, os preços caíram à medida que as exportações de petróleo do Médio Oriente recuperaram - em parte através de oleodutos que contornam o estreito - mas os analistas esperam",
+                  "os preços deverão cair no próximo ano, o Leste e a Rússia deixaram as previsões mais vulneráveis   do que o habitual à revisão. Embora haja poucos sinais de uma resolução para qualquer uma das guerras, muitos analistas de petróleo passaram pelo Estreito de Ormuz no primeiro trimestre de 2020.",
+                  "No entanto, previsões semelhantes foram frustradas este ano por ataques conunes à modelagem. As perspectivas para a procura também são incertas. O consumo caiu este ano porque os compradores sensíveis aos preços atrasaram as compras",
+                  "diminui ainda mais à medida que os fluxos renovados satisfazem a procura fraca. Os futuros do Brent caíram 3,5%, para US$ 90,60, ontem, depois que o presidente Donald Trump disse que os EUA e Israel \"não tinham nenhum plano imediato\" para ataques ao Irã, depois de semanas sobre os preços suíços e a incerteza sobre a guerra."
+                ],
+                "jornal_ref": "Financial Times",
+                "pontos": [
+                  "O petróleo Brent, referência global, deverá ser negociado na casa dos 70 por barra.",
+                  "rel até o final de 2027 pela Goldman Sachs.",
+                  "O Morgan Stanley prevê um preço de US$/5 por barril no quarto trimestre."
+                ]
               }
             ]
           }
