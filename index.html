@@ -2849,13 +2849,23 @@ dialog.texto.convite-dlg {
       const pagPdfFonte = Number.isFinite(Number(f.pagina_pdf)) && Number(f.pagina_pdf) >= 1 ? Math.floor(Number(f.pagina_pdf)) : 1;
       const hrefPdfLeitor = mJornal ? urlPdfNoLeitor(mJornal, jAtivo, pagPdfFonte) : null;
 
+      const ehResumoRss = /rss/i.test(str(f.acesso || "")) || /rss/i.test(str(f.caderno || "")) || parasFonte.some((p) => /despacho resumido do feed rss/i.test(str(p)));
+      const seloFonte = ehResumoRss ? "Resumo RSS" : (parasFonte.length ? "Texto extraído" : "Referência");
+      const paraComLinks = (texto) => {
+        const s = str(texto);
+        const re = /(https?:\/\/[^\s)>"']+)/g;
+        const partes = s.split(re);
+        if (partes.length === 1) return h("p", null, s);
+        return h("p", null, ...partes.map((pt) => /^https?:\/\//.test(pt) ? h("a", { href: safeUrl(pt), target: "_blank", rel: "noopener", style: "text-decoration:underline;overflow-wrap:anywhere;" }, pt) : pt));
+      };
+
       return h("div", { class: "lt-fonte-bloco", style: "border-top:2px solid var(--lt-rule, var(--rule));padding:22px 0 16px;margin-top:24px;" },
         h("div", { class: "lt-meta mono", style: "margin-bottom:6px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;" },
           h("span", null, h("b", null, str(f.fonte)), f.perfil ? ` · ${str(f.perfil)}` : "", f.autor ? ` · ${str(f.autor)}` : ""),
-          h("span", { class: "badge mono", style: "font-size:10px;text-transform:uppercase;padding:2px 6px;border:1px solid var(--lt-rule, var(--rule));border-radius:2px;" }, parasFonte.length ? "Texto extraído" : "Referência")),
+          h("span", { class: "badge mono", style: "font-size:10px;text-transform:uppercase;padding:2px 6px;border:1px solid var(--lt-rule, var(--rule));border-radius:2px;" }, seloFonte)),
         h("h3", { class: "lt-tit", style: "font-size:clamp(17px,2.2vw,22px);margin:8px 0 12px;line-height:1.22;" }, str(titFonte)),
         enfoqueNorm && enfoqueNorm !== titFonte ? h("p", { class: "lt-enfoque", style: "margin:0 0 14px;font-style:italic;color:var(--lt-muted);" }, `Enfoque da apuração: ${enfoqueNorm}`) : null,
-        parasFonte.length ? h("div", { class: "lt-corpo-completo", style: "margin:14px 0;" }, parasFonte.map((p) => h("p", null, str(p)))) : null,
+        parasFonte.length ? h("div", { class: "lt-corpo-completo", style: "margin:14px 0;" }, parasFonte.map((p) => paraComLinks(p))) : null,
         pontosFonte.length ? h("div", { style: "margin:18px 0 12px;padding:12px 16px;background:var(--lt-card, var(--card));border-left:3px solid var(--sec, var(--red));" },
           h("h5", { style: "margin:0 0 8px;text-transform:uppercase;font-size:var(--fs-xs);letter-spacing:.05em;color:var(--lt-muted);" }, "Pontos centrais destacados por este veículo:"),
           h("ul", { class: "lt-pontos", style: "margin:0;padding-left:18px;" }, pontosFonte.map((x) => h("li", null, str(x))))

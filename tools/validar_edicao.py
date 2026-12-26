@@ -75,6 +75,21 @@ def _validar_reportagem_leitor(r, rotulo, problemas):
         problemas.append(f"{rotulo}: título ou corpo não traduzido ('{tit_r[:40]}')")
     if ti and any("Siga esta seção" in str(p) or "Follow this section" in str(p) for p in ti):
         problemas.append(f"{rotulo}: contém ruído de UI web")
+    boilers_rep = (
+        "a edição contemporânea do ",
+        "acesso à íntegra da reportagem",
+        "o despacho original publicado",
+        "para conferir a apuração em língua",
+    )
+    for p in (ti or []):
+        ps = str(p)
+        ps_l = ps.lower()
+        if any(b in ps_l for b in boilers_rep):
+            problemas.append(f"{rotulo}: contém boilerplate genérico no texto_integral")
+            break
+        if re.search(r"https?://\S+", ps):
+            problemas.append(f"{rotulo}: contém URL em texto puro no texto_integral (use campo 'url')")
+            break
 
 
 def _coletar_capas_e_pdfs(obj, caminho="", capas=None, pdfs=None):
