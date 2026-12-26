@@ -239381,8 +239381,8 @@
             "pdf_privado": {
               "repo": "fabiomg-pixel/faixa-oculta-estado",
               "ref": "pdfs",
-              "path": "jornais/2026-12-23/folha-de-s-paulo.pdf",
-              "data": "2026-12-23"
+              "path": "jornais/2026-12-25/folha-de-s-paulo.pdf",
+              "data": "2026-12-25"
             }
           },
           {
@@ -239747,8 +239747,8 @@
             "pdf_privado": {
               "repo": "fabiomg-pixel/faixa-oculta-estado",
               "ref": "pdfs",
-              "path": "jornais/2026-12-23/o-estado-de-s-paulo.pdf",
-              "data": "2026-12-23"
+              "path": "jornais/2026-12-25/o-estado-de-s-paulo.pdf",
+              "data": "2026-12-25"
             }
           },
           {
@@ -240123,8 +240123,8 @@
             "pdf_privado": {
               "repo": "fabiomg-pixel/faixa-oculta-estado",
               "ref": "pdfs",
-              "path": "jornais/2026-12-23/o-globo.pdf",
-              "data": "2026-12-23"
+              "path": "jornais/2026-12-25/o-globo.pdf",
+              "data": "2026-12-25"
             }
           },
           {
@@ -241281,8 +241281,8 @@
             "pdf_privado": {
               "repo": "fabiomg-pixel/faixa-oculta-estado",
               "ref": "pdfs",
-              "path": "jornais/2026-12-24/the-washington-post.pdf",
-              "data": "2026-12-24"
+              "path": "jornais/2026-12-25/the-washington-post.pdf",
+              "data": "2026-12-25"
             }
           },
           {
@@ -244450,8 +244450,8 @@
             "pdf_privado": {
               "repo": "fabiomg-pixel/faixa-oculta-estado",
               "ref": "pdfs",
-              "path": "jornais/2026-12-23/folha-de-s-paulo.pdf",
-              "data": "2026-12-23"
+              "path": "jornais/2026-12-25/folha-de-s-paulo.pdf",
+              "data": "2026-12-25"
             }
           },
           {
@@ -244816,8 +244816,8 @@
             "pdf_privado": {
               "repo": "fabiomg-pixel/faixa-oculta-estado",
               "ref": "pdfs",
-              "path": "jornais/2026-12-23/o-estado-de-s-paulo.pdf",
-              "data": "2026-12-23"
+              "path": "jornais/2026-12-25/o-estado-de-s-paulo.pdf",
+              "data": "2026-12-25"
             }
           },
           {
@@ -245192,8 +245192,8 @@
             "pdf_privado": {
               "repo": "fabiomg-pixel/faixa-oculta-estado",
               "ref": "pdfs",
-              "path": "jornais/2026-12-23/o-globo.pdf",
-              "data": "2026-12-23"
+              "path": "jornais/2026-12-25/o-globo.pdf",
+              "data": "2026-12-25"
             }
           },
           {
@@ -246350,8 +246350,8 @@
             "pdf_privado": {
               "repo": "fabiomg-pixel/faixa-oculta-estado",
               "ref": "pdfs",
-              "path": "jornais/2026-12-24/the-washington-post.pdf",
-              "data": "2026-12-24"
+              "path": "jornais/2026-12-25/the-washington-post.pdf",
+              "data": "2026-12-25"
             }
           },
           {
@@ -247832,9 +247832,9 @@
         ]
       },
       "audio": "audios/boletim_2026-12-25-noite.mp3",
-      "audio_duracao": "20:51",
+      "audio_duracao": "20m51s",
       "audio_tamanho": 7508304,
-      "audio_titulo": "Boletim em Áudio · 25 de dezembro de 2026, edição da noite"
+      "audio_titulo": "Boletim em Áudio · 25 de dezembro de 2026 (Noite)"
     }
   },
   "cine_edicoes": {
@@ -261475,38 +261475,6 @@
           ]
         },
         {
-          "id": "ev-love-sessions-festival-2026-symp-58e47ea4",
-          "titulo": "Love Sessions FESTIVAL 2026",
-          "tipo": "musica",
-          "local": "Sympla Shows Rio",
-          "bairro": "Rio de Janeiro",
-          "cidade": "Rio de Janeiro",
-          "regiao": "rio",
-          "inicio": "2026-12-20",
-          "fim": "2026-12-20",
-          "quando": "2026-12-20",
-          "preco": "Consultar bilheteria",
-          "afinidade": 2,
-          "adicionadoEm": "2026-12-14",
-          "fonte": "Sympla Shows Rio (leitura indireta)",
-          "link": "https://www.sympla.com.br/evento/love-sessions-festival-2026/3455081",
-          "sobre": "Programação em Sympla Shows Rio (Rio de Janeiro).",
-          "porque": "Incluído com afinidade 2: data e local confirmados em Sympla Shows Rio; fora do circuito central ou de gênero secundário.",
-          "origem_data": "venda",
-          "data_confirmada": true,
-          "leitura_indireta": true,
-          "sessoes": [
-            {
-              "data": "2026-12-20",
-              "hora": "19h",
-              "local": "Sympla Shows Rio",
-              "bairro": "Rio de Janeiro",
-              "obs": "Leitura indireta",
-              "status": "disponível"
-            }
-          ]
-        },
-        {
           "id": "ev-baile-do-copa-2027-sympla-shows--8eb87fe7",
           "titulo": "BAILE DO COPA 2027",
           "tipo": "musica",
@@ -262137,18 +262105,18 @@
         ],
         "meta_fds": {
           "alvo": 15,
-          "encontrados": 1,
+          "encontrados": 0,
           "prioritarios_centro_zs_tijuca": 0,
           "janela": [
-            "2026-12-20",
-            "2026-12-20"
+            "2026-12-26",
+            "2026-12-27"
           ],
           "atingida": false,
-          "motivo_abaixo": "Fim de semana (2026-12-20 a 2026-12-20) ficou com 1 itens (abaixo da meta de 15; 0 em Tijuca/Zona Sul/Centro) devido ao alcance das fontes abertas nesta rodada."
+          "motivo_abaixo": "Fim de semana (2026-12-26 a 2026-12-27) ficou com 0 itens (abaixo da meta de 15; 0 em Tijuca/Zona Sul/Centro) devido ao alcance das fontes abertas nesta rodada."
         },
         "agrupamentos_desmembrados": 0,
         "resumo": "Rodada do Radar: 13 eventos ativos (6 coletados de 17 fontes abertas; 0 agrupamentos desmembrados). Fim de semana: 1/15 itens (Tijuca/ZS/Centro: 0). Fim de semana (2026-12-20 a 2026-12-20) ficou com 1 itens (abaixo da meta de 15; 0 em Tijuca/Zona Sul/Centro) devido ao alcance das fontes abertas nesta rodada. Fontes que não abriram nesta rodada: Cidade das Artes, Petrobras Sinfônica, Casa de Rui Barbosa, Paço Imperial, Casa França-Brasil, Oi Futuro, Parque Lage (EAV), MAM Rio, Casa de Cultura Laura Alvim, ArtRio, Sympla Rio, Feirinha Literária da Santa Rita.",
-        "ponte_em": "2026-12-20T18:34:55-03:00"
+        "ponte_em": "2026-12-26T10:51:17-03:00"
       },
       "fomos": [
         {
