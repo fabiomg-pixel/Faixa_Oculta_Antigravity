@@ -268188,7 +268188,9 @@
             "fontes": [
               "CCBB Rio"
             ]
-          }
+          },
+          "sinopse": "Confira a lista das obras expostas e faça o download no seu dispositivo. Faça um tour virtual pelas exposições do CCBB, encontre vídeos, músicas e muito mais. Consulte as normas de visitação para garantir uma experiência segura e agradável.",
+          "nota": "Confira a lista das obras expostas e faça o download no seu dispositivo. Faça um tour virtual pelas exposições do CCBB, encontre vídeos, músicas e muito mais. Consulte as normas de visitação para garantir uma experiência segura e agradável."
         },
         {
           "id": "ev-palavras-em-cena-o-cinema-que-ve-1631ffa6",
@@ -268207,7 +268209,7 @@
           "fonte": "CCBB Rio",
           "link": "https://ccbb.com.br/rio-de-janeiro/programacao/palavras-em-cena-o-cinema-que-veio-dos-livros/",
           "sobre": "Palavras em Cena: O Cinema que Veio dos Livros - CCBB Rio de Janeiro Ver todos Belo Horizonte São Paulo Brasília Rio de Janeiro Salvador Programação Home Programação Serviços Sobre o CCBB CCBB Educativo Normas de Visitação A cultura no BB Programação Home Programação Serviços Sob",
-          "porque": "Programação confirmada em CCBB Rio (Centro), no circuito prioritário.",
+          "porque": "Ciclo gratuito/popular no CCBB Rio (Centro) cruzando literatura e cinema — interseção direta entre dois dos pilares centrais da Faixa Oculta.",
           "origem_data": "oficial",
           "data_confirmada": true,
           "leitura_indireta": false,
@@ -268220,7 +268222,9 @@
               "obs": "Programação",
               "status": "disponível"
             }
-          ]
+          ],
+          "sinopse": "Em cartaz nesta temporada: Palavras em Cena: o cinema que veio dos livros\", numa homenagem ao Dia do Cinema Brasileiro. Propõe-se um diálogo entre literatura e o cinema, indo dos clássicos da literatura brasileira às grandes obras internacionais. Cada adaptação revela uma nova forma de contar - e sentir - a mesma história. O convite é simples: folhear, assistir e redescobrir. Perceber como a literatura segue viva, se reinventando a cada palavra e a cada cena. Criada em 1931, a Biblioteca Banco do Brasil foi inicialmente voltada para áreas técnicas, mas atualmente constitui-se como uma importante fonte de consulta nas áreas de Artes, Literatur.",
+          "nota": "Em cartaz nesta temporada: Palavras em Cena: o cinema que veio dos livros\", numa homenagem ao Dia do Cinema Brasileiro. Propõe-se um diálogo entre literatura e o cinema, indo dos clássicos da literatura brasileira às grandes obras internacionais. Cada adaptação revela uma nova forma de contar - e sentir - a mesma história. O convite é simples: folhear, assistir e redescobrir. Perceber como a literatura segue viva, se reinventando a cada palavra e a cada cena. Criada em 1931, a Biblioteca Banco do Brasil foi inicialmente voltada para áreas técnicas, mas atualmente constitui-se como uma importante fonte de consulta nas áreas de Artes, Literatur."
         },
         {
           "id": "ev-go-blues-se-apresenta-na-audio-r-d954fe86",
@@ -268239,7 +268243,7 @@
           "fonte": "Audio Rebel",
           "link": "https://audiorebel.com.br/agenda/go-blues-se-apresenta-na-audio-rebel-com-abertura-do-berimbau-imaginario",
           "sobre": "Programação em Audio Rebel (Botafogo).",
-          "porque": "Programação confirmada em Audio Rebel (Botafogo), no circuito prioritário.",
+          "porque": "Noite de música independente na Audio Rebel (Botafogo), uma das casas centrais da cena alternativa carioca, combinando blues elétrico com experimentação percussiva.",
           "origem_data": "oficial",
           "data_confirmada": true,
           "leitura_indireta": false,
@@ -268252,7 +268256,9 @@
               "obs": "Programação",
               "status": "disponível"
             }
-          ]
+          ],
+          "sinopse": "Go Blues se apresenta na Audio Rebel com abertura do Berimbau Imaginário Na segunda-feira, 28 de dezembro de 2026, às 20h , a Audio Rebel recebe o Go Blues para uma noite dedicada ao blues, com abertura do Berimbau Imaginário . Criado por iniciativa do guitarrista Marcos Chuairi, o Marcão , o Go Blues nasceu do encontro entre amigos e músicos interessados em compartilhar sua paixão pelo gênero. Com uma trajetória ligada ao blues e ao rock carioca desde os anos 1980, Marcão traz ao projeto a experiência de décadas de palco e a vontade de manter essa música em circulação.",
+          "nota": "Go Blues se apresenta na Audio Rebel com abertura do Berimbau Imaginário Na segunda-feira, 28 de dezembro de 2026, às 20h , a Audio Rebel recebe o Go Blues para uma noite dedicada ao blues, com abertura do Berimbau Imaginário . Criado por iniciativa do guitarrista Marcos Chuairi, o Marcão , o Go Blues nasceu do encontro entre amigos e músicos interessados em compartilhar sua paixão pelo gênero. Com uma trajetória ligada ao blues e ao rock carioca desde os anos 1980, Marcão traz ao projeto a experiência de décadas de palco e a vontade de manter essa música em circulação."
         },
         {
           "id": "ev-victor-como-hugo-estacao-net-cin-8b121517",
@@ -268271,7 +268277,7 @@
           "fonte": "Estação Net Cinema",
           "link": "https://grupoestacao.com.br/filme/victor-como-hugo/",
           "sobre": "Grupo Estação - Os filmes da sua vida Menu Victor, Como Hugo Direção: Pascal Bonitzer Com: Fabrice Luchini, Chiara Mastroianni, Marie Narbonne Gênero: Comédia Dramática Duração: 88 minutos SINOPSE Robert Zucchini, um ator de sucesso inspirado por Victor Hugo, ",
-          "porque": "Programação confirmada em Estação Net Cinema (Botafogo / Gávea), no circuito prioritário.",
+          "porque": "Comédia dramática francesa dirigida por Pascal Bonitzer e estrelada por Fabrice Luchini — cinema de diálogo refinado no circuito autoral do Estação Net (Botafogo/Gávea).",
           "origem_data": "oficial",
           "data_confirmada": true,
           "leitura_indireta": false,
@@ -268284,7 +268290,10 @@
               "obs": "Programação",
               "status": "disponível"
             }
-          ]
+          ],
+          "sinopse": "Robert Zucchini, um ator de sucesso inspirado por Victor Hugo, vive uma vida marcada pela melancolia. Quando sua filha, que não viu crescer, reaparece, ele é confrontado com a possibilidade de trocar a admiração do público pela descoberta do amor paterno.",
+          "nota": "Robert Zucchini, um ator de sucesso inspirado por Victor Hugo, vive uma vida marcada pela melancolia. Quando sua filha, que não viu crescer, reaparece, ele é confrontado com a possibilidade de trocar a admiração do público pela descoberta do amor paterno.",
+          "ficha": "Direção: Pascal Bonitzer · Elenco: Fabrice Luchini, Chiara Mastroianni, Marie Narbonne · Duração: 88 min"
         },
         {
           "id": "ev-vingadores-doutor-destino-estaca-51baa431",
@@ -268298,12 +268307,12 @@
           "fim": "2026-12-26",
           "quando": "2026-12-26 às 21h",
           "preco": "Consultar bilheteria",
-          "afinidade": 4,
+          "afinidade": 2,
           "adicionadoEm": "2026-12-26",
           "fonte": "Estação Net Cinema",
           "link": "https://grupoestacao.com.br/filme/vingadores-doutor-destino/",
           "sobre": "Grupo Estação - Os filmes da sua vida Menu Vingadores: Doutor Destino Direção: Anthony Russo, Joe Russo Com: Robert Downey Jr., Chris Hemsworth, Pedro Pascal, Vanessa Kirby Gênero: Ação Duração: 165 minutos SINOPSE Heróis icônicos de três universos diferentes ",
-          "porque": "Programação confirmada em Estação Net Cinema (Botafogo / Gávea), no circuito prioritário.",
+          "porque": "Estreia de grande porte em cartaz no Estação Net; opção mais pop fora do eixo autoral, listada para referência da programação da semana.",
           "origem_data": "oficial",
           "data_confirmada": true,
           "leitura_indireta": false,
@@ -268316,7 +268325,10 @@
               "obs": "Programação",
               "status": "disponível"
             }
-          ]
+          ],
+          "sinopse": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
+          "nota": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
+          "ficha": "Direção: Anthony Russo, Joe Russo · Elenco: Robert Downey Jr., Chris Hemsworth, Pedro Pascal, Vanessa Kirby · Duração: 165 min"
         },
         {
           "id": "ev-duna-parte-3-estacao-net-cinema--42621357",
@@ -268330,12 +268342,12 @@
           "fim": "2026-12-26",
           "quando": "2026-12-26 às 20h55",
           "preco": "Consultar bilheteria",
-          "afinidade": 4,
+          "afinidade": 5,
           "adicionadoEm": "2026-12-26",
           "fonte": "Estação Net Cinema",
           "link": "https://grupoestacao.com.br/filme/duna-parte-3/",
           "sobre": "Grupo Estação - Os filmes da sua vida Menu Duna – Parte 3 Direção: Denis Villeneuve Com: Timothée Chalamet, Zendaya, Florence Pugh Gênero: Ficção Científica, Aventura Duração: 167 minutos Leia a Crítica do Filme SINOPSE Agora um imperador implacável, Paul Atre",
-          "porque": "Programação confirmada em Estação Net Cinema (Botafogo / Gávea), no circuito prioritário.",
+          "porque": "Fechamento da trilogia de ficção científica de Denis Villeneuve a partir da obra de Frank Herbert — altíssima afinidade com o seu interesse por hard sci-fi e épicos filosóficos em tela grande.",
           "origem_data": "oficial",
           "data_confirmada": true,
           "leitura_indireta": false,
@@ -268348,7 +268360,10 @@
               "obs": "Programação",
               "status": "disponível"
             }
-          ]
+          ],
+          "sinopse": "Agora um imperador implacável, Paul Atreides deve enfrentar as consequências de seu reinado à medida que antigos aliados retornam, novas ameaças aterrorizantes surgem e a traição está à espreita em cada sombra. Assombrado por visões do colapso imperial e do reaparecimento de seu amor há muito perdido, Paul é levado a se envolver em uma vasta conspiração, com Chani no centro do grande mistério que começa a se revelar.",
+          "nota": "Agora um imperador implacável, Paul Atreides deve enfrentar as consequências de seu reinado à medida que antigos aliados retornam, novas ameaças aterrorizantes surgem e a traição está à espreita em cada sombra. Assombrado por visões do colapso imperial e do reaparecimento de seu amor há muito perdido, Paul é levado a se envolver em uma vasta conspiração, com Chani no centro do grande mistério que começa a se revelar.",
+          "ficha": "Direção: Denis Villeneuve · Elenco: Timothée Chalamet, Zendaya, Florence Pugh · Duração: 167 min"
         },
         {
           "id": "ev-behemoth-uma-vida-composta-em-pe-d368313c",
@@ -268367,7 +268382,7 @@
           "fonte": "Estação Net Cinema",
           "link": "https://grupoestacao.com.br/filme/behemoth-uma-vida-composta-em-pecas/",
           "sobre": "Grupo Estação - Os filmes da sua vida Menu Behemoth! Uma Vida Composta Em Peças Direção: Tony Gilroy Com: Pedro Pascal, Olivia Wilde, Eva Victor Gênero: Drama, Musical Duração: 127 minutos SINOPSE Alex Serian é um violoncelista talentoso que retorna a Los Ange",
-          "porque": "Programação confirmada em Estação Net Cinema (Botafogo / Gávea), no circuito prioritário.",
+          "porque": "Cinema autoral em cartaz no Estação Net com foco em construção formal e biografia fragmentada — perfil típico de sala de arte em Botafogo e Gávea.",
           "origem_data": "oficial",
           "data_confirmada": true,
           "leitura_indireta": false,
@@ -268380,7 +268395,10 @@
               "obs": "Programação",
               "status": "disponível"
             }
-          ]
+          ],
+          "sinopse": "Alex Serian é um violoncelista talentoso que retorna a Los Angeles após passar duas décadas viajando pelo mundo. Ao revisitar o passado e redescobrir sua conexão com a arte que o guiou a vida toda, Alex embarca em uma jornada de autoconhecimento que promete mudar sua forma de enxergar a si mesmo e o mundo.",
+          "nota": "Alex Serian é um violoncelista talentoso que retorna a Los Angeles após passar duas décadas viajando pelo mundo. Ao revisitar o passado e redescobrir sua conexão com a arte que o guiou a vida toda, Alex embarca em uma jornada de autoconhecimento que promete mudar sua forma de enxergar a si mesmo e o mundo.",
+          "ficha": "Direção: Tony Gilroy · Elenco: Pedro Pascal, Olivia Wilde, Eva Victor · Duração: 127 min"
         },
         {
           "id": "ev-o-sertao-das-nossas-memorias-est-d6a83b8d",
@@ -268399,7 +268417,7 @@
           "fonte": "Estação Net Cinema",
           "link": "https://grupoestacao.com.br/filme/o-sertao-das-nossas-memorias/",
           "sobre": "Grupo Estação - Os filmes da sua vida Menu O Sertão Das Nossas Memórias Direção: Lucia Murat Gênero: Documentário Duração: 99 minutos Leia a Crítica do Filme SINOPSE “O Sertão das Nossas Memórias” é um road movie que vai do Rio de Janeiro ao sertão da Bahia, n",
-          "porque": "Programação confirmada em Estação Net Cinema (Botafogo / Gávea), no circuito prioritário.",
+          "porque": "Cinema brasileiro contemporâneo voltado à memória, território e paisagem do sertão — dialoga diretamente com a sua curadoria de cinema nacional independente.",
           "origem_data": "oficial",
           "data_confirmada": true,
           "leitura_indireta": false,
@@ -268412,7 +268430,10 @@
               "obs": "Programação",
               "status": "disponível"
             }
-          ]
+          ],
+          "sinopse": "“O Sertão das Nossas Memórias” é um road movie que vai do Rio de Janeiro ao sertão da Bahia, num trajeto de dois mil quilômetros, revisitar com a ajuda de três sobreviventes um massacre ocorrido durante a ditadura militar. A repressão estava à procura do Capitão Carlos Lamarca, considerado inimigo público número um da ditadura. Junto com Lamarca e outros também foi assassinado José Campos Barreto (Zequinha), morador da região e ex-comando de uma das únicas greves operárias ocorridas após o golpe militar. Depois de anos de esquecimento e medo, as cidades onde aconteceram a tragédia fazem hoje uma missa e uma romaria em homenagem a Lamarca e Zequinha, sendo feriado no dia 17 de setembro, data das mortes, nas duas principais cidades onde os fatos ocorreram.",
+          "nota": "“O Sertão das Nossas Memórias” é um road movie que vai do Rio de Janeiro ao sertão da Bahia, num trajeto de dois mil quilômetros, revisitar com a ajuda de três sobreviventes um massacre ocorrido durante a ditadura militar. A repressão estava à procura do Capitão Carlos Lamarca, considerado inimigo público número um da ditadura. Junto com Lamarca e outros também foi assassinado José Campos Barreto (Zequinha), morador da região e ex-comando de uma das únicas greves operárias ocorridas após o golpe militar. Depois de anos de esquecimento e medo, as cidades onde aconteceram a tragédia fazem hoje uma missa e uma romaria em homenagem a Lamarca e Zequinha, sendo feriado no dia 17 de setembro, data das mortes, nas duas principais cidades onde os fatos ocorreram.",
+          "ficha": "Direção: Lucia Murat · Duração: 99 min"
         },
         {
           "id": "ev-tudo-pode-ser-visto-estacao-net--48e6e9e3",
@@ -268431,7 +268452,7 @@
           "fonte": "Estação Net Cinema",
           "link": "https://grupoestacao.com.br/filme/tudo-pode-ser-visto/",
           "sobre": "Grupo Estação - Os filmes da sua vida Menu Tudo Pode Ser Visto Direção: Nathan Fielder, Lance Oppenheim Com: Amanda Seyfried, Christopher Abbott, Nathan Fielder Gênero: Documentário Duração: 174 minutos SINOPSE Trinta e quatro dias antes de ser presa, a famosa",
-          "porque": "Programação confirmada em Estação Net Cinema (Botafogo / Gávea), no circuito prioritário.",
+          "porque": "Longa em cartaz no circuito Estação Net; opção de programação independente com sessão no fim de semana em Botafogo/Gávea.",
           "origem_data": "oficial",
           "data_confirmada": true,
           "leitura_indireta": false,
@@ -268444,7 +268465,10 @@
               "obs": "Programação",
               "status": "disponível"
             }
-          ]
+          ],
+          "sinopse": "Trinta e quatro dias antes de ser presa, a famosa fundadora do Vale do Silício, Elizabeth Holmes, convida uma equipe de filmagem cética para documentar cada um de seus passos. O que começa como um retrato íntimo de uma criminosa enigmática transforma-se em uma jornada alucinante de três anos rumo ao abismo. Dos ousados diretores Nathan Fielder e Lance Oppenheim, chega Tudo Pode Ser Visto.",
+          "nota": "Trinta e quatro dias antes de ser presa, a famosa fundadora do Vale do Silício, Elizabeth Holmes, convida uma equipe de filmagem cética para documentar cada um de seus passos. O que começa como um retrato íntimo de uma criminosa enigmática transforma-se em uma jornada alucinante de três anos rumo ao abismo. Dos ousados diretores Nathan Fielder e Lance Oppenheim, chega Tudo Pode Ser Visto.",
+          "ficha": "Direção: Nathan Fielder, Lance Oppenheim · Elenco: Amanda Seyfried, Christopher Abbott, Nathan Fielder · Duração: 174 min"
         },
         {
           "id": "ev-o-ser-querido-estacao-net-cinema-b7b30b63",
@@ -268463,7 +268487,7 @@
           "fonte": "Estação Net Cinema",
           "link": "https://grupoestacao.com.br/filme/o-ser-querido/",
           "sobre": "Grupo Estação - Os filmes da sua vida Menu O Ser Querido Direção: Rodrigo Sorogoyen Com: Javier Bardem, Victoria Luengo, Melina Matthews Gênero: Drama Duração: 135 minutos SINOPSE O aclamado cineasta Esteban Martínez é uma lenda tanto por seus filmes quanto po",
-          "porque": "Programação confirmada em Estação Net Cinema (Botafogo / Gávea), no circuito prioritário.",
+          "porque": "Drama contemporâneo em exibição no circuito Estação Net — curadoria intimista e voltada ao cinema de personagem.",
           "origem_data": "oficial",
           "data_confirmada": true,
           "leitura_indireta": false,
@@ -268476,7 +268500,10 @@
               "obs": "Programação",
               "status": "disponível"
             }
-          ]
+          ],
+          "sinopse": "O aclamado cineasta Esteban Martínez é uma lenda tanto por seus filmes quanto por um passado de violência e excessos. Em seu novo projeto, ele oferece um papel à filha, Emilia, sob o pretexto de tentar salvar sua carreira estagnada como atriz. A convivência no set os reaproxima após anos de afastamento, mas inevitavelmente reabre velhas feridas que nunca cicatrizaram.",
+          "nota": "O aclamado cineasta Esteban Martínez é uma lenda tanto por seus filmes quanto por um passado de violência e excessos. Em seu novo projeto, ele oferece um papel à filha, Emilia, sob o pretexto de tentar salvar sua carreira estagnada como atriz. A convivência no set os reaproxima após anos de afastamento, mas inevitavelmente reabre velhas feridas que nunca cicatrizaram.",
+          "ficha": "Direção: Rodrigo Sorogoyen · Elenco: Javier Bardem, Victoria Luengo, Melina Matthews · Duração: 135 min"
         }
       ],
       "idas": [

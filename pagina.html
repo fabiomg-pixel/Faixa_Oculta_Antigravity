@@ -4774,11 +4774,17 @@ dialog.texto.convite-dlg {
     if (temDet) marcas.append(h("button", { type: "button", class: "ag-det", "aria-expanded": String(info), onclick: () => { S.agInfo[evId] = !info; render(); } }, info ? "Menos detalhes" : "Detalhes"));
     marcas.append(h("button", { type: "button", class: "ag-btn-convite mono", title: "Criar convite e compartilhar este evento", onclick: () => abrirConvite(ev, null) }, "✉️ Convidar"));
     const onde = [ev.local, ev.bairro, ev.onde].map(str).filter(Boolean).join(", "), quando = [ev.quando, ev.preco].map(str).filter(Boolean).join(". ");
-    return h("article", { class: "ag-ev" + (dec === "quero" ? " marcado" : "") + (dec ? " d-" + dec : ""), id: `ev-${evId}`, style: `--tc:var(--t-${tipo});--tcl:var(--tl-${tipo})` },
+    const abrirCard = (e) => {
+      if (e && e.target && e.target.closest("a, button, input, textarea, select, label")) return;
+      abrirConvite(ev, null);
+    };
+    const sobreTxt = str(ev.sinopse || ev.nota || ev.sobre || "");
+    const sobreLimpo = sobreTxt.includes("Grupo Estação - Os filmes da sua vida Menu") ? "" : sobreTxt;
+    return h("article", { class: "ag-ev" + (dec === "quero" ? " marcado" : "") + (dec ? " d-" + dec : ""), id: `ev-${evId}`, style: `--tc:var(--t-${tipo});--tcl:var(--tl-${tipo});cursor:pointer;`, onclick: abrirCard },
       h("div", { class: "ag-data" }, h("span", { class: "k" }, TIPOS_AG[tipo]), h("b", null, ate || "rio"), h("span", null, resta || "radar")),
       h("div", { class: "ag-corpo" },
         dec === "quero" ? h("span", { class: "ag-selo-status pos" }, "👍 Recomendação aprovada") : dec === "nao" ? h("span", { class: "ag-selo-status neg" }, "👎 Descartado") : null,
-        h("h3", null, link ? h("a", { href: link, target: "_blank", rel: "noopener", title: "Abrir a página do evento" }, str(ev.titulo)) : str(ev.titulo)),
+        h("h3", null, h("button", { type: "button", class: "fl-ler", style: "all:unset;cursor:pointer;font:inherit;color:inherit;", onclick: () => abrirConvite(ev, null), title: "Abrir sinopse, crítica e detalhes do evento" }, str(ev.titulo))),
         onde || REG_AG[ev.regiao] ? h("p", { class: "ag-onde" }, onde, REG_AG[ev.regiao] ? h("span", { class: "reg" }, REG_AG[ev.regiao]) : null) : null,
         credEvento(ev),
         ev.leitura_indireta || ev.data_confirmada === false ? h("p", { class: "ag-quando" },
@@ -4786,10 +4792,14 @@ dialog.texto.convite-dlg {
           ev.data_confirmada === false ? h("span", { class: "ag-badge-ind" }, "data a confirmar") : null) : null,
         quando ? h("p", { class: "ag-quando" }, quando) : null,
         sessoesDoEvento(ev),
-        ev.porque ? h("p", { class: "ag-porque" }, str(ev.porque)) : null,
-        ev.sobre ? h("p", { class: "ag-sobre" + (info ? "" : " clamp") }, str(ev.sobre)) : null,
+        ev.porque ? h("p", { class: "ag-porque", style: "text-align:justify;hyphens:auto;" }, str(ev.porque)) : null,
+        ev.ficha ? h("p", { class: "mono", style: "margin:4px 0 2px;font-size:11px;color:var(--muted);" }, str(ev.ficha)) : null,
+        sobreLimpo ? h("p", { class: "ag-sobre" + (info ? "" : " clamp"), style: "text-align:justify;hyphens:auto;" }, sobreLimpo) : null,
         info ? blocoMetricas(ev) : null,
-        link || ev.fonte ? h("p", { class: "ag-links" }, link ? h("a", { href: link, target: "_blank", rel: "noopener" }, "Programação e ingressos") : null, ev.fonte ? h("span", { class: "fonte" }, `Fonte: ${str(ev.fonte)}`) : null) : null,
+        link || ev.fonte ? h("p", { class: "ag-links" },
+          h("button", { type: "button", class: "fl-ler mono", style: "font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin-right:10px;", onclick: () => abrirConvite(ev, null) }, "Sinopse & detalhes →"),
+          link ? h("a", { href: link, target: "_blank", rel: "noopener" }, "Programação e ingressos") : null,
+          ev.fonte ? h("span", { class: "fonte" }, `Fonte: ${str(ev.fonte)}`) : null) : null,
         refsDoEvento(ev),
         linkRevista(...arr(ev.artistas), ev.titulo),
         marcas,
@@ -4839,7 +4849,11 @@ dialog.texto.convite-dlg {
     const linkMapa = AGU.mapa(`${local}, ${bairro}, Rio de Janeiro`);
     const linkTrailer = safeUrl(d?.trailer || d?.trailer_url || ev.trailer || ev.trailer_url || "");
     const reviews = d?.reviews || ev.reviews || null;
-    const porque = str(d?.porque || ev.porque || ev.sobre || "");
+    const porque = str(d?.porque || ev.porque || "");
+    const sinopse = str(d?.sinopse || ev.sinopse || ev.nota || ev.sobre || "");
+    const ficha = str(d?.ficha || ev.ficha || "");
+    const buscaCriticaUrl = `https://www.google.com/search?q=${encodeURIComponent(`${titulo} crítica review ${ev.tipo === "cinema" ? "filme" : ev.tipo === "musica" ? "show" : ""}`.trim())}`;
+    const buscaTrailerUrl = `https://www.youtube.com/results?search_query=${encodeURIComponent(`${titulo} ${ev.tipo === "cinema" ? "trailer oficial" : ev.tipo === "musica" ? "ao vivo" : ""}`.trim())}`;
 
     const urlConvite = `${window.location.origin}${window.location.pathname}#convite=${encodeURIComponent(evId)}`;
     const dlg = document.getElementById("dlg-convite");
@@ -4874,8 +4888,17 @@ dialog.texto.convite-dlg {
           ) : null),
 
         porque ? [
-          h("h4", { class: "convite-secao-tit" }, "Por que ir / O que esperar"),
-          h("p", { class: "convite-desc" }, porque)
+          h("h4", { class: "convite-secao-tit" }, "Por que me interessa?"),
+          h("p", { class: "convite-desc", style: "text-align:justify;hyphens:auto;" }, porque)
+        ] : null,
+
+        sinopse && sinopse !== porque && !sinopse.includes("Grupo Estação - Os filmes da sua vida Menu") ? [
+          h("h4", { class: "convite-secao-tit" }, "Sinopse & o que é"),
+          h("p", { class: "convite-desc", style: "text-align:justify;hyphens:auto;" }, sinopse)
+        ] : null,
+
+        ficha ? [
+          h("p", { class: "mono", style: "font-size:11.5px;color:var(--muted);margin:8px 0 4px;" }, ficha)
         ] : null,
 
         artistas.length ? [
@@ -4883,14 +4906,25 @@ dialog.texto.convite-dlg {
           h("div", { class: "convite-artistas-lista" }, artistas.map((nome) => chipArtista(nome)))
         ] : null,
 
-        reviews && reviews.texto ? [
-          h("h4", { class: "convite-secao-tit" }, "Recepção Crítica"),
-          h("div", { class: "convite-review-box" },
-            h("p", null, `“${reviews.texto}”`),
+        reviews && (reviews.texto || (Array.isArray(reviews) && reviews.length)) ? [
+          h("h4", { class: "convite-secao-tit" }, "Recepção Crítica / Reviews"),
+          Array.isArray(reviews) ? h("div", { class: "convite-review-box", style: "display:grid;gap:8px;" },
+            reviews.map((rv) => typeof rv === "string"
+              ? h("p", { style: "margin:0;text-align:justify;hyphens:auto;" }, `“${rv}”`)
+              : h("div", null,
+                  rv.texto ? h("p", { style: "margin:0;text-align:justify;hyphens:auto;" }, `“${str(rv.texto)}”`) : null,
+                  (rv.fonte || rv.veiculo || rv.autor) ? h("span", { class: "convite-review-fontes" }, [rv.fonte || rv.veiculo, rv.autor].filter(Boolean).join(" · ")) : null))
+          ) : h("div", { class: "convite-review-box" },
+            h("p", { style: "text-align:justify;hyphens:auto;" }, `“${reviews.texto}”`),
             arr(reviews.fontes).length ? h("span", { class: "convite-review-fontes" }, `Fontes: ${arr(reviews.fontes).map((f) => typeof f === "string" ? f : (f.nome || "")).filter(Boolean).join(", ")}`) : null)
-        ] : null,
+        ] : [
+          h("h4", { class: "convite-secao-tit" }, "Crítica & Trailer"),
+          h("div", { style: "display:flex;flex-wrap:wrap;gap:8px;margin:4px 0;" },
+            h("a", { href: buscaCriticaUrl, target: "_blank", rel: "noopener", class: "convite-btn-acao" }, "🔎 Buscar críticas e reviews ↗"),
+            h("a", { href: linkTrailer || buscaTrailerUrl, target: "_blank", rel: "noopener", class: "convite-btn-acao" }, linkTrailer ? "▶ Assistir trailer ↗" : "▶ Buscar trailer no YouTube ↗"))
+        ],
 
-        linkTrailer ? [
+        linkTrailer && reviews ? [
           h("h4", { class: "convite-secao-tit" }, "Vídeo / Apresentação"),
           h("div", { style: "margin:4px 0;" },
             h("a", { href: linkTrailer, target: "_blank", rel: "noopener", class: "convite-btn-acao" }, "▶ Assistir no YouTube ↗"))
@@ -4921,7 +4955,7 @@ dialog.texto.convite-dlg {
             class: "convite-btn-acao",
             target: "_blank",
             rel: "noopener",
-            href: `https://api.whatsapp.com/send?text=${encodeURIComponent(`Bora nesse show? 🎵\n\n*${titulo}*\n📍 ${local}\n📅 ${sessoes.length ? agRotulo(sessoes[0].data, sessoes[0].hora) : str(ev.quando || "")}\n\nOuça as bandas e veja a programação completa no convite:\n${urlConvite}`)}`
+            href: `https://api.whatsapp.com/send?text=${encodeURIComponent(`${ev.tipo === "cinema" ? "Bora nesse filme? 🎬" : ev.tipo === "artes" ? "Bora nessa exposição? 🎨" : ev.tipo === "musica" ? "Bora nesse show? 🎵" : "Bora nesse evento? ✨"}\n\n*${titulo}*\n📍 ${local}\n📅 ${sessoes.length ? agRotulo(sessoes[0].data, sessoes[0].hora) : str(ev.quando || "")}\n\nVeja sinopse e programação completa no convite:\n${urlConvite}`)}`
           }, "💬 Enviar pelo WhatsApp"),
 
           navigator.share ? h("button", {
@@ -4930,7 +4964,7 @@ dialog.texto.convite-dlg {
             onclick: () => {
               navigator.share({
                 title: `Convite: ${titulo}`,
-                text: `Bora nesse show? ${titulo} no ${local}.`,
+                text: `${ev.tipo === "cinema" ? "Bora nesse filme?" : ev.tipo === "artes" ? "Bora nessa exposição?" : ev.tipo === "musica" ? "Bora nesse show?" : "Bora nesse evento?"} ${titulo} no ${local}.`,
                 url: urlConvite
               }).catch(() => {});
             }
