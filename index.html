@@ -2849,8 +2849,17 @@ dialog.texto.convite-dlg {
       const pagPdfFonte = Number.isFinite(Number(f.pagina_pdf)) && Number(f.pagina_pdf) >= 1 ? Math.floor(Number(f.pagina_pdf)) : 1;
       const hrefPdfLeitor = mJornal ? urlPdfNoLeitor(mJornal, jAtivo, pagPdfFonte) : null;
 
+      const totalCharsFonte = parasFonte.reduce((acc, p) => acc + str(p).length, 0);
       const ehResumoRss = /rss/i.test(str(f.acesso || "")) || /rss/i.test(str(f.caderno || "")) || parasFonte.some((p) => /despacho resumido do feed rss/i.test(str(p)));
-      const seloFonte = ehResumoRss ? "Resumo RSS" : (parasFonte.length ? "Texto extraído" : "Referência");
+      const seloFonte = ehResumoRss
+        ? "Resumo RSS"
+        : (parasFonte.length >= 3 && totalCharsFonte >= 650) || (parasFonte.length > 0 && (f.origem_texto === "extraido_web" || f.origem_texto === "extraido_pdf"))
+          ? "Texto extraído"
+          : parasFonte.length > 0 && f.origem_texto === "sintese_traduzida"
+            ? "Síntese traduzida"
+            : parasFonte.length
+              ? "Síntese da apuração"
+              : "Referência";
       const paraComLinks = (texto) => {
         const s = str(texto);
         const re = /(https?:\/\/[^\s)>"']+)/g;
@@ -3556,7 +3565,24 @@ dialog.texto.convite-dlg {
     const renderCardNota = ({ nota: n, boletim: bol, rotulo }, seloExtra = null) => {
       const isInt = ehInt(n);
       const edNorm = str(n.editoria || "").trim().toLowerCase();
-      return h("article", { class: `d-nota ${isInt ? "d-nota-int" : ""}`, onclick: () => abrirNota(n, bol), style: "cursor:pointer" },
+      const ehNotaCompacta = (item) => {
+        const fs = arr(item && item.fontes);
+        return fs.length > 0 && fs.some((x) => x.origem_texto === "extraido_web" && !arr(x.texto_integral).length);
+      };
+      const abrir = async () => {
+        let alvo = n;
+        const dId = str((bol && bol._id) || S.selDia || (S.dias[0] && S.dias[0]._id) || "");
+        if (dId && (ehNotaCompacta(n) || (bol && bol._boot_compact))) {
+          try {
+            await garantirDia(dId);
+            const diaFull = S.dias.find((x) => x._id === dId);
+            const notaFull = diaFull && arr(diaFull.notas).find((x) => (n.id && x.id === n.id) || str(x.titulo) === str(n.titulo));
+            if (notaFull) alvo = notaFull;
+          } catch (e) {}
+        }
+        abrirNota(alvo, bol);
+      };
+      return h("article", { class: `d-nota ${isInt ? "d-nota-int" : ""}`, onclick: abrir, style: "cursor:pointer" },
         h("div", { style: "display:flex;align-items:center;justify-content:space-between;gap:8px;" },
           h("div", { style: "display:flex;align-items:center;gap:6px;flex-wrap:wrap;" },
             h("span", { class: "edt" }, str(n.editoria)),
@@ -3564,7 +3590,7 @@ dialog.texto.convite-dlg {
             seloExtra ? h("span", { class: "mono", style: "font-size:10px;padding:1px 6px;border:1px solid var(--rule);border-radius:var(--pill);color:var(--muted);letter-spacing:.04em;text-transform:uppercase;" }, seloExtra) : null
           ),
           rotulo ? h("span", { class: "mono", style: "font-size:var(--fs-xs);color:var(--muted);" }, rotulo) : null),
-        h("h3", { class: "d-nota-tit", role: "button", tabindex: "0", onclick: () => abrirNota(n, bol), onkeydown: (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); abrirNota(n, bol); } }, title: "Abrir matéria no modo leitor" }, str(n.titulo)),
+        h("h3", { class: "d-nota-tit", role: "button", tabindex: "0", onclick: abrir, onkeydown: (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); abrir(); } }, title: "Abrir matéria no modo leitor" }, str(n.titulo)),
         n.titulo_original && n.titulo_original !== n.titulo ? h("p", { class: "d-nota-subtit-orig mono" }, `Original: “${str(n.titulo_original)}”`) : null,
         h("p", null, str(n.texto)),
         (n.como_noticiaram || n.resumo_visoes) ? h("div", { class: "d-cob" },
@@ -3575,7 +3601,7 @@ dialog.texto.convite-dlg {
           h("p", null, str(n.analise))) : null,
         n.por_que_importa ? h("p", { class: "ponte" }, h("b", null, "Por que importa: "), str(n.por_que_importa)) : null,
         h("div", { class: "d-nota-acts", onclick: (e) => e.stopPropagation() },
-          h("button", { class: "ler", type: "button", onclick: () => abrirNota(n, bol) }, "Abrir no leitor"),
+          h("button", { class: "ler", type: "button", onclick: abrir }, "Abrir no leitor"),
           h("button", {
             class: `d-btn-salvar mono ${isNotaSalva(n, bol) ? "salva" : ""}`,
             type: "button",

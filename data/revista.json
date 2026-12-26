@@ -249138,13 +249138,22 @@
               "nome": "Valor Econômico",
               "pais": "Brasil",
               "perfil": "jornal de economia, centro",
-              "acesso": "Texto completo aberto.",
+              "acesso": "Texto completo extraído da página aberta.",
               "enfoque": "Balanço oficial do Corpo de Bombeiros com horário da ocorrência e perfil acamado das vítimas.",
               "texto_integral": [
-                "O Valor Econômico registrou que o incêndio na Casa de Repouso Lírio do Campo começou por volta das 19h24 de sexta-feira (25), em Porto Belo, resultando em 14 mortes e oito pessoas resgatadas com vida para atendimento médico.",
-                "A reportagem destaca que a instituição abrigava idosos em condição de vulnerabilidade, muitos deles acamados, sob acompanhamento da Polícia Científica para identificação oficial."
+                "Um incêndio matou 14 pessoas em uma casa de repouso em Porto Belo, litoral norte de Santa Catarina, segundo o Corpo de Bombeiros Militar. A ocorrência foi registrada às 19h24 desta sexta-feira (25).",
+                "Ainda de acordo com a corporação, oito pessoas foram resgatadas com vida. Elas foram encaminhadas para receber atendimento médico.",
+                "A Casa de Repouso Lírio do Campo abriga idosos, muitos deles acamados. A Polícia Científica ainda não confirmou as identidades das vítimas.",
+                "Vídeos que circulam nas redes sociais mostram grandes chamas destruírem o imóvel.",
+                "\"Infelizmente, tratando-se de uma casa de repouso, a maioria das pessoas que se encontravam nessa casa tinham dificuldade de mobilidade\", diz o capitão Wagner Januário Cardeal, comandante da 2ª Companhia do 13º Batalhão dos Bombeiros.",
+                "O Corpo de Bombeiros mobilizou nove viaturas, entre caminhões de combate a incêndio, caminhões-tanque para abastecimento de água, caminhão com escada mecânica, ambulâncias e veículo de resgate.",
+                "A corporação o permanece no local realizando os trabalhos de rescaldo, avaliação da estrutura e verificação de todos os ambientes da edificação, buscando garantir a segurança e apurar as circunstâncias do ocorrido. Segundo a Prefeitura de Porto Belo, \"ainda existem áreas que apresentam riscos\".",
+                "O governador de Santa Catarina, Jorginho Melo (PL) lamentou o ocorrido e, em memória às vítimas, decretou luto oficial no estado.",
+                "\"Recebo com profunda tristeza a notícia do incêndio em uma casa de repouso em Porto Belo, justamente no dia de Natal\", diz o governador em uma postagem nas redes sociais.",
+                "A prefeitura informou que acompanha a ocorrência e presta suporte."
               ],
-              "url": "https://valor.globo.com/brasil/noticia/2026/12/26/sobe-para-14-o-nmero-de-mortos-em-incndio-em-casa-de-repouso-em-sc.ghtml"
+              "url": "https://valor.globo.com/brasil/noticia/2026/12/26/sobe-para-14-o-nmero-de-mortos-em-incndio-em-casa-de-repouso-em-sc.ghtml",
+              "origem_texto": "extraido_web"
             },
             {
               "fonte": "O Globo",
@@ -249152,13 +249161,22 @@
               "nome": "O Globo",
               "pais": "Brasil",
               "perfil": "jornal de referência, centro-direita",
-              "acesso": "Texto completo aberto.",
+              "acesso": "Texto completo extraído da página aberta.",
               "enfoque": "Cobertura em duas frentes com depoimentos do comandante do 13º Batalhão e cronologia do rescaldo.",
               "texto_integral": [
-                "O Globo informou que as equipes encerraram o rescaldo por volta das 3h30 deste sábado (26), após seis horas de combate e mobilização de 23 bombeiros militares, sendo necessária uma hora para controlar as chamas principais.",
-                "Ao jornal, o tenente-coronel Silva Martins ressaltou que o incêndio se propagou de forma excepcionalmente rápida dentro da estrutura."
+                "O incêndio que atingiu uma casa de repouso em Porto Belo, no litoral de Santa Catarina, deixou 14 mortos e mobilizou 23 bombeiros. Segundo o tenente-coronel Silva Martins, comandante do 13º Batalhão de Bombeiros Militar, as chamas se espalharam rapidamente pelo imóvel, que tinha telhado com estrutura de madeira, forro de PVC e cilindros de oxigênio. Em entrevista à BandNews FM, nesta sexta-feira (26), ele afirmou que uma funcionária não conseguiu retirar mais pessoas do local devido à velocidade com que o fogo avançou.",
+                "Vídeo mostra incêndio que deixou 14 mortos em casa de repouso em Santa Catarina Após incêndio em casa de repouso, 14 idosos morrem em Porto Belo (SC)",
+                "— O incêndio se propagou de uma forma muito rápida, muito intensa — disse o comandante.",
+                "Segundo Silva Martins, além das 14 vítimas fatais, sete pessoas foram encaminhadas a unidades hospitalares da região, principalmente para Unidades de Pronto Atendimento (UPAs). Outras três foram levadas por familiares. A maior parte das vítimas era de idosos que estavam na instituição. Entre os atendidos estavam também uma funcionária e um vizinho que ajudou a retirar pessoas do imóvel e sofreu queimaduras durante o resgate.",
+                "O vizinho precisou ser transferido posteriormente para o Hospital Marieta, em Itajaí, após o agravamento do quadro de queimaduras. De acordo com o comandante, ele havia atuado nos primeiros momentos da ocorrência, antes mesmo da chegada das equipes de emergência.",
+                "A última vítima foi retirada do imóvel por volta das 2h30 desta sexta-feira, com auxílio da Polícia Científica. Os trabalhos de perícia começaram ainda durante a madrugada e foram retomados por volta das 5h, com atuação conjunta dos bombeiros e da Polícia Científica. As causas do incêndio ainda não foram identificadas.",
+                "— A gente precisa agir com bastante responsabilidade, até em respeito a todas as vítimas e todos os familiares — afirmou Silva Martins ao comentar a investigação.",
+                "O comandante explicou que, embora a estrutura principal da casa fosse de alvenaria, o telhado tinha componentes de madeira e o forro era de PVC. O imóvel também armazenava cilindros de oxigênio utilizados em cuidados com os idosos. Segundo ele, essas características contribuíram para a intensidade do incêndio.",
+                "As primeiras equipes chegaram ao endereço cerca de dez minutos depois do acionamento. O atendimento contou com oito viaturas e profissionais de Porto Belo, Itapema, Tijucas e Balneário Camboriú. O trânsito intenso na região, que recebe mais visitantes durante as festas de fim de ano, também dificultou o deslocamento das equipes.",
+                "De acordo com Silva Martins, testemunhas e funcionários relataram que o fogo começou e se alastrou em pouco tempo. A funcionária da instituição, inclusive, afirmou que não conseguiu realizar mais ações de resgate porque as chamas avançaram rapidamente."
               ],
-              "url": "https://oglobo.globo.com/brasil/noticia/2026/12/26/comandante-dos-bombeiros-sobre-incendio-que-deixou-14-mortos-em-sc-fogo-se-propagou-muito-rapido.ghtml"
+              "url": "https://oglobo.globo.com/brasil/noticia/2026/12/26/comandante-dos-bombeiros-sobre-incendio-que-deixou-14-mortos-em-sc-fogo-se-propagou-muito-rapido.ghtml",
+              "origem_texto": "extraido_web"
             },
             {
               "fonte": "BBC News Brasil",
@@ -249166,13 +249184,22 @@
               "nome": "BBC News Brasil",
               "pais": "Brasil",
               "perfil": "emissora pública internacional em português, centro",
-              "acesso": "Texto completo aberto.",
+              "acesso": "Texto completo extraído da página aberta.",
               "enfoque": "Identificação preliminar das seis primeiras vítimas e confirmação da faixa etária entre 76 e 94 anos.",
               "texto_integral": [
-                "A BBC News Brasil apurou junto à Polícia Científica de Santa Catarina que seis das 14 vítimas já haviam sido identificadas na manhã de sábado, todas entre 76 e 94 anos, com divulgação restrita a iniciais e datas de nascimento.",
-                "O despacho menciona sete pessoas resgatadas e reforça que a origem do incêndio ainda não foi divulgada pelos peritos."
+                "Sete das 14 pessoas que morreram no incêndio em um lar de idosos em Porto Belo, no litoral norte de Santa Catarina, foram identificadas até a tarde deste sábado (26/12), e quatro corpos já foram entregues às famílias.",
+                "As informações foram dadas à BBC News Brasil por Cassiano Bremm, perito-superintendente regional da Polícia Científica em Florianópolis.",
+                "As sete foram identificadas por impressões digitais. As vítimas tinham entre 76 e 94 anos. O órgão divulgou apenas as iniciais e as datas de nascimento.",
+                "Segundo Bremm, a carbonização impediu esse tipo de exame nas demais vítimas.",
+                "Agora, os peritos recorrem à arcada dentária, a próteses e a exames de DNA. Para a comparação, a Polícia Científica está solicitando às famílias prontuários odontológicos ou registros de próteses. Com esse material, a identificação pode sair em poucas horas, mas a análise genética demora mais.",
+                "Familiares podem procurar a Polícia Científica em Balneário Camboriú, na Avenida Alvin Bauer, 553, Centro.",
+                "O fogo atingiu a Casa de Repouso Lírio do Campo na noite de sexta-feira (25/12), dia de Natal. Dez pessoas sobreviveram, segundo os bombeiros.",
+                "Sete foram levadas para atendimento, entre elas um vizinho que ajudou no resgate e uma funcionária, que não se feriu.",
+                "Veja notícias do Brasil e do mundo no BBC World Service",
+                "A causa do incêndio ainda é desconhecida e não há hipótese oficial, disse Bremm. Ele espera ter algo a divulgar ao longo de janeiro."
               ],
-              "url": "https://www.bbc.com/portuguese/articles/cmx22y01ke2lo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.com/portuguese/articles/cmx22y01ke2lo?at_medium=RSS&at_campaign=rss",
+              "origem_texto": "extraido_web"
             },
             {
               "fonte": "CartaCapital",
@@ -249180,13 +249207,22 @@
               "nome": "CartaCapital",
               "pais": "Brasil",
               "perfil": "revista semanal, centro-esquerda",
-              "acesso": "Texto completo aberto.",
+              "acesso": "Texto completo extraído da página aberta.",
               "enfoque": "Contexto municipal, luto oficial de sete dias e repercussão das imagens da fumaça em Porto Belo.",
               "texto_integral": [
-                "A CartaCapital destacou que vídeos compartilhados por moradores mostram o pequeno imóvel tomado pelo fogo e uma coluna de fumaça visível em Porto Belo, que decretou sete dias de luto oficial.",
-                "A matéria contabiliza 14 mortos e oito feridos e ressalta a cautela das autoridades antes de confirmar se a totalidade das vítimas fatais era composta por idosos."
+                "Vídeos mostram um pequeno imóvel sendo consumido pelas chamas e uma grande coluna de fumaça no céu de Porto Belo",
+                "Um incêndio em uma casa de repouso deixou pelo menos 14 mortos e oito feridos na sexta-feira 25 em Porto Belo , município de Santa Catarina. A cidade litorânea de 32 mil habitantes decretou sete dias de luto oficial devido à tragédia.",
+                "As autoridades não informaram se todos os mortos eram idosos, mas um porta-voz do corpo de bombeiros disse à AFP que “a possibilidade é alta”. O “fogo já está controlado”, informou o Corpo de Bombeiros Militar de Santa Catarina (CBMSC) em nota.",
+                "A prefeitura explicou que “os bombeiros estão acessando os ambientes da estrutura de forma cautelosa, considerando que ainda existem áreas que apresentam riscos e condições de insegurança”.",
+                "“Os trabalhos também têm como objetivo verificar todos os espaços do imóvel e contribuir para o esclarecimento das circunstâncias da ocorrência”, acrescentou o governo municipal.",
+                "Um post compartilhado por Alexandre Paiva (@alexandrepaivaneto)",
+                "A prefeitura identificou o estabelecimento como “Casa de Repouso Lírios do Campo”.",
+                "O governo do estado de Santa Catarina manifestou “solidariedade aos familiares” das vítimas e anunciou que a Polícia Científica mobilizou suas equipes para atuar em duas frentes: a “identificação oficial das vítimas e a realização das necropsias, além da perícia no local para determinar as causas do incêndio e subsidiar a apuração de eventuais responsabilidades”.",
+                "Policiais das cidades vizinhas de Balneário Camboriú, Brusque, Florianópolis e Joinville estão a caminho do local para investigar a tragédia.",
+                "“Todos os esforços estão sendo empregados para garantir agilidade nos trabalhos, esclarecer as circunstâncias do incêndio e dar respostas às famílias”, afirmou o governo."
               ],
-              "url": "https://www.cartacapital.com.br/sociedade/o-que-se-sabe-sobre-o-incendio-em-casa-de-repouso-que-deixou-14-mortos-em-sc/"
+              "url": "https://www.cartacapital.com.br/sociedade/o-que-se-sabe-sobre-o-incendio-em-casa-de-repouso-que-deixou-14-mortos-em-sc/",
+              "origem_texto": "extraido_web"
             },
             {
               "fonte": "Metrópoles",
@@ -249200,7 +249236,8 @@
                 "O Metrópoles informou que a combinação de estrutura parcialmente de madeira, forro e cilindros de oxigênio acelerou drasticamente o avanço das chamas antes mesmo da chegada dos bombeiros.",
                 "O portal registrou o número de dez sobreviventes resgatados, acima dos sete ou oito reportados por outros veículos."
               ],
-              "url": "https://www.metropoles.com/brasil/cilindros-de-oxigenio-e-madeira-aceleraram-incendio-em-lar-de-idosos-em-sc"
+              "url": "https://www.metropoles.com/brasil/cilindros-de-oxigenio-e-madeira-aceleraram-incendio-em-lar-de-idosos-em-sc",
+              "origem_texto": "sintese"
             },
             {
               "fonte": "DW Brasil",
@@ -249208,12 +249245,22 @@
               "nome": "DW Brasil",
               "pais": "Brasil",
               "perfil": "emissora pública alemã em português, centro",
-              "acesso": "Acesso restrito ou resumo de agência.",
+              "acesso": "Texto completo extraído da página aberta.",
               "enfoque": "Síntese factual para o público internacional com confirmação de 14 mortos e oito feridos.",
               "texto_integral": [
-                "A DW Brasil sintetizou o balanço de ao menos 14 mortos e oito feridos na tragédia do litoral catarinense e destacou a abertura de investigação pelas autoridades estaduais."
+                "Um incêndio em um lar de idosos deixou pelo menos 14 mortos e oito feridos nesta sexta-feira (25/12) em Porto Belo, um município no litoral norte de Santa Catarina . Os bombeiros receberam um chamado de emergência por volta das 19h30.",
+                "A prefeitura identificou o estabelecimento como Casa de Repouso Lírios do Campo.",
+                "O município litorâneo, de 32 mil habitantes, decretou sete dias de luto oficial diante desta \"tragédia\".",
+                "As autoridades não confirmaram se todas as vítimas eram idosas. No entanto, um porta-voz do Corpo de Bombeiros disse à agência de notícias AFP que \"a possibilidade é alta\".",
+                "O \"fogo já está controlado\", informou o Corpo de Bombeiros Militar de Santa Catarina (CBMSC) em nota.",
+                "A prefeitura explicou que \"os bombeiros estão acessando com cautela as diferentes áreas da estrutura, visto que ainda existem locais que apresentam riscos e condições inseguras\".",
+                "\"Os trabalhos também visam vistoriar todos os espaços do imóvel e contribuir para o esclarecimento das circunstâncias do sinistro\", acrescentou o governo municipal.",
+                "Vídeos divulgados pela imprensa brasileira mostram o imóvel sendo consumido pelas chamas, enquanto uma densa coluna de fumaça negra se eleva sobre a região.",
+                "Vários caminhões-pipa e ambulâncias atenderam à ocorrência.",
+                "O governo do estado de Santa Catarina expressou sua \"solidariedade aos familiares\" e anunciou uma \"investigação pericial para determinar as causas do incêndio e eventuais responsabilidades\". Equipes de Balneário Camboriú, Brusque, Florianópolis e Joinville estão sendo deslocadas para o local para auxiliar nas investigações."
               ],
-              "url": "https://www.dw.com/pt-br/incêndio-em-lar-de-idosos-deixa-mortos-no-litoral-de-santa-catarina/a-80297622?maca=bra-rss-br-all-1030-xml-mrss"
+              "url": "https://www.dw.com/pt-br/incêndio-em-lar-de-idosos-deixa-mortos-no-litoral-de-santa-catarina/a-80297622?maca=bra-rss-br-all-1030-xml-mrss",
+              "origem_texto": "extraido_web"
             }
           ],
           "curadoria_modelo": "antigravity-neon"
@@ -249248,13 +249295,22 @@
               "nome": "Folha de S.Paulo",
               "pais": "Brasil",
               "perfil": "jornal de referência, centro",
-              "acesso": "Texto completo aberto.",
+              "acesso": "Texto completo extraído da página aberta.",
               "enfoque": "Reportagem sobre custo econômico e perda de pausas de trabalhadores expostos ao calor extremo.",
               "texto_integral": [
-                "A Folha de S.Paulo acompanhou a rotina de trabalhadores expostos ao sol, como a mototaxista Elineuza Gomes Ferreira, em Manacapuru (AM), mostrando o dilema entre proteger a saúde e preservar a renda diária.",
-                "O texto conecta experiências individuais ao impacto macroeconômico do estresse térmico sobre a produtividade brasileira."
+                "Você tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.",
+                "Assinantes podem liberar 7 acessos por dia para conteúdos da Folha.",
+                "Elineuza Gomes Ferreira, 40, trabalha como mototaxista em Manacapuru, no Amazonas . Todos os dias, às 7h, sai às ruas da cidade em busca de passageiros. Roda até as 13h, faz um intervalo para almoço e descanso e retoma as atividades das 16h até as 19h. Nos dias de calor, precisa lidar com o desconforto de usar calça jeans, camisa de manga longa, luvas, máscara, capacete e o colete da profissão.",
+                "É justamente quando as temperaturas sobem, segundo Ferreira, que a procura por corridas aumenta. Nessas horas, ela diz que abre mão da pausa para não perder dinheiro. \"Continuo direto, porque senão não vou bater a meta diária\", conta.",
+                "Ferreira é uma das milhares de pessoas que trabalham nas ruas e precisam lidar com as consequências das altas temperaturas sobre a saúde e a renda . Mesmo antes da chegada do verão, municípios brasileiros já registravam temperaturas acima dos 40°C, como Teresina , no Piauí. No Rio de Janeiro , a sensação térmica chegou aos 46°C em dezembro.",
+                "O verão começou oficialmente em 21 de dezembro, em meio à fase de maior intensidade do fenômeno climático El Niño . O Instituto Nacional de Meteorologia (Inmet) prevê temperaturas acima da média em grande parte do país nos próximos meses.",
+                "Trabalhar sob o calor, entretanto, tem se tornado mais difícil. Um estudo da Fundacentro, divulgado em novembro deste ano, analisou dados meteorológicos de 22 cidades brasileiras entre 1971 e 2024 e identificou um aumento no tempo de descanso necessário para a recuperação de trabalhadores expostos ao calor. Em situações de temperaturas extremas, os pesquisadores identificaram condições que exigiriam a suspensão das atividades por quatro a sete horas consecutivas.",
+                "Em capitais como Manaus , Palmas e Teresina, essas pausas podem corresponder a mais de 70% da jornada diurna, dependendo da intensidade do esforço físico. A necessidade de interromper ou adaptar as atividades diante do aumento das temperaturas traz desafios que vão além da saúde ocupacional, com possíveis consequências para a produtividade, a renda dos trabalhadores e os custos das empresas.",
+                "No Rio de Janeiro, o calor também significa mais trabalho para José Tadeu, de 43 anos, gari da Companhia Municipal de Limpeza Urbana há 16 anos. Com as praias cheias, aumenta a quantidade de lixo deixada pelos banhistas.",
+                "Tadeu conta que já trabalhou sob sensação térmica superior a 40°C e percebe um aumento das temperaturas nos últimos anos. Apesar disso, afirma que consegue manter a produtividade fazendo pequenas pausas durante o expediente. \"A gente consegue, às vezes, parar um pouco na sombra. Mas o trabalho tem que acontecer, mesmo no calor\", diz."
               ],
-              "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/como-o-calor-extremo-afeta-a-saude-dos-trabalhadores-e-a-economia-brasileira.shtml"
+              "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/como-o-calor-extremo-afeta-a-saude-dos-trabalhadores-e-a-economia-brasileira.shtml",
+              "origem_texto": "extraido_web"
             },
             {
               "fonte": "Brasil de Fato",
@@ -249262,13 +249318,20 @@
               "nome": "Brasil de Fato",
               "pais": "Brasil",
               "perfil": "portal independente, esquerda",
-              "acesso": "Texto completo aberto.",
+              "acesso": "Texto completo extraído da página aberta.",
               "enfoque": "Compilação dos alertas do Inmet com estimativa de 106 milhões de afetados e mais de 2 mil municípios.",
               "texto_integral": [
-                "O Brasil de Fato informou que o alerta do Inmet para sexta (25), sábado (26) e domingo (27) alcança cerca de 106 milhões de pessoas em nove capitais e mais de 2 mil municípios.",
-                "A cobertura destaca a abrangência em todo o estado do Rio de Janeiro e extensas faixas de SP, MG, ES, GO, MT e MS."
+                "A onda de calor que atinge o Brasil nesta semana de Natal deve permanecer intensa nesta sexta-feira (25), sábado (26) e domingo (27), atingindo cerca de 106 milhões de pessoas em mais de 2 mil municípios. Nove capitais brasileiras estão em alerta vermelho por calor extremo.",
+                "De acordo com o Instituto Nacional de Meteorologia (Inmet), a onda de calor vai atingir todo o Rio de Janeiro e grandes áreas de São Paulo, Minas Gerais, Goiás, Mato Grosso, Mato Grosso do Sul, Espírito Santo, Goiás, Tocantins, Bahia, Pernambuco, Ceará, Piauí e Alagoas.",
+                "No caso do Nordeste, além da onda calor, é esperado que umidade relativa do ar caia a níveis perigosos para a saúde no interior de todos os estados. Em níveis abaixo de 20% de umidade não são recomendadas atividades ao ar livre. Sob calor extremo, o risco aumenta.",
+                "Segundo o Inmet, nove capitais podem bater recordes de calor seguidos nestes dias: Rio de Janeiro (RJ), São Paulo (SP), Cuiabá (MT), Florianópolis (SC), Campo Grande (MS), Curitiba (PR), Belém (PA), Porto Velho (RO) e Rio Branco (AC).",
+                "A temperatura pode chegar a 41°C em Cuiabá (MT) e Teresina (PI), além de 40°C no Rio de Janeiro e 37°C em São Paulo. Florianópolis e Campo Grande podem registrar 38°C, Curitiba e Goiânia 36°C, Belo Horizonte, Brasília e Porto Alegre 35°C, e Salvador e Manaus 34°C.",
+                "Nesta quinta-feira (24), a capital paulista atingiu 36,9º, recorde histórico para a data. Já o Rio de Janeiro está no nível 5 de alerta para o calor, tendo registrado 40,5°C.",
+                "Já em parte do Norte, o risco são os temporais no Maranhão, Pará e Amapá, inclusive nas capitais, além de partes do Tocantins. Também são esperadas chuvas fortes no Acre, no Amazonas e partes de Rondônia e de Roraima.",
+                "No Sul, Santa Catarina e Rio Grande do Sul apresentam riscos de chuvas intensas, com maior risco para a porção mais ao sul do estado gaúcho, incluindo a capital, Porto Alegre. Na região de Bagé, o alerta é vermelho para chuvas."
               ],
-              "url": "https://www.brasildefato.com.br/2026/12/25/alerta-onda-de-calor-deve-impactar-106-milhoes-de-brasileiros-neste-final-de-semana/"
+              "url": "https://www.brasildefato.com.br/2026/12/25/alerta-onda-de-calor-deve-impactar-106-milhoes-de-brasileiros-neste-final-de-semana/",
+              "origem_texto": "extraido_web"
             },
             {
               "fonte": "DW Brasil",
@@ -249276,13 +249339,22 @@
               "nome": "DW Brasil",
               "pais": "Brasil",
               "perfil": "emissora pública alemã em português, centro",
-              "acesso": "Texto completo aberto.",
+              "acesso": "Texto completo extraído da página aberta.",
               "enfoque": "Recorte científico e de saúde pública sobre mortalidade feminina, privação de sono e medição de recordes.",
               "texto_integral": [
-                "A DW Brasil apontou que a mortalidade associada ao calor extremo incide de forma mais aguda sobre mulheres devido a determinantes sociais, demográficos e laborais.",
-                "O veículo citou o Instituto Robert Koch, que contabilizou mais de 9,8 mil mortes ligadas ao calor na Alemanha em 2026, a marca mais alta em dez anos."
+                "As recentes ondas de calor, como a que agora atinge 15 estados brasileiros e o Distrito Federal, têm evidenciado um padrão preocupante: a mortalidade associada às altas temperaturas parece ser maior entre as mulheres. Um estudo que analisou dados de 35 países durante o verão recorde de 2022 constatou que as mortes relacionadas ao calor foram 56% mais frequentes entre mulheres do que entre homens.",
+                "Esse cenário também tem sido observado na Alemanha. Segundo o Instituto Robert Koch, o país registrou em 2026 sua temporada de calor mais letal em 10 anos, com mais de 9,8 mil mortes associadas às altas temperaturas até meados de julho passado. Assim como em anos anteriores, os dados indicam uma maior incidência de óbitos entre mulheres, reforçando a necessidade de compreender os fatores por trás dessa disparidade — e, ao que tudo indica, isso não está relacionado à biologia, mas a fatores sociais.",
+                "Algumas reportagens recentes sugerem que a explicação para o maior número de mortes em mulheres estaria nos hormônios e que o corpo feminino simplesmente não seria tão bem adaptado ao calor. Afinal, as mulheres suam menos, têm mais gordura corporal e a progesterona eleva ligeiramente a temperatura corporal interna.",
+                "Mas cientistas que estudam os efeitos do calor sobre o corpo humano afirmam que essa interpretação é, em grande parte, incorreta.",
+                "\"De modo geral, os estudos costumam mostrar apenas uma vulnerabilidade um pouco maior ao calor nas mulheres em comparação aos homens”, ressalta Alexandra Schneider, epidemiologista ambiental e vice-diretora do Instituto de Epidemiologia da Helmholtz Munich, um dos maiores centros de pesquisa biomédica não universitários da Alemanha. \"Não é realmente um sinal muito forte\", completa.",
+                "Pequenas diferenças de fato existem: as mulheres têm uma taxa menor de sudorese, menor área de pele em relação ao tamanho do corpo e uma distribuição de gordura que influencia a regulação térmica. Os hormônios também desempenham um papel, mas de forma diferente ao longo da vida.",
+                "Schneider destaca especialmente um grupo: mulheres após a menopausa , período em que o risco cardiovascular aumenta. Idosas com doenças cardíacas preexistentes provavelmente apresentam o maior risco de todos.",
+                "No entanto, mesmo nesses casos, ela não acredita que a biologia seja a principal causa do número adicional de mortes durante ondas de calor.",
+                "\"As condições de vida e o ambiente social em que as mulheres vivem provavelmente representam um risco maior do que as diferenças de status hormonal\", afirma.",
+                "Toby Mündel, professor de cinesiologia da Brock University, no Canadá, que estuda ambientes extremos para seres humanos, considera que o impacto biológico é \"superestimado\" quando se afirma que mulheres são mais propensas a morrer durante ondas de calor."
               ],
-              "url": "https://www.dw.com/pt-br/calor-mata-mais-mulheres-e-causa-pode-ser-social/a-78214149?maca=bra-rss-br-all-1030-xml-mrss"
+              "url": "https://www.dw.com/pt-br/calor-mata-mais-mulheres-e-causa-pode-ser-social/a-78214149?maca=bra-rss-br-all-1030-xml-mrss",
+              "origem_texto": "extraido_web"
             }
           ],
           "curadoria_modelo": "antigravity-neon"
@@ -249317,13 +249389,22 @@
               "nome": "Folha de S.Paulo",
               "pais": "Brasil",
               "perfil": "jornal de referência, centro",
-              "acesso": "Texto completo aberto.",
+              "acesso": "Texto completo extraído da página aberta.",
               "enfoque": "Entrevista exclusiva com Rogério Ceron explicando o prazo extra de 60 dias como gesto político.",
               "texto_integral": [
-                "A Folha de S.Paulo ouviu Rogério Ceron, segundo o qual a Receita Federal já dispunha de condições técnicas para iniciar a implementação em janeiro.",
-                "Ceron afirmou que conceder 60 dias adicionais evita criar ruído operacional numa transformação tributária de grande porte."
+                "Você tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.",
+                "Assinantes podem liberar 7 acessos por dia para conteúdos da Folha.",
+                "O secretário-executivo do Ministério da Fazenda , Rogério Ceron, disse que a Receita Federal estava pronta para iniciar a implementação da reforma tributária em janeiro, mas o governo Lula decidiu conceder mais 60 dias de prazo para as empresas concluírem sua adaptação como um \"gesto\" aos setores econômicos e para evitar ruídos operacionais na transição.",
+                "\"Fazer um gesto como esse ajuda a compreender e evitar que, por uma questão operacional, você crie um ruído num processo de transformação tão relevante\", disse Ceron, em entrevista à Folha .",
+                "Embora inicialmente cotado para a equipe do futuro ministro Luiz Carlos Trabuco, Ceron não continuará no Ministério da Fazenda. Na entrevista, ele se limitou a dizer que vai trabalhar no setor privado. George Santoro assumirá a Secretaria-Executiva da pasta .",
+                "No último sábado (19), a Fazenda anunciou a prorrogação do início das novas regras tributárias para 1º de março. A decisão contrasta com as manifestações anteriores da pasta, que vinha descartando a possibilidade de adiamento.",
+                "Segundo Ceron, Trabuco participou ativamente das discussões e teve papel importante na defesa da concessão do novo prazo.",
+                "Ceron afirmou que a Fazenda continuará trabalhando para manter o cronograma e negou novos adiamentos — o acordo firmado não permite mais prorrogações. De acordo com ele, os 60 dias adicionais servirão também para intensificar a comunicação com os contribuintes, especialmente os pequenos empresários, que ainda têm dificuldades para encontrar orientações sobre as mudanças.",
+                "Sobre o impacto fiscal do adiamento, Ceron afirmou que a estimativa formal do governo aponta para uma perda de arrecadação de até R$ 11 bilhões nos dois primeiros meses, mas avaliou que o efeito concreto deverá ser menor.",
+                "O prazo adicional, diz ele, pode reduzir o risco de falhas no recolhimento de tributos por empresas que ainda não concluíram a adaptação ao novo sistema, diminuindo o chamado gap tributário — diferença entre o que deveria ser arrecadado e o que efetivamente entra nos cofres públicos."
               ],
-              "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-estava-pronta-e-adiamento-da-reforma-tributaria-foi-gesto-a-setores-diz-ceron.shtml"
+              "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-estava-pronta-e-adiamento-da-reforma-tributaria-foi-gesto-a-setores-diz-ceron.shtml",
+              "origem_texto": "extraido_web"
             },
             {
               "fonte": "JOTA",
@@ -249337,7 +249418,8 @@
                 "O JOTA examinou o Acórdão 3.290/2026 do TCU e demonstrou, por meio de exemplo prático de licitação hospitalar, que o silêncio de editais sobre a transição tributária distorce a seleção da proposta mais vantajosa.",
                 "A publicação sustenta que a reforma também é um problema de regulação contratual administrativa."
               ],
-              "url": "https://www.jota.info/tributos/a-reforma-tributaria-tambem-e-um-problema-regulatorio"
+              "url": "https://www.jota.info/tributos/a-reforma-tributaria-tambem-e-um-problema-regulatorio",
+              "origem_texto": "sintese"
             },
             {
               "fonte": "ConJur",
@@ -249351,7 +249433,8 @@
                 "O ConJur contrapôs a clareza sistêmica da reforma tributária de 1965-1966 às sucessivas emendas constitucionais que ampliaram a fragmentação normativa brasileira.",
                 "O texto expressa ceticismo quanto à simplificação efetiva para o contribuinte no curto prazo."
               ],
-              "url": "https://conjur.com.br/2026-dez-26/sobreviventes-da-nova-reforma-tributaria/"
+              "url": "https://conjur.com.br/2026-dez-26/sobreviventes-da-nova-reforma-tributaria/",
+              "origem_texto": "sintese"
             }
           ],
           "curadoria_modelo": "antigravity-neon"
@@ -249392,7 +249475,8 @@
                 "A coluna de Ancelmo Gois em O Globo destacou que apenas 23.994 (22,2%) das 118.499 decisões do STF em 2026 foram colegiadas.",
                 "O texto observa que a concentração de decisões individuais no Brasil destoa de cortes constitucionais de outros países."
               ],
-              "url": "https://oglobo.globo.com/blogs/ancelmo-gois/post/2026/12/das-quase-120-mil-decisoes-do-stf-em-2026-apenas-22percent-foram-colegiadas.ghtml"
+              "url": "https://oglobo.globo.com/blogs/ancelmo-gois/post/2026/12/das-quase-120-mil-decisoes-do-stf-em-2026-apenas-22percent-foram-colegiadas.ghtml",
+              "origem_texto": "sintese"
             },
             {
               "fonte": "Nexo Jornal",
@@ -249406,7 +249490,8 @@
                 "O Nexo Jornal registrou que o procurador-geral Paulo Gonet pediu na quinta-feira (24) para que Edson Fachin reassuma a relatoria do caso Master, que havia sido devolvida a André Mendonça.",
                 "A lista de pendências para 2027 inclui ainda o debate sobre código de ética e a revisão de penas dos condenados pela trama golpista."
               ],
-              "url": "https://www.nexojornal.com.br/expresso/2026/12/24/stf-supremo-moraes-mendonca-banco-master-dallagnol"
+              "url": "https://www.nexojornal.com.br/expresso/2026/12/24/stf-supremo-moraes-mendonca-banco-master-dallagnol",
+              "origem_texto": "sintese"
             },
             {
               "fonte": "ConJur",
@@ -249420,7 +249505,8 @@
                 "O ConJur informou que Flávio Dino votou na ADC 100 para impedir a responsabilização automática de investidores em empresas em recuperação judicial por passivos trabalhistas.",
                 "Em outro julgamento, o STF reafirmou que a inscrição na OAB segue obrigatória para advogados públicos, mas é indevida para defensores públicos."
               ],
-              "url": "https://conjur.com.br/2026-dez-26/dino-vota-contra-responsabilizacao-automatica-de-investidor-por-divida-trabalhista/"
+              "url": "https://conjur.com.br/2026-dez-26/dino-vota-contra-responsabilizacao-automatica-de-investidor-por-divida-trabalhista/",
+              "origem_texto": "sintese"
             }
           ],
           "curadoria_modelo": "antigravity-neon"
@@ -249461,7 +249547,8 @@
                 "O Valor Econômico relatou que o Morgan Stanley considera o real barato frente ao dólar após a depreciação do segundo semestre de 2026.",
                 "A análise do banco adverte, porém, que a persistência da fragilidade fiscal permanece como principal risco à recuperação cambial em 2027."
               ],
-              "url": "https://valor.globo.com/financas/noticia/2026/12/26/morgan-stanley-aposta-no-real-em-2027-mas-alerta-para-fragilidade-fiscal.ghtml"
+              "url": "https://valor.globo.com/financas/noticia/2026/12/26/morgan-stanley-aposta-no-real-em-2027-mas-alerta-para-fragilidade-fiscal.ghtml",
+              "origem_texto": "sintese"
             },
             {
               "fonte": "Valor Econômico (Especial)",
@@ -249469,12 +249556,18 @@
               "nome": "Valor Econômico (Especial)",
               "pais": "Brasil",
               "perfil": "jornal de economia, centro",
-              "acesso": "Texto completo aberto.",
+              "acesso": "Texto completo extraído da página aberta.",
               "enfoque": "Visão de gestores sobre ativos descontados na renda variável para 2027.",
               "texto_integral": [
-                "Na reportagem especial do Valor, gestores como Daniel Reichstul (Fator) afirmaram que a volatilidade eleitoral gerou pontos de entrada atrativos, mas alertaram que a conta fiscal exige cautela."
+                "Para os investidores, o desafio em 2027 será identificar oportunidades em meio a um cenário de incertezas, para construir um portfólio com boa relação risco-retorno. Na renda variável, os preços estão atrativos após a forte queda pós-eleição. A renda fixa, com Selic a 13,75% ao ano, segue oferecendo retornos interessantes. Mesmo em ativos de maior risco, como as debêntures incentivadas, após meses com spreads amassados, há sinais de recuperação dos retornos. O desempenho dos ativos, contudo, segue dependendo de sinais da política fiscal.",
+                "“O processo eleitoral mexeu com os preços dos ativos. A questão fiscal permanece preocupante e ficou uma conta para depois da eleição”, comenta Daniel Reichstul, CIO de renda variável do Fator, acrescentando que, se o governo passar credibilidade sobre o arcabouço fiscal, os juros futuros podem cair e a Bolsa reagir em 2027, após a forte volatilidade de 2026. O mesmo Ibovespa que iniciou o ano subindo 12,56%, em janeiro, recuou 9,88% em outubro e, no acumulado do ano, até 11/12, avançava modestos 2,51%.",
+                "“Algumas empresas se saíram melhor e outras pior neste final de ano, mas, quando olhamos o agregado, a Bolsa está barata. Negocia a múltiplos de 7,7 vezes (preço/lucro), muito inferiores aos do México (13x) ou da China (12x)”, comenta Isabel Lemos, gestora de renda variável da Fator Administração de Recursos. “Algumas empresas têm bons resultados e, mesmo assim, caíram forte. Se o mercado entender a proposta do governo, se for bem executada pela equipe a ser comandada por Luiz Carlos Trabuco, a Bolsa antecipa e volta a andar”, comenta Isabel, reforçando que as alocações em RV devem olhar para o prazo de um ano.",
+                "Para quem quer montar uma posição em Bolsa sem correr tantos riscos no curto prazo, destaca a gestora, uma alternativa são fundos Long & Short (L&S), que trabalham com pares de ações e podem ganhar tanto na alta como na baixa. A desaceleração do PIB, embora preocupe, na visão de Isabel Lemos, já está “comprada”, ou no preço dos ativos, e a novidade pode ser um juro futuro sinalizando queda. “Isto não está contratado, e qualquer sinal positivo reflete nos preços das ações.”",
+                "A sinalização de Selic em 13,75% ao ano, pelo menos até meados de 2027, é um bom sinal para produtos de renda fixa de menor risco, como fundos DI ou CDBs. No entanto, a combinação de taxas elevadas e maior percepção de risco exige do investidor seletividade. Nos fundos de RF de Crédito Privado, a inadimplência de empresas, fruto do aperto monetário, pode pesar no retorno e exige seletividade do investidor. “A cautela não pode ser posta de lado. A ideia de juros mais altos por mais tempo afeta o mundo do crédito. Títulos privados de crédito, como CRI ou CRA (Certificados de Recebíveis Imobiliários e do Agronegócio), assim como crédito corporativo, exigem cautela”, comenta Ulisses Nehmi, CEO da Sparta.",
+                "Nas debêntures incentivadas, o ano de 2026 foi marcado por spreads menores, que agora exibem recuperação. A principal causa foi uma forte demanda pelos incentivados, que contam com isenção de Imposto de Renda. Muitos investidores comprando acabaram derrubando o prêmio adicional (spread) pago pelos emissores. “Nas incentivadas, a reprecificação já está ocorrendo. Os preços ficam mais adequados ao risco”, explica Nehmi. “Eu arriscaria dizer que 2026 não foi o ano da renda fixa, mas talvez dos títulos públicos atrelados à Selic”, comenta o CEO, acrescentando que, para 2027, está mais construtivo. “Vejo alguma melhora para tudo que não for CDI. Mesmo nos fundos de renda fixa listados em Bolsa (FIIs, Fiagro e F-Infra), há oportunidade porque estão sendo negociados muito abaixo do valor patrimonial.”"
               ],
-              "url": "https://valor.globo.com/publicacoes/especiais/tendencias-do-futuro/noticia/2026/12/26/ativos-descontados-abrem-oportunidades-para-investir-em-2027.ghtml"
+              "url": "https://valor.globo.com/publicacoes/especiais/tendencias-do-futuro/noticia/2026/12/26/ativos-descontados-abrem-oportunidades-para-investir-em-2027.ghtml",
+              "origem_texto": "extraido_web"
             },
             {
               "fonte": "O Globo",
@@ -249482,13 +249575,19 @@
               "nome": "O Globo",
               "pais": "Brasil",
               "perfil": "jornal de referência, centro-direita",
-              "acesso": "Texto completo aberto.",
+              "acesso": "Texto completo extraído da página aberta.",
               "enfoque": "Alerta exclusivo sobre o vencimento da subvenção de R$ 2,12/litro no diesel em 26 de dezembro.",
               "texto_integral": [
-                "O Globo informou que a subvenção ao óleo diesel, de R$ 2,12 por litro, expira neste sábado (26) sem anúncio oficial do governo federal.",
-                "A coluna ressalta o impacto direto sobre o planejamento de importações e precificação para 2027."
+                "Às vésperas do vencimento das subvenções aos combustíveis, o governo federal mantém o mistério sobre qual postura será adotada.",
+                "O mercado entrou em alerta, uma vez que o planejamento de importações e as políticas de precificação para 2027 dependem das medidas anunciadas pelo governo Lula.",
+                "O subsídio ao óleo diesel tem validade até o dia 26 de dezembro, hoje, portanto, e concede um desconto de R$ 2,12 por litro. Já as subvenções para gasolina e etanol estarão ativas até o último dia de 2026 e garantem cashbacks de R$ 0,89 e R$ 0,618 a cada litro, respectivamente.",
+                "O setor de distribuição segue no escuro. Uma das apostas do segmento é que o desconto ao diesel seja mantido, por ter um impacto inflacionário mais significativo.",
+                "Ainda não se sabe qual postura será adotada para 2027. Dario Durigan falou recentemente sobre a necessidade de reduzir os subsídios de forma progressiva.",
+                "Segundo Durigan, o governo fecharia o ano com superávit, se não fossem as subvenções.",
+                "O que Luiz Carlos Trabuco pensa do assunto é ainda um mistério."
               ],
-              "url": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-governo-lula-e-as-subvencoes-aos-combustiveis.ghtml"
+              "url": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-governo-lula-e-as-subvencoes-aos-combustiveis.ghtml",
+              "origem_texto": "extraido_web"
             }
           ],
           "curadoria_modelo": "antigravity-neon"
@@ -249523,13 +249622,22 @@
               "nome": "Folha de S.Paulo",
               "pais": "Brasil",
               "perfil": "jornal de referência, centro",
-              "acesso": "Texto completo aberto.",
+              "acesso": "Texto completo extraído da página aberta.",
               "enfoque": "Análise do saldo de 3.271 vagas no Novo Caged de outubro e recuo nos pedidos de demissão.",
               "texto_integral": [
-                "A Folha de S.Paulo destacou que o saldo líquido de 3.271 vagas formais em outubro (2.107.702 admissões contra 2.104.431 desligamentos) intensificou a percepção de desaceleração do emprego em 2026.",
-                "A reportagem nota que a perda de fôlego já freia pedidos de demissão voluntários em múltiplos setores."
+                "Você tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.",
+                "Assinantes podem liberar 7 acessos por dia para conteúdos da Folha.",
+                "A desaceleração do mercado de trabalho , que começou de forma tímida há pouco mais de um ano, intensificou-se ao longo de 2026, segundo os dados de emprego formal do Caged de outubro, que surpreenderam negativamente o governo do presidente Lula (PT).",
+                "Naquele mês, o Novo Caged registrou 2.107.702 admissões e 2.104.431 desligamentos, o que resultou na criação líquida de 3.271 postos de trabalho —o saldo de vagas é essa diferença entre admissões e desligamentos.",
+                "Frente a outubro de 2025, quando foram criadas 92.054 vagas, a queda foi de 96,4%, o pior saldo para meses de outubro na série do Novo Caged.",
+                "Uma análise das pesquisadoras Janaína Feijó e Helena Zahar, do FGV Ibre (Instituto Brasileiro de Economia da Fundação Getulio Vargas) aponta que o movimento não ficou restrito a poucos segmentos , disseminando-se para todos os setores, inclusive para a construção.",
+                "Para Feijó, o resultado de outubro consolida uma tendência já observada. Segundo ela, desde 2025 os analistas do Caged avaliavam que o mercado vivia um ritmo de acomodação: não gerava muitos postos, mas também não registrava destruição líquida de vagas, o que ocorreria em uma recessão.",
+                "\"Aquela acomodação do mercado de trabalho passa a ser vista não como uma acomodação, mas como uma desaceleração mais forte\", afirma.",
+                "A lógica é: ao perceber um mercado de trabalho em desaquacimento, as pessoas pedem menos demissão. Com isso os salários tendem a não se mexer muito para cima.",
+                "Feijó cita como fatores a manutenção dos juros em patamar elevado —com a Selic atualmente em 13,75% ao ano—, a inadimplência, as recuperações judiciais e as mudanças no próprio mercado de trabalho, como o avanço do comércio online."
               ],
-              "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/desaceleracao-do-emprego-se-espalha-e-poe-freio-em-pedidos-de-demissao.shtml"
+              "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/desaceleracao-do-emprego-se-espalha-e-poe-freio-em-pedidos-de-demissao.shtml",
+              "origem_texto": "extraido_web"
             },
             {
               "fonte": "Folha de S.Paulo (Painel S.A.)",
@@ -249537,12 +249645,22 @@
               "nome": "Folha de S.Paulo (Painel S.A.)",
               "pais": "Brasil",
               "perfil": "coluna de negócios, centro",
-              "acesso": "Texto completo aberto.",
+              "acesso": "Texto completo extraído da página aberta.",
               "enfoque": "Caso corporativo da Pague Menos ampliando a jornada 5x2 sem contratações extras.",
               "texto_integral": [
-                "A coluna Painel S.A. informou que a Pague Menos utilizou tecnologia para adotar a escala 5x2 e ampliou o modelo com uma 'superfolga' de três dias seguidos de descanso."
+                "Editado por Stéfanie Rigamonti, espaço cobre os bastidores da economia e de negócios. Com Luana Franzão.",
+                "Você tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.",
+                "Assinantes podem liberar 7 acessos por dia para conteúdos da Folha.",
+                "Receba no seu email as informações exclusivas da coluna Painel S.A.",
+                "Após usar tecnologia para implementar a jornada 5x2 sem necessidade de contratações extraordinárias , a Pague Menos ampliou a medida ao adotar o que chama de superfolga, que são três dias consecutivos de descanso —sempre aos sábados, domingos e segundas-feiras— a cada seis semanas. Além disso, a empresa implementou a short friday , horário mais curto às sextas-feiras, na sede da companhia em Fortaleza (CE).",
+                "Em entrevista ao Painel S.A., o CEO da rede de farmácias, Jonas Marques , elogiou os efeitos do fim da escala 6x1 na qualidade de vida dos funcionários e na empresa. Segundo o executivo, a medida tem potencial de reduzir ainda mais o turnover (rotatividade no quadro de funcionários) da companhia e o absenteísmo, frequência de ausências no trabalho —problemas que afetam o varejo como um todo.",
+                "Marques também falou sobre o mercado de canetas emagrecedoras e as expectativas para o próximo ano em meio a um cenário macroeconômico desafiador, de juros elevados.",
+                "Quais as perspectivas da Pague Menos para 2027 com a manutenção dos juros em patamar elevado? É um cenário mais desafiador, porque contávamos com a redução na taxa. Mas, mesmo com essa estabilidade, temos que continuar honrando com o compromisso que temos de reduzir nossa alavancagem. Quando eu cheguei na empresa, há três anos, a relação dívida líquida/Ebitda [lucro operacional] era 3,9 vezes. Neste ano estamos fechando em pouco abaixo de 1,8. Agora estamos revendo o nosso modelo. Não damos guidance [previsão], mas estamos fechando o orçamento e entendendo o balanço para abertura de lojas. Porque parar de abrir loja não dá, isso não está no nosso dicionário.",
+                "A rede deve reduzir o ritmo de novas unidades em relação ao previsto inicialmente? Estamos analisando se, em uma perspectiva de manutenção de juros, vamos manter o cenário anterior ou reduzir um pouco o número de lojas [abertas].",
+                "A nova escala 5x2 adiciona mais desafios para o próximo ano? Nós implementamos a 5x2 com maestria, porque usamos tecnologia para fazer a escala e rever algumas coisas. Por exemplo, tem loja que está aberta até 23h, mas que se fechasse às 22h não haveria tanto impacto para o consumidor, embora tenha impacto em custo para a empresa. Usando a inteligência artificial , garantimos a implementação da 5x2 mantendo o salário original e ainda criamos a superfolga."
               ],
-              "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/sou-o-primeiro-a-ir-embora-diz-ceo-da-pague-menos-apos-ampliar-escala-5x2.shtml"
+              "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/sou-o-primeiro-a-ir-embora-diz-ceo-da-pague-menos-apos-ampliar-escala-5x2.shtml",
+              "origem_texto": "extraido_web"
             },
             {
               "fonte": "JOTA",
@@ -249556,7 +249674,8 @@
                 "O JOTA apurou que o MTE vai avaliar com eSocial e FGTS Digital, até abril, a automatização dos registros do Crédito do Trabalhador.",
                 "O relatório admite que falhas de integração podem dificultar a prevenção de cobranças indevidas."
               ],
-              "url": "https://www.jota.info/trabalho/mte-deve-articular-viabilidade-de-automatizar-registros-do-consignado-clt-ate-abril"
+              "url": "https://www.jota.info/trabalho/mte-deve-articular-viabilidade-de-automatizar-registros-do-consignado-clt-ate-abril",
+              "origem_texto": "sintese"
             }
           ],
           "curadoria_modelo": "antigravity-neon"
@@ -249596,7 +249715,8 @@
               "texto_integral": [
                 "O Nexo Jornal sistematizou o avanço do planejamento militar norte-americano no Caribe revelado por fontes do New York Times e as reações internacionais à escalada retórica da Casa Branca."
               ],
-              "url": "https://www.nexojornal.com.br/expresso/2026/12/24/trump-eua-pressao-militar-invasao-cuba"
+              "url": "https://www.nexojornal.com.br/expresso/2026/12/24/trump-eua-pressao-militar-invasao-cuba",
+              "origem_texto": "sintese"
             },
             {
               "fonte": "Poder360",
@@ -249604,12 +249724,22 @@
               "nome": "Poder360",
               "pais": "Brasil",
               "perfil": "portal digital de política, centro",
-              "acesso": "Texto completo aberto.",
+              "acesso": "Texto completo extraído da página aberta.",
               "enfoque": "Relatos de moradores de Guantánamo sobre tropas, foguetes camuflados e sirenes.",
               "texto_integral": [
-                "O Poder360 repercutiu apuração do Wall Street Journal com relatos em Guantánamo de lançadores camuflados, caminhões militares, sirenes matinais e simulações escolares."
+                "Segundo o jornal norte-americano, moradores de Guantánamo relatam sirenes e simulações em escolas na cidade",
+                "Moradores de Guantánamo relataram ao jornal norte-americano The Wall Street Journal que as forças armadas de Cuba instalaram lançadores de foguetes camuflados na cidade.",
+                "Há ainda relatos de caminhões transportando soldados armados pelas ruas, sirenes de ataque aéreo soando pelas manhãs e escolas realizando simulações diante da possibilidade de uma intervenção militar dos Estados Unidos.",
+                "O presidente dos EUA, Donald Trump (Partido Republicano), afirmou na última 5ª feira (24.dez) que decidiria nas próximas semanas se ordenaria uma ofensiva contra a ilha. Enquanto isso, fuzileiros navais norte-americanos realizam exercícios de treinamento marítimo e anfíbio no Caribe, perto da base naval norte-americana na Baía de Guantánamo.",
+                "Já o presidente cubano, Miguel Díaz-Canel (Partido Comunista de Cuba), afirmou em 19 de dezembro que qualquer invasor encontraria um “inferno na Terra” .",
+                "Segundo o WSJ , o Exército cubano informou à Assembleia Nacional que os EUA intensificaram o monitoramento da infraestrutura de defesa da ilha. Segundo os militares, a atividade inclui o uso de drones para identificar posições de armas e acompanhar o tráfego marítimo. Em resposta, mobilizaram atiradores de elite, lançadores de foguetes e outros especialistas para todos os municípios do país.",
+                "Moradores de Havana também relataram ao jornal um aumento dos movimentos militares na cidade. Afirmaram que a vigilância por parte dos serviços de segurança interna de Cuba parece ter se intensificado nos últimos dias.",
+                "Washington intensificou a pressão sobre Havana em janeiro, depois que forças dos EUA capturaram o então presidente venezuelano Nicolás Maduro (Partido Socialista Unido da Venezuela). Os EUA passaram a restringir o fornecimento de petróleo à ilha, que dependia das remessas da Venezuela. Em maio, Trump autorizou novas sanções contra pessoas e empresas que atuem em setores como energia e mineração.",
+                "A ONU relatou que a escassez de combustível, agravada pelas sanções, prejudica o abastecimento de água, a distribuição de alimentos e o atendimento médico. O governo cubano também relata apagões prolongados e falta de medicamentos.",
+                "Os militares norte-americanos realizaram exercícios no Caribe , perto de Cuba, segundo o Comando Sul dos EUA. A Associated Press informou que Washington planejava enviar mais militares à base naval de Guantánamo para treinamentos. O New York Times relatou que autoridades americanas avaliavam opções para uma eventual operação contra a ilha."
               ],
-              "url": "https://www.poder360.com.br/poder-internacional/cuba-prepara-tropas-diante-de-possivel-invasao-dos-eua-diz-wsj/"
+              "url": "https://www.poder360.com.br/poder-internacional/cuba-prepara-tropas-diante-de-possivel-invasao-dos-eua-diz-wsj/",
+              "origem_texto": "extraido_web"
             },
             {
               "fonte": "Brasil de Fato",
@@ -249617,12 +249747,22 @@
               "nome": "Brasil de Fato",
               "pais": "Brasil",
               "perfil": "portal independente, esquerda",
-              "acesso": "Texto completo aberto.",
+              "acesso": "Texto completo extraído da página aberta.",
               "enfoque": "Posicionamento de Pequim exigindo fim do bloqueio após sanções a projeto solar sino-cubano.",
               "texto_integral": [
-                "O Brasil de Fato registrou que a China prometeu apoio firme a Cuba após sanções dos EUA contra uma joint venture de energia solar, reforçando a estratégia de solidariedade Sul-Sul."
+                "O Notícias da China é um boletim semanal que oferece análises de desenvolvimentos importantes na China e sobre a China, a partir de uma perspectiva do Sul Global. Produzido por uma equipe editorial internacional, a publicação visa apoiar os leitores a compreender a China além das narrativas dominantes da mídia ocidental.",
+                "O Notícias da China é publicado aos sábados, em inglês e português, conjuntamente pelo Tricontinental: Instituto de Pesquisa Social, pelo Fórum Acadêmico do Sul Global (GSAF) e pelo Brasil de Fato (BdF).",
+                "Para consultas, comentários ou sugestões, entre em contato pelo [email protected]",
+                "Nesta edição, a China reafirma a autonomia tecnológica e a solidariedade Sul-Sul diante da pressão dos EUA, com contramedidas à lei dos chips, apoio firme a Cuba, o avanço da primeira lei nacional de IA e o primeiro ano do Porto de Livre Comércio de Hainan.",
+                "Em 21 de dezembro, o porta-voz do Ministério das Relações Exteriores, Guo Jiakun, pediu que Washington deixasse de politizar e instrumentalizar o comércio, acusando os Estados Unidos de abusar dos controles de exportação e de estender excessivamente o conceito de segurança nacional. No dia seguinte, o Ministério do Comércio da China advertiu sobre contramedidas resolutas caso os EUA seguissem adiante. A Lei de Modernização dos Controles de Exportação, aprovada por ambas as câmaras em 20 e 21 de dezembro, sem nenhum voto contrário, endureceria os controles sobre a exportação de chips avançados para a China, exigiria salvaguardas de rastreamento de remessas e pressionaria os aliados dos EUA a alinhar as restrições a equipamentos de fabricação de chips. Em 24 de dezembro, Guo reiterou a oposição de Pequim. Trump afirmou que pretende assinar o projeto de lei.",
+                "Em 18 de dezembro, os Estados Unidos impuseram sanções a 11 entidades e cinco pessoas ligadas a Cuba, incluindo a SUMAI S.A., uma joint venture cubano-chinesa que fornece painéis solares à ilha. Em 21 de dezembro, o porta-voz do Ministério das Relações Exteriores, Guo Jiakun, afirmou que a China se opõe firmemente a ações que violem os propósitos e princípios da Carta da ONU ou que infrinjam a soberania de outros países. Ele pediu que Washington encerrasse suas ameaças de uso da força, as sanções unilaterais e o bloqueio contra Cuba, condenou o abuso da jurisdição extraterritorial para minar a cooperação China-Cuba e prometeu tomar todas as medidas necessárias para proteger os interesses legítimos das empresas chinesas.",
+                "A 26ª sessão do Comitê Permanente da 14ª Assembleia Popular Nacional será realizada de 28 a 31 de dezembro e deliberará o projeto de lei de IA. A abordagem de Pequim até agora tem sido direcionada: medidas provisórias de 2023 para serviços generativos e regras de rotulagem de 2025 para conteúdo gerado por IA. Projetos de lei sobre ativos estatais, processo penal e finanças compartilham a mesma pauta de 13 projetos. O projeto ainda não publicado passará por outras leituras e, como um estatuto, equilibraria o desenvolvimento com o controle de riscos, que é uma questão para o Sul Global.",
+                "Oito departamentos liderados pela Comissão Nacional de Desenvolvimento e Reforma emitiram um plano de implementação para aprimorar o mecanismo de longo prazo de participação privada em grandes projetos nacionais. O plano substitui as condições preferenciais por tratamento igualitário, concorrência justa, proteção igual e desenvolvimento comum, e proíbe barreiras ilegais em licitações, licenciamento e financiamento. Empresas privadas poderão iniciar projetos de IA, circuitos integrados, inteligência corporificada e biofabricação. Os acordos de investimento devem definir termos de dividendos e obrigações de desempenho, com incentivo à assentos minoritários nos conselhos e proibição de limites ilegais à saída.",
+                "Comissão Nacional de Desenvolvimento e Reforma, 22 de dezembro de 2026",
+                "De janeiro a novembro, os embarques ao exterior alcançaram US$ 65,999 bilhões (R$ 372,9 bilhões), alta de 22,8% ano a ano em termos de dólares. Apenas o mês de novembro acrescentou US$ 6,444 bilhões (R$ 36,4 bilhões), alta de 23,2%, elevando o total de 11 meses acima do acumulado de todo o ano passado, informou a Associação Chinesa de Máquinas de Construção. O investimento em desenvolvimento imobiliário caiu 22,1% no mesmo período e o investimento privado, 12,1%, informou o Departamento Nacional de Estatísticas da China. A demanda externa agora sustenta o setor, com o crescimento espalhado pelo Sudeste Asiático, pela África e pela América Latina."
               ],
-              "url": "https://www.brasildefato.com.br/colunista/noticias-da-china/2026/12/26/pequim-promete-apoio-firme-a-havana-e-exige-que-os-eua-ponham-fim-ao-bloqueio-e-as-ameacas-militares-apos-sancoes-a-empresa-sino-cubana-de-energia-solar/"
+              "url": "https://www.brasildefato.com.br/colunista/noticias-da-china/2026/12/26/pequim-promete-apoio-firme-a-havana-e-exige-que-os-eua-ponham-fim-ao-bloqueio-e-as-ameacas-militares-apos-sancoes-a-empresa-sino-cubana-de-energia-solar/",
+              "origem_texto": "extraido_web"
             }
           ],
           "curadoria_modelo": "antigravity-neon"
@@ -249656,13 +249796,19 @@
               "nome": "Brasil de Fato",
               "pais": "Brasil",
               "perfil": "portal independente, esquerda",
-              "acesso": "Texto completo aberto.",
+              "acesso": "Texto completo extraído da página aberta.",
               "enfoque": "Divulgação dos percentuais gerais e do recorte por voto presidencial no Datafolha.",
               "texto_integral": [
-                "O Brasil de Fato publicou os resultados do Datafolha de sexta-feira (25), apontando 32% de avaliação ruim/péssima, 20% ótima/boa e 46% de expectativa de melhora na próxima legislatura.",
-                "A nota ressalta que entre eleitores de Lula a aprovação do Congresso é de 28% contra 25% de reprovação."
+                "O desempenho do Congresso Nacional, composto por deputados federais e senadores , é considerado ruim ou péssimo por 32% dos brasileiros, segundo pesquisa Datafolha divulgada nesta sexta-feira (25). Para outros 20%, a avaliação é positiva e 43% consideram a atuação regular.",
+                "Dentre os entrevistados que declararam ter votado em Luiz Inácio Lula da Silva (PT) nas eleições deste ano, 28% consideraram o trabalho da Câmara e do Senado bom ou ótimo, e 25%, ruim ou péssimo.",
+                "Já os que votaram no senador Flávio Bolsonaro (PL), que está foragido nos Estados Unidos, 12% avaliaram o desempenho dos parlamentares como bom ou ótimo, enquanto 37% disseram que o desempenho foi ruim ou péssimo.",
+                "Os dados apresentam uma piora da imagem dos parlamentares em relação à registrada ao final da legislatura anterior, em dezembro de 2022. Naquele momento, 26% consideram a atuação de deputados federais e senadores como ruim ou péssima. Ótimo/bom manteve o mesmo patamar de 20%. A avaliação regular era de 48%.",
+                "Em 2018, no fim do governo Michel Temer (MDB) e depois do impeachment de Dilma Rousseff (PT), a avaliação negativa do Congresso alcançou 48%, maior patamar da série histórica no encerramento de legislaturas.",
+                "No entanto, há uma expectativa de que a próxima composição da Câmara e do Senado tenha desempenho melhor. Essa é a avaliação de 46% dos entrevistados pelo Datafolha. A posse dos eleitos nas eleições de outubro de 2026 está marcada para fevereiro de 2027.",
+                "O Datafolha entrevistou 2.002 pessoas de 16 anos ou mais nos dias 16 e 17 de dezembro, em 117 cidades do país. A margem de erro máxima para o total da amostra é de dois pontos percentuais, para mais ou para menos, dentro do nível de confiança de 95%."
               ],
-              "url": "https://www.brasildefato.com.br/2026/12/25/datafolha-32-dos-brasileiros-tem-avaliacao-negativa-do-congresso-46-esperam-que-proxima-legislatura-seja-melhor/"
+              "url": "https://www.brasildefato.com.br/2026/12/25/datafolha-32-dos-brasileiros-tem-avaliacao-negativa-do-congresso-46-esperam-que-proxima-legislatura-seja-melhor/",
+              "origem_texto": "extraido_web"
             }
           ],
           "curadoria_modelo": "antigravity-neon"
@@ -249696,13 +249842,22 @@
               "nome": "g1",
               "pais": "Brasil",
               "perfil": "portal de notícias do Grupo Globo, centro",
-              "acesso": "Texto completo aberto.",
+              "acesso": "Texto completo extraído da página aberta.",
               "enfoque": "Cobertura da contestação judicial nos EUA e do valor global do acordo da Bayer.",
               "texto_integral": [
-                "O g1 noticiou que dezenas de pacientes com câncer recorreram contra o acordo de US$ 7,25 bilhões da Bayer nos EUA para encerrar milhares de processos envolvendo o herbicida Roundup.",
-                "A matéria enquadra a disputa dentro dos impactos potenciais sobre o setor de agronegócios."
+                "Herbicida Roundup a venda em Encinitas, Califórnia, EUA — Foto: Reuters / Mike Blake",
+                "Dezenas de pacientes com câncer recorreram à Justiça dos Estados Unidos contra um acordo de US$ 7,25 bilhões da Bayer para encerrar milhares de processos relacionados ao uso do Roundup, herbicida à base de glifosato, o agrotóxico mais usado no mundo.",
+                "Os pacientes afirmam que desenvolveram câncer após serem expostos ao produto. A empresa alemã, por sua vez, sustenta que tanto o herbicida quanto seu princípio ativo, o glifosato, são seguros e não causam a doença.",
+                "O acordo foi aprovado por um juiz do estado do Missouri em 20 de novembro, informou a agência de notícias Reuters. Os recursos, porém, podem derrubar a decisão e obrigar a Bayer a voltar aos tribunais para defender a segurança do produto.",
+                "Dois grupos de pessoas que processaram a empresa apresentaram recursos ao Tribunal de Apelações do Missouri na terça-feira (22).",
+                "Um deles, formado por cerca de 50 pessoas, questiona pontos centrais do acordo, entre eles a decisão do juiz de permitir que processos de todo o país sejam resolvidos por meio de uma única ação coletiva.",
+                "Caso o recurso seja aceito, todo o acordo poderá ser derrubado.",
+                "O outro grupo contesta especificamente os US$ 600 milhões em honorários destinados aos advogados dos autores das ações que negociaram o acordo com a Bayer. Outros pacientes ainda estão dentro do prazo para recorrer.",
+                "Um porta-voz da Bayer afirmou que a empresa confia que a decisão judicial foi “cuidadosamente considerada e bem fundamentada” e que trabalhará com os advogados que negociaram o acordo para defendê-lo.",
+                "A Bayer passou a ser dona do Roundup em 2018, quando comprou a Monsanto por US$ 63 bilhões."
               ],
-              "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/pacientes-com-cancer-nos-eua-contestam-acordo-bilionario-da-bayer-para-encerrar-processos-contra-agrotoxico-glifosato.ghtml"
+              "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/pacientes-com-cancer-nos-eua-contestam-acordo-bilionario-da-bayer-para-encerrar-processos-contra-agrotoxico-glifosato.ghtml",
+              "origem_texto": "extraido_web"
             }
           ],
           "curadoria_modelo": "antigravity-neon"
@@ -249736,12 +249891,21 @@
               "nome": "Poder360",
               "pais": "Brasil",
               "perfil": "portal digital de política, centro",
-              "acesso": "Texto completo aberto.",
+              "acesso": "Texto completo extraído da página aberta.",
               "enfoque": "Números do plano de evacuação em Alberdi e déficit de vagas nos abrigos.",
               "texto_integral": [
-                "O Poder360 detalhou que o rio Paraguai chegou a 10,19 metros em Alberdi e que os três abrigos disponíveis comportam 1.320 das 2.000 famílias previstas no plano militar de retirada."
+                "Retirada de 2.000 famílias de Alberdi foi planejada, mas os 3 locais de acolhimento informados têm capacidade para 1.320",
+                "A cheia do rio Paraguai ameaça a cidade de Alberdi, no sul do Paraguai. Um plano de evacuação elaborado pelas autoridades militares estabelece a retirada de 2.000 famílias, mas os 3 abrigos indicados no documento têm capacidade para receber apenas 1.320. Com isso, 680 famílias ficam sem local de acolhimento definido. As informações foram publicadas pelo jornal paraguaio ABC Color .",
+                "O rio atingiu 10,19 metros, em nível de alerta amarelo. Diante da elevação da água e da previsão de mais chuvas, o Centro de Operações de Emergência pediu que os moradores deixem a cidade preventivamente.",
+                "A operação terá 200 militares, 40 veículos, 20 embarcações e 60 ônibus cedidos pela iniciativa privada. O transporte fluvial também contará com o navio de guerra Paraguay. A 1ª etapa da retirada será voluntária.",
+                "Os moradores poderão ser encaminhados a Villeta e Guarambaré, no Paraguai, ou a Formosa, na Argentina. A recepção de paraguaios na província argentina foi acertada com o governador Gildo Insfrán .",
+                "Os 3 locais de acolhimento indicados ficam a cerca de 110 km de Alberdi. O Clube 12 de Octubre tem capacidade para 440 famílias, a Escola Avay para 240 e a Casa de Retiro El Arca para 640.",
+                "A operação também terá apoio de órgãos públicos. A Secretaria de Emergência Nacional fornecerá barracas, a empresa estatal de saneamento Essap disponibilizará água potável e caminhões-pipa e o Ministério da Saúde enviará ambulâncias e equipes médicas. A polícia ficará responsável pela segurança das áreas evacuadas.",
+                "O plano tem outras 2 etapas para o caso de agravamento da situação. A 2ª ampliará o transporte e as vagas de acolhimento, com prioridade para pessoas vulneráveis. A 3ª propõe resgates de moradores que continuarem em áreas de risco, com participação do Ministério Público, se necessário.",
+                "O prefeito de Alberdi, Nicolás Sotelo, pediu que os moradores não adiem a saída. Parte das famílias resiste a deixar suas casas. As autoridades temem que a água ultrapasse o muro de contenção construído depois de uma grande inundação em 1983."
               ],
-              "url": "https://www.poder360.com.br/poder-internacional/rio-sobe-e-ameaca-cidade-no-paraguai-680-familias-ficam-sem-abrigo/"
+              "url": "https://www.poder360.com.br/poder-internacional/rio-sobe-e-ameaca-cidade-no-paraguai-680-familias-ficam-sem-abrigo/",
+              "origem_texto": "extraido_web"
             },
             {
               "fonte": "CartaCapital",
@@ -249749,12 +249913,22 @@
               "nome": "CartaCapital",
               "pais": "Brasil",
               "perfil": "revista semanal, centro-esquerda",
-              "acesso": "Texto completo aberto.",
+              "acesso": "Texto completo extraído da página aberta.",
               "enfoque": "Detalhes da missão humanitária brasileira autorizada por Lula a pedido de Pedro Alliana.",
               "texto_integral": [
-                "A CartaCapital informou que a missão determinada por Lula mobiliza 38 bombeiros (17 do PR e 20 do RS), além de botes, drones, veículos e cães de busca."
+                "A missão mobiliza 38 bombeiros militares, além de veículos, botes, drones, equipamentos e cães de busca",
+                "Em atendimento a pedido formal do governo paraguaio, o presidente Lula (PT) determinou, nesta sexta-feira 25, o envio de missão de assistência humanitária ao Paraguai. Pedro Alliana , presidente do Paraguai, declarou estado de catástrofe climática nacional no último dia 23 por conta das enchentes que atingiram o País em decorrência do El Niño.",
+                "A missão mobiliza 38 bombeiros militares estaduais — 17 do Paraná, 20 do Rio Grande do Sul e uma oficial da Paraíba —, além de veículos, botes, drones, equipamentos e cães de busca.",
+                "O Ministério das Relações Exteriores (MRE) coordena a resposta humanitária em articulação com as autoridades paraguaias, por meio da Agência Brasileira de Cooperação, da Embaixada do Brasil em Assunção e da rede consular brasileira naquele País.",
+                "Comandada em campo pelo Ministério da Integração e do Desenvolvimento Regional (MIDR), com assessoria do Ministério da Justiça e Segurança Pública (MJSP), a equipe especializada em resposta a inundações já está em deslocamento.",
+                "O Ministério da Ciência, Tecnologia e Inovação (MCTI) presta apoio em serviços hidrometeorológicos e, em conjunto com o MIDR, produz imagens e mapas das áreas afetadas com base em dados de satélites, conforme solicitação paraguaia.",
+                "Muita gente esqueceu o que escreveu, disse ou defendeu. Nós não. O compromisso de CartaCapital com os princípios do bom jornalismo permanece o mesmo.",
+                "O combate à desigualdade nos importa. A denúncia das injustiças importa. Importa uma democracia digna do nome. Importa o apego à verdade factual e a honestidade.",
+                "Estamos aqui, há mais de 30 anos, porque nos importamos. Como nossos fiéis leitores, CartaCapital segue atenta.",
+                "Se o bom jornalismo também importa para você, nos ajude a seguir lutando. Assine a edição semanal de CartaCapital ou contribua com o quanto puder."
               ],
-              "url": "https://www.cartacapital.com.br/politica/brasil-envia-ajuda-humanitaria-ao-paraguai-apos-enchentes/"
+              "url": "https://www.cartacapital.com.br/politica/brasil-envia-ajuda-humanitaria-ao-paraguai-apos-enchentes/",
+              "origem_texto": "extraido_web"
             }
           ],
           "curadoria_modelo": "antigravity-neon"
@@ -249788,12 +249962,22 @@
               "nome": "BBC News Brasil",
               "pais": "Brasil",
               "perfil": "emissora pública internacional em português, centro",
-              "acesso": "Texto completo aberto.",
+              "acesso": "Texto completo extraído da página aberta.",
               "enfoque": "Destaque à advertência de Pequim e à confirmação da sanção presidencial por Trump.",
               "texto_integral": [
-                "A BBC News Brasil relatou a reação oficial da China contra o novo marco de licenciamento de chips aprovado nos EUA e a declaração de Trump confirmando que sancionará a lei."
+                "A China alertou que os novos controles dos Estados Unidos sobre a exportação de chips levarão a \"enormes perturbações e caos nas cadeias internacionais de suprimentos\" caso se tornem lei.",
+                "Na noite de quinta-feira, o presidente Trump afirmou: \"Vou assiná-la\", depois que o Congresso aprovou a lei no início da semana.",
+                "Isso significa que as exportações de chips enfrentarão condições de licenciamento mais rígidas, exigências de rastreamento de sua localização e mais controles sobre equipamentos de fabricação de chips.",
+                "A tecnologia mais avançada é crucial para a corrida da inteligência artificial (IA), e o escrutínio sobre ela aumentou por causa do escândalo da Nvidia .",
+                "Em uma declaração excepcionalmente forte e direta em seu site, o Ministério do Comércio chinês disse que a legislação \"interfere gravemente na soberania de outros países\" e \"prejudica severamente a ordem econômica e comercial internacional\".",
+                "O ministério acrescentou que \"a China certamente tomará contramedidas firmes\" para proteger seus próprios interesses.",
+                "\"Se a legislação dos EUA for implementada, inevitavelmente provocará enormes perturbações e caos nas cadeias internacionais de suprimentos, e os EUA devem assumir total responsabilidade por isso\", afirmou o comunicado.",
+                "Trump reconheceu o impacto potencialmente grave na economia global na quarta-feira, quando disse ao Wall Street Journal que as novas leis \"provavelmente causariam uma guerra comercial em grande escala, e coisa pior\".",
+                "Veja notícias do Brasil e do mundo no BBC World Service",
+                "A força da linguagem usada no comunicado chinês põe em dúvida a prorrogação da trégua na guerra comercial que as duas maiores economias do mundo anunciaram no início desta semana."
               ],
-              "url": "https://www.bbc.com/portuguese/articles/c6n0081ekplpo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.com/portuguese/articles/c6n0081ekplpo?at_medium=RSS&at_campaign=rss",
+              "origem_texto": "extraido_web"
             }
           ],
           "curadoria_modelo": "antigravity-neon"
@@ -249833,7 +250017,8 @@
               "texto_integral": [
                 "O New York Times destacou que os ataques russos sobre Kiev ocorreram logo após o encerramento da trégua de Natal negociada pelo governo Trump — a primeira de três planejadas para a temporada de festas."
               ],
-              "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+              "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "BBC World News",
@@ -249847,7 +250032,8 @@
                 "A BBC World News reportou que mísseis balísticos atingiram Kiev minutos após o fim da trégua de 48 horas, matando ao menos uma pessoa e cortando o fornecimento de água em grande parte da cidade.",
                 "A emissora registrou outra morte em Sloviansk e ataques em Zaporizhzhia e Odessa."
               ],
-              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "Financial Times",
@@ -249860,7 +250046,8 @@
               "texto_integral": [
                 "O Financial Times enfatizou que a retomada de mísseis deixou ao menos um morto e 13 feridos em Kiev, além de bairros inteiros sem energia e água."
               ],
-              "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e"
+              "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "Le Monde",
@@ -249873,7 +250060,8 @@
               "texto_integral": [
                 "Em sua cobertura ao vivo, o Le Monde atualizou o saldo da ofensiva em Kiev para um morto e 13 feridos e destacou o alerta do prefeito Vitali Klitschko sobre danos à rede urbana."
               ],
-              "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-aerienne-russe-sur-kiev-s-alourdit-a-un-mort-et-13-blesses_6823647_3210.html"
+              "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-aerienne-russe-sur-kiev-s-alourdit-a-un-mort-et-13-blesses_6823647_3210.html",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "El País",
@@ -249886,7 +250074,8 @@
               "texto_integral": [
                 "O El País contabilizou ao menos duas mortes somando os ataques em Kiev e Zaporizhzhia, frisando que Rússia e Ucrânia já denunciavam violações durante a trégua natalina."
               ],
-              "url": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html"
+              "url": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "Clarín",
@@ -249899,7 +250088,8 @@
               "texto_integral": [
                 "O Clarín relatou que as primeiras explosões ocorreram às 0h05 e mencionou impacto sobre um prédio residencial de cinco andares em Kiev."
               ],
-              "url": "https://www.clarin.com/mundo/rusia-lanzo-ataque-misiles-kiev-tregua-navidad_0_f9c4WQ6lCL.html"
+              "url": "https://www.clarin.com/mundo/rusia-lanzo-ataque-misiles-kiev-tregua-navidad_0_f9c4WQ6lCL.html",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "France 24",
@@ -249912,7 +250102,8 @@
               "texto_integral": [
                 "A France 24 informou que os ataques balísticos atingiram Kiev logo após o fim do cessar-fogo de 48 horas, com ao menos um morto e 13 feridos."
               ],
-              "url": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends"
+              "url": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
+              "origem_texto": "sintese_traduzida"
             }
           ],
           "curadoria_modelo": "antigravity-neon",
@@ -249954,7 +250145,8 @@
                 "O Sydney Morning Herald citou o presidente Alexander Stubb classificando a interceptação como a primeira do gênero na região nórdico-báltica durante a guerra.",
                 "Stubb ponderou não haver razão até aqui para considerar o ato como deliberadamente dirigido contra a Finlândia."
               ],
-              "url": "https://www.smh.com.au/world/europe/downed-object-was-likely-russian-cruise-missile-finnish-president-says-20261226-p61osq.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+              "url": "https://www.smh.com.au/world/europe/downed-object-was-likely-russian-cruise-missile-finnish-president-says-20261226-p61osq.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "Público Portugal",
@@ -249967,7 +250159,8 @@
               "texto_integral": [
                 "O Público informou que um avião de transporte russo AN-124 terá violado o espaço aéreo finlandês na sexta-feira ao largo de Porvoo."
               ],
-              "url": "https://www.publico.pt/2026/12/26/mundo/noticia/missil-aviao-militar-russo-tera-violado-espaco-aereo-finlandia-2199485"
+              "url": "https://www.publico.pt/2026/12/26/mundo/noticia/missil-aviao-militar-russo-tera-violado-espaco-aereo-finlandia-2199485",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "Clarín",
@@ -249980,7 +250173,8 @@
               "texto_integral": [
                 "O Clarín destacou que o míssil abatido na quarta-feira era um Kh-101 com explosivos e reproduziu a denúncia de nova incursão feita por Antti Häkkänen."
               ],
-              "url": "https://www.clarin.com/mundo/finlandia-denuncio-incursion-aerea-rusia-48-horas-despues-derribar-misil-explosivos_0_D1AyvPcZbi.html"
+              "url": "https://www.clarin.com/mundo/finlandia-denuncio-incursion-aerea-rusia-48-horas-despues-derribar-misil-explosivos_0_D1AyvPcZbi.html",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "The Globe and Mail",
@@ -249993,7 +250187,8 @@
               "texto_integral": [
                 "O Globe and Mail visitou Malbork, a 100 km de Kaliningrado, descrevendo o plano bilionário da Polônia para construir abrigos antibombardeio e obstáculos antitanque."
               ],
-              "url": "https://www.theglobeandmail.com/world/article-poland-builds-up-border-defences-russia-war/"
+              "url": "https://www.theglobeandmail.com/world/article-poland-builds-up-border-defences-russia-war/",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "El País",
@@ -250006,7 +250201,8 @@
               "texto_integral": [
                 "O El País revelou que a Romênia e países aliados realizaram 119 missões em 2026, quase cinco vezes mais que em 2025, incluindo ataques a embarcações comerciais perto do Danúbio."
               ],
-              "url": "https://elpais.com/internacional/2026-12-26/rumania-a-la-caza-de-los-drones-rusos-en-sus-aguas-y-en-su-cielo.html"
+              "url": "https://elpais.com/internacional/2026-12-26/rumania-a-la-caza-de-los-drones-rusos-en-sus-aguas-y-en-su-cielo.html",
+              "origem_texto": "sintese_traduzida"
             }
           ],
           "curadoria_modelo": "antigravity-neon",
@@ -250047,7 +250243,8 @@
               "texto_integral": [
                 "O El País informou que o vídeo gravado em 24 de dezembro do cruzeiro MS Volendam foi verificado pela Reuters e situa a embarcação americana a 12 km de Playa Covarrubias."
               ],
-              "url": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html"
+              "url": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "France 24",
@@ -250060,7 +250257,8 @@
               "texto_integral": [
                 "A France 24 nomeou o navio da Marinha americana como Hershel 'Woody' Williams e destacou que o governo Trump ainda não delineou como governaria Cuba em caso de ação militar."
               ],
-              "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast"
+              "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "Sydney Morning Herald",
@@ -250073,7 +250271,8 @@
               "texto_integral": [
                 "O Sydney Morning Herald detalhou exercícios em estilo de incursão de centenas de Marines e forças especiais próximos a Cuba, em paralelo ao bloqueio petrolífero."
               ],
-              "url": "https://www.smh.com.au/world/north-america/how-trump-could-topple-the-cuban-regime-20261226-p61ot2.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+              "url": "https://www.smh.com.au/world/north-america/how-trump-could-topple-the-cuban-regime-20261226-p61ot2.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "Al Jazeera",
@@ -250086,7 +250285,8 @@
               "texto_integral": [
                 "A Al Jazeera apontou que Washington avalia opções para derrubar o Partido Comunista cubano e destacou a preocupação crescente na ilha."
               ],
-              "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "Los Angeles Times",
@@ -250099,7 +250299,8 @@
               "texto_integral": [
                 "O Los Angeles Times entrevistou Heidy Sánchez em San José de las Lajas, mostrando o cotidiano de apagões, inflação e apreensão militar entre deportados."
               ],
-              "url": "https://www.latimes.com/world-nation/story/2026-12-26/deported-from-florida-to-cuba-mother-wonders-if-u-s-will-invade"
+              "url": "https://www.latimes.com/world-nation/story/2026-12-26/deported-from-florida-to-cuba-mother-wonders-if-u-s-will-invade",
+              "origem_texto": "sintese_traduzida"
             }
           ],
           "curadoria_modelo": "antigravity-neon",
@@ -250139,7 +250340,8 @@
               "texto_integral": [
                 "O Le Monde noticiou que duas pessoas morreram em bombardeios de artilharia israelense e duas em ataque aéreo neste sábado em Gaza, citando a Defesa Civil local."
               ],
-              "url": "https://www.lemonde.fr/international/article/2026/12/26/a-gaza-des-bombardements-israeliens-tuent-quatre-palestiniens-selon-la-defense-civile_6825499_3210.html"
+              "url": "https://www.lemonde.fr/international/article/2026/12/26/a-gaza-des-bombardements-israeliens-tuent-quatre-palestiniens-selon-la-defense-civile_6825499_3210.html",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "Al Jazeera",
@@ -250152,7 +250354,8 @@
               "texto_integral": [
                 "A Al Jazeera informou que fontes médicas registraram dois mortos em Beit Lahiya e uma menina ferida, elevando para mais de 1.830 os mortos em ataques desde o cessar-fogo do ano anterior."
               ],
-              "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "The New York Times",
@@ -250165,7 +250368,8 @@
               "texto_integral": [
                 "O New York Times mostrou que apenas metade dos cristãos palestinos que viviam em Gaza antes da guerra permanece no território, em celebrações natalinas modestas."
               ],
-              "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html"
+              "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
+              "origem_texto": "sintese_traduzida"
             }
           ],
           "curadoria_modelo": "antigravity-neon",
@@ -250205,7 +250409,8 @@
               "texto_integral": [
                 "O New York Times noticiou que milhares de apoiadores de direita de Netanyahu devem atender ao chamado para protestar em Tel-Aviv neste sábado."
               ],
-              "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
+              "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "Le Monde",
@@ -250218,7 +250423,8 @@
               "texto_integral": [
                 "O Le Monde sublinhou o confronto político contra Gadi Eisenkot e o histórico violento do ato realizado uma semana antes."
               ],
-              "url": "https://www.lemonde.fr/international/article/2026/12/26/israel-benyamin-netanyahou-appelle-a-une-nouvelle-manifestation-a-tel-aviv-contre-son-successeur-gadi-eisenkot_6825498_3210.html"
+              "url": "https://www.lemonde.fr/international/article/2026/12/26/israel-benyamin-netanyahou-appelle-a-une-nouvelle-manifestation-a-tel-aviv-contre-son-successeur-gadi-eisenkot_6825498_3210.html",
+              "origem_texto": "sintese_traduzida"
             }
           ],
           "curadoria_modelo": "antigravity-neon",
@@ -250258,7 +250464,8 @@
               "texto_integral": [
                 "O The Guardian reportou o ataque à patrulha militar chadiana na bacia pantanosa do Lago Chade e destacou a escalada jihadista entre Nigéria, Camarões, Níger e Chade."
               ],
-              "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+              "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "BBC World News",
@@ -250271,7 +250478,8 @@
               "texto_integral": [
                 "A BBC World News citou o general Chanane Issakha Acheikha afirmando que mais de 200 membros do Boko Haram morreram, incluindo quatro comandantes seniores."
               ],
-              "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "Deutsche Welle",
@@ -250284,7 +250492,8 @@
               "texto_integral": [
                 "A Deutsche Welle registrou a declaração lida na televisão estatal confirmando 56 soldados mortos e 145 feridos, três em estado grave."
               ],
-              "url": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-top-1022-xml-mrss"
+              "url": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-top-1022-xml-mrss",
+              "origem_texto": "sintese_traduzida"
             }
           ],
           "curadoria_modelo": "antigravity-neon",
@@ -250324,7 +250533,8 @@
               "texto_integral": [
                 "A Deutsche Welle confirmou 7.021 mortos e quase 14 mil casos em oito províncias, destacando a preocupação médica com o acesso restrito em Kivu do Norte."
               ],
-              "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-top-1022-xml-mrss"
+              "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-top-1022-xml-mrss",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "Al Jazeera",
@@ -250337,7 +250547,8 @@
               "texto_integral": [
                 "A Al Jazeera registrou 7.021 mortos entre 13.946 casos confirmados e mais de 870 pacientes em tratamento/isolamento, citando obstáculos de segurança no leste."
               ],
-              "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "France 24",
@@ -250350,7 +250561,8 @@
               "texto_integral": [
                 "A France 24 contextualizou que o surto declarado em 15 de maio já é o pior registrado na história da RDC."
               ],
-              "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows"
+              "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "Público Portugal",
@@ -250363,7 +250575,8 @@
               "texto_integral": [
                 "O Público sublinhou que o surto se espalhou por oito províncias e segue fora de controle em duas delas."
               ],
-              "url": "https://www.publico.pt/2026/12/26/mundo/noticia/surto-ebola-rd-congo-ja-superou-sete-mil-mortos-segue-controlo-2199487"
+              "url": "https://www.publico.pt/2026/12/26/mundo/noticia/surto-ebola-rd-congo-ja-superou-sete-mil-mortos-segue-controlo-2199487",
+              "origem_texto": "sintese_traduzida"
             }
           ],
           "curadoria_modelo": "antigravity-neon",
@@ -250404,7 +250617,8 @@
                 "O El País descreveu os ataques dos dias 6, 8 e 9 contra símbolos econômicos de Riad e instalações administrativas da Aramco.",
                 "A reportagem destaca que a combinação de crise em Ormuz e ofensivas houthis levou o reino a recortar e adiar projetos emblemáticos."
               ],
-              "url": "https://elpais.com/internacional/2026-12-26/arabia-saudi-sufre-la-mayor-sacudida-economica-en-un-lustro-por-ormuz-y-los-ataques-huties.html"
+              "url": "https://elpais.com/internacional/2026-12-26/arabia-saudi-sufre-la-mayor-sacudida-economica-en-un-lustro-por-ormuz-y-los-ataques-huties.html",
+              "origem_texto": "sintese_traduzida"
             }
           ],
           "curadoria_modelo": "antigravity-neon",
@@ -250444,7 +250658,8 @@
               "texto_integral": [
                 "O Globe and Mail relatou que o Kataib Hezbollah ameaçou moradores perto da embaixada americana e parceiros de negócios do premiê Ali al-Zaidi, levando Yasser al-Maliki a mobilizar tropas."
               ],
-              "url": "https://www.theglobeandmail.com/world/article-iraq-iran-kataib-hezbollah-warning-us-embassy-baghdad-security/"
+              "url": "https://www.theglobeandmail.com/world/article-iraq-iran-kataib-hezbollah-warning-us-embassy-baghdad-security/",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "Al Jazeera",
@@ -250457,7 +250672,8 @@
               "texto_integral": [
                 "A Al Jazeera confirmou o deslocamento de unidades de segurança por Bagdá após o aviso do grupo armado apoiado pelo Irã."
               ],
-              "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+              "origem_texto": "sintese_traduzida"
             }
           ],
           "curadoria_modelo": "antigravity-neon",
@@ -250497,7 +250713,8 @@
               "texto_integral": [
                 "O The Guardian apontou que o El Niño deste ano é o mais forte em décadas e possivelmente séculos, causando 17 mortes no Equador e elevando o saldo no Peru para 73."
               ],
-              "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+              "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "France 24",
@@ -250510,7 +250727,8 @@
               "texto_integral": [
                 "A France 24 confirmou 73 mortos e dezenas de desaparecidos no sudeste do Peru após a enxurrada de lama atingir veículos na estrada."
               ],
-              "url": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73"
+              "url": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73",
+              "origem_texto": "sintese_traduzida"
             }
           ],
           "curadoria_modelo": "antigravity-neon",
@@ -250549,7 +250767,8 @@
               "texto_integral": [
                 "A BBC World News ouviu moradores de Daca receosos com a volta de Sheikh Hasina, ressaltando sua condenação à morte por crimes contra a humanidade."
               ],
-              "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+              "origem_texto": "sintese_traduzida"
             },
             {
               "fonte": "Le Monde",
@@ -250562,7 +250781,8 @@
               "texto_integral": [
                 "O Le Monde informou que milhares de apoiadores foram às ruas e que a Liga Awami remarcou o retorno pela fronteira indiana para segunda-feira."
               ],
-              "url": "https://www.lemonde.fr/international/article/2026/12/26/au-bangladesh-des-milliers-de-partisans-de-l-ex-premiere-ministre-renversee-manifestent-avant-son-possible-retour-d-exil_6825490_3210.html"
+              "url": "https://www.lemonde.fr/international/article/2026/12/26/au-bangladesh-des-milliers-de-partisans-de-l-ex-premiere-ministre-renversee-manifestent-avant-son-possible-retour-d-exil_6825490_3210.html",
+              "origem_texto": "sintese_traduzida"
             }
           ],
           "curadoria_modelo": "antigravity-neon",
