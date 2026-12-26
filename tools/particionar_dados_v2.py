@@ -79,6 +79,20 @@ def normalizar_url_chave(url):
     return re.sub(r"^https?://(www\.)?", "", limpa).lower()
 
 
+def _write_if_changed(path, text):
+    """Escreve `text` em UTF-8 apenas se o conteúdo atual for diferente (reduz churn de sync no Drive)."""
+    if os.path.exists(path):
+        try:
+            with open(path, "r", encoding="utf-8") as f:
+                if f.read() == text:
+                    return False
+        except Exception:
+            pass
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(text)
+    return True
+
+
 def ordenar_chaves_dias(chaves):
     """Ordena chaves de dias cronologicamente (AAAA-MM-DD antes de AAAA-MM-DD-noite)."""
     def _key(k):
@@ -242,7 +256,6 @@ def compactar_agenda_para_boot(agenda_obj):
     mapa_yt = ag.get("artistas", {}).get("youtube", {})
 
     if artistas_ativos:
-        import unicodedata
         def _nk(s):
             t = unicodedata.normalize("NFD", str(s or ""))
             return "".join(c for c in t if unicodedata.category(c) != "Mn").lower().strip()
@@ -268,19 +281,24 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
     with open(caminho_revista, "r", encoding="utf-8") as f:
         raw_revista = f.read()
     db = json.loads(raw_revista)
-    versao_dados = hashlib.md5(raw_revista.encode("utf-8")).hexdigest()[:10]
 
     # Botão "📄 Abrir PDF" em todas as edições com PDF arquivado no Drive (só nos dados publicados).
+    st_pdf = {}
     try:
         try:
             from tools.preencher_url_pdf import preencher as preencher_url_pdf
         except ImportError:
             from preencher_url_pdf import preencher as preencher_url_pdf
-        st_pdf = preencher_url_pdf(db)
+        st_pdf = preencher_url_pdf(db) or {}
         if st_pdf.get("jornais_preenchidos") or st_pdf.get("revistas_preenchidas"):
             print(f"  [OK] url_pdf completado: {st_pdf.get('jornais_preenchidos', 0)} jornais, {st_pdf.get('revistas_preenchidas', 0)} revistas")
     except Exception as e:
         print(f"  [Aviso] url_pdf não completado: {e}")
+
+    tem_cofre = os.path.isfile(os.path.join(base_dir, "sync_cofre.json"))
+    versao_dados = hashlib.md5(
+        f"{raw_revista}|cofre:{int(tem_cofre)}|{st_pdf.get('jornais_preenchidos', 0)}:{st_pdf.get('revistas_preenchidas', 0)}".encode("utf-8")
+    ).hexdigest()[:10]
 
     dias_dir = os.path.join(base_dir, "dias")
     semanas_dir = os.path.join(base_dir, "semanas")
@@ -316,8 +334,7 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
                         ft["citacao"] = leitura_match["citacao"]
 
         shard_dia_path = os.path.join(dias_dir, f"{d_id}.json")
-        with open(shard_dia_path, "w", encoding="utf-8") as f:
-            json.dump(d_obj, f, ensure_ascii=False, separators=(",", ":"))
+        _write_if_changed(shard_dia_path, json.dumps(d_obj, ensure_ascii=False, separators=(",", ":")))
 
         dias_index.append({
             "id": d_id,
@@ -382,8 +399,7 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
                         ler_it["data"] = leitura_match["data"]
 
         shard_sem_path = os.path.join(semanas_dir, f"{s_id}.json")
-        with open(shard_sem_path, "w", encoding="utf-8") as f:
-            json.dump(s_obj, f, ensure_ascii=False, separators=(",", ":"))
+        _write_if_changed(shard_sem_path, json.dumps(s_obj, ensure_ascii=False, separators=(",", ":")))
 
         semanas_index.append({
             "id": s_id,
@@ -411,6 +427,14 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
         itens_map = db.get(col_it, {})
         guias_map = db.get(col_guia, {})
 
+        itens_por_ed = {}
+        for item_id, item_val in itens_map.items():
+            itens_por_ed.setdefault(item_val.get("edicao"), []).append((item_id, item_val))
+
+        guias_por_ed = {}
+        for guia_id, guia_val in guias_map.items():
+            guias_por_ed.setdefault(guia_val.get("edicao"), []).append((guia_id, guia_val))
+
         # Ordenar edições da mais recente para a mais antiga para o índice do arquivo
         chaves_meses = sorted(list(edicoes_map.keys()))
         for mes_id in chaves_meses:
@@ -418,19 +442,17 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
             itens_mes = {}
             guias_mes = {}
 
-            for item_id, item_val in itens_map.items():
-                if item_val.get("edicao") == mes_id:
-                    it_copy = copy.deepcopy(item_val)
-                    contagem_criticas_embutidas += _enriquecer_item_cultural(it_copy, item_id, por_ref, por_url)
-                    itens_mes[item_id] = it_copy
+            for item_id, item_val in itens_por_ed.get(mes_id, ()):
+                it_copy = copy.deepcopy(item_val)
+                contagem_criticas_embutidas += _enriquecer_item_cultural(it_copy, item_id, por_ref, por_url)
+                itens_mes[item_id] = it_copy
 
-            for guia_id, guia_val in guias_map.items():
-                if guia_val.get("edicao") == mes_id:
-                    g_copy = copy.deepcopy(guia_val)
-                    for idx_g, g_it in enumerate(g_copy.get(chave_lista_guia) or []):
-                        if isinstance(g_it, dict):
-                            contagem_criticas_embutidas += _enriquecer_item_cultural(g_it, f"{guia_id}~{idx_g}", por_ref, por_url)
-                    guias_mes[guia_id] = g_copy
+            for guia_id, guia_val in guias_por_ed.get(mes_id, ()):
+                g_copy = copy.deepcopy(guia_val)
+                for idx_g, g_it in enumerate(g_copy.get(chave_lista_guia) or []):
+                    if isinstance(g_it, dict):
+                        contagem_criticas_embutidas += _enriquecer_item_cultural(g_it, f"{guia_id}~{idx_g}", por_ref, por_url)
+                guias_mes[guia_id] = g_copy
 
             shard_rel = f"data/cultura/{prefixo}_{mes_id}.json"
             pacote_cultura = {
@@ -441,8 +463,7 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
                 "guias": guias_mes,
             }
             shard_cult_path = os.path.join(cultura_dir, f"{prefixo}_{mes_id}.json")
-            with open(shard_cult_path, "w", encoding="utf-8") as f:
-                json.dump(pacote_cultura, f, ensure_ascii=False, separators=(",", ":"))
+            _write_if_changed(shard_cult_path, json.dumps(pacote_cultura, ensure_ascii=False, separators=(",", ":")))
 
             edicoes_index[prefixo].append({
                 "id": mes_id,
@@ -463,7 +484,7 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
             ed_label = f"Nº {ed_obj.get('numero', '')} · {ed_obj.get('mes', mes_id)}"
             shard_rel = f"data/cultura/{prefixo}_{mes_id}.json"
             itens_lista = sorted(
-                [(iid, iv) for iid, iv in itens_map.items() if iv.get("edicao") == mes_id],
+                itens_por_ed.get(mes_id, ()),
                 key=lambda par: par[1].get("ordem", 0) or 0,
             )
             dest = next(((iid, iv) for iid, iv in itens_lista if iv.get("destaque")), None)
@@ -530,18 +551,19 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
                             arquivo_entradas.append(_empacotar_entrada(f"{g_id}~{idx_g}", a_g, ctx_g))
 
     arquivo_index_path = os.path.join(base_dir, "arquivo_index.json")
-    with open(arquivo_index_path, "w", encoding="utf-8") as f:
-        json.dump(
+    _write_if_changed(
+        arquivo_index_path,
+        json.dumps(
             {
                 "versao_dados": versao_dados,
                 "total": len(arquivo_entradas),
                 "cultura_curta": db.get("cultura", {}),
                 "entradas": arquivo_entradas,
             },
-            f,
             ensure_ascii=False,
             separators=(",", ":"),
-        )
+        ),
+    )
 
     # ---------------------------------------------------------
     # 4. GERAR data/agenda.json E data/boot.json (< 150 KB)
@@ -550,8 +572,7 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
     hoje_inicial = compactar_hoje_para_boot(id_recente, dias[id_recente]) if id_recente else {}
     agenda_comp = compactar_agenda_para_boot(db.get("agenda", {}))
     agenda_path = os.path.join(base_dir, "agenda.json")
-    with open(agenda_path, "w", encoding="utf-8") as f:
-        json.dump(agenda_comp, f, ensure_ascii=False, separators=(",", ":"))
+    _write_if_changed(agenda_path, json.dumps(agenda_comp, ensure_ascii=False, separators=(",", ":")))
 
     agenda_boot = {
         "_shard": "data/agenda.json",
@@ -565,19 +586,16 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
         "locais": {},
     }
 
-    dias_index_boot = []
-    for idx_d, d_meta in enumerate(reversed(dias_index)):
-        item_b = {k: v for k, v in d_meta.items() if k != "shard"}
-        if idx_d >= 3:
-            tit_d = str(item_b.get("titulo") or "")
-            if len(tit_d) > 72:
-                item_b["titulo"] = tit_d[:69] + "..."
-        dias_index_boot.append(item_b)
+    dias_index_boot = [
+        {"id": d_meta["id"], "data": d_meta["data"], "edicao": d_meta["edicao"]}
+        for d_meta in reversed(dias_index)
+    ]
 
     agora_iso = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3))).isoformat()
     boot_obj = {
         "versao": "2.1",
         "versao_dados": versao_dados,
+        "tem_cofre": tem_cofre,
         "gerado_em": agora_iso,
         "hoje_id": id_recente,
         "dias_index": dias_index_boot,
@@ -588,10 +606,8 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
     }
 
     boot_path = os.path.join(base_dir, "boot.json")
-    with open(boot_path, "w", encoding="utf-8") as f:
-        json.dump(boot_obj, f, ensure_ascii=False, separators=(",", ":"))
-
-    tamanho_boot = os.path.getsize(boot_path)
+    boot_json = json.dumps(boot_obj, ensure_ascii=False, separators=(",", ":"))
+    tamanho_boot = len(boot_json.encode("utf-8"))
     if tamanho_boot > 148 * 1024 and isinstance(boot_obj["hoje_inicial"].get("jornais"), dict):
         jornais_boot = boot_obj["hoje_inicial"]["jornais"]
         for m in jornais_boot.get("manchetes", []):
@@ -614,17 +630,8 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
                 if rep.get("texto_integral"):
                     rep["texto_integral"] = [""]
         jornais_boot["leitura"] = []
-        with open(boot_path, "w", encoding="utf-8") as f:
-            json.dump(boot_obj, f, ensure_ascii=False, separators=(",", ":"))
-        tamanho_boot = os.path.getsize(boot_path)
-
-    if tamanho_boot > 148 * 1024 and isinstance(boot_obj.get("dias_index"), list):
-        for idx_d, d_meta in enumerate(boot_obj["dias_index"]):
-            if idx_d >= 10:
-                d_meta.pop("titulo", None)
-        with open(boot_path, "w", encoding="utf-8") as f:
-            json.dump(boot_obj, f, ensure_ascii=False, separators=(",", ":"))
-        tamanho_boot = os.path.getsize(boot_path)
+        boot_json = json.dumps(boot_obj, ensure_ascii=False, separators=(",", ":"))
+        tamanho_boot = len(boot_json.encode("utf-8"))
 
     if tamanho_boot > 148 * 1024 and isinstance(boot_obj["hoje_inicial"].get("jornais"), dict):
         jornais_boot = boot_obj["hoje_inicial"]["jornais"]
@@ -635,17 +642,11 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
             m.pop("metodo_extracao", None)
             m.pop("total_paginas", None)
             m.pop("resumo_edicao", None)
-        with open(boot_path, "w", encoding="utf-8") as f:
-            json.dump(boot_obj, f, ensure_ascii=False, separators=(",", ":"))
-        tamanho_boot = os.path.getsize(boot_path)
+        boot_json = json.dumps(boot_obj, ensure_ascii=False, separators=(",", ":"))
+        tamanho_boot = len(boot_json.encode("utf-8"))
 
-    if tamanho_boot > 148 * 1024:
-        for idx_d, d_meta in enumerate(boot_obj.get("dias_index") or []):
-            if idx_d >= 3:
-                d_meta.pop("titulo", None)
-        with open(boot_path, "w", encoding="utf-8") as f:
-            json.dump(boot_obj, f, ensure_ascii=False, separators=(",", ":"))
-        tamanho_boot = os.path.getsize(boot_path)
+    _write_if_changed(boot_path, boot_json)
+    tamanho_boot = os.path.getsize(boot_path)
 
     # Atualizar manifesto incremental para o APK Android offline (+ Leitor)
     offline_manifest_bytes = 0

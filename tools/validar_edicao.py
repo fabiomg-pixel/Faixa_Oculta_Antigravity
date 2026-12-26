@@ -158,6 +158,21 @@ def validar_banco(caminho_json="data/revista.json", dia_alvo=None, validar_shard
         notas_nao_traduzidas = []
         notas_com_boilerplate = []
 
+        # Check 1b: agenda do dia deve ser lista de dicts {quando, o_que} não vazios
+        agenda_dia = d_obj.get("agenda")
+        if agenda_dia is not None:
+            if not isinstance(agenda_dia, list):
+                erros.append(f"[{d_id}] Campo 'agenda' deve ser uma lista.")
+            else:
+                problemas_ag = []
+                for ag_i, ag_it in enumerate(agenda_dia):
+                    if not isinstance(ag_it, dict) or not str(ag_it.get("quando") or "").strip() or not str(ag_it.get("o_que") or "").strip():
+                        problemas_ag.append(f"agenda[{ag_i}]")
+                if problemas_ag:
+                    erros.append(f"[{d_id}] Itens inválidos em 'agenda' (esperado dict com 'quando' e 'o_que' não vazios): {', '.join(problemas_ag[:6])}")
+
+        notas_fontes_invalidas = []
+
         for idx, n in enumerate(notas):
             escopo = n.get("escopo", "")
             tit = (n.get("titulo") or "").strip()
@@ -167,18 +182,29 @@ def validar_banco(caminho_json="data/revista.json", dia_alvo=None, validar_shard
             aprof = json.dumps(n.get("aprofundamento") or {}, ensure_ascii=False)
             bloco_texto = " ".join([tit, rv, aprof] + (tc if isinstance(tc, list) else [str(tc)]))
 
-            # Check 3b: Anatomia analítica multi-fonte (como_noticiaram e analise epistêmica) na edição mais recente
-            if d_id == edicao_recente_id:
-                cn_txt = (n.get("como_noticiaram") or n.get("resumo_visoes") or "").strip()
-                an_txt = (n.get("analise") or "").strip()
-                if len(cn_txt) < 40:
-                    notas_com_boilerplate.append(f"Nota #{idx+1} ({tit[:40]}...): 'como_noticiaram' ausente ou raso")
-                if len(an_txt) < 40:
-                    notas_com_boilerplate.append(f"Nota #{idx+1} ({tit[:40]}...): 'analise' epistêmica ausente ou rasa")
+            # Check 3b: Anatomia analítica multi-fonte (como_noticiaram e analise epistêmica) em todas as edições do dia
+            cn_txt = (n.get("como_noticiaram") or n.get("resumo_visoes") or "").strip()
+            an_txt = (n.get("analise") or "").strip()
+            if len(cn_txt) < 40:
+                notas_com_boilerplate.append(f"Nota #{idx+1} ({tit[:40]}...): 'como_noticiaram' ausente ou raso")
+            if len(an_txt) < 40:
+                notas_com_boilerplate.append(f"Nota #{idx+1} ({tit[:40]}...): 'analise' epistêmica ausente ou rasa")
             for frase_proibida in FRASES_BOILERPLATE_PROIBIDAS:
                 if frase_proibida in bloco_texto:
                     notas_com_boilerplate.append(f"Nota #{idx+1} ({tit[:45]}...): contém '{frase_proibida}'")
                     break
+
+            # Check 3c: integridade de fontes (nome não vazio e sem prefixo '<pais> · ' duplicado em perfil)
+            for f_i, ft in enumerate(n.get("fontes") or []):
+                if not isinstance(ft, dict):
+                    notas_fontes_invalidas.append(f"Nota #{idx+1} fonte#{f_i+1}: não é objeto")
+                    continue
+                if not str(ft.get("fonte") or "").strip():
+                    notas_fontes_invalidas.append(f"Nota #{idx+1} fonte#{f_i+1}: campo 'fonte' vazio")
+                pais_f = str(ft.get("pais") or "").strip()
+                perfil_f = str(ft.get("perfil") or "").strip()
+                if pais_f and pais_f.lower() != "brasil" and perfil_f.lower().startswith(f"{pais_f.lower()} · "):
+                    notas_fontes_invalidas.append(f"Nota #{idx+1} fonte#{f_i+1}: 'perfil' duplica prefixo '{pais_f} · '")
 
             # Checks 1 e 2: Internacional
             if escopo == "internacional":
@@ -207,6 +233,12 @@ def validar_banco(caminho_json="data/revista.json", dia_alvo=None, validar_shard
             erros.append(
                 f"[{d_id}] {len(notas_com_boilerplate)} nota(s) com frases de boilerplate/template proibidas:\n    - "
                 + "\n    - ".join(notas_com_boilerplate[:6])
+            )
+
+        if notas_fontes_invalidas:
+            erros.append(
+                f"[{d_id}] {len(notas_fontes_invalidas)} fonte(s) inválida(s):\n    - "
+                + "\n    - ".join(notas_fontes_invalidas[:8])
             )
 
     # 4 e 6: 100% das capas existem e > 2 KB (2048 bytes) & Zero links .pdf expostos
@@ -288,6 +320,23 @@ def validar_banco(caminho_json="data/revista.json", dia_alvo=None, validar_shard
                 _validar_reportagem_leitor(r, f"{j_nome} rep#{r_i+1}", problemas_j)
         if d_id == edicao_recente_id and com_pdf < max(1, len(manchetes) - 2):
             problemas_j.append(f"Apenas {com_pdf}/{len(manchetes)} jornais possuem botão url_pdf do Google Drive")
+        for dst_i, dst in enumerate(j_blk.get("destaques") or []):
+            if not isinstance(dst, dict):
+                problemas_j.append(f"destaques[{dst_i}]: não é objeto")
+                continue
+            faltam_dst = []
+            if not str(dst.get("titulo") or "").strip():
+                faltam_dst.append("titulo")
+            if not (str(dst.get("texto") or "").strip() or dst.get("texto_completo")):
+                faltam_dst.append("texto/texto_completo")
+            if not str(dst.get("como_noticiaram") or "").strip():
+                faltam_dst.append("como_noticiaram")
+            if not str(dst.get("analise") or "").strip():
+                faltam_dst.append("analise")
+            if not isinstance(dst.get("jornais"), list) or not dst.get("jornais"):
+                faltam_dst.append("jornais")
+            if faltam_dst:
+                problemas_j.append(f"destaques[{dst_i}]: campos ausentes/vazios ({', '.join(faltam_dst)})")
         if problemas_j:
             erros.append(f"[{d_id}] Falhas em jornais no Modo Leitor ({len(problemas_j)}):\n    - " + "\n    - ".join(problemas_j[:8]))
 
@@ -296,13 +345,39 @@ def validar_banco(caminho_json="data/revista.json", dia_alvo=None, validar_shard
     if semanas:
         sem_recente = sorted(semanas.keys())[-1]
         sem_obj = semanas[sem_recente]
-        for t_i, tm in enumerate(sem_obj.get("temas") or []):
+        panorama_sem = sem_obj.get("panorama")
+        if not isinstance(panorama_sem, list) or not panorama_sem or not all(isinstance(p, str) and p.strip() for p in panorama_sem):
+            erros.append(f"[Semana {sem_recente}] Campo 'panorama' deve ser uma lista não vazia de strings.")
+        temas_sem = sem_obj.get("temas")
+        if not isinstance(temas_sem, list) or not temas_sem:
+            erros.append(f"[Semana {sem_recente}] Campo 'temas' deve ser uma lista não vazia.")
+            temas_sem = []
+        for t_i, tm in enumerate(temas_sem):
+            if not isinstance(tm, dict):
+                erros.append(f"[Semana {sem_recente}] Tema #{t_i+1}: não é objeto.")
+                continue
+            if not str(tm.get("titulo") or "").strip():
+                erros.append(f"[Semana {sem_recente}] Tema #{t_i+1}: 'titulo' ausente ou vazio.")
+            if not str(tm.get("linha_fina") or "").strip():
+                erros.append(f"[Semana {sem_recente}] Tema #{t_i+1}: 'linha_fina' ausente ou vazia.")
+            if not isinstance(tm.get("resumo"), list) or not tm.get("resumo"):
+                erros.append(f"[Semana {sem_recente}] Tema #{t_i+1}: 'resumo' deve ser uma lista não vazia.")
             if isinstance(tm.get("o_que_falta"), dict) or "{'contexto':" in str(tm.get("o_que_falta") or ""):
                 erros.append(f"[Semana {sem_recente}] Tema #{t_i+1}: 'o_que_falta' contém objeto cru não formatado.")
-            for cb in tm.get("cobertura") or []:
-                if (cb.get("fonte") or "").strip() == "Imprensa":
-                    erros.append(f"[Semana {sem_recente}] Tema #{t_i+1}: cobertura com fonte genérica 'Imprensa' em vez do nome real do veículo.")
-                    break
+            cob_tm = tm.get("cobertura")
+            if not isinstance(cob_tm, list) or not cob_tm:
+                erros.append(f"[Semana {sem_recente}] Tema #{t_i+1}: 'cobertura' deve ser uma lista não vazia.")
+            else:
+                for cb in cob_tm:
+                    if not isinstance(cb, dict):
+                        erros.append(f"[Semana {sem_recente}] Tema #{t_i+1}: item de 'cobertura' inválido.")
+                        break
+                    if not str(cb.get("fonte") or "").strip() or not str(cb.get("enfoque") or "").strip():
+                        erros.append(f"[Semana {sem_recente}] Tema #{t_i+1}: item de 'cobertura' sem 'fonte' ou 'enfoque'.")
+                        break
+                    if (cb.get("fonte") or "").strip() == "Imprensa":
+                        erros.append(f"[Semana {sem_recente}] Tema #{t_i+1}: cobertura com fonte genérica 'Imprensa' em vez do nome real do veículo.")
+                        break
         pubs_rev = sem_obj.get("revistas", {}).get("publicacoes", [])
         estatisticas["semana_recente_inspecionada"] = f"{sem_recente} ({len(pubs_rev)} revistas)"
         if not pubs_rev:
@@ -355,6 +430,14 @@ def validar_banco(caminho_json="data/revista.json", dia_alvo=None, validar_shard
             estatisticas["boot_kb"] = round(boot_sz / 1024.0, 1)
             if boot_sz > 150 * 1024:
                 erros.append(f"data/boot.json excedeu o orçamento de 150 KB ({boot_sz / 1024:.1f} KB).")
+            try:
+                with open(boot_p, "r", encoding="utf-8") as fb:
+                    boot_data = json.load(fb)
+                sem_idx = boot_data.get("semanas_index") or []
+                if sem_idx and (sem_idx[0].get("total_temas") or 0) <= 0:
+                    erros.append("data/boot.json: semanas_index[0].total_temas deve ser > 0.")
+            except Exception as e:
+                erros.append(f"data/boot.json inválido ou ilegível: {e}")
         if not os.path.exists(arq_idx_p):
             erros.append("data/arquivo_index.json não encontrado! Execute: python3 tools/particionar_dados_v2.py")
 

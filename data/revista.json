@@ -29691,7 +29691,624 @@
             ]
           }
         ]
-      }
+      },
+      "panorama": [
+        "Uma semana decisiva para o trabalho, a política externa e as instituições: a escala 5x2 entrou em vigor sob 1.483 denúncias, Lula isolou-se na recusa à Declaração de Doral em Miami e escolheu Audo Faleiro para o Itamaraty, o governo oscilou entre 7 a 3 no STF e acordo para adiar a CBS até março, e a PF apertou o cerco sobre o Caso Master/BRB. Lá fora, o novo premiê israelense Gadi Eisenkot enfrentou protestos violentos da direita, o Hezbollah desafiou o governo libanês em Beirute, a Ucrânia atacou a Ponte de Kerch e o mundo lamentou a morte do cacique Raoni."
+      ],
+      "temas": [
+        {
+          "id": "sem-1219-escala-5x2",
+          "editoria": "Trabalho & Economia",
+          "titulo": "Escala 5x2 entra em vigor sob 1.483 denúncias, comércio encurtado e disputa no STF",
+          "linha_fina": "Após votos de Dino, Moraes e Cármen Lúcia no STF, a nova jornada de 42 horas semanais passou a valer na quarta (16), gerando enxurrada de queixas trabalhistas, adaptações no comércio e temor de custo extra para a indústria em 2027.",
+          "resumo": [
+            "A semana marcou a maior mudança nas regras de jornada de trabalho no Brasil em décadas. Depois de o Supremo Tribunal Federal confirmar na terça (15) a vigência da chamada escala 5x2 a partir da meia-noite de quarta-feira (16), reduzindo o teto semanal para 42 horas (com até 8h24 diárias sem acordo), o país amanheceu sob forte pressão operacional em empresas, comércio e sindicatos.",
+            "Segundo levantamento da BBC News Brasil e do g1, a transição ocorreu em meio a 46,8% dos acordos coletivos ainda defasados. Já no primeiro dia útil sob a nova regra, a plataforma de fiscalização registrou 1.483 denúncias de irregularidades e descumprimento, enquanto o ministro do Trabalho, Luiz Marinho — confirmado no cargo para 2027 neste domingo (20) — vetou o corte de vale-alimentação como compensação.",
+            "No setor empresarial, varejo e serviços iniciaram ajustes de horários de funcionamento e escalas de fim de ano. Do lado industrial, reportagem da Folha de S.Paulo neste domingo (20) somou o fim da escala 6x1 à Selic em 13,75% e ao avanço dos importados asiáticos como componentes de uma 'tempestade perfeita' prevista para 2027, após a indústria de transformação encerrar 2026 como o único ramo em queda no PIB.",
+            "O debate agora migra da vigência formal para a fiscalização prática, a renegociação de convenções coletivas e a judicialização de compensações salariais e bancos de horas ao longo do primeiro trimestre de 2027."
+          ],
+          "por_que_importa": "",
+          "cobertura": [
+            {
+              "fonte": "O Globo",
+              "perfil": "análise editorial",
+              "enfoque": "Abriu com o saldo de 1.483 denúncias no primeiro dia da 5x2 e os impactos diretos sobre horários do comércio.",
+              "url": "",
+              "texto_integral": [
+                "Abriu com o saldo de 1.483 denúncias no primeiro dia da 5x2 e os impactos diretos sobre horários do comércio."
+              ]
+            },
+            {
+              "fonte": "g1",
+              "perfil": "análise editorial",
+              "enfoque": "Focou nas regras práticas para trabalhadores (42h/semana, até 8h24 diárias) e no veto de Luiz Marinho a cortes de benefícios.",
+              "url": "",
+              "texto_integral": [
+                "Focou nas regras práticas para trabalhadores (42h/semana, até 8h24 diárias) e no veto de Luiz Marinho a cortes de benefícios."
+              ]
+            },
+            {
+              "fonte": "BBC News Brasil",
+              "perfil": "análise editorial",
+              "enfoque": "Contextualizou o descompasso sindical, destacando que 46,8% dos acordos coletivos chegaram defasados à data de início.",
+              "url": "",
+              "texto_integral": [
+                "Contextualizou o descompasso sindical, destacando que 46,8% dos acordos coletivos chegaram defasados à data de início."
+              ]
+            },
+            {
+              "fonte": "Folha de S.Paulo",
+              "perfil": "análise editorial",
+              "enfoque": "Articulou o fim da escala 6x1 às pressões estruturais sobre a indústria de transformação e os juros altos em 2027.",
+              "url": "",
+              "texto_integral": [
+                "Articulou o fim da escala 6x1 às pressões estruturais sobre a indústria de transformação e os juros altos em 2027."
+              ]
+            },
+            {
+              "fonte": "JOTA",
+              "perfil": "análise editorial",
+              "enfoque": "Acompanhou a consolidação da jurisprudência no STF e as dúvidas jurídicas sobre horas extras e Súmula 291.",
+              "url": "",
+              "texto_integral": [
+                "Acompanhou a consolidação da jurisprudência no STF e as dúvidas jurídicas sobre horas extras e Súmula 291."
+              ]
+            },
+            {
+              "fonte": "CartaCapital",
+              "perfil": "análise editorial",
+              "enfoque": "Enfatizou a conquista trabalhista histórica e a resistência de entidades patronais na implementação imediata.",
+              "url": "",
+              "texto_integral": [
+                "Enfatizou a conquista trabalhista histórica e a resistência de entidades patronais na implementação imediata."
+              ]
+            }
+          ],
+          "vieses": "Veículos econômicos e de centro-direita (Folha, O Globo) priorizaram os atritos operacionais, as 1.483 denúncias e a pressão de custos para o setor produtivo; a imprensa progressista (CartaCapital) ressaltou o ganho civilizatório e a resistência patronal; BBC e JOTA mantiveram recorte analítico e jurídico sobre acordos coletivos.",
+          "o_que_falta": "Estatística consolidada do Ministério do Trabalho sobre autuações efetivas após o primeiro mês da 5x2 e medição independente do impacto real sobre produtividade, emprego formal e preços ao consumidor.",
+          "perguntas": [],
+          "aprofundar": [
+            {
+              "tipo": "O Globo",
+              "titulo": "Plataforma recebe 1,4 mil denúncias de descumprimento da escala 5x2 no primeiro dia",
+              "autor": "O Globo",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/plataforma-recebe-14-mil-denuncias-de-descumprimento-da-escala-5x2-no-primeiro-dia.ghtml"
+            },
+            {
+              "tipo": "g1",
+              "titulo": "Fim da escala 6x1: ministro do Trabalho diz que seria 'mesquinharia' empresa reduzir vale-alimentação ou refeição",
+              "autor": "g1",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://g1.globo.com/economia/noticia/2026/12/16/fim-da-escala-6x1-ministro-do-trabalho-diz-que-seria-mesquinharia-empresa-reduzir-vale-alimentacao-ou-refeicao.ghtml"
+            },
+            {
+              "tipo": "BBC News Brasil",
+              "titulo": "Fim da escala 6x1: o que muda com a maior transformação da jornada de trabalho dos últimos 40 anos",
+              "autor": "BBC News Brasil",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.bbc.com/portuguese/articles/cmy97rn58d5yo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sem-1219-g20-doral-itamaraty",
+          "editoria": "Diplomacia & Geopolítica",
+          "titulo": "Brasil recusa Declaração de Doral no G20, enfrenta Trump e Lula escolhe Audo Faleiro para o Itamaraty",
+          "linha_fina": "Único país presente a não assinar o documento final de Miami, o Brasil selou parceria trilateral com México e Canadá, endureceu a crítica ao Escudo das Américas e anunciou a troca de Mauro Vieira por Audo Faleiro em janeiro.",
+          "resumo": [
+            "A cúpula do G20 realizada nesta semana em Miami, nos Estados Unidos, cristalizou a maior fratura diplomática entre Brasília e Washington desde o retorno de Donald Trump à Casa Branca. Na terça (15), o Brasil foi o único país presente a recusar a chamada Declaração de Doral, alegando vetos norte-americanos à agenda climática, o tarifaço comercial e a exclusão de prioridades do Sul Global.",
+            "No campo retórico e estratégico, Lula elevou o tom ao longo de toda a semana: evitou Mar-a-Lago, recusou o jantar de líderes pela presença de empresários de big techs, criticou governantes latino-americanos 'submissos' ao Escudo das Américas e afirmou ter permanecido sentado na entrada de Trump por rejeitar 'lambeção'. Em contrapartida, buscou aproximação pragmática com México e Canadá e registrou reunião com o sindicato norte-americano SAG-AFTRA sobre regulação de inteligência artificial.",
+            "Simultaneamente, os Estados Unidos endureceram o cerco hemisférico com nova rodada de sanções contra Cuba anunciada na sexta (18) pelo secretário Marco Rubio — atingindo cinco pessoas e 11 entidades, incluindo uma joint venture ligada à China. Havana prometeu resistir a qualquer intervenção, mas sinalizou à ONU abertura ao diálogo.",
+            "Como corolário político da semana, Lula anunciou neste domingo (20) a primeira mudança confirmada no primeiro escalão de Lula 4 para o núcleo diplomático: o diplomata Audo Araújo Faleiro, assessor adjunto da Presidência ligado historicamente a Marco Aurélio Garcia e Celso Amorim, assumirá o Itamaraty em 5 de janeiro de 2027, substituindo Mauro Vieira."
+          ],
+          "por_que_importa": "",
+          "cobertura": [
+            {
+              "fonte": "Agência Brasil / EBC",
+              "perfil": "análise editorial",
+              "enfoque": "Explicou a recusa à Declaração de Doral e destacou a defesa de um bloco regional autônomo contra o Escudo das Américas.",
+              "url": "",
+              "texto_integral": [
+                "Explicou a recusa à Declaração de Doral e destacou a defesa de um bloco regional autônomo contra o Escudo das Américas."
+              ]
+            },
+            {
+              "fonte": "O Globo",
+              "perfil": "análise editorial",
+              "enfoque": "Sublinhou o isolamento brasileiro no G20, o embate direto sobre big techs no jantar de Trump e a tensão bilateral.",
+              "url": "",
+              "texto_integral": [
+                "Sublinhou o isolamento brasileiro no G20, o embate direto sobre big techs no jantar de Trump e a tensão bilateral."
+              ]
+            },
+            {
+              "fonte": "Valor Econômico",
+              "perfil": "análise editorial",
+              "enfoque": "Avaliou os custos comerciais e o peso econômico do atrito diplomático com os EUA frente à aproximação com México e Canadá.",
+              "url": "",
+              "texto_integral": [
+                "Avaliou os custos comerciais e o peso econômico do atrito diplomático com os EUA frente à aproximação com México e Canadá."
+              ]
+            },
+            {
+              "fonte": "BBC News Brasil",
+              "perfil": "análise editorial",
+              "enfoque": "Contextualizou a ofensiva de 'pressão máxima' de Trump contra Cuba em paralelo ao precedente venezuelano de 2025.",
+              "url": "",
+              "texto_integral": [
+                "Contextualizou a ofensiva de 'pressão máxima' de Trump contra Cuba em paralelo ao precedente venezuelano de 2025."
+              ]
+            },
+            {
+              "fonte": "Metrópoles",
+              "perfil": "análise editorial",
+              "enfoque": "Traçou o perfil de Audo Faleiro e seu papel de três décadas junto à política externa petista.",
+              "url": "",
+              "texto_integral": [
+                "Traçou o perfil de Audo Faleiro e seu papel de três décadas junto à política externa petista."
+              ]
+            },
+            {
+              "fonte": "Poder360",
+              "perfil": "análise editorial",
+              "enfoque": "Registrou a despedida formal de Mauro Vieira e a reunião paralela de Lula com o sindicato de atores dos EUA (SAG-AFTRA).",
+              "url": "",
+              "texto_integral": [
+                "Registrou a despedida formal de Mauro Vieira e a reunião paralela de Lula com o sindicato de atores dos EUA (SAG-AFTRA)."
+              ]
+            }
+          ],
+          "vieses": "A agência pública (EBC) e o campo progressista enfatizaram a soberania nacional e a recusa a alinhamentos automáticos; O Globo e Valor alertaram para os riscos de isolamento e atrito com o segundo maior parceiro comercial do país; BBC e Clarín situaram a troca no Itamaraty no eixo de afirmação ideológica latino-americana.",
+          "o_que_falta": "Os termos práticos e compromissos vinculantes da parceria trilateral Brasil–México–Canadá e a reação oficial do Departamento de Estado norte-americano após a escolha de Audo Faleiro e as falas de domingo.",
+          "perguntas": [],
+          "aprofundar": [
+            {
+              "tipo": "Agência Brasil / EBC",
+              "titulo": "Brasil não assina documento final do G20 divulgado pela Casa Branca",
+              "autor": "Agência Brasil / EBC",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca"
+            },
+            {
+              "tipo": "BBC News Brasil",
+              "titulo": "Como Lula negocia acordos no G20 com México e Canadá para 'driblar' o tarifaço de Trump",
+              "autor": "BBC News Brasil",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.bbc.com/portuguese/articles/c38x0kxl87lro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "tipo": "g1",
+              "titulo": "Lula confirma Audo Faleiro no Itamaraty e mantém Dweck, Marinho e Margareth Menezes",
+              "autor": "g1",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://g1.globo.com/politica/noticia/2026/12/20/lula-confirma-esther-dweck-na-gestao-e-luiz-marinho-no-trabalho.ghtml"
+            },
+            {
+              "tipo": "BBC News Brasil",
+              "titulo": "A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
+              "autor": "BBC News Brasil",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.bbc.com/portuguese/articles/ck7v22lr0zy1o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sem-1219-reforma-fiscal-stf",
+          "editoria": "Economia & Instituições",
+          "titulo": "Reforma tributária oscila entre 7x3 no STF e acordo para adiar CBS; Congresso aprova Cide-Digital e Desenrola 3.0",
+          "linha_fina": "Enquanto Alckmin sancionou a Cide-Digital de até 5% e a Câmara aprovou Desenrola 3.0 e reajuste de 21,55% a servidores, o governo recorreu a proposta de acordo para estender até 1º de março o teste da CBS.",
+          "resumo": [
+            "As contas públicas e a arquitetura tributária viveram uma semana de vaivém acelerado entre os Três Poderes. Na quarta (16), o vice-presidente Geraldo Alckmin sancionou a Cide-Digital de até 5% e a tributação de IR sobre LCI/LCA, enquanto o ministro Dias Toffoli negava inicialmente adiar a entrada em vigor da reforma tributária.",
+            "Na sexta (18), o plenário do STF decidiu por 7 votos a 3 manter o cronograma inicial da reforma. Ainda assim, sob forte pressão de confederações empresariais alegando falta de maturação de sistemas, o Ministério da Fazenda, a AGU e o Comitê Gestor do IBS anunciaram no sábado (19) uma proposta de acordo para adiar por dois meses — de janeiro para 1º de março de 2027 — a cobrança integral da CBS, substituta de PIS e Cofins. A medida depende agora de homologação do Supremo.",
+            "No Congresso, a pauta econômica mesclou medidas de alívio, regulação e expansão de gastos: o Senado aprovou o marco legal das infraestruturas do mercado financeiro (PL 2.926/2023) e a regulação de big techs; a Câmara aprovou o Desenrola 3.0 (365 a 105) e, em contraste com o discurso de ajuste fiscal, um reajuste de 21,55% aos servidores da Casa.",
+            "Nos mercados, a combinação de risco fiscal, Treasuries pressionados e incerteza global manteve o dólar rondando R$ 5,77 ao longo da semana, enquanto o Ibovespa oscilou abaixo dos 164 mil pontos antes de encontrar respiro parcial com bancos."
+          ],
+          "por_que_importa": "",
+          "cobertura": [
+            {
+              "fonte": "Valor Econômico",
+              "perfil": "análise editorial",
+              "enfoque": "Explicou os nós regulatórios da CBS, o alívio de dois meses para o setor aéreo e os riscos fiscais precificados pelo dólar a R$ 5,77.",
+              "url": "",
+              "texto_integral": [
+                "Explicou os nós regulatórios da CBS, o alívio de dois meses para o setor aéreo e os riscos fiscais precificados pelo dólar a R$ 5,77."
+              ]
+            },
+            {
+              "fonte": "Folha de S.Paulo",
+              "perfil": "análise editorial",
+              "enfoque": "Destacou as tensões orçamentárias (cortes cogitados no Farmácia Popular e Pé-de-Meia) e a resistência empresarial à virada de janeiro.",
+              "url": "",
+              "texto_integral": [
+                "Destacou as tensões orçamentárias (cortes cogitados no Farmácia Popular e Pé-de-Meia) e a resistência empresarial à virada de janeiro."
+              ]
+            },
+            {
+              "fonte": "Poder360",
+              "perfil": "análise editorial",
+              "enfoque": "Cobriu o placar legislativo do Desenrola 3.0 (365 a 105) e o contraste do reajuste de 21,55% aos servidores da Câmara.",
+              "url": "",
+              "texto_integral": [
+                "Cobriu o placar legislativo do Desenrola 3.0 (365 a 105) e o contraste do reajuste de 21,55% aos servidores da Câmara."
+              ]
+            },
+            {
+              "fonte": "Brasil de Fato",
+              "perfil": "análise editorial",
+              "enfoque": "Interpretou o acordo pela prorrogação da CBS até março como recuo governamental diante de entidades patronais.",
+              "url": "",
+              "texto_integral": [
+                "Interpretou o acordo pela prorrogação da CBS até março como recuo governamental diante de entidades patronais."
+              ]
+            },
+            {
+              "fonte": "JOTA",
+              "perfil": "análise editorial",
+              "enfoque": "Priorizou o impacto técnico da EC 143/2026 nos créditos de exportadores e a aprovação do PL 2.926/2023 (IMFs).",
+              "url": "",
+              "texto_integral": [
+                "Priorizou o impacto técnico da EC 143/2026 nos créditos de exportadores e a aprovação do PL 2.926/2023 (IMFs)."
+              ]
+            },
+            {
+              "fonte": "ConJur",
+              "perfil": "análise editorial",
+              "enfoque": "Examinou a segurança jurídica do recolhimento por estimativa e questionamentos constitucionais sobre a transição.",
+              "url": "",
+              "texto_integral": [
+                "Examinou a segurança jurídica do recolhimento por estimativa e questionamentos constitucionais sobre a transição."
+              ]
+            }
+          ],
+          "vieses": "Imprensa econômica e liberal cobrou coerência entre o ajuste anunciado e o reajuste de servidores na Câmara; portais jurídicos centraram a análise em segurança tributária e rito constitucional; veículos de esquerda criticaram concessões ao empresariado na postergação da CBS.",
+          "o_que_falta": "A decisão final do STF homologando ou rejeitando o adiamento de dois meses da CBS antes da virada do ano, além da publicação dos manuais definitivos da Receita Federal.",
+          "perguntas": [],
+          "aprofundar": [
+            {
+              "tipo": "g1",
+              "titulo": "Governo sanciona lei que taxa big techs, aumenta imposto sobre bancos e acaba com isenção de investimentos",
+              "autor": "g1",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://g1.globo.com/politica/noticia/2026/12/16/governo-sanciona-lei-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-acaba-com-isencao-de-investimentos.ghtml"
+            },
+            {
+              "tipo": "Folha de S.Paulo",
+              "titulo": "Reforma tributária prevê prazo maior para pagar impostos até implantação do split payment",
+              "autor": "Folha de S.Paulo",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/reforma-tributaria-preve-prazo-maior-para-pagar-impostos-ate-implantacao-do-split-payment.shtml"
+            },
+            {
+              "tipo": "Poder360",
+              "titulo": "Deputados aprovam reajustes para funcionários da Câmara e da DPU",
+              "autor": "Poder360",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.poder360.com.br/poder-congresso/deputados-aprovam-reajustes-para-funcionarios-da-camara-e-da-dpu/"
+            },
+            {
+              "tipo": "Valor Econômico",
+              "titulo": "O que ainda falta ser definido na reforma tributária. Entenda",
+              "autor": "Valor Econômico",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://valor.globo.com/legislacao/noticia/2026/12/20/o-que-ainda-falta-ser-definido-na-reforma-tributaria-entenda.ghtml"
+            }
+          ]
+        },
+        {
+          "id": "sem-1219-stf-dosimetria-master",
+          "editoria": "Justiça & Poder",
+          "titulo": "STF valida Lei da Dosimetria por 8 a 2 enquanto PF aperta o cerco no Caso Master/BRB",
+          "linha_fina": "Corte consolidou a nova regra penal com impacto sobre penas anteriores; em paralelo, Polícia Federal realizou buscas contra Ibaneis Rocha, citou 'laranjas' no BRB e Fazenda vetou compra do banco pela Caixa.",
+          "resumo": [
+            "O Supremo Tribunal Federal encerrou a semana com decisões estruturantes em frentes distintas. Na quarta (16), por 8 votos a 2, o plenário validou a Lei da Dosimetria, redefinindo parâmetros para cálculo e eventual redução de penas criminais — inclusive em processos de grande repercussão política.",
+            "No campo da integridade financeira e político-administrativa do Distrito Federal, o Caso Master/BRB dominou as manchetes. Na segunda (14), o secretário-executivo da Fazenda, Dario Durigan, descartou a compra do BRB pela Caixa Econômica Federal. Na terça (15), a Polícia Federal cumpriu buscas envolvendo o governador Ibaneis Rocha, apontando indícios de uso de 'laranjas' em operações ligadas ao banco distrital, enquanto o PT pediu a suspeição do ministro André Mendonça.",
+            "No encerramento da semana, a governadora Celina Leão convocou os funcionários do BRB para quarta-feira (23) a fim de prestar esclarecimentos e tentar conter a apreensão sobre a operação de socorro financeiro à instituição.",
+            "Além disso, o STF também formou maioria para vetar a lotação de policiais em gabinetes parlamentares e proibiu pagamentos de auxílio-transporte extrateto a magistrados e membros do MP fluminense."
+          ],
+          "por_que_importa": "",
+          "cobertura": [
+            {
+              "fonte": "BBC News Brasil",
+              "perfil": "análise editorial",
+              "enfoque": "Explicou em linguagem direta os efeitos do placar de 8 a 2 na Lei da Dosimetria sobre condenações já proferidas.",
+              "url": "",
+              "texto_integral": [
+                "Explicou em linguagem direta os efeitos do placar de 8 a 2 na Lei da Dosimetria sobre condenações já proferidas."
+              ]
+            },
+            {
+              "fonte": "Poder360",
+              "perfil": "análise editorial",
+              "enfoque": "Divulgou registros das buscas da PF contra Ibaneis Rocha e acompanhou os desdobramentos políticos no STF.",
+              "url": "",
+              "texto_integral": [
+                "Divulgou registros das buscas da PF contra Ibaneis Rocha e acompanhou os desdobramentos políticos no STF."
+              ]
+            },
+            {
+              "fonte": "Metrópoles",
+              "perfil": "análise editorial",
+              "enfoque": "Aprofundou as investigações sobre o papel de 'laranjas' na conexão Master–BRB.",
+              "url": "",
+              "texto_integral": [
+                "Aprofundou as investigações sobre o papel de 'laranjas' na conexão Master–BRB."
+              ]
+            },
+            {
+              "fonte": "Valor Econômico",
+              "perfil": "análise editorial",
+              "enfoque": "Cobriu o veto da Fazenda à aquisição do BRB pela Caixa e os anúncios de Celina Leão aos servidores do banco.",
+              "url": "",
+              "texto_integral": [
+                "Cobriu o veto da Fazenda à aquisição do BRB pela Caixa e os anúncios de Celina Leão aos servidores do banco."
+              ]
+            },
+            {
+              "fonte": "CartaCapital",
+              "perfil": "análise editorial",
+              "enfoque": "Destacou a divergência de Fux no julgamento da Dosimetria e o pedido de suspeição contra André Mendonça.",
+              "url": "",
+              "texto_integral": [
+                "Destacou a divergência de Fux no julgamento da Dosimetria e o pedido de suspeição contra André Mendonça."
+              ]
+            },
+            {
+              "fonte": "ConJur",
+              "perfil": "análise editorial",
+              "enfoque": "Analisou o alcance jurídico do veto a auxílios extrateto e o rito das investigações.",
+              "url": "",
+              "texto_integral": [
+                "Analisou o alcance jurídico do veto a auxílios extrateto e o rito das investigações."
+              ]
+            }
+          ],
+          "vieses": "Enquanto Valor e Folha priorizaram o risco sistêmico e fiscal no saneamento do BRB, Poder360 e Metrópoles deram ênfase aos bastidores da PF e do STF; BBC e ConJur sublinharam o precedente jurídico da Lei da Dosimetria.",
+          "o_que_falta": "O desenho definitivo de capitalização ou venda do BRB sem uso da Caixa Econômica Federal e a decisão da PGR e do STF sobre o ritmo do Caso Master no início de 2027.",
+          "perguntas": [],
+          "aprofundar": [
+            {
+              "tipo": "BBC News Brasil",
+              "titulo": "STF mantém Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
+              "autor": "BBC News Brasil",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.bbc.com/portuguese/articles/c9kgmj5473dxo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "tipo": "Poder360",
+              "titulo": "Veja fotos e vídeo de busca e apreensão contra Ibaneis",
+              "autor": "Poder360",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.poder360.com.br/poder-justica/veja-fotos-e-video-de-busca-e-apreensao-contra-ibaneis/"
+            }
+          ]
+        },
+        {
+          "id": "sem-1219-oriente-medio-eisenkot-libano",
+          "editoria": "Internacional & Conflitos",
+          "titulo": "Primeiros dez dias de Gadi Eisenkot em Israel: protestos violentos da direita, Gaza sob fogo e Hezbollah em Beirute",
+          "linha_fina": "Coalizão israelense apoiada por partidos árabes enfrenta tumultos incentivados por Netanyahu em Tel Aviv; em Beirute, multidão pró-Hezbollah desafia o governo e tiroteio deixa mortos enquanto ONU busca novo chefe.",
+          "resumo": [
+            "O Oriente Médio atravessou uma semana de transição política incerta e violência persistente. Em Israel, o novo primeiro-ministro Gadi Eisenkot completou seus primeiros dez dias à frente de uma coalizão com apoio de legendas árabes enfrentando protestos violentos da extrema-direita em Tel Aviv, apoiados por Benjamin Netanyahu, que deixaram mais de 50 policiais e manifestantes feridos no sábado (19). Eisenkot declarou no domingo (20) que o governo 'não se renderá à violência'.",
+            "Nos territórios palestinos, porém, a troca de comando não alterou a dinâmica militar no terreno: tanques e drones israelenses seguiram operando em Gaza (com mortes em Deir el-Balah e dezenas de vítimas desde a posse de Eisenkot), enquanto incursões na Cisjordânia deixaram ao menos 63 detidos neste domingo. A semana também registrou ataque fatal contra capacetes azuis da ONU na Síria.",
+            "No Líbano, o impasse em torno do monopólio estatal das armas explodiu nas ruas de Beirute neste domingo (20): dezenas de milhares de apoiadores do Hezbollah protestaram contra duas decisões governamentais voltadas ao desarmamento do grupo, com disparos à margem do ato deixando vítimas fatais.",
+            "Todo esse quadro se agrava diante da paralisia em Nova York: a menos de duas semanas do fim do mandato de António Guterres, a ONU ainda não conseguiu definir um sucessor nem estabilizar seu orçamento de 2027, segundo reportagem do El País."
+          ],
+          "por_que_importa": "",
+          "cobertura": [
+            {
+              "fonte": "BBC World News",
+              "perfil": "análise editorial",
+              "enfoque": "Enfocaram o choque político em Tel Aviv e os protestos massivos do Hezbollah junto à sede do governo libanês.",
+              "url": "",
+              "texto_integral": [
+                "Enfocaram o choque político em Tel Aviv e os protestos massivos do Hezbollah junto à sede do governo libanês."
+              ]
+            },
+            {
+              "fonte": "The New York Times",
+              "perfil": "análise editorial",
+              "enfoque": "Destacou o papel de Netanyahu na mobilização de rua contra Eisenkot e os cânticos antiárabes em Tel Aviv.",
+              "url": "",
+              "texto_integral": [
+                "Destacou o papel de Netanyahu na mobilização de rua contra Eisenkot e os cânticos antiárabes em Tel Aviv."
+              ]
+            },
+            {
+              "fonte": "Le Monde",
+              "perfil": "análise editorial",
+              "enfoque": "Deu voz à desconfiança institucional em Beirute ('Não temos mais confiança no Estado') e contabilizou vítimas em Gaza.",
+              "url": "",
+              "texto_integral": [
+                "Deu voz à desconfiança institucional em Beirute ('Não temos mais confiança no Estado') e contabilizou vítimas em Gaza."
+              ]
+            },
+            {
+              "fonte": "Al Jazeera",
+              "perfil": "análise editorial",
+              "enfoque": "Reportou diretamente de Deir el-Balah o bloqueio de ambulâncias e as 63 prisões na Cisjordânia ocupada.",
+              "url": "",
+              "texto_integral": [
+                "Reportou diretamente de Deir el-Balah o bloqueio de ambulâncias e as 63 prisões na Cisjordânia ocupada."
+              ]
+            },
+            {
+              "fonte": "El País",
+              "perfil": "análise editorial",
+              "enfoque": "Articulou o impasse sucessório na ONU em Nova York à fragilidade da mediação internacional em plena véspera de Natal.",
+              "url": "",
+              "texto_integral": [
+                "Articulou o impasse sucessório na ONU em Nova York à fragilidade da mediação internacional em plena véspera de Natal."
+              ]
+            },
+            {
+              "fonte": "Deutsche Welle",
+              "perfil": "análise editorial",
+              "enfoque": "Acompanhou tanto a reação firme de Eisenkot quanto o embate do governo libanês com o Hezbollah.",
+              "url": "",
+              "texto_integral": [
+                "Acompanhou tanto a reação firme de Eisenkot quanto o embate do governo libanês com o Hezbollah."
+              ]
+            }
+          ],
+          "vieses": "Imprensa ocidental de referência (BBC, NYT, DW) concentrou o foco no teste democrático interno em Israel; Al Jazeera e Le Monde sublinharam a continuidade das operações militares em Gaza e o colapso da confiança no Estado libanês.",
+          "o_que_falta": "Investigações conclusivas sobre os tiros em Beirute, a autoria e responsabilidade no episódio da ONU na Síria e um consenso no Conselho de Segurança sobre a sucessão de António Guterres.",
+          "perguntas": [],
+          "aprofundar": [
+            {
+              "tipo": "BBC World News",
+              "titulo": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+              "autor": "BBC World News",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "tipo": "Le Monde",
+              "titulo": "A Beyrouth, les partisans du Hezbollah défient les autorités libanaises",
+              "autor": "Le Monde",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.lemonde.fr/international/article/2026/12/20/nous-n-avons-plus-confiance-en-l-etat-a-beyrouth-les-partisans-du-hezbollah-defient-les-autorites-libanaises_6823779_3210.html"
+            },
+            {
+              "tipo": "Al Jazeera",
+              "titulo": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu's policies",
+              "autor": "Al Jazeera",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss"
+            },
+            {
+              "tipo": "El País",
+              "titulo": "“No sabemos hacia dónde vamos”: la crisis de la ONU sume al organismo en el desconcierto",
+              "autor": "El País",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://elpais.com/internacional/2026-12-20/no-sabemos-hacia-donde-vamos-la-crisis-de-la-onu-sume-al-organismo-en-el-desconcierto.html"
+            }
+          ]
+        },
+        {
+          "id": "sem-1219-ucrania-mar-negro-servia",
+          "editoria": "Geopolítica & Segurança",
+          "titulo": "Guerra na Ucrânia transborda para o Mar Negro e Bálcãs enquanto Senado dos EUA corre antes da maioria democrata",
+          "linha_fina": "Ucrânia volta a atacar a Ponte de Kerch, Romênia acusa Rússia por drones contra cargueiros, inteligência dos EUA liga Moscou a explosão mortal na Sérvia e republicanos aceleram confirmações em Washington.",
+          "resumo": [
+            "Apesar dos apelos do papa Leão XIV por uma trégua de Natal que evolua para paz duradoura, a guerra na Ucrânia mostrou nesta semana renovado risco de expansão geográfica. Depois de mísseis russos atingirem Kiev na terça (15), a Ucrânia voltou a atacar neste domingo (20) a estratégica Ponte de Kerch, interrompendo o tráfego ferroviário com a Crimeia.",
+            "No front marítimo, o presidente da Romênia, Nicusor Dan, acusou formalmente a Rússia de atacar com drones três navios mercantes próximos à costa romena na sexta (18) — elevando para mais de uma dúzia os incidentes junto a países membros da Otan desde outubro.",
+            "Nos Bálcãs, o Financial Times revelou neste domingo que a inteligência norte-americana aponta envolvimento russo na explosão de fábrica próxima a Belgrado que matou 16 pessoas e feriu mais de 1.700. Sem querer confrontar Moscou às vésperas da eleição presidencial de 27 de dezembro, a Sérvia solicitou apoio pericial internacional.",
+            "Em Washington, o fim de legislatura produziu cena rara: antes de perder o controle do Senado para os democratas em janeiro de 2027, republicanos confirmaram mais de 100 indicados de Trump no domingo — incluindo nomes para SEC e CFPB — e aprovaram por 73 a 25 a renovação por seis meses da Seção 702 do FISA, um dia após o vice-presidente JD Vance ser vaiado por jovens conservadores."
+          ],
+          "por_que_importa": "",
+          "cobertura": [
+            {
+              "fonte": "The New York Times",
+              "perfil": "análise editorial",
+              "enfoque": "Ressaltou o objetivo militar persistente de Kiev de inutilizar a Ponte de Kerch.",
+              "url": "",
+              "texto_integral": [
+                "Ressaltou o objetivo militar persistente de Kiev de inutilizar a Ponte de Kerch."
+              ]
+            },
+            {
+              "fonte": "Al Jazeera",
+              "perfil": "análise editorial",
+              "enfoque": "Mapeou o aumento de ataques a cargueiros no Mar Negro e detalhou o acordo bipartidário na lei de vigilância dos EUA.",
+              "url": "",
+              "texto_integral": [
+                "Mapeou o aumento de ataques a cargueiros no Mar Negro e detalhou o acordo bipartidário na lei de vigilância dos EUA."
+              ]
+            },
+            {
+              "fonte": "Financial Times",
+              "perfil": "análise editorial",
+              "enfoque": "Revelou a avaliação de inteligência dos EUA ligando a Rússia à explosão industrial na Sérvia.",
+              "url": "",
+              "texto_integral": [
+                "Revelou a avaliação de inteligência dos EUA ligando a Rússia à explosão industrial na Sérvia."
+              ]
+            },
+            {
+              "fonte": "BBC World News",
+              "perfil": "análise editorial",
+              "enfoque": "Destacou o pedido sérvio por perícia internacional antes do pleito presidencial.",
+              "url": "",
+              "texto_integral": [
+                "Destacou o pedido sérvio por perícia internacional antes do pleito presidencial."
+              ]
+            },
+            {
+              "fonte": "France 24",
+              "perfil": "análise editorial",
+              "enfoque": "Cobriu a maratona de confirmações no Senado dos EUA antes da transição democrata.",
+              "url": "",
+              "texto_integral": [
+                "Cobriu a maratona de confirmações no Senado dos EUA antes da transição democrata."
+              ]
+            },
+            {
+              "fonte": "Deutsche Welle",
+              "perfil": "análise editorial",
+              "enfoque": "Registrou as vaias a JD Vance no Turning Point USA como sinal de rachas na base republicana.",
+              "url": "",
+              "texto_integral": [
+                "Registrou as vaias a JD Vance no Turning Point USA como sinal de rachas na base republicana."
+              ]
+            }
+          ],
+          "vieses": "Imprensa europeia e britânica (FT, BBC, France 24) sublinhou a vulnerabilidade das fronteiras da Otan e da Sérvia; veículos americanos e globais (NYT, Al Jazeera) destacaram a escalada logística e a transição de poder no Senado em Washington.",
+          "o_que_falta": "Perícias públicas independentes sobre a explosão em Belgrado, avaliação real dos danos à Ponte de Kerch e sinalização clara da futura maioria democrata no Senado dos EUA.",
+          "perguntas": [],
+          "aprofundar": [
+            {
+              "tipo": "The New York Times",
+              "titulo": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+              "autor": "The New York Times",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+            },
+            {
+              "tipo": "Financial Times",
+              "titulo": "US intelligence points to Russia in deadly Serbian blast",
+              "autor": "Financial Times",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1"
+            },
+            {
+              "tipo": "Al Jazeera",
+              "titulo": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+              "autor": "Al Jazeera",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss"
+            },
+            {
+              "tipo": "France 24",
+              "titulo": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+              "autor": "France 24",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats"
+            }
+          ]
+        }
+      ]
     },
     "2026-12-26": {
       "id": "2026-12-26",
@@ -33558,7 +34175,558 @@
             }
           }
         ]
-      }
+      },
+      "panorama": [
+        "Na última semana cheia de 2026, o Brasil acelerou a transição para Lula 4 — com equipe de Trabuco na Fazenda, Wellington Dias no Senado, salário mínimo de R$ 1.743 e tarifa zero prometida nos fins de semana — sob atritos iniciais da escala 5×2 e adiamento da CBS. No exterior, Trump deu duas semanas para decidir sobre Cuba, a trégua de 48h na Ucrânia resistiu sem prorrogação e a IA avançou simultaneamente como disputa de chips e vetor de ciberataques globais."
+      ],
+      "temas": [
+        {
+          "id": "sem-1226-lula4-equipe",
+          "editoria": "Política & Economia",
+          "titulo": "A montagem de Lula 4: Trabuco na Fazenda, Wellington Dias no Senado, mínimo de R$ 1.743 e tarifa zero",
+          "linha_fina": "Com 18 ministros confirmados — incluindo Camilo Santana na Casa Civil e Audo Faleiro no Itamaraty — e Luiz Carlos Trabuco montando a equipe econômica, a transição para o quarto mandato alterna acenos fiscais ao mercado e anúncios sociais de forte apelo.",
+          "resumo": [
+            "A semana de Natal acelerou a arquitetura política e econômica do quarto mandato de Luiz Inácio Lula da Silva. Na quarta-feira (23), o presidente anunciou mais dez nomes, chegando a 18 ministros confirmados com Camilo Santana na Casa Civil, enquanto o senador Wellington Dias (PT-PI) acertou sua saída do Ministério do Desenvolvimento Social (MDS) para assumir a liderança do governo no Senado.",
+            "Na área econômica, Luiz Carlos Trabuco confirmou o núcleo técnico da Fazenda — reunindo Samuel Pessôa, Santoro e remanescentes da gestão Fernando Haddad — sob avaliação cautelosa do público: segundo o Datafolha, 34% classificam a escolha de Trabuco como ótima ou boa, ao passo que a Quaest registrou aprovação geral do governo em 47% contra 45% de desaprovação.",
+            "No campo social, a edição extra do Diário Oficial de 23 de dezembro oficializou o salário mínimo de R$ 1.743 a partir de 1º de janeiro (+7,5%), detalhando inclusive o valor-hora para as novas jornadas de 42h (R$ 8,30) e 40h (R$ 8,72). Na mesma semana, o MDS e a Caixa divulgaram o calendário comprimido do Bolsa Família para 2027.",
+            "Na noite de quinta-feira (24), o pronunciamento natalino na TV buscou equilibrar balanço e expectativa: Lula excluiu crimes contra a democracia e facções do indulto de Natal, reconheceu o peso do custo de vida e prometeu tarifa zero nos fins de semana em todo o transporte público — incluindo metrôs — em 2027."
+          ],
+          "por_que_importa": "A posse de Lula 4 em janeiro, o primeiro discurso de diretrizes de Luiz Carlos Trabuco na Fazenda e o calendário de pagamentos do Bolsa Família entre 18 e 21 de janeiro.",
+          "cobertura": [
+            {
+              "fonte": "O Globo",
+              "perfil": "análise editorial",
+              "enfoque": "Sublinhou que a credibilidade fiscal é o principal ativo em xeque na largada de Lula 4 e cobrou aval político pleno para o time econômico de Trabuco.",
+              "url": "",
+              "texto_integral": [
+                "Sublinhou que a credibilidade fiscal é o principal ativo em xeque na largada de Lula 4 e cobrou aval político pleno para o time econômico de Trabuco."
+              ]
+            },
+            {
+              "fonte": "Valor Econômico",
+              "perfil": "análise editorial",
+              "enfoque": "Priorizou a composição da Fazenda e o desempenho do PIB em dólares (a US$ 11 bi da Itália no 3º tri), acompanhando o humor cauteloso com o carry trade do real.",
+              "url": "",
+              "texto_integral": [
+                "Priorizou a composição da Fazenda e o desempenho do PIB em dólares (a US$ 11 bi da Itália no 3º tri), acompanhando o humor cauteloso com o carry trade do real."
+              ]
+            },
+            {
+              "fonte": "Agência Brasil / EBC",
+              "perfil": "análise editorial",
+              "enfoque": "Deu destaque institucional ao decreto de indulto natalino sem crimes contra a democracia e à mudança de Wellington Dias para a liderança do Senado.",
+              "url": "",
+              "texto_integral": [
+                "Deu destaque institucional ao decreto de indulto natalino sem crimes contra a democracia e à mudança de Wellington Dias para a liderança do Senado."
+              ]
+            },
+            {
+              "fonte": "CartaCapital",
+              "perfil": "análise editorial",
+              "enfoque": "Realçou o anúncio da tarifa zero nos fins de semana em 2027 e o reconhecimento do custo de vida no pronunciamento de véspera de Natal.",
+              "url": "",
+              "texto_integral": [
+                "Realçou o anúncio da tarifa zero nos fins de semana em 2027 e o reconhecimento do custo de vida no pronunciamento de véspera de Natal."
+              ]
+            },
+            {
+              "fonte": "Brasil de Fato",
+              "perfil": "análise editorial",
+              "enfoque": "Enfatizou o reajuste de 7,5% do salário mínimo para R$ 1.743 e os valores-hora correspondentes à redução da jornada.",
+              "url": "",
+              "texto_integral": [
+                "Enfatizou o reajuste de 7,5% do salário mínimo para R$ 1.743 e os valores-hora correspondentes à redução da jornada."
+              ]
+            },
+            {
+              "fonte": "Folha de S.Paulo",
+              "perfil": "análise editorial",
+              "enfoque": "Destacou as mudanças operacionais no calendário do Bolsa Família em 2027 e a persistência de investigados do INSS presos há mais de 400 dias.",
+              "url": "",
+              "texto_integral": [
+                "Destacou as mudanças operacionais no calendário do Bolsa Família em 2027 e a persistência de investigados do INSS presos há mais de 400 dias."
+              ]
+            }
+          ],
+          "vieses": "Enquanto O Globo e Valor Econômico cobram sinalização fiscal clara para dar sustentação a Trabuco, CartaCapital e Brasil de Fato valorizam o pacote distributivo (mínimo, isenção de IR e tarifa zero). Agência Brasil manteve o registro institucional descritivo dos decretos.",
+          "o_que_falta": "Falta conhecer o desenho de financiamento federativo da tarifa zero de fins de semana, o sucessor de Wellington Dias no MDS e a reação do Congresso às primeiras metas fiscais de 2027.",
+          "perguntas": [
+            "A posse de Lula 4 em janeiro, o primeiro discurso de diretrizes de Luiz Carlos Trabuco na Fazenda e o calendário de pagamentos do Bolsa Família entre 18 e 21 de janeiro."
+          ],
+          "aprofundar": [
+            {
+              "tipo": "Agência Brasil / EBC",
+              "titulo": "Wellington Dias deixará ministério para ser líder do governo no Senado",
+              "autor": "Agência Brasil / EBC",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado"
+            },
+            {
+              "tipo": "O Globo",
+              "titulo": "Lula 4 em 6 pontos",
+              "autor": "O Globo",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://oglobo.globo.com/blogs/vera-magalhaes/coluna/2026/12/lula-4-em-6-pontos.ghtml"
+            },
+            {
+              "tipo": "CartaCapital",
+              "titulo": "Lula promete tarifa zero em 2027 e admite peso do custo de vida",
+              "autor": "CartaCapital",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.cartacapital.com.br/politica/lula-promete-tarifa-zero-em-2027-e-admite-peso-do-custo-de-vida-em-pronunciamento-de-natal/"
+            }
+          ]
+        },
+        {
+          "id": "sem-1226-escala-reforma",
+          "editoria": "Trabalho & Economia",
+          "titulo": "Os atritos da escala 5×2, o impasse tributário da CBS no STF e o retrato desigual da economia",
+          "linha_fina": "A transição trabalhista somou mais de 1,5 mil denúncias no primeiro dia, enquanto o adiamento da CBS abriu debate sobre impacto de R$ 11,3 bi; Bolsa encerra ciclo de quatro anos com apenas um IPO.",
+          "resumo": [
+            "A economia real fechou a semana sob sinais contrastantes. No mercado de trabalho, a recém-estreada escala 5×2 registrou mais de 1,5 mil denúncias trabalhistas apenas no primeiro dia útil segundo a Anafitra, levando o governo a detalhar no decreto do salário mínimo os valores por hora para jornadas de 42h e 40h.",
+            "Na frente tributária, o acordo discutido no STF para adiar a entrada plena da CBS expôs incerteza jurídica e uma disputa bilionária: estimativas colocam em R$ 11,3 bilhões o impacto fiscal potencial da transição prorrogada, enquanto entidades setoriais cobram previsibilidade sobre o Imposto Seletivo e a OAB contesta no Supremo a nova regra de precatórios.",
+            "No setor produtivo, os dados de dezembro retrataram uma economia em duas velocidades. Enquanto a Anfavea celebrou a volta do Brasil à marca de 3 milhões de veículos emplacados no ano pela primeira vez desde 2014, a indústria calçadista eliminou 16,8 mil empregos em 12 meses diante do avanço de importados — e a B3 fechou Lula 3 com apenas um IPO, pior ciclo desde o Plano Real.",
+            "No campo institucional, o STF entrou em recesso deixando para fevereiro de 2027 processos de alto impacto como o caso Master, a discussão de um código de ética e a revisão de decisões monocráticas, enquanto o TRF-2 manteve por unanimidade a absolvição de Michel Temer em ação da Lava Jato."
+          ],
+          "por_que_importa": "O julgamento virtual sobre decisões monocráticas no STF até 8 de janeiro, a publicação do balanço do BRB e a abertura do ano judiciário em fevereiro.",
+          "cobertura": [
+            {
+              "fonte": "Valor Econômico",
+              "perfil": "análise editorial",
+              "enfoque": "Deu peso à seca de IPOs na B3, à proximidade do PIB brasileiro frente ao italiano e ao desempenho da curva de juros após o IPCA-15.",
+              "url": "",
+              "texto_integral": [
+                "Deu peso à seca de IPOs na B3, à proximidade do PIB brasileiro frente ao italiano e ao desempenho da curva de juros após o IPCA-15."
+              ]
+            },
+            {
+              "fonte": "g1",
+              "perfil": "análise editorial",
+              "enfoque": "Focou nos impactos práticos ao trabalhador e no prazo anunciado pelo BRB (fim de janeiro) para publicar o balanço atrasado.",
+              "url": "",
+              "texto_integral": [
+                "Focou nos impactos práticos ao trabalhador e no prazo anunciado pelo BRB (fim de janeiro) para publicar o balanço atrasado."
+              ]
+            },
+            {
+              "fonte": "Nexo Jornal",
+              "perfil": "análise editorial",
+              "enfoque": "Organizou as pendências que o Supremo Tribunal Federal deixou represadas para fevereiro de 2027.",
+              "url": "",
+              "texto_integral": [
+                "Organizou as pendências que o Supremo Tribunal Federal deixou represadas para fevereiro de 2027."
+              ]
+            },
+            {
+              "fonte": "ConJur",
+              "perfil": "análise editorial",
+              "enfoque": "Explicou a tese unânime do TRF-2 de que delação isolada não basta para condenar por improbidade administrativa.",
+              "url": "",
+              "texto_integral": [
+                "Explicou a tese unânime do TRF-2 de que delação isolada não basta para condenar por improbidade administrativa."
+              ]
+            },
+            {
+              "fonte": "JOTA",
+              "perfil": "análise editorial",
+              "enfoque": "Analisou a escalada de multas de PLD/FTP do Banco Central e do Coaf e os prejuízos bilionários das apostas.",
+              "url": "",
+              "texto_integral": [
+                "Analisou a escalada de multas de PLD/FTP do Banco Central e do Coaf e os prejuízos bilionários das apostas."
+              ]
+            }
+          ],
+          "vieses": "O noticiário de negócios (Valor, Poder360) enfatizou o custo de capital, os juros altos e a insegurança regulatória como freios ao investimento; veículos de serviço e análise (g1, Nexo, ConJur) privilegiaram os efeitos trabalhistas, consumeristas e processuais.",
+          "o_que_falta": "Falta uma estimativa consolidada do Tesouro sobre o impacto líquido da prorrogação da CBS e dados independentes sobre fechamento ou encurtamento de turnos no comércio sob a 5×2.",
+          "perguntas": [
+            "O julgamento virtual sobre decisões monocráticas no STF até 8 de janeiro, a publicação do balanço do BRB e a abertura do ano judiciário em fevereiro."
+          ],
+          "aprofundar": [
+            {
+              "tipo": "Nexo Jornal",
+              "titulo": "O que o Supremo Tribunal Federal deixou para 2027",
+              "autor": "Nexo Jornal",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.nexojornal.com.br/expresso/2026/12/24/stf-supremo-moraes-mendonca-banco-master-dallagnol"
+            },
+            {
+              "tipo": "ConJur",
+              "titulo": "Delação isolada não basta para condenar Temer por improbidade, diz TRF-2",
+              "autor": "ConJur",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://conjur.com.br/2026-dez-25/delacao-isolada-nao-basta-para-condenar-temer-por-improbidade-diz-trf-2/"
+            },
+            {
+              "tipo": "Valor Econômico",
+              "titulo": "Brasil se aproxima de nona maior economia do mundo no 3º tri",
+              "autor": "Valor Econômico",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://valor.globo.com/brasil/noticia/2026/12/25/brasil-se-aproxima-de-nona-maior-economia-do-mundo-no-3o-tri-veja-como-esta-o-ranking-global.ghtml"
+            }
+          ]
+        },
+        {
+          "id": "sem-1226-cuba-americas",
+          "editoria": "Diplomacia & Américas",
+          "titulo": "Washington aperta o cerco a Cuba com prazo de duas semanas após normalizar laços com o Brasil",
+          "linha_fina": "Enquanto Brasília e EUA encerraram seis meses de crise diplomática, Trump sinalizou decisão iminente sobre intervenção em Cuba, confirmou contatos de Marco Rubio e citou o Irã como precedente.",
+          "resumo": [
+            "A política externa hemisférica viveu uma semana de contrastes agudos. De um lado, Brasil e Estados Unidos encerraram na terça-feira (22) um impasse de seis meses envolvendo embaixadores e vistos diplomáticos, abrindo espaço para a chegada do futuro chanceler Audo Faleiro em clima menos conflituoso.",
+            "De outro, a escalada americana contra Cuba dominou o noticiário latino-americano. Donald Trump afirmou à NBC News que decidirá nas próximas duas semanas se autoriza ação militar contra a ilha e confirmou que o secretário de Estado Marco Rubio mantém contatos com o governo cubano — que classificou como 'muito enfraquecido'.",
+            "Ao comparar o cenário à derrubada de regimes no Irã e prever que 'algo acontecerá em Cuba' antes de janeiro de 2029, Trump amplificou o temor regional alimentado por exercícios navais do Comando Sul perto de Guantánamo e pelo precedente de janeiro, quando forças americanas capturaram Nicolás Maduro na Venezuela.",
+            "Havana reagiu por meio do chanceler Bruno Rodríguez, denunciando uma 'guerra psicológica' e asfixia energética; enquanto isso, na Venezuela interina de Delcy Rodríguez, apagões na noite de Natal em pelo menos nove estados geraram protestos de rua em Maracaibo."
+          ],
+          "por_que_importa": "O vencimento do prazo de duas semanas citado por Trump na primeira quinzena de janeiro e o primeiro pronunciamento do novo chanceler brasileiro sobre o Caribe.",
+          "cobertura": [
+            {
+              "fonte": "Valor Econômico",
+              "perfil": "análise editorial",
+              "enfoque": "Priorizou os contatos de Marco Rubio com Havana e o sinal de enfraquecimento econômico de Cuba.",
+              "url": "",
+              "texto_integral": [
+                "Priorizou os contatos de Marco Rubio com Havana e o sinal de enfraquecimento econômico de Cuba."
+              ]
+            },
+            {
+              "fonte": "BBC News Brasil",
+              "perfil": "análise editorial",
+              "enfoque": "Explicou a origem da escalada unindo bloqueio petrolífero de janeiro, exercícios navais e captura de Maduro.",
+              "url": "",
+              "texto_integral": [
+                "Explicou a origem da escalada unindo bloqueio petrolífero de janeiro, exercícios navais e captura de Maduro."
+              ]
+            },
+            {
+              "fonte": "El País",
+              "perfil": "análise editorial",
+              "enfoque": "Destacou o horizonte político traçado por Trump até janeiro de 2029.",
+              "url": "",
+              "texto_integral": [
+                "Destacou o horizonte político traçado por Trump até janeiro de 2029."
+              ]
+            },
+            {
+              "fonte": "Clarín",
+              "perfil": "análise editorial",
+              "enfoque": "Realçou a comparação direta feita pelo presidente americano entre Cuba e as trocas de regime no Irã.",
+              "url": "",
+              "texto_integral": [
+                "Realçou a comparação direta feita pelo presidente americano entre Cuba e as trocas de regime no Irã."
+              ]
+            },
+            {
+              "fonte": "Brasil de Fato",
+              "perfil": "análise editorial",
+              "enfoque": "Publicou na íntegra a denúncia do chanceler cubano contra a mídia corporativa e a guerra psicológica.",
+              "url": "",
+              "texto_integral": [
+                "Publicou na íntegra a denúncia do chanceler cubano contra a mídia corporativa e a guerra psicológica."
+              ]
+            },
+            {
+              "fonte": "Poder360",
+              "perfil": "análise editorial",
+              "enfoque": "Mostrou a face doméstica da crise venezuelana com os apagões natalinos e protestos em Maracaibo.",
+              "url": "",
+              "texto_integral": [
+                "Mostrou a face doméstica da crise venezuelana com os apagões natalinos e protestos em Maracaibo."
+              ]
+            }
+          ],
+          "vieses": "Imprensa americana e espanhola focou na retórica de segurança nacional da Casa Branca; Brasil de Fato deu protagonismo à posição oficial cubana; BBC e Nexo buscaram enquadramento histórico e explicativo.",
+          "o_que_falta": "Não há confirmação independente nem documentação pública sobre eventual fabricação de armas em Cuba, ponto levantado por Trump sem evidências.",
+          "perguntas": [
+            "O vencimento do prazo de duas semanas citado por Trump na primeira quinzena de janeiro e o primeiro pronunciamento do novo chanceler brasileiro sobre o Caribe."
+          ],
+          "aprofundar": [
+            {
+              "tipo": "BBC News Brasil",
+              "titulo": "Por que as tensões entre EUA e Cuba estão crescendo agora?",
+              "autor": "BBC News Brasil",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.bbc.com/portuguese/articles/cwdrrjvp5j4xo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "tipo": "El País",
+              "titulo": "Trump asegura que decidirá en las próximas semanas si es necesaria una acción militar en Cuba",
+              "autor": "El País",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://elpais.com/us/2026-12-25/trump-asegura-que-decidira-en-las-proximas-semanas-si-es-necesaria-una-accion-militar-de-estados-unidos-en-cuba.html"
+            },
+            {
+              "tipo": "Clarín",
+              "titulo": "Donald Trump puso plazo para definir una intervención militar en Cuba",
+              "autor": "Clarín",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.clarin.com/mundo/donald-trump-puso-plazo-definir-intervencion-militar-cuba-comparo-situacion-iran_0_56u6O3UKRo.html"
+            }
+          ]
+        },
+        {
+          "id": "sem-1226-ucrania-ira-energia",
+          "editoria": "Geopolítica & Energia",
+          "titulo": "Trégua frágil na Ucrânia, recuo de Trump no Irã e conta extra de US$ 680 bi na energia global",
+          "linha_fina": "Pausa de 48h na Ucrânia resiste sem perspectiva de prorrogação enquanto Rússia atinge prédio canadense em Kiev e objeto suspeito cai na Finlândia; no Golfo, Irã libera navios chineses em Ormuz.",
+          "resumo": [
+            "O xadrez de guerras simultâneas fechou a semana com movimentos táticos de contenção, mas sem paz à vista. Na Ucrânia, a primeira de três tréguas de 48 horas mediadas pelos EUA evitou ataques de longo alcance no Natal, embora Moscou tenha acusado Kiev de 3.210 violações e a Ucrânia tenha apontado mais de 500 infrações russas — com duas mortes em Donetsk.",
+            "Antes da pausa, bombardeios russos em Kiev deixaram ao menos sete a oito mortos e danificaram o prédio residencial de diplomatas canadenses. Em Helsinque, o presidente finlandês Alexander Stubb disse que o objeto abatido na quarta era 'provavelmente' um míssil russo com explosivos, ampliando o alerta na fronteira da Otan.",
+            "No Oriente Médio, o novo premiê israelense Gadi Eisenkot reuniu-se com Donald Trump em Washington: o americano descartou novo ataque imediato ao Irã, mas apoiou ação contra o Hamas caso o grupo não se desarme. Dias depois, drones atingiram três petroleiros perto de Basra e o Iraque suspendeu exportações.",
+            "Nesta sexta (25), o Irã anunciou medidas especiais para permitir a travessia de navios chineses pelo Estreito de Ormuz apesar do bloqueio americano. O impacto acumulado das guerras no bolso global foi calculado pelo Financial Times em US$ 680 bilhões extras pagos por países importadores de energia ao longo de 2026."
+          ],
+          "por_que_importa": "O fim da trégua às 21h01 GMT desta sexta (25), a viabilidade da pausa de Ano Novo e o laudo técnico finlandês sobre o artefato abatido.",
+          "cobertura": [
+            {
+              "fonte": "BBC World News",
+              "perfil": "análise editorial",
+              "enfoque": "Monitorou em tempo real as acusações cruzadas da trégua de 48 horas e o veto russo à extensão.",
+              "url": "",
+              "texto_integral": [
+                "Monitorou em tempo real as acusações cruzadas da trégua de 48 horas e o veto russo à extensão."
+              ]
+            },
+            {
+              "fonte": "El País",
+              "perfil": "análise editorial",
+              "enfoque": "Enquadrou o cessar-fogo dentro do ano mais mortal para civis desde 2022 (3.305 mortos até novembro) e ouviu a presidente da Moldávia.",
+              "url": "",
+              "texto_integral": [
+                "Enquadrou o cessar-fogo dentro do ano mais mortal para civis desde 2022 (3.305 mortos até novembro) e ouviu a presidente da Moldávia."
+              ]
+            },
+            {
+              "fonte": "Le Monde",
+              "perfil": "análise editorial",
+              "enfoque": "Cobriu tanto o anúncio iraniano sobre navios chineses em Ormuz quanto o provável míssil russo abatido na Finlândia.",
+              "url": "",
+              "texto_integral": [
+                "Cobriu tanto o anúncio iraniano sobre navios chineses em Ormuz quanto o provável míssil russo abatido na Finlândia."
+              ]
+            },
+            {
+              "fonte": "Financial Times",
+              "perfil": "análise editorial",
+              "enfoque": "Traduziu o choque geopolítico na fatura adicional de US$ 680 bilhões paga por importadores globais de combustível.",
+              "url": "",
+              "texto_integral": [
+                "Traduziu o choque geopolítico na fatura adicional de US$ 680 bilhões paga por importadores globais de combustível."
+              ]
+            },
+            {
+              "fonte": "The Globe and Mail",
+              "perfil": "análise editorial",
+              "enfoque": "Acompanhou os danos ao prédio diplomático canadense em Kiev e os dois mortos em Donetsk.",
+              "url": "",
+              "texto_integral": [
+                "Acompanhou os danos ao prédio diplomático canadense em Kiev e os dois mortos em Donetsk."
+              ]
+            }
+          ],
+          "vieses": "Enquanto veículos europeus (El País, Le Monde, BBC) deram peso à segurança continental e ao custo civil, o Financial Times concentrou-se no choque macroeconômico energético.",
+          "o_que_falta": "Não há verificação independente dos números de violações divulgados por Moscou e Kiev, nem confirmação de quantos navios chineses efetivamente cruzaram Ormuz sob escolta iraniana.",
+          "perguntas": [
+            "O fim da trégua às 21h01 GMT desta sexta (25), a viabilidade da pausa de Ano Novo e o laudo técnico finlandês sobre o artefato abatido."
+          ],
+          "aprofundar": [
+            {
+              "tipo": "BBC World News",
+              "titulo": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+              "autor": "BBC World News",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "tipo": "Le Monde",
+              "titulo": "L’Iran dit avoir autorisé le passage de navires chinois par le détroit d’Ormuz",
+              "autor": "Le Monde",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.lemonde.fr/international/article/2026/12/25/l-iran-dit-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_6825262_3210.html"
+            },
+            {
+              "tipo": "Financial Times",
+              "titulo": "Energy-importing countries paid $680bn extra for fuel in 2026",
+              "autor": "Financial Times",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "id": "sem-1226-ia-chips-cyber",
+          "editoria": "Tecnologia & Segurança",
+          "titulo": "A corrida pela IA ganha fronteira dura: cerco a chips na China, invasões automatizadas e corrida por cédulas",
+          "linha_fina": "Após cogitar veto, Trump promete sancionar projeto que limita chips avançados para Pequim; onda de ciberataques com IA atinge alfândega sul-coreana, alerta bancos globais e provoca fila por dinheiro vivo no Canadá.",
+          "resumo": [
+            "Dezembro consagrou a inteligência artificial como tema imediato de segurança nacional e estabilidade financeira. Em Washington, o projeto bipartidário que endurece exportações de chips avançados para a China provocou uma virada de Donald Trump: depois de sinalizar veto por receio de guerra comercial, o presidente afirmou na quinta (24) que pretende sancionar o texto.",
+            "A reação chinesa foi imediata: a embaixada em Washington e a chancelaria em Pequim prometeram 'contramedidas resolutas', enquanto reportagens apontam o preparo de novas restrições chinesas à exportação de terras raras — insumo crítico para eletrônicos e defesa.",
+            "Paralelamente, a capacidade ofensiva da IA materializou-se em uma onda de invasões digitais. Ferramentas como o Artex teriam permitido explorar falhas em servidores da Microsoft e acessar sistemas de agências americanas e mais de 80 sites públicos. Na sexta (25), a Coreia do Sul revelou possível exposição de dados de 860 mil viajantes na alfândega.",
+            "No setor bancário, o Financial Times alertou para a 'democratização do hacking', e no Canadá o aviso do governo para manter pequena reserva de dinheiro vivo em casa deflagrou corrida às agências confirmada pelo Banco do Canadá. No Brasil, a Câmara empurrou a votação do PL 2338/23 para fevereiro de 2027."
+          ],
+          "por_que_importa": "A assinatura formal da lei de chips nos EUA, eventuais medidas de Pequim sobre terras raras e a votação da Lei Geral de IA na Câmara brasileira em fevereiro.",
+          "cobertura": [
+            {
+              "fonte": "The Globe and Mail",
+              "perfil": "análise editorial",
+              "enfoque": "Registrou a guinada de Trump rumo à sanção e o risco de retaliação chinesa via terras raras.",
+              "url": "",
+              "texto_integral": [
+                "Registrou a guinada de Trump rumo à sanção e o risco de retaliação chinesa via terras raras."
+              ]
+            },
+            {
+              "fonte": "Los Angeles Times",
+              "perfil": "análise editorial",
+              "enfoque": "Explicou a resistência inicial da Casa Branca e a pressão unânime no Congresso.",
+              "url": "",
+              "texto_integral": [
+                "Explicou a resistência inicial da Casa Branca e a pressão unânime no Congresso."
+              ]
+            },
+            {
+              "fonte": "Folha de S.Paulo",
+              "perfil": "análise editorial",
+              "enfoque": "Publicou dossiê do NYT sobre o funcionamento da ferramenta Artex e a falha NemesIIS.",
+              "url": "",
+              "texto_integral": [
+                "Publicou dossiê do NYT sobre o funcionamento da ferramenta Artex e a falha NemesIIS."
+              ]
+            },
+            {
+              "fonte": "Financial Times",
+              "perfil": "análise editorial",
+              "enfoque": "Enfocaram a exposição dos bancos globais a ciberataques de baixo custo assistidos por IA.",
+              "url": "",
+              "texto_integral": [
+                "Enfocaram a exposição dos bancos globais a ciberataques de baixo custo assistidos por IA."
+              ]
+            },
+            {
+              "fonte": "DW Brasil",
+              "perfil": "análise editorial",
+              "enfoque": "Trouxe o impacto imediato da possível invasão de dados na Coreia do Sul.",
+              "url": "",
+              "texto_integral": [
+                "Trouxe o impacto imediato da possível invasão de dados na Coreia do Sul."
+              ]
+            }
+          ],
+          "vieses": "A cobertura norte-americana se concentrou na disputa política entre Trump e o Congresso; a europeia e financeira priorizou a vulnerabilidade sistêmica de bancos e infraestrutura.",
+          "o_que_falta": "Falta saber a dimensão real dos prejuízos financeiros nos ataques recentes — que muitas empresas e governos ainda evitam detalhar publicamente.",
+          "perguntas": [
+            "A assinatura formal da lei de chips nos EUA, eventuais medidas de Pequim sobre terras raras e a votação da Lei Geral de IA na Câmara brasileira em fevereiro."
+          ],
+          "aprofundar": [
+            {
+              "tipo": "The Globe and Mail",
+              "titulo": "Trump to sign AI chip crackdown bill despite retaliation threats from China",
+              "autor": "The Globe and Mail",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.theglobeandmail.com/world/article-trump-to-sign-ai-chip-crackdown-bill/"
+            },
+            {
+              "tipo": "Folha de S.Paulo",
+              "titulo": "O que saber sobre a onda global de ataques cibernéticos impulsionados pela IA",
+              "autor": "Folha de S.Paulo",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/o-que-saber-sobre-a-onda-global-de-ataques-ciberneticos-impulsionados-pela-ia.shtml"
+            },
+            {
+              "tipo": "BBC World News",
+              "titulo": "Demand for cash jumps in Canada after cyber-attack warning",
+              "autor": "BBC World News",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sem-1226-clima-extremos",
+          "editoria": "Clima & Sociedade",
+          "titulo": "El Niño severo e verão extremo multiplicam emergências de Kinshasa a São Paulo",
+          "linha_fina": "Enchentes matam ao menos 115 na RD Congo, ilham mineiros na Bolívia e forçam alerta no Paraguai; no Brasil, 40 cidades de MS ficam em emergência e capital paulista atinge 36,9°C.",
+          "resumo": [
+            "O início do verão austral e a atuação de um El Niño excepcionalmente forte transformaram os eventos climáticos extremos em pauta transversal da semana em três continentes.",
+            "Na República Democrática do Congo, dias de tempestades em Kinshasa deixaram ao menos 115 mortos, 12 desaparecidos e afetaram 5.600 famílias. Na América do Sul, o governo do Paraguai declarou desastre climático após dezenas de milhares de deslocados, enquanto na Bolívia mergulhadores militares resgataram 26 mineiros após quase dois dias presos no subsolo em Sorata (um morreu).",
+            "No Brasil, 40 cidades de Mato Grosso do Sul entraram em situação de emergência por causa das chuvas, ao mesmo tempo em que a cidade de São Paulo registrou seu dia mais quente de 2026 nesta véspera de Natal: 36,9°C na estação de Interlagos.",
+            "Em paralelo, a pressão ambiental atingiu o setor mineral andino: após vazamento químico atribuído à Anglo American no rio Mapocho, o Chile denunciou executivos criminalmente e o governador de Santiago pediu a cassação da licença da mineradora."
+          ],
+          "por_que_importa": "As previsões meteorológicas para a Bacia do Prata e Sudeste brasileiro em janeiro e a investigação chilena contra a Anglo American.",
+          "cobertura": [
+            {
+              "fonte": "The Guardian",
+              "perfil": "análise editorial",
+              "enfoque": "Conectou os desastres na Bolívia e no Paraguai ao avanço do El Niño e cobriu a crise da Anglo American no Chile.",
+              "url": "",
+              "texto_integral": [
+                "Conectou os desastres na Bolívia e no Paraguai ao avanço do El Niño e cobriu a crise da Anglo American no Chile."
+              ]
+            },
+            {
+              "fonte": "France 24",
+              "perfil": "análise editorial",
+              "enfoque": "Destacou o balanço provincial de vítimas em Kinshasa.",
+              "url": "",
+              "texto_integral": [
+                "Destacou o balanço provincial de vítimas em Kinshasa."
+              ]
+            },
+            {
+              "fonte": "Agência Brasil / EBC",
+              "perfil": "análise editorial",
+              "enfoque": "Trouxe os registros oficiais da Defesa Civil de São Paulo e o risco de chuvas de fim de tarde.",
+              "url": "",
+              "texto_integral": [
+                "Trouxe os registros oficiais da Defesa Civil de São Paulo e o risco de chuvas de fim de tarde."
+              ]
+            }
+          ],
+          "vieses": "Enquanto a imprensa brasileira concentrou-se nas emergências locais e no recorde térmico paulistano, a mídia europeia enfatizou a dimensão regional do El Niño e a responsabilização corporativa em desastres hídricos.",
+          "o_que_falta": "Falta detalhamento sobre os recursos imediatos de adaptação urbana e drenagem mobilizados pelas prefeituras antes do auge da estação chuvosa de janeiro.",
+          "perguntas": [
+            "As previsões meteorológicas para a Bacia do Prata e Sudeste brasileiro em janeiro e a investigação chilena contra a Anglo American."
+          ],
+          "aprofundar": [
+            {
+              "tipo": "France 24",
+              "titulo": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+              "autor": "France 24",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa"
+            },
+            {
+              "tipo": "The Guardian",
+              "titulo": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+              "autor": "The Guardian",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
+            },
+            {
+              "tipo": "Agência Brasil / EBC",
+              "titulo": "Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC",
+              "autor": "Agência Brasil / EBC",
+              "ano": "2026",
+              "nota": "",
+              "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c"
+            }
+          ]
+        }
+      ]
     }
   },
   "cultura": {
@@ -247780,7 +248948,23 @@
               "O Globo"
             ],
             "convergencia": "Todos os impressos econômicos brasileiros apontam a necessidade de previsibilidade regulatória e fiscal antes da virada do calendário de 2027.",
-            "divergencia": "Valor e Estadão enfatizam a desaceleração da atividade e o custo de capital, enquanto a Folha prioriza o bastidor político-operacional da Fazenda na saída de Ceron."
+            "divergencia": "Valor e Estadão enfatizam a desaceleração da atividade e o custo de capital, enquanto a Folha prioriza o bastidor político-operacional da Fazenda na saída de Ceron.",
+            "editoria": "Economia",
+            "titulo": "Economia, Contas Públicas e Transição Tributária",
+            "texto": "Enquanto Valor Econômico e Estadão destacam a sensibilidade fiscal de 2027 e o impacto da política de crédito sobre o emprego, a Folha de S.Paulo abre espaço à entrevista exclusiva com Rogério Ceron sobre o adiamento da reforma tributária para março e o regime especial de precatórios de PPPs.",
+            "como_noticiaram": "Todos os impressos econômicos brasileiros apontam a necessidade de previsibilidade regulatória e fiscal antes da virada do calendário de 2027.",
+            "analise": "Fato: Todos os impressos econômicos brasileiros apontam a necessidade de previsibilidade regulatória e fiscal antes da virada do calendário de 2027. Divergência: Valor e Estadão enfatizam a desaceleração da atividade e o custo de capital, enquanto a Folha prioriza o bastidor político-operacional da Fazenda na saída de Ceron.",
+            "jornais": [
+              "Folha de S.Paulo",
+              "Valor Econômico",
+              "O Estado de S. Paulo",
+              "O Globo"
+            ],
+            "texto_completo": [
+              "Enquanto Valor Econômico e Estadão destacam a sensibilidade fiscal de 2027 e o impacto da política de crédito sobre o emprego, a Folha de S.Paulo abre espaço à entrevista exclusiva com Rogério Ceron sobre o adiamento da reforma tributária para março e o regime especial de precatórios de PPPs.",
+              "Convergência entre os veículos: Todos os impressos econômicos brasileiros apontam a necessidade de previsibilidade regulatória e fiscal antes da virada do calendário de 2027.",
+              "Divergência de ênfase: Valor e Estadão enfatizam a desaceleração da atividade e o custo de capital, enquanto a Folha prioriza o bastidor político-operacional da Fazenda na saída de Ceron."
+            ]
           },
           {
             "tema": "Trégua de Natal na Ucrânia e Fronteiras da OTAN",
@@ -247792,7 +248976,23 @@
               "Le Monde"
             ],
             "convergencia": "Consenso entre as redações internacionais de que a pausa natalina funcionou apenas como alívio efêmero, sem sinal de cessar-fogo duradouro.",
-            "divergencia": "NYT e Washington Post priorizam o papel mediador da Casa Branca; FT e Le Monde destacam o custo direto sobre infraestrutura energética e civis."
+            "divergencia": "NYT e Washington Post priorizam o papel mediador da Casa Branca; FT e Le Monde destacam o custo direto sobre infraestrutura energética e civis.",
+            "editoria": "Mundo",
+            "titulo": "Trégua de Natal na Ucrânia e Fronteiras da OTAN",
+            "texto": "Financial Times, The New York Times, The Guardian e Le Monde acompanham em tempo real a fragilidade do cessar-fogo de 48 horas na Ucrânia e os incidentes aéreos que colocam Finlândia e Romênia em estado de alerta no flanco leste europeu.",
+            "como_noticiaram": "Consenso entre as redações internacionais de que a pausa natalina funcionou apenas como alívio efêmero, sem sinal de cessar-fogo duradouro.",
+            "analise": "Fato: Consenso entre as redações internacionais de que a pausa natalina funcionou apenas como alívio efêmero, sem sinal de cessar-fogo duradouro. Divergência: NYT e Washington Post priorizam o papel mediador da Casa Branca; FT e Le Monde destacam o custo direto sobre infraestrutura energética e civis.",
+            "jornais": [
+              "The New York Times",
+              "Financial Times",
+              "The Guardian",
+              "Le Monde"
+            ],
+            "texto_completo": [
+              "Financial Times, The New York Times, The Guardian e Le Monde acompanham em tempo real a fragilidade do cessar-fogo de 48 horas na Ucrânia e os incidentes aéreos que colocam Finlândia e Romênia em estado de alerta no flanco leste europeu.",
+              "Convergência entre os veículos: Consenso entre as redações internacionais de que a pausa natalina funcionou apenas como alívio efêmero, sem sinal de cessar-fogo duradouro.",
+              "Divergência de ênfase: NYT e Washington Post priorizam o papel mediador da Casa Branca; FT e Le Monde destacam o custo direto sobre infraestrutura energética e civis."
+            ]
           },
           {
             "tema": "Pressão dos EUA sobre Cuba e América Latina",
@@ -247804,7 +249004,23 @@
               "O Globo"
             ],
             "convergencia": "Preocupação compartilhada com o risco de escalada militar no Caribe e impactos humanitários sobre a população cubana.",
-            "divergencia": "Washington Post enfatiza a dinâmica do Congresso americano e o fator Flórida; jornais europeus tratam a iniciativa como teste de direito internacional."
+            "divergencia": "Washington Post enfatiza a dinâmica do Congresso americano e o fator Flórida; jornais europeus tratam a iniciativa como teste de direito internacional.",
+            "editoria": "Mundo",
+            "titulo": "Pressão dos EUA sobre Cuba e América Latina",
+            "texto": "Os diários europeus e norte-americanos repercutem a combinação de bloqueio energético, manobras militares no Caribe e retórica de Donald Trump sobre possíveis operações contra Havana, contrastando com a pauta de cooperação climática sul-americana nos jornais brasileiros.",
+            "como_noticiaram": "Preocupação compartilhada com o risco de escalada militar no Caribe e impactos humanitários sobre a população cubana.",
+            "analise": "Fato: Preocupação compartilhada com o risco de escalada militar no Caribe e impactos humanitários sobre a população cubana. Divergência: Washington Post enfatiza a dinâmica do Congresso americano e o fator Flórida; jornais europeus tratam a iniciativa como teste de direito internacional.",
+            "jornais": [
+              "The New York Times",
+              "The Washington Post",
+              "The Guardian",
+              "O Globo"
+            ],
+            "texto_completo": [
+              "Os diários europeus e norte-americanos repercutem a combinação de bloqueio energético, manobras militares no Caribe e retórica de Donald Trump sobre possíveis operações contra Havana, contrastando com a pauta de cooperação climática sul-americana nos jornais brasileiros.",
+              "Convergência entre os veículos: Preocupação compartilhada com o risco de escalada militar no Caribe e impactos humanitários sobre a população cubana.",
+              "Divergência de ênfase: Washington Post enfatiza a dinâmica do Congresso americano e o fator Flórida; jornais europeus tratam a iniciativa como teste de direito internacional."
+            ]
           },
           {
             "tema": "STF, Dosimetria e Governança Institucional",
@@ -247816,7 +249032,23 @@
               "O Estado de S. Paulo"
             ],
             "convergencia": "Reconhecimento de que o tribunal encerra 2026 sob forte pressão por transparência procedimental e maior deliberação colegiada.",
-            "divergencia": "O Globo destaca o dado acadêmico sobre concentração monocrática; Valor foca nos efeitos práticos e estatísticos da nova lei penal."
+            "divergencia": "O Globo destaca o dado acadêmico sobre concentração monocrática; Valor foca nos efeitos práticos e estatísticos da nova lei penal.",
+            "editoria": "Política",
+            "titulo": "STF, Dosimetria e Governança Institucional",
+            "texto": "A imprensa brasileira divide atenções entre a revisão acelerada das penas do 8 de janeiro por Alexandre de Moraes sob a Lei da Dosimetria e as pendências institucionais empurradas para 2027, incluindo a relatoria do caso Banco Master e a alta taxa de decisões monocráticas.",
+            "como_noticiaram": "Reconhecimento de que o tribunal encerra 2026 sob forte pressão por transparência procedimental e maior deliberação colegiada.",
+            "analise": "Fato: Reconhecimento de que o tribunal encerra 2026 sob forte pressão por transparência procedimental e maior deliberação colegiada. Divergência: O Globo destaca o dado acadêmico sobre concentração monocrática; Valor foca nos efeitos práticos e estatísticos da nova lei penal.",
+            "jornais": [
+              "Valor Econômico",
+              "O Globo",
+              "Folha de S.Paulo",
+              "O Estado de S. Paulo"
+            ],
+            "texto_completo": [
+              "A imprensa brasileira divide atenções entre a revisão acelerada das penas do 8 de janeiro por Alexandre de Moraes sob a Lei da Dosimetria e as pendências institucionais empurradas para 2027, incluindo a relatoria do caso Banco Master e a alta taxa de decisões monocráticas.",
+              "Convergência entre os veículos: Reconhecimento de que o tribunal encerra 2026 sob forte pressão por transparência procedimental e maior deliberação colegiada.",
+              "Divergência de ênfase: O Globo destaca o dado acadêmico sobre concentração monocrática; Valor foca nos efeitos práticos e estatísticos da nova lei penal."
+            ]
           },
           {
             "tema": "Choque Tecnológico, IA e Semicondutores",
@@ -247827,7 +249059,22 @@
               "Valor Econômico"
             ],
             "convergencia": "Avaliação de que a guerra tecnológica por semicondutores deixou de ser restrita ao setor de TI e passou a influenciar o ciclo macroeconômico global.",
-            "divergencia": "Valor foca no risco imediato para investidores de Wall Street; FT conecta a corrida da IA ao desenho estratégico das cadeias industriais."
+            "divergencia": "Valor foca no risco imediato para investidores de Wall Street; FT conecta a corrida da IA ao desenho estratégico das cadeias industriais.",
+            "editoria": "Ciência & Cultura",
+            "titulo": "Choque Tecnológico, IA e Semicondutores",
+            "texto": "Financial Times, The Times UK e Valor Econômico cruzam os riscos financeiros da inteligência artificial — ilustrados pelo rebaixamento de rating da Nvidia pela S&P — com o acirramento regulatório da lei americana de exportação de chips contestada por Pequim.",
+            "como_noticiaram": "Avaliação de que a guerra tecnológica por semicondutores deixou de ser restrita ao setor de TI e passou a influenciar o ciclo macroeconômico global.",
+            "analise": "Fato: Avaliação de que a guerra tecnológica por semicondutores deixou de ser restrita ao setor de TI e passou a influenciar o ciclo macroeconômico global. Divergência: Valor foca no risco imediato para investidores de Wall Street; FT conecta a corrida da IA ao desenho estratégico das cadeias industriais.",
+            "jornais": [
+              "Financial Times",
+              "The Times UK",
+              "Valor Econômico"
+            ],
+            "texto_completo": [
+              "Financial Times, The Times UK e Valor Econômico cruzam os riscos financeiros da inteligência artificial — ilustrados pelo rebaixamento de rating da Nvidia pela S&P — com o acirramento regulatório da lei americana de exportação de chips contestada por Pequim.",
+              "Convergência entre os veículos: Avaliação de que a guerra tecnológica por semicondutores deixou de ser restrita ao setor de TI e passou a influenciar o ciclo macroeconômico global.",
+              "Divergência de ênfase: Valor foca no risco imediato para investidores de Wall Street; FT conecta a corrida da IA ao desenho estratégico das cadeias industriais."
+            ]
           }
         ]
       },
@@ -247844,10 +249091,22 @@
       "titulo": "Incêndio em lar de idosos em SC, onda de calor em 106 milhões, ataques russos pós-trégua e tensão naval frente a Cuba",
       "resumo_dia": "No Brasil, incêndio em casa de repouso em Porto Belo (SC) mata 14 pessoas, onda de calor atinge 106 milhões de brasileiros e STF fecha 2026 com apenas 22,2% de decisões colegiadas enquanto subsídio ao diesel vence neste sábado. No cenário internacional, Rússia retoma mísseis sobre Kiev minutos após o fim da trégua de Natal, Finlândia abate provável míssil russo, cruzeiro filma navio dos EUA frente a Cuba, Boko Haram mata 56 soldados no Chade e ebola ultrapassa 7 mil mortos na RDC.",
       "agenda": [
-        "Vencimento do subsídio federal ao óleo diesel (R$ 2,12/litro) neste sábado (26).",
-        "Identificação das oito vítimas restantes do incêndio na Casa de Repouso Lírio do Campo, em Porto Belo (SC).",
-        "Monitoramento do retorno anunciado de Sheikh Hasina a Bangladesh na segunda-feira (28).",
-        "Desdobramentos diplomáticos da retomada de ataques russos sobre Kiev após trégua de Natal."
+        {
+          "quando": "Sáb 26 dez",
+          "o_que": "Vencimento do subsídio federal ao óleo diesel (R$ 2,12/litro) neste sábado (26)."
+        },
+        {
+          "quando": "Próximos dias",
+          "o_que": "Identificação das oito vítimas restantes do incêndio na Casa de Repouso Lírio do Campo, em Porto Belo (SC)."
+        },
+        {
+          "quando": "Seg 28 dez",
+          "o_que": "Monitoramento do retorno anunciado de Sheikh Hasina a Bangladesh na segunda-feira (28)."
+        },
+        {
+          "quando": "Fim de dez",
+          "o_que": "Desdobramentos diplomáticos da retomada de ataques russos sobre Kiev após trégua de Natal."
+        }
       ],
       "notas": [
         {
@@ -248569,7 +249828,7 @@
               "veiculo": "The New York Times",
               "nome": "The New York Times",
               "pais": "Estados Unidos",
-              "perfil": "Estados Unidos · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Ênfase no papel da administração Trump na negociação das três tréguas de fim de ano.",
               "texto_integral": [
@@ -248582,7 +249841,7 @@
               "veiculo": "BBC World News",
               "nome": "BBC World News",
               "pais": "Reino Unido",
-              "perfil": "Reino Unido · emissora pública britânica, centro",
+              "perfil": "emissora pública britânica, centro",
               "acesso": "Texto completo aberto.",
               "enfoque": "Balanço de 1 morto e 13 feridos em Kiev e mapa de ataques em Zaporizhzhia, Odessa e Sloviansk.",
               "texto_integral": [
@@ -248596,7 +249855,7 @@
               "veiculo": "Financial Times",
               "nome": "Financial Times",
               "pais": "Reino Unido",
-              "perfil": "Reino Unido · jornal de economia global, centro",
+              "perfil": "jornal de economia global, centro",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Impacto sobre infraestrutura urbana (água e energia) e balanço inicial de vítimas na capital.",
               "texto_integral": [
@@ -248609,7 +249868,7 @@
               "veiculo": "Le Monde",
               "nome": "Le Monde",
               "pais": "França",
-              "perfil": "França · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Cobertura em tempo real citando o prefeito Vitali Klitschko sobre cortes de serviços essenciais.",
               "texto_integral": [
@@ -248622,7 +249881,7 @@
               "veiculo": "El País",
               "nome": "El País",
               "pais": "Espanha",
-              "perfil": "Espanha · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Texto completo aberto.",
               "enfoque": "Balanço combinado de Kiev e Zaporizhzhia e acusações prévias de quebra de trégua.",
               "texto_integral": [
@@ -248635,7 +249894,7 @@
               "veiculo": "Clarín",
               "nome": "Clarín",
               "pais": "Argentina",
-              "perfil": "Argentina · jornal de referência, centro-direita",
+              "perfil": "jornal de referência, centro-direita",
               "acesso": "Texto completo aberto.",
               "enfoque": "Cronologia minuto a minuto das explosões às 0h05 e danos a prédio residencial.",
               "texto_integral": [
@@ -248648,7 +249907,7 @@
               "veiculo": "France 24",
               "nome": "France 24",
               "pais": "França",
-              "perfil": "França · rede pública internacional, centro",
+              "perfil": "rede pública internacional, centro",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Resumo da retomada dos mísseis balísticos cerca de uma hora após o término da pausa.",
               "texto_integral": [
@@ -248689,7 +249948,7 @@
               "veiculo": "Sydney Morning Herald",
               "nome": "Sydney Morning Herald",
               "pais": "Austrália",
-              "perfil": "Austrália · jornal de referência, centro",
+              "perfil": "jornal de referência, centro",
               "acesso": "Texto completo aberto.",
               "enfoque": "Avaliação prudente do presidente Alexander Stubb sobre o míssil abatido.",
               "texto_integral": [
@@ -248703,7 +249962,7 @@
               "veiculo": "Público Portugal",
               "nome": "Público Portugal",
               "pais": "Portugal",
-              "perfil": "Portugal · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Identificação de cargueiro AN-124 das Forças Aeroespaciais russas na costa de Porvoo.",
               "texto_integral": [
@@ -248716,7 +249975,7 @@
               "veiculo": "Clarín",
               "nome": "Clarín",
               "pais": "Argentina",
-              "perfil": "Argentina · jornal de referência, centro-direita",
+              "perfil": "jornal de referência, centro-direita",
               "acesso": "Texto completo aberto.",
               "enfoque": "Detalhamento do míssil Kh-101 com explosivos e declaração de Antti Häkkänen no X.",
               "texto_integral": [
@@ -248729,7 +249988,7 @@
               "veiculo": "The Globe and Mail",
               "nome": "The Globe and Mail",
               "pais": "Canadá",
-              "perfil": "Canadá · jornal de referência, centro",
+              "perfil": "jornal de referência, centro",
               "acesso": "Texto completo aberto.",
               "enfoque": "Reportagem de campo sobre abrigos e barreiras polonesas perto de Kaliningrado.",
               "texto_integral": [
@@ -248742,7 +250001,7 @@
               "veiculo": "El País",
               "nome": "El País",
               "pais": "Espanha",
-              "perfil": "Espanha · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Texto completo aberto.",
               "enfoque": "Balanço de 119 missões aéreas da Romênia e aliados contra drones em 2026.",
               "texto_integral": [
@@ -248783,7 +250042,7 @@
               "veiculo": "El País",
               "nome": "El País",
               "pais": "Espanha",
-              "perfil": "Espanha · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Texto completo aberto.",
               "enfoque": "Detalhes da verificação da Reuters e identificação do cruzeiro MS Volendam a 12 km de Cuba.",
               "texto_integral": [
@@ -248796,7 +250055,7 @@
               "veiculo": "France 24",
               "nome": "France 24",
               "pais": "França",
-              "perfil": "França · rede pública internacional, centro",
+              "perfil": "rede pública internacional, centro",
               "acesso": "Texto completo aberto.",
               "enfoque": "Identificação do navio Hershel 'Woody' Williams e incerteza sobre plano pós-intervenção.",
               "texto_integral": [
@@ -248809,7 +250068,7 @@
               "veiculo": "Sydney Morning Herald",
               "nome": "Sydney Morning Herald",
               "pais": "Austrália",
-              "perfil": "Austrália · jornal de referência, centro",
+              "perfil": "jornal de referência, centro",
               "acesso": "Texto completo aberto.",
               "enfoque": "Análise dos treinamentos de Marines em Guantánamo e comparação com captura de Maduro.",
               "texto_integral": [
@@ -248822,7 +250081,7 @@
               "veiculo": "Al Jazeera",
               "nome": "Al Jazeera",
               "pais": "Catar",
-              "perfil": "Catar · rede internacional, perspectiva do Sul Global",
+              "perfil": "rede internacional, perspectiva do Sul Global",
               "acesso": "Texto completo aberto.",
               "enfoque": "Cenários militares possíveis e avaliação de risco 'muito real' por analistas.",
               "texto_integral": [
@@ -248835,7 +250094,7 @@
               "veiculo": "Los Angeles Times",
               "nome": "Los Angeles Times",
               "pais": "Estados Unidos",
-              "perfil": "Estados Unidos · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Texto completo aberto.",
               "enfoque": "Relato humano de cubana deportada da Flórida sob apagões e medo de invasão.",
               "texto_integral": [
@@ -248875,7 +250134,7 @@
               "veiculo": "Le Monde",
               "nome": "Le Monde",
               "pais": "França",
-              "perfil": "França · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Balanço de quatro mortos atribuído à Defesa Civil entre artilharia e ataque aéreo.",
               "texto_integral": [
@@ -248888,7 +250147,7 @@
               "veiculo": "Al Jazeera",
               "nome": "Al Jazeera",
               "pais": "Catar",
-              "perfil": "Catar · rede internacional, perspectiva do Sul Global",
+              "perfil": "rede internacional, perspectiva do Sul Global",
               "acesso": "Texto completo aberto.",
               "enfoque": "Acumulado de mais de 1.830 mortos desde o cessar-fogo e ferimento de menina em Beit Lahiya.",
               "texto_integral": [
@@ -248901,7 +250160,7 @@
               "veiculo": "The New York Times",
               "nome": "The New York Times",
               "pais": "Estados Unidos",
-              "perfil": "Estados Unidos · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Reportagem sobre a sobrevivência da comunidade cristã palestina em Gaza neste Natal.",
               "texto_integral": [
@@ -248941,7 +250200,7 @@
               "veiculo": "The New York Times",
               "nome": "The New York Times",
               "pais": "Estados Unidos",
-              "perfil": "Estados Unidos · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Previsão de milhares de manifestantes e alerta sobre violência e retórica antiárabe.",
               "texto_integral": [
@@ -248954,7 +250213,7 @@
               "veiculo": "Le Monde",
               "nome": "Le Monde",
               "pais": "França",
-              "perfil": "França · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Recordação das ameaças de morte e violências registradas na manifestação anterior.",
               "texto_integral": [
@@ -248994,7 +250253,7 @@
               "veiculo": "The Guardian",
               "nome": "The Guardian",
               "pais": "Reino Unido",
-              "perfil": "Reino Unido · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Texto completo aberto.",
               "enfoque": "Balanço de 56 soldados mortos, 145 feridos e alegação de 200 extremistas abatidos.",
               "texto_integral": [
@@ -249007,7 +250266,7 @@
               "veiculo": "BBC World News",
               "nome": "BBC World News",
               "pais": "Reino Unido",
-              "perfil": "Reino Unido · emissora pública britânica, centro",
+              "perfil": "emissora pública britânica, centro",
               "acesso": "Texto completo aberto.",
               "enfoque": "Referência aos quatro líderes seniores do Boko Haram alegadamente mortos.",
               "texto_integral": [
@@ -249020,7 +250279,7 @@
               "veiculo": "Deutsche Welle",
               "nome": "Deutsche Welle",
               "pais": "Alemanha",
-              "perfil": "Alemanha · emissora pública internacional, centro",
+              "perfil": "emissora pública internacional, centro",
               "acesso": "Texto completo aberto.",
               "enfoque": "Transcrição direta da fala do porta-voz militar na TV estatal chadiana.",
               "texto_integral": [
@@ -249060,7 +250319,7 @@
               "veiculo": "Deutsche Welle",
               "nome": "Deutsche Welle",
               "pais": "Alemanha",
-              "perfil": "Alemanha · emissora pública internacional, centro",
+              "perfil": "emissora pública internacional, centro",
               "acesso": "Texto completo aberto.",
               "enfoque": "Ênfase na cepa Bundibugyo sem vacina e na precariedade de vigilância em Kivu do Norte.",
               "texto_integral": [
@@ -249073,7 +250332,7 @@
               "veiculo": "Al Jazeera",
               "nome": "Al Jazeera",
               "pais": "Catar",
-              "perfil": "Catar · rede internacional, perspectiva do Sul Global",
+              "perfil": "rede internacional, perspectiva do Sul Global",
               "acesso": "Texto completo aberto.",
               "enfoque": "Taxa de letalidade acima de 50%, 870 pacientes isolados e alertas da OMS.",
               "texto_integral": [
@@ -249086,7 +250345,7 @@
               "veiculo": "France 24",
               "nome": "France 24",
               "pais": "França",
-              "perfil": "França · rede pública internacional, centro",
+              "perfil": "rede pública internacional, centro",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Marco histórico do 17º surto desde sua declaração em 15 de maio.",
               "texto_integral": [
@@ -249099,7 +250358,7 @@
               "veiculo": "Público Portugal",
               "nome": "Público Portugal",
               "pais": "Portugal",
-              "perfil": "Portugal · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Contraste entre queda geral de casos e duas províncias ainda fora de controle.",
               "texto_integral": [
@@ -249139,7 +250398,7 @@
               "veiculo": "El País",
               "nome": "El País",
               "pais": "Espanha",
-              "perfil": "Espanha · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Texto completo aberto.",
               "enfoque": "Análise dos ataques houthis em Riad e à Aramco e da revisão dos megaprojetos sauditas.",
               "texto_integral": [
@@ -249180,7 +250439,7 @@
               "veiculo": "The Globe and Mail",
               "nome": "The Globe and Mail",
               "pais": "Canadá",
-              "perfil": "Canadá · jornal de referência, centro",
+              "perfil": "jornal de referência, centro",
               "acesso": "Texto completo aberto.",
               "enfoque": "Destaque ao perfil pró-EUA do premiê Ali al-Zaidi e às ameaças contra seus parceiros comerciais.",
               "texto_integral": [
@@ -249193,7 +250452,7 @@
               "veiculo": "Al Jazeera",
               "nome": "Al Jazeera",
               "pais": "Catar",
-              "perfil": "Catar · rede internacional, perspectiva do Sul Global",
+              "perfil": "rede internacional, perspectiva do Sul Global",
               "acesso": "Texto completo aberto.",
               "enfoque": "Foco no alerta às pessoas próximas da embaixada e no reforço policial ordenado pelo Interior.",
               "texto_integral": [
@@ -249233,7 +250492,7 @@
               "veiculo": "The Guardian",
               "nome": "The Guardian",
               "pais": "Reino Unido",
-              "perfil": "Reino Unido · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Texto completo aberto.",
               "enfoque": "Visão regional unificando Peru (73 mortos) e Equador (17 mortos) sob o El Niño extremo.",
               "texto_integral": [
@@ -249246,7 +250505,7 @@
               "veiculo": "France 24",
               "nome": "France 24",
               "pais": "França",
-              "perfil": "França · rede pública internacional, centro",
+              "perfil": "rede pública internacional, centro",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Detalhamento do deslizamento de segunda à noite no sudeste peruano.",
               "texto_integral": [
@@ -249285,7 +250544,7 @@
               "veiculo": "BBC World News",
               "nome": "BBC World News",
               "pais": "Reino Unido",
-              "perfil": "Reino Unido · emissora pública britânica, centro",
+              "perfil": "emissora pública britânica, centro",
               "acesso": "Texto completo aberto.",
               "enfoque": "Relatos de moradores de Daca e lembrança da condenação à morte e das 1.400 mortes estimadas pela ONU.",
               "texto_integral": [
@@ -249298,7 +250557,7 @@
               "veiculo": "Le Monde",
               "nome": "Le Monde",
               "pais": "França",
-              "perfil": "França · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Mobilização de milhares de simpatizantes e adiamento da volta para segunda-feira.",
               "texto_integral": [
@@ -252848,7 +254107,22 @@
               "O Globo"
             ],
             "convergencia": "Todos os veículos nacionais destacam a sensibilidade fiscal e a perda de tração econômica na virada de 2026 para 2027.",
-            "divergencia": "Folha prioriza indicadores sociais e pobreza; Valor concentra foco na composição da equipe econômica e no mercado de capitais; O Globo sublinha a articulação política com a Câmara."
+            "divergencia": "Folha prioriza indicadores sociais e pobreza; Valor concentra foco na composição da equipe econômica e no mercado de capitais; O Globo sublinha a articulação política com a Câmara.",
+            "editoria": "Economia",
+            "titulo": "Economia brasileira: desaceleração da renda, fiscal e nova equipe",
+            "texto": "Enquanto a Folha de S.Paulo abre a capa alertando que o ciclo de melhora da renda e queda da pobreza perde força em 2026, o Valor Econômico detalha os nomes da equipe econômica em formação e o alerta de auditoria em quase 19% dos FIPs.",
+            "como_noticiaram": "Todos os veículos nacionais destacam a sensibilidade fiscal e a perda de tração econômica na virada de 2026 para 2027.",
+            "analise": "Fato: Todos os veículos nacionais destacam a sensibilidade fiscal e a perda de tração econômica na virada de 2026 para 2027. Divergência: Folha prioriza indicadores sociais e pobreza; Valor concentra foco na composição da equipe econômica e no mercado de capitais; O Globo sublinha a articulação política com a Câmara.",
+            "jornais": [
+              "Folha de S.Paulo",
+              "Valor Econômico",
+              "O Globo"
+            ],
+            "texto_completo": [
+              "Enquanto a Folha de S.Paulo abre a capa alertando que o ciclo de melhora da renda e queda da pobreza perde força em 2026, o Valor Econômico detalha os nomes da equipe econômica em formação e o alerta de auditoria em quase 19% dos FIPs.",
+              "Convergência entre os veículos: Todos os veículos nacionais destacam a sensibilidade fiscal e a perda de tração econômica na virada de 2026 para 2027.",
+              "Divergência de ênfase: Folha prioriza indicadores sociais e pobreza; Valor concentra foco na composição da equipe econômica e no mercado de capitais; O Globo sublinha a articulação política com a Câmara."
+            ]
           },
           {
             "tema": "STF, caso Master e regulação das apostas",
@@ -252859,7 +254133,22 @@
               "O Globo"
             ],
             "convergencia": "Destaque comum aos dilemas institucionais e regulatórios que atravessam 2027.",
-            "divergencia": "Estadão privilegia comportamento social e econômico das apostas; Folha mira a disputa interna no Supremo."
+            "divergencia": "Estadão privilegia comportamento social e econômico das apostas; Folha mira a disputa interna no Supremo.",
+            "editoria": "Política",
+            "titulo": "STF, caso Master e regulação das apostas",
+            "texto": "A Folha aprofunda o pedido da PGR para que Edson Fachin reassuma o caso Master no STF, enquanto o Estadão abre capa sobre o risco de migração de um em cada cinco apostadores de bets para o mercado ilegal.",
+            "como_noticiaram": "Destaque comum aos dilemas institucionais e regulatórios que atravessam 2027.",
+            "analise": "Fato: Destaque comum aos dilemas institucionais e regulatórios que atravessam 2027. Divergência: Estadão privilegia comportamento social e econômico das apostas; Folha mira a disputa interna no Supremo.",
+            "jornais": [
+              "Folha de S.Paulo",
+              "O Estado de S. Paulo",
+              "O Globo"
+            ],
+            "texto_completo": [
+              "A Folha aprofunda o pedido da PGR para que Edson Fachin reassuma o caso Master no STF, enquanto o Estadão abre capa sobre o risco de migração de um em cada cinco apostadores de bets para o mercado ilegal.",
+              "Convergência entre os veículos: Destaque comum aos dilemas institucionais e regulatórios que atravessam 2027.",
+              "Divergência de ênfase: Estadão privilegia comportamento social e econômico das apostas; Folha mira a disputa interna no Supremo."
+            ]
           },
           {
             "tema": "Tensão dos EUA com Cuba e reação global",
@@ -252869,7 +254158,21 @@
               "Le Monde"
             ],
             "convergencia": "Percepção consensual de que Washington elevou a pressão militar e diplomática sobre Havana.",
-            "divergencia": "Washington Post aprofunda o cálculo doméstico da Casa Branca; Le Monde foca no impacto imediato do avistamento naval próximo à costa cubana."
+            "divergencia": "Washington Post aprofunda o cálculo doméstico da Casa Branca; Le Monde foca no impacto imediato do avistamento naval próximo à costa cubana.",
+            "editoria": "Mundo",
+            "titulo": "Tensão dos EUA com Cuba e reação global",
+            "texto": "The Washington Post destaca os preparativos e peças políticas de Donald Trump frente a Cuba, dialogando diretamente com o alerta de mídia europeia e do Le Monde sobre o navio militar avistado ao largo da ilha.",
+            "como_noticiaram": "Percepção consensual de que Washington elevou a pressão militar e diplomática sobre Havana.",
+            "analise": "Fato: Percepção consensual de que Washington elevou a pressão militar e diplomática sobre Havana. Divergência: Washington Post aprofunda o cálculo doméstico da Casa Branca; Le Monde foca no impacto imediato do avistamento naval próximo à costa cubana.",
+            "jornais": [
+              "The Washington Post",
+              "Le Monde"
+            ],
+            "texto_completo": [
+              "The Washington Post destaca os preparativos e peças políticas de Donald Trump frente a Cuba, dialogando diretamente com o alerta de mídia europeia e do Le Monde sobre o navio militar avistado ao largo da ilha.",
+              "Convergência entre os veículos: Percepção consensual de que Washington elevou a pressão militar e diplomática sobre Havana.",
+              "Divergência de ênfase: Washington Post aprofunda o cálculo doméstico da Casa Branca; Le Monde foca no impacto imediato do avistamento naval próximo à costa cubana."
+            ]
           },
           {
             "tema": "Sistemas de saúde sob pressão no Reino Unido",
@@ -252879,7 +254182,21 @@
               "The Times UK"
             ],
             "convergencia": "Diagnóstico compartilhado de sobrecarga financeira e operacional no serviço público britânico de saúde.",
-            "divergencia": "Guardian enfoca pacientes oncológicos e atraso estrutural acima de 62 dias; Times destaca o salto orçamentário em saúde mental e TDAH."
+            "divergencia": "Guardian enfoca pacientes oncológicos e atraso estrutural acima de 62 dias; Times destaca o salto orçamentário em saúde mental e TDAH.",
+            "editoria": "Sociedade",
+            "titulo": "Sistemas de saúde sob pressão no Reino Unido",
+            "texto": "The Guardian abre capa denunciando que nove em cada dez fundos do NHS descumprem a meta de tempo de espera para tratamento de câncer, enquanto The Times UK alerta que os gastos com TDAH dobraram em um ano.",
+            "como_noticiaram": "Diagnóstico compartilhado de sobrecarga financeira e operacional no serviço público britânico de saúde.",
+            "analise": "Fato: Diagnóstico compartilhado de sobrecarga financeira e operacional no serviço público britânico de saúde. Divergência: Guardian enfoca pacientes oncológicos e atraso estrutural acima de 62 dias; Times destaca o salto orçamentário em saúde mental e TDAH.",
+            "jornais": [
+              "The Guardian",
+              "The Times UK"
+            ],
+            "texto_completo": [
+              "The Guardian abre capa denunciando que nove em cada dez fundos do NHS descumprem a meta de tempo de espera para tratamento de câncer, enquanto The Times UK alerta que os gastos com TDAH dobraram em um ano.",
+              "Convergência entre os veículos: Diagnóstico compartilhado de sobrecarga financeira e operacional no serviço público britânico de saúde.",
+              "Divergência de ênfase: Guardian enfoca pacientes oncológicos e atraso estrutural acima de 62 dias; Times destaca o salto orçamentário em saúde mental e TDAH."
+            ]
           },
           {
             "tema": "Disputa tecnológica EUA–China e energia no Golfo",
@@ -252889,7 +254206,21 @@
               "Financial Times"
             ],
             "convergencia": "Ambos evidenciam o peso da geopolítica sobre cadeias estratégicas de semicondutores e energia.",
-            "divergencia": "NYT privilegia a corrida tecnológica e estratégica de Pequim; FT olha para a precificação financeira imediata do barril em Wall Street."
+            "divergencia": "NYT privilegia a corrida tecnológica e estratégica de Pequim; FT olha para a precificação financeira imediata do barril em Wall Street.",
+            "editoria": "Mundo",
+            "titulo": "Disputa tecnológica EUA–China e energia no Golfo",
+            "texto": "O New York Times analisa a caçada implacável da China por chips de inteligência artificial diante dos controles norte-americanos, enquanto o Financial Times destaca a leitura de Wall Street sobre a queda do petróleo com sinais de arrefecimento no Golfo.",
+            "como_noticiaram": "Ambos evidenciam o peso da geopolítica sobre cadeias estratégicas de semicondutores e energia.",
+            "analise": "Fato: Ambos evidenciam o peso da geopolítica sobre cadeias estratégicas de semicondutores e energia. Divergência: NYT privilegia a corrida tecnológica e estratégica de Pequim; FT olha para a precificação financeira imediata do barril em Wall Street.",
+            "jornais": [
+              "The New York Times",
+              "Financial Times"
+            ],
+            "texto_completo": [
+              "O New York Times analisa a caçada implacável da China por chips de inteligência artificial diante dos controles norte-americanos, enquanto o Financial Times destaca a leitura de Wall Street sobre a queda do petróleo com sinais de arrefecimento no Golfo.",
+              "Convergência entre os veículos: Ambos evidenciam o peso da geopolítica sobre cadeias estratégicas de semicondutores e energia.",
+              "Divergência de ênfase: NYT privilegia a corrida tecnológica e estratégica de Pequim; FT olha para a precificação financeira imediata do barril em Wall Street."
+            ]
           }
         ]
       },
