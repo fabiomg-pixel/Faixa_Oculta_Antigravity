@@ -1,0 +1,68 @@
+name: Atualizar Radar Oculto (Remoto sem Beeper)
+
+on:
+  schedule:
+    # 07:00 BRT (10:00 UTC) e 19:00 BRT (22:00 UTC)
+    - cron: "0 10 * * *"
+    - cron: "0 22 * * *"
+  workflow_dispatch:
+    inputs:
+      forcar:
+        description: "Forçar reexecução completa (exceto Beeper local)"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-radar-remoto
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependências leves
+        run: |
+          python -m pip install --upgrade pip
+          pip install pillow certifi edge-tts
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg || true
+
+      - name: Executar orquestrador remoto (sem Beeper local)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SEM_BEEPER: "1"
+          FORCAR_EXECUCAO: ${{ github.event.inputs.forcar || 'false' }}
+        run: |
+          python tools/orquestrador_nuvem.py --sem-beeper
+
+      - name: Publicar alterações no GitHub Pages
+        run: |
+          git config user.name "faixa-oculta-bot"
+          git config user.email "bot@faixaoculta.local"
+          git add -A data/ capas/ audios/ index.html pagina.html
+          if git diff --cached --quiet; then
+            echo "Nenhuma alteração nova para publicar."
+            exit 0
+          fi
+          git commit -m "Atualização editorial remota (sem Beeper local) [skip ci]"
+          git pull --rebase -X ours origin main || true
+          git push origin main
