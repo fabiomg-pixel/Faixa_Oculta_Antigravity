@@ -3428,23 +3428,34 @@ dialog.texto.convite-dlg {
       notasParaExibir = listaNotas.map((n) => ({ nota: n, boletim: d, rotulo: "" }));
     }
 
-    const grade = h("section", { class: "wrap", style: "padding-bottom:24px" },
-      barraFiltroMidia,
-      S.filtroSalvas ? h("div", { style: "display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;border-bottom:1px solid var(--rule);padding-bottom:8px;" },
-        h("h3", { style: "margin:0;font-size:var(--fs-m);font-weight:700;" }, `Suas matérias salvas (${notasParaExibir.length})`),
-        h("button", { class: "d-btn-filtro-salvas mono", type: "button", onclick: () => { S.filtroSalvas = false; render(); } }, "Voltar ao boletim do dia ✕")
-      ) : null,
-      h("div", { class: "d-notas" }, notasParaExibir.map(({ nota: n, boletim: bol, rotulo }) => {
-        const isInt = ehInt(n);
-        return h("article", { class: `d-nota ${isInt ? "d-nota-int" : ""}`, onclick: () => abrirNota(n, bol), style: "cursor:pointer" },
-          h("div", { style: "display:flex;align-items:center;justify-content:space-between;gap:8px;" },
-            h("div", { style: "display:flex;align-items:center;gap:6px;flex-wrap:wrap;" },
-              h("span", { class: "edt" }, str(n.editoria)),
-              isInt ? h("span", { class: "badge-int mono" }, "🌍 Internacional") : null
-            ),
-            rotulo ? h("span", { class: "mono", style: "font-size:var(--fs-xs);color:var(--muted);" }, rotulo) : null),
-          h("h3", { class: "d-nota-tit", role: "button", tabindex: "0", onclick: () => abrirNota(n, bol), onkeydown: (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); abrirNota(n, bol); } }, title: "Abrir matéria no modo leitor" }, str(n.titulo)),
-          n.titulo_original && n.titulo_original !== n.titulo ? h("p", { class: "d-nota-subtit-orig mono" }, `Original: “${str(n.titulo_original)}”`) : null,
+    const contarVeiculosDistintos = (n) => {
+      const vistos = new Set();
+      arr(n && n.fontes).forEach((f) => {
+        const raw = str(f.fonte || f.veiculo || f.nome || "").trim();
+        if (!raw) return;
+        const base = raw.replace(/\s*\([^)]*\)\s*$/g, "").trim().toLowerCase();
+        if (base) vistos.add(base);
+      });
+      return vistos.size;
+    };
+    const ehNotaUnicaOuOpiniao = (n) => {
+      const ed = str(n && n.editoria || "").toLowerCase();
+      const tipo = str(n && n.tipo || "").toLowerCase();
+      return tipo === "opiniao" || tipo === "opinião" || ed === "opinião" || ed === "opiniao" || contarVeiculosDistintos(n) <= 1;
+    };
+    const renderCardNota = ({ nota: n, boletim: bol, rotulo }, seloExtra = null) => {
+      const isInt = ehInt(n);
+      const edNorm = str(n.editoria || "").trim().toLowerCase();
+      return h("article", { class: `d-nota ${isInt ? "d-nota-int" : ""}`, onclick: () => abrirNota(n, bol), style: "cursor:pointer" },
+        h("div", { style: "display:flex;align-items:center;justify-content:space-between;gap:8px;" },
+          h("div", { style: "display:flex;align-items:center;gap:6px;flex-wrap:wrap;" },
+            h("span", { class: "edt" }, str(n.editoria)),
+            isInt && edNorm !== "internacional" ? h("span", { class: "badge-int mono" }, "🌍 Internacional") : null,
+            seloExtra ? h("span", { class: "mono", style: "font-size:10px;padding:1px 6px;border:1px solid var(--rule);border-radius:var(--pill);color:var(--muted);letter-spacing:.04em;text-transform:uppercase;" }, seloExtra) : null
+          ),
+          rotulo ? h("span", { class: "mono", style: "font-size:var(--fs-xs);color:var(--muted);" }, rotulo) : null),
+        h("h3", { class: "d-nota-tit", role: "button", tabindex: "0", onclick: () => abrirNota(n, bol), onkeydown: (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); abrirNota(n, bol); } }, title: "Abrir matéria no modo leitor" }, str(n.titulo)),
+        n.titulo_original && n.titulo_original !== n.titulo ? h("p", { class: "d-nota-subtit-orig mono" }, `Original: “${str(n.titulo_original)}”`) : null,
         h("p", null, str(n.texto)),
         (n.como_noticiaram || n.resumo_visoes) ? h("div", { class: "d-cob" },
           h("h4", { class: "mono" }, "Como os veículos noticiaram"),
@@ -3478,7 +3489,29 @@ dialog.texto.convite-dlg {
             metaPerfil ? h("span", { class: "mono" }, ` · ${metaPerfil}`) : null,
             textoSmall ? h("small", null, textoSmall) : null);
         })) : null);
-      })));
+    };
+
+    const notasMulti = S.filtroSalvas ? notasParaExibir : notasParaExibir.filter(({ nota }) => !ehNotaUnicaOuOpiniao(nota));
+    const notasUnicas = S.filtroSalvas ? [] : notasParaExibir.filter(({ nota }) => ehNotaUnicaOuOpiniao(nota));
+
+    const grade = h("section", { class: "wrap", style: "padding-bottom:24px" },
+      barraFiltroMidia,
+      S.filtroSalvas ? h("div", { style: "display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;border-bottom:1px solid var(--rule);padding-bottom:8px;" },
+        h("h3", { style: "margin:0;font-size:var(--fs-m);font-weight:700;" }, `Suas matérias salvas (${notasParaExibir.length})`),
+        h("button", { class: "d-btn-filtro-salvas mono", type: "button", onclick: () => { S.filtroSalvas = false; render(); } }, "Voltar ao boletim do dia ✕")
+      ) : h("div", { style: "display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:10px;" },
+        h("span", { class: "mono", style: "font-size:var(--fs-xs);color:var(--sec);letter-spacing:.06em;text-transform:uppercase;font-weight:600;" }, `Fatos cobertos por múltiplas mídias (${notasMulti.length})`),
+        notasUnicas.length ? h("span", { class: "mono", style: "font-size:var(--fs-xs);color:var(--muted);" }, `+ ${notasUnicas.length} em fonte única & opinião no fim da página`) : null
+      ),
+      h("div", { class: "d-notas" }, notasMulti.map((item) => renderCardNota(item))),
+      notasUnicas.length ? h("div", { id: "secao-fonte-unica", style: "margin-top:40px;padding-top:24px;border-top:2px solid var(--ink);" },
+        h("div", { style: "margin-bottom:14px;" },
+          h("span", { class: "mono", style: "font-size:var(--fs-xs);color:var(--muted);letter-spacing:.08em;text-transform:uppercase;font-weight:600;" }, "Seção adicional · fora do painel multi-fonte"),
+          h("h3", { style: "margin:4px 0 6px;font:900 clamp(26px,3.2vw,34px)/.95 var(--f-display);font-stretch:66%;" }, `Fonte única & opinião (${notasUnicas.length})`),
+          h("p", { style: "margin:0;color:var(--muted);font-size:var(--fs-s);line-height:1.45;text-align:justify;hyphens:auto;max-width:72ch;" }, "Reportagens cobertas por apenas um veículo monitorado, análises exclusivas ou artigos de opinião que não entram no cruzamento factual principal.")
+        ),
+        h("div", { class: "d-notas" }, notasUnicas.map((item) => renderCardNota(item, "Fonte única")))
+      ) : null);
     const fim = h("div", { class: "wrap", style: "padding-block:8px 32px" },
       h("button", { class: "ler", type: "button", onclick: () => trocarAba("noticias") }, "A revista da semana: grandes temas, cobertura e vieses"));
     return [head, blocoAudioBoletim(d), blocoJornais(d.jornais, d.data || d._id), grade, fim];
@@ -3796,7 +3829,34 @@ dialog.texto.convite-dlg {
             jornais,
             texto_completo: arr(raw.texto_completo).length ? arr(raw.texto_completo) : [texto, como_noticiaram, analise].filter(Boolean),
           };
-          const abrir = () => abrirNota(norm, { data: j.data_edicao, titulo: "Nos Jornais do Dia" });
+          const abrir = async () => {
+            let alvo = norm;
+            const dId = str(S.selDia || (S.dias[0] && S.dias[0]._id) || "");
+            if (dId && (!norm.como_noticiaram || !norm.analise || arr(norm.texto_completo).length < 2 || !arr(norm.fontes).length)) {
+              try {
+                await garantirDia(dId);
+                const diaFull = S.dias.find((x) => x._id === dId);
+                const destFull = diaFull && diaFull.jornais && arr(diaFull.jornais.destaques).find((x) => str(x.titulo || x.tema) === titulo);
+                if (destFull) {
+                  const ftit = str(destFull.titulo || destFull.tema);
+                  const ftxt = str(destFull.texto || destFull.resumo);
+                  const fcn = str(destFull.como_noticiaram || destFull.convergencia);
+                  const fana = str(destFull.analise || destFull.divergencia);
+                  const fj = arr(destFull.jornais).length ? arr(destFull.jornais) : arr(destFull.veiculos);
+                  alvo = {
+                    ...destFull,
+                    titulo: ftit,
+                    texto: ftxt,
+                    como_noticiaram: fcn,
+                    analise: fana,
+                    jornais: fj,
+                    texto_completo: arr(destFull.texto_completo).length ? arr(destFull.texto_completo) : [ftxt, fcn, fana].filter(Boolean),
+                  };
+                }
+              } catch (e) {}
+            }
+            abrirNota(alvo, { data: j.data_edicao, titulo: "Nos Jornais do Dia" });
+          };
           return h("article", { class: "d-nota", onclick: abrir, style: "cursor:pointer" },
             h("span", { class: "edt" }, str(norm.editoria || "Nos Jornais")),
             h("h3", { class: "d-nota-tit", role: "button", tabindex: "0", onclick: abrir, onkeydown: (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); abrir(); } } }, titulo),

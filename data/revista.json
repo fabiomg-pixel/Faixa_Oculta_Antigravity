@@ -254099,127 +254099,255 @@
         "leitura": "Síntese multi-caderno elaborada a partir dos exemplares arquivados via Beeper/Drive em 26/12/2026.",
         "destaques": [
           {
-            "tema": "Economia brasileira: desaceleração da renda, fiscal e nova equipe",
-            "resumo": "Enquanto a Folha de S.Paulo abre a capa alertando que o ciclo de melhora da renda e queda da pobreza perde força em 2026, o Valor Econômico detalha os nomes da equipe econômica em formação e o alerta de auditoria em quase 19% dos FIPs.",
-            "veiculos": [
-              "Folha de S.Paulo",
-              "Valor Econômico",
-              "O Globo"
-            ],
-            "convergencia": "Todos os veículos nacionais destacam a sensibilidade fiscal e a perda de tração econômica na virada de 2026 para 2027.",
-            "divergencia": "Folha prioriza indicadores sociais e pobreza; Valor concentra foco na composição da equipe econômica e no mercado de capitais; O Globo sublinha a articulação política com a Câmara.",
             "editoria": "Economia",
             "titulo": "Economia brasileira: desaceleração da renda, fiscal e nova equipe",
-            "texto": "Enquanto a Folha de S.Paulo abre a capa alertando que o ciclo de melhora da renda e queda da pobreza perde força em 2026, o Valor Econômico detalha os nomes da equipe econômica em formação e o alerta de auditoria em quase 19% dos FIPs.",
-            "como_noticiaram": "Todos os veículos nacionais destacam a sensibilidade fiscal e a perda de tração econômica na virada de 2026 para 2027.",
-            "analise": "Fato: Todos os veículos nacionais destacam a sensibilidade fiscal e a perda de tração econômica na virada de 2026 para 2027. Divergência: Folha prioriza indicadores sociais e pobreza; Valor concentra foco na composição da equipe econômica e no mercado de capitais; O Globo sublinha a articulação política com a Câmara.",
             "jornais": [
               "Folha de S.Paulo",
               "Valor Econômico",
               "O Globo"
             ],
+            "veiculos": [
+              "Folha de S.Paulo",
+              "Valor Econômico",
+              "O Globo"
+            ],
+            "texto": "Na virada de 2026 para 2027, Folha (p. 2), Valor (p. 1 e p. 6) e O Globo (p. 1 e p. 5) convergem ao retratar uma economia sob pressão fiscal e transição política: enquanto a Folha aponta perda de fôlego na melhora da renda e na queda da pobreza, o Valor detalha os nomes em negociação para a equipe econômica de Trabuco e revela que quase 19% dos FIPs não têm aval de auditoria, e O Globo mostra Lula ampliando o espaço da Câmara na Esplanada para blindar o governo no Congresso.",
             "texto_completo": [
-              "Enquanto a Folha de S.Paulo abre a capa alertando que o ciclo de melhora da renda e queda da pobreza perde força em 2026, o Valor Econômico detalha os nomes da equipe econômica em formação e o alerta de auditoria em quase 19% dos FIPs.",
-              "Convergência entre os veículos: Todos os veículos nacionais destacam a sensibilidade fiscal e a perda de tração econômica na virada de 2026 para 2027.",
-              "Divergência de ênfase: Folha prioriza indicadores sociais e pobreza; Valor concentra foco na composição da equipe econômica e no mercado de capitais; O Globo sublinha a articulação política com a Câmara."
+              "A radiografia econômica dos jornais impressos brasileiros neste fim de dezembro articula três frentes simultâneas: o limite do ciclo social, a montagem técnica da futura Fazenda e o cálculo político necessário para sustentar a agenda fiscal no Congresso. Na capa e na página 2, a Folha de S.Paulo registra que 2026 deve encerrar com índices históricos de renda e redução da pobreza, mas ouve especialistas que já identificam deterioração na margem e esgotamento dos motores que sustentaram a melhora social ao longo do terceiro mandato.",
+              "No Valor Econômico (capa e página 6), o foco recai sobre a transição concreta na equipe econômica: o futuro ministro Luiz Carlos Trabuco avança na definição de um quadro técnico de perfil diverso para levar a Lula, incluindo Samuel Pessôa — pesquisador do FGV Ibre e crítico recorrente da política fiscal recente, cuja sinalização ajudou a recuar os juros futuros —, George Santoro, Laura Carvalho, Bráulio Borges (cotado como número 2 da Secretaria de Política Econômica) e Felipe Salto no Tesouro Nacional. Trabuco também confirmou a permanência de Robinson Barreirinhas na Receita Federal e de Anelize Lenzi de Almeida na PGFN, ambos estratégicos para a fase de regulamentação da reforma tributária do consumo.",
+              "O mesmo Valor traz, ainda na primeira página, um alerta estrutural no mercado de capitais ligado à crise do Banco Master: levantamento mostra que quase 19% dos Fundos de Investimento em Participações (FIPs) não têm aval da auditoria. Como exemplo concreto de opacidade, a reportagem cita o Leal FIP (então administrado pela Reag Trust, hoje em liquidação extrajudicial), cujo auditor se absteve após identificar aplicação em outro fundo — o Arleen FIP — que abrigava a empresa Tayayá Administração e Participações, ligada à família do ministro Dias Toffoli, sem documentação societária ou contábil suficiente.",
+              "Já O Globo (manchete e página 5) desloca o eixo para a governabilidade que viabiliza qualquer ajuste econômico. Diante de um Senado percebido como mais hostil no próximo mandato, Lula decidiu inverter a lógica do terceiro governo e abrir mais espaço a deputados federais na Esplanada, buscando na Câmara o apoio político para conter a oposição e destravar pautas prioritárias. Na prática, o noticiário de economia, mercado e articulação política deixa de correr em paralelo e passa a depender do mesmo gargalo: credibilidade fiscal para conter a taxa neutra de juros — tema também dissecado por Pedro Cavalcanti e Renato Fragelli no Valor (p. 8)."
+            ],
+            "como_noticiaram": "A Folha abriu o eixo econômico pelo impacto social (renda e pobreza em perda de tração). O Valor priorizou nomes concretos da equipe de Trabuco (Pessôa, Santoro, Laura Carvalho, Bráulio Borges e Salto), a reação dos juros futuros e o dado de 19% dos FIPs sem aval de auditoria. O Globo privilegiou o rearranjo partidário no Planalto, destacando a guinada pró-Câmara para neutralizar a resistência esperada no Senado.",
+            "analise": "Fato: 2026 fecha com melhora acumulada de renda, quase 19% dos FIPs analisados pelo Valor carecem de aval de auditoria, e Robinson Barreirinhas e Anelize Lenzi de Almeida permanecem respectivamente na Receita e na PGFN. Opinião: no Valor (p. 8), Pedro Cavalcanti e Renato Fragelli sustentam que cortar a Selic sem equacionar o fiscal é solução simples e errada. Bastidor: a sinalização de Samuel Pessôa na Fazenda é lida pelo mercado como gesto de contenção, mas a convivência com perfis heterodoxos na mesma equipe ainda precisará de mediação direta de Trabuco e Lula. Defesa/Lacuna: nenhum dos três veículos traz o cronograma definitivo de medidas fiscais nem a resposta formal das gestoras dos FIPs sem parecer de auditoria.",
+            "por_que_importa": "A combinação de desaceleração da renda, juros futuros sensíveis ao desenho fiscal e troca de comando na Fazenda define o piso de crescimento e o custo do crédito para famílias e empresas já no primeiro trimestre de 2027.",
+            "aprofundamento": {
+              "contexto": "O quarto mandato começa com o mercado testando simultaneamente a coesão interna da nova equipe econômica e a capacidade do Planalto de aprovar medidas estruturais num Congresso mais fragmentado.",
+              "o_que_observar": "Anúncio oficial da lista final de secretários da Fazenda por Lula e Trabuco, abertura do ano fiscal com foco no orçamento de 2027 e eventuais desdobramentos regulatórios da CVM sobre FIPs sem aval de auditoria."
+            },
+            "fontes": [
+              {
+                "fonte": "Folha de S.Paulo",
+                "pais": "Brasil",
+                "perfil": "jornal de referência, centro",
+                "acesso": "Edição impressa (PDF privado).",
+                "enfoque": "Desaceleração da renda e perda de força na queda da pobreza em 2026 (p. 2).",
+                "pagina_pdf": 2,
+                "url": ""
+              },
+              {
+                "fonte": "Valor Econômico",
+                "pais": "Brasil",
+                "perfil": "jornal de economia, centro",
+                "acesso": "Edição impressa (PDF privado).",
+                "enfoque": "Equipe econômica de Trabuco (p. 1 e p. 6), artigo sobre Selic/fiscal (p. 8) e alerta de auditoria em quase 19% dos FIPs (p. 1).",
+                "pagina_pdf": 1,
+                "url": ""
+              },
+              {
+                "fonte": "O Globo",
+                "pais": "Brasil",
+                "perfil": "jornal de referência, centro-direita",
+                "acesso": "Edição impressa (PDF privado).",
+                "enfoque": "Estratégia de Lula de ampliar espaço da Câmara no Ministério para conter o Senado (p. 1 e p. 5).",
+                "pagina_pdf": 1,
+                "url": ""
+              }
             ]
           },
           {
-            "tema": "STF, caso Master e regulação das apostas",
-            "resumo": "A Folha aprofunda o pedido da PGR para que Edson Fachin reassuma o caso Master no STF, enquanto o Estadão abre capa sobre o risco de migração de um em cada cinco apostadores de bets para o mercado ilegal.",
-            "veiculos": [
-              "Folha de S.Paulo",
-              "O Estado de S. Paulo",
-              "O Globo"
-            ],
-            "convergencia": "Destaque comum aos dilemas institucionais e regulatórios que atravessam 2027.",
-            "divergencia": "Estadão privilegia comportamento social e econômico das apostas; Folha mira a disputa interna no Supremo.",
-            "editoria": "Política",
+            "editoria": "Política & Justiça",
             "titulo": "STF, caso Master e regulação das apostas",
-            "texto": "A Folha aprofunda o pedido da PGR para que Edson Fachin reassuma o caso Master no STF, enquanto o Estadão abre capa sobre o risco de migração de um em cada cinco apostadores de bets para o mercado ilegal.",
-            "como_noticiaram": "Destaque comum aos dilemas institucionais e regulatórios que atravessam 2027.",
-            "analise": "Fato: Destaque comum aos dilemas institucionais e regulatórios que atravessam 2027. Divergência: Estadão privilegia comportamento social e econômico das apostas; Folha mira a disputa interna no Supremo.",
             "jornais": [
               "Folha de S.Paulo",
               "O Estado de S. Paulo",
               "O Globo"
             ],
+            "veiculos": [
+              "Folha de S.Paulo",
+              "O Estado de S. Paulo",
+              "O Globo"
+            ],
+            "texto": "Folha (p. 1) e Estadão (p. 1) convergem na crise em torno do caso Master no STF após o procurador-geral da República, Paulo Gonet, pedir que o presidente da Corte, Edson Fachin, reassuma o processo ou afaste André Mendonça da relatoria. Em paralelo, o Estadão revela pesquisa Ipsos-Ipec mostrando que 1 em cada 5 apostadores em bets se diz disposto a migrar para o jogo ilegal, enquanto O Globo e a Folha contextualizam a transição ministerial e a disputa pela sucessão na Câmara.",
             "texto_completo": [
-              "A Folha aprofunda o pedido da PGR para que Edson Fachin reassuma o caso Master no STF, enquanto o Estadão abre capa sobre o risco de migração de um em cada cinco apostadores de bets para o mercado ilegal.",
-              "Convergência entre os veículos: Destaque comum aos dilemas institucionais e regulatórios que atravessam 2027.",
-              "Divergência de ênfase: Estadão privilegia comportamento social e econômico das apostas; Folha mira a disputa interna no Supremo."
+              "A pressão institucional sobre o Supremo Tribunal Federal ganhou novo capítulo com a ofensiva do procurador-geral da República, Paulo Gonet, no caso Banco Master. Segundo Folha de S.Paulo e O Estado de S. Paulo (ambos em manchete/capa), a PGR pediu formalmente que o presidente do STF, Edson Fachin, reassuma os autos para evitar risco às investigações e potenciais nulidades processuais. Caso Fachin recuse retomar o processo — que já havia devolvido a André Mendonça —, o órgão solicita o afastamento de Mendonça da relatoria e o sorteio de um novo relator.",
+              "O movimento acirra o desgaste interno da Corte justamente no momento em que o Estadão lembra que o próprio Gonet aparece citado nos desdobramentos do caso, elevando o peso político de cada despacho. No mesmo eixo de credibilidade judicial, a Folha (p. 1) abre espaço à crítica bem-humorada e ácida de sua colunista sobre o chamado 'teste de Toffoli', contrastando o volume de processos alegado pelo ministro com a atuação colegiada e o escrutínio público sobre a produtividade e os vínculos familiares de magistrados — tema que também ecoa na investigação sobre FIPs revelada pelo Valor Econômico.",
+              "Na frente regulatória e comportamental, o Estadão publica com exclusividade na primeira página pesquisa Ipsos-Ipec indicando que, de cada cinco apostadores em bets, um afirma estar disposto a recorrer ao mercado clandestino diante de restrições e proibições às apostas online. O dado expõe o dilema central da política pública: apertar regras sem capacidade efetiva de fiscalização digital e financeira tende a empurrar parte da base consumidora para operadores fora do alcance tributário e de proteção ao usuário.",
+              "Enquanto isso, a articulação política no Legislativo reflete a disputa por poder no próximo ciclo. O Globo (p. 5) registra a divergência aberta entre Altineu Côrtes, vice da Câmara e presidente do PL no Rio de Janeiro, e o senador Flávio Bolsonaro quanto ao apoio à reeleição de Hugo Motta (Republicanos) na presidência da Casa. Já a Folha (p. 8) mapeia a composição dos 18 primeiros nomes anunciados por Lula para o primeiro escalão do novo mandato: 12 homens (dois terços) e 6 mulheres."
+            ],
+            "como_noticiaram": "A Folha deu destaque institucional ao pedido da PGR para que Fachin reassuma o caso Master e conectou o debate à transparência do STF e ao recorte de gênero no ministério (12 homens e 6 mulheres). O Estadão carregou no tom crítico já no título ('Implicado no caso Master, Gonet pede Mendonça fora de relatoria') e liderou com a pesquisa Ipsos-Ipec sobre migração de apostadores para o jogo ilegal. O Globo focou na repercussão partidária, sobretudo na rachadura interna do PL na sucessão de Hugo Motta.",
+            "analise": "Fato: a PGR pediu formalmente o retorno dos autos do caso Master a Fachin ou a saída de Mendonça da relatoria; pesquisa Ipsos-Ipec/Estadão aponta disposição de 20% dos apostadores em migrar para plataformas ilegais; dos 18 nomes iniciais anunciados por Lula, 12 são homens. Opinião: o editorial do Estadão (p. 1) contrapõe falhas das instituições republicanas à solidariedade social apontada pelo Datafolha. Bastidor: a escolha do relator do caso Master redefine o ritmo das investigações e a temperatura entre PGR e ministros na abertura de 2027. Defesa/Lacuna: não há manifestação conclusiva de Fachin sobre o pedido de Gonet nem detalhamento público de como o governo fiscalizará o mercado clandestino de bets.",
+            "por_que_importa": "O desfecho da relatoria do caso Master testa a impessoalidade e a colegialidade no STF, enquanto a migração de apostadores para o mercado ilegal desafia a eficácia fiscal e sanitária da regulação das bets.",
+            "aprofundamento": {
+              "contexto": "A intersecção entre liquidações financeiras (Master/Reag Trust), decisões monocráticas no STF e pautas de regulação digital coloca o Judiciário e a PGR no centro do debate institucional brasileiro.",
+              "o_que_observar": "Resposta oficial do presidente do STF Edson Fachin ao pedido de Paulo Gonet, eventuais medidas de bloqueio de sites ilegais de apostas e definição das alianças do PL na eleição da Câmara."
+            },
+            "fontes": [
+              {
+                "fonte": "Folha de S.Paulo",
+                "pais": "Brasil",
+                "perfil": "jornal de referência, centro",
+                "acesso": "Edição impressa (PDF privado).",
+                "enfoque": "Pedido da PGR sobre o caso Master (p. 1), crítica ao 'teste de Toffoli' (p. 1) e composição do 1º escalão (p. 8).",
+                "pagina_pdf": 1,
+                "url": ""
+              },
+              {
+                "fonte": "O Estado de S. Paulo",
+                "pais": "Brasil",
+                "perfil": "jornal de referência, centro-direita",
+                "acesso": "Edição impressa (PDF privado).",
+                "enfoque": "Pesquisa Ipsos-Ipec sobre jogo ilegal em bets (p. 1) e atuação de Paulo Gonet no caso Master (p. 1).",
+                "pagina_pdf": 1,
+                "url": ""
+              },
+              {
+                "fonte": "O Globo",
+                "pais": "Brasil",
+                "perfil": "jornal de referência, centro-direita",
+                "acesso": "Edição impressa (PDF privado).",
+                "enfoque": "Divergência no PL sobre apoio à reeleição de Hugo Motta na Câmara (p. 5).",
+                "pagina_pdf": 5,
+                "url": ""
+              }
             ]
           },
           {
-            "tema": "Tensão dos EUA com Cuba e reação global",
-            "resumo": "The Washington Post destaca os preparativos e peças políticas de Donald Trump frente a Cuba, dialogando diretamente com o alerta de mídia europeia e do Le Monde sobre o navio militar avistado ao largo da ilha.",
-            "veiculos": [
-              "The Washington Post",
-              "Le Monde"
-            ],
-            "convergencia": "Percepção consensual de que Washington elevou a pressão militar e diplomática sobre Havana.",
-            "divergencia": "Washington Post aprofunda o cálculo doméstico da Casa Branca; Le Monde foca no impacto imediato do avistamento naval próximo à costa cubana.",
-            "editoria": "Mundo",
+            "editoria": "Mundo & Geopolítica",
             "titulo": "Tensão dos EUA com Cuba e reação global",
-            "texto": "The Washington Post destaca os preparativos e peças políticas de Donald Trump frente a Cuba, dialogando diretamente com o alerta de mídia europeia e do Le Monde sobre o navio militar avistado ao largo da ilha.",
-            "como_noticiaram": "Percepção consensual de que Washington elevou a pressão militar e diplomática sobre Havana.",
-            "analise": "Fato: Percepção consensual de que Washington elevou a pressão militar e diplomática sobre Havana. Divergência: Washington Post aprofunda o cálculo doméstico da Casa Branca; Le Monde foca no impacto imediato do avistamento naval próximo à costa cubana.",
             "jornais": [
               "The Washington Post",
               "Le Monde"
             ],
+            "veiculos": [
+              "The Washington Post",
+              "Le Monde"
+            ],
+            "texto": "O avistamento de um navio de guerra norte-americano na costa de Cuba, em 24 de dezembro, desencadeou cobertura convergente em Washington e Paris. O Washington Post (p. 1) enquadra o movimento como parte de uma estratégia deliberada da administração Trump para asfixiar a economia cubana, enquanto o Le Monde (p. 1) destaca o impacto diplomático do gesto e a escalada retórica entre Washington e Havana.",
             "texto_completo": [
-              "The Washington Post destaca os preparativos e peças políticas de Donald Trump frente a Cuba, dialogando diretamente com o alerta de mídia europeia e do Le Monde sobre o navio militar avistado ao largo da ilha.",
-              "Convergência entre os veículos: Percepção consensual de que Washington elevou a pressão militar e diplomática sobre Havana.",
-              "Divergência de ênfase: Washington Post aprofunda o cálculo doméstico da Casa Branca; Le Monde foca no impacto imediato do avistamento naval próximo à costa cubana."
+              "O endurecimento da política norte-americana para o Caribe ganhou contornos militares visíveis no feriado de Natal. Na capa do The Washington Post, o repórter Michael Birnbaum descreve o aperto sobre Havana como a montagem metódica de peças pela administração Donald Trump — que inclui pressão econômica e movimentação naval próxima à ilha. O jornal destaca a declaração do secretário de Estado, Marco Rubio, segundo a qual o fim do regime cubano seria um 'processo', refletindo a aposta da Casa Branca de que a asfixia financeira deixará o governo comunista sem saída.",
+              "Na leitura europeia, o Le Monde parte do fato concreto que detonou o alarme internacional: na quinta-feira (24), um navio militar dos Estados Unidos foi avistado ao largo da costa cubana, elevando de imediato o risco de incidentes no estreito da Flórida. O jornal francês sublinha que a presença naval ocorre após dias de escalada verbal e diplomática entre Washington e Havana, ampliando o temor de que a crise caribenha se torne um novo foco de instabilidade no hemisfério ocidental.",
+              "O contexto regional retratado pelos dois diários mostra que Cuba entra em 2027 sob estrangulamento energético e monetário, agora somado a uma sinalização militar ostensiva. O Post lembra que Trump já havia sugerido diversas vezes que Cuba seria o 'próximo' alvo de pressão estratégica após os embates envolvendo o Irã, o que dá à manobra naval peso muito superior a um patrulhamento rotineiro.",
+              "Ao mesmo tempo, o contraste entre as reportagens evidencia a distância entre a lógica doméstica de Washington — que combina pressão externa com pautas de imigração e controle de fronteiras também destacadas nas páginas internas do Post (p. 3) — e a preocupação multilateral europeia com o precedente de intimidação naval direta nas imediações de um país vizinho."
+            ],
+            "como_noticiaram": "O Washington Post abriu com narrativa estratégica de bastidor ('Em Cuba, as peças de Trump no lugar'), centrada na retórica de Trump e na fala de Marco Rubio sobre o fim do regime como 'processo'. O Le Monde adotou abordagem mais cautelosa e factual, ancorando o título no avistamento do navio em 24 de dezembro e no agravamento da tensão bilateral.",
+            "analise": "Fato: um navio de guerra norte-americano foi avistado na costa de Cuba em 24 de dezembro, e o secretário de Estado Marco Rubio descreveu o fim do regime cubano como um 'processo'. Opinião/Interpretação: o Post avalia que a pressão busca criar a percepção de que o colapso do governo em Havana é inevitável. Bastidor: setores republicanos próximos a Rubio veem espaço para reforçar protagonismo político em meio às disputas pela sucessão conservadora — também citadas pelo New York Times (p. 5). Defesa/Lacuna: nem o Post nem o Le Monde confirmam o objetivo operacional específico da embarcação ou se há canais reservados de desescalada entre Washington e Havana.",
+            "por_que_importa": "Qualquer incidente naval no Caribe tem potencial de redefinir fluxos migratórios, segurança energética regional e o alinhamento diplomático da América Latina — incluindo a posição do Itamaraty.",
+            "aprofundamento": {
+              "contexto": "A ofensiva sobre Havana retoma a doutrina de máxima pressão nas Américas em um momento de vulnerabilidade econômica aguda da ilha e forte polarização política em Washington.",
+              "o_que_observar": "Reações formais da OEA, da Celac e de governos latino-americanos, eventual mobilização defensiva adicional de Cuba e novos pronunciamentos do Departamento de Estado."
+            },
+            "fontes": [
+              {
+                "fonte": "The Washington Post",
+                "pais": "Estados Unidos",
+                "perfil": "jornal de referência, centro-esquerda",
+                "acesso": "Edição impressa (PDF privado).",
+                "enfoque": "Estratégia da administração Trump e fala de Marco Rubio sobre o 'processo' contra Havana (p. 1).",
+                "pagina_pdf": 1,
+                "url": ""
+              },
+              {
+                "fonte": "Le Monde",
+                "pais": "França",
+                "perfil": "jornal de referência, centro-esquerda",
+                "acesso": "RSS / cobertura digital.",
+                "enfoque": "Avistamento do navio militar dos EUA em 24 de dezembro e escalada diplomática com Cuba (p. 1).",
+                "pagina_pdf": 1,
+                "url": ""
+              }
             ]
           },
           {
-            "tema": "Sistemas de saúde sob pressão no Reino Unido",
-            "resumo": "The Guardian abre capa denunciando que nove em cada dez fundos do NHS descumprem a meta de tempo de espera para tratamento de câncer, enquanto The Times UK alerta que os gastos com TDAH dobraram em um ano.",
-            "veiculos": [
-              "The Guardian",
-              "The Times UK"
-            ],
-            "convergencia": "Diagnóstico compartilhado de sobrecarga financeira e operacional no serviço público britânico de saúde.",
-            "divergencia": "Guardian enfoca pacientes oncológicos e atraso estrutural acima de 62 dias; Times destaca o salto orçamentário em saúde mental e TDAH.",
-            "editoria": "Sociedade",
+            "editoria": "Saúde & Sociedade",
             "titulo": "Sistemas de saúde sob pressão no Reino Unido",
-            "texto": "The Guardian abre capa denunciando que nove em cada dez fundos do NHS descumprem a meta de tempo de espera para tratamento de câncer, enquanto The Times UK alerta que os gastos com TDAH dobraram em um ano.",
-            "como_noticiaram": "Diagnóstico compartilhado de sobrecarga financeira e operacional no serviço público britânico de saúde.",
-            "analise": "Fato: Diagnóstico compartilhado de sobrecarga financeira e operacional no serviço público britânico de saúde. Divergência: Guardian enfoca pacientes oncológicos e atraso estrutural acima de 62 dias; Times destaca o salto orçamentário em saúde mental e TDAH.",
             "jornais": [
               "The Guardian",
               "The Times UK"
             ],
+            "veiculos": [
+              "The Guardian",
+              "The Times UK"
+            ],
+            "texto": "Na imprensa britânica, The Guardian (p. 1 e p. 8) e The Times (p. 1) colocam o NHS no centro da manchete por ângulos complementares e igualmente alarmantes: o Guardian revela que 9 em cada 10 trustes falham em cumprir a meta de tempo de espera para câncer (103.205 pacientes esperaram mais de 62 dias), enquanto o Times mostra que o gasto com terceirização privada de avaliações de TDAH dobrou em um ano, atingindo £ 50 milhões.",
             "texto_completo": [
-              "The Guardian abre capa denunciando que nove em cada dez fundos do NHS descumprem a meta de tempo de espera para tratamento de câncer, enquanto The Times UK alerta que os gastos com TDAH dobraram em um ano.",
-              "Convergência entre os veículos: Diagnóstico compartilhado de sobrecarga financeira e operacional no serviço público britânico de saúde.",
-              "Divergência de ênfase: Guardian enfoca pacientes oncológicos e atraso estrutural acima de 62 dias; Times destaca o salto orçamentário em saúde mental e TDAH."
+              "Duas investigações independentes publicadas nas primeiras páginas de The Guardian e The Times UK desenham um quadro de esgotamento operacional e orçamentário do Serviço Nacional de Saúde britânico (NHS). No Guardian (capa e página 8), o levantamento aponta que nove em cada dez trustes hospitalares não cumprem a meta oficial de início de tratamento oncológico: nos últimos 12 meses, 103.205 pacientes começaram a terapia apenas após pelo menos 62 dias de espera, e mais de um quarto desse grupo (acima de 28,6 mil pessoas) enfrentou atrasos ainda mais severos.",
+              "Para ilustrar o custo humano do gargalo, o Guardian ouve a organização Macmillan Cancer Support, cujo diretor de mudança de sistema, Steve Haines, afirmou que nenhum paciente deveria ser 'deixado para trás' na fila por tratamento oportuno. A crítica atinge diretamente a capacidade do governo britânico de transformar promessas de investimento em diagnóstico precoce e vagas de radioterapia e cirurgia.",
+              "No The Times UK (p. 1), o foco se desloca da oncologia para a saúde mental e o risco de terceirização descontrolada. O jornal revela que a conta anual do NHS com avaliações privadas de TDAH dobrou, chegando a £ 50 milhões em contratos com clínicas que operam por videochamada — incluindo uma empresa rebatizada como Noodle Health —, valor quase três vezes superior aos £ 12,4 milhões registrados em período anterior citado pelo levantamento.",
+              "Lidas em conjunto, as duas reportagens expõem o paradoxo central do sistema público britânico em 2026: enquanto faltam capacidade e celeridade para casos de altíssima letalidade como o câncer, o orçamento é pressionado pelo crescimento explosivo de diagnósticos terceirizados em plataformas privadas digitais, com questionamentos crescentes sobre custo-benefício e qualidade clínica."
+            ],
+            "como_noticiaram": "O The Guardian abriu com o impacto clínico e humano da fila do câncer (9 em cada 10 trustes fora da meta e 103.205 pacientes esperando mais de 62 dias), reforçando o apelo de entidades de pacientes. O The Times UK priorizou o desperdício orçamentário e o avanço da terceirização privada (£ 50 milhões gastos com clínicas de vídeo para TDAH).",
+            "analise": "Fato: 9 em cada 10 trustes do NHS perderam a meta de tratamento oncológico nos últimos 12 meses (103.205 pacientes acima de 62 dias, segundo o Guardian), e o gasto com avaliações terceirizadas de TDAH atingiu £ 50 milhões (segundo o Times). Opinião: entidades como a Macmillan pressionam por reestruturação imediata do atendimento oncológico. Bastidor: o salto nas despesas privadas acende o alerta fiscal no Tesouro britânico sobre contratos sem teto claro. Defesa/Lacuna: nenhuma das manchetes apresenta o plano plurianual do Ministério da Saúde com metas de contratação de especialistas e redução da fila em 2027.",
+            "por_que_importa": "A crise do NHS é um termômetro global dos dilemas enfrentados por sistemas públicos universais — inclusive o SUS — sob envelhecimento populacional, inflação médica e expansão da telemedicina privada.",
+            "aprofundamento": {
+              "contexto": "Após sucessivos invernos sob pressão, o NHS enfrenta simultaneamente filas acumuladas na alta complexidade e forte demanda reprimida em diagnósticos neuropsiquiátricos.",
+              "o_que_observar": "Anúncio de metas de auditoria sobre contratos privados de TDAH no Reino Unido e novos relatórios trimestrais de tempo de espera oncológica do NHS."
+            },
+            "fontes": [
+              {
+                "fonte": "The Guardian",
+                "pais": "Reino Unido",
+                "perfil": "jornal de referência, centro-esquerda",
+                "acesso": "Edição impressa (PDF privado).",
+                "enfoque": "Investigação sobre atraso no tratamento do câncer em 9 de cada 10 trustes do NHS (p. 1 e p. 8).",
+                "pagina_pdf": 1,
+                "url": ""
+              },
+              {
+                "fonte": "The Times UK",
+                "pais": "Reino Unido",
+                "perfil": "jornal de referência, centro-direita",
+                "acesso": "Edição impressa (PDF privado).",
+                "enfoque": "Explosão de gastos do NHS (£ 50 milhões) com clínicas privadas de vídeo para TDAH (p. 1).",
+                "pagina_pdf": 1,
+                "url": ""
+              }
             ]
           },
           {
-            "tema": "Disputa tecnológica EUA–China e energia no Golfo",
-            "resumo": "O New York Times analisa a caçada implacável da China por chips de inteligência artificial diante dos controles norte-americanos, enquanto o Financial Times destaca a leitura de Wall Street sobre a queda do petróleo com sinais de arrefecimento no Golfo.",
-            "veiculos": [
-              "The New York Times",
-              "Financial Times"
-            ],
-            "convergencia": "Ambos evidenciam o peso da geopolítica sobre cadeias estratégicas de semicondutores e energia.",
-            "divergencia": "NYT privilegia a corrida tecnológica e estratégica de Pequim; FT olha para a precificação financeira imediata do barril em Wall Street.",
-            "editoria": "Mundo",
+            "editoria": "Economia Global & Tecnologia",
             "titulo": "Disputa tecnológica EUA–China e energia no Golfo",
-            "texto": "O New York Times analisa a caçada implacável da China por chips de inteligência artificial diante dos controles norte-americanos, enquanto o Financial Times destaca a leitura de Wall Street sobre a queda do petróleo com sinais de arrefecimento no Golfo.",
-            "como_noticiaram": "Ambos evidenciam o peso da geopolítica sobre cadeias estratégicas de semicondutores e energia.",
-            "analise": "Fato: Ambos evidenciam o peso da geopolítica sobre cadeias estratégicas de semicondutores e energia. Divergência: NYT privilegia a corrida tecnológica e estratégica de Pequim; FT olha para a precificação financeira imediata do barril em Wall Street.",
             "jornais": [
               "The New York Times",
               "Financial Times"
             ],
+            "veiculos": [
+              "The New York Times",
+              "Financial Times"
+            ],
+            "texto": "Na fronteira entre tecnologia, energia e segurança nacional, o New York Times (p. 1) revela em reportagem de Taipei as táticas de Pequim — contrabando, espionagem e recrutamento de engenheiros — para romper o cerco norte-americano em chips de IA, enquanto o Financial Times (p. 1 e p. 4) acompanha a aposta de Wall Street na queda do petróleo Brent para a casa de US$ 70–75 em 2027 diante da expectativa de distensão no Golfo.",
             "texto_completo": [
-              "O New York Times analisa a caçada implacável da China por chips de inteligência artificial diante dos controles norte-americanos, enquanto o Financial Times destaca a leitura de Wall Street sobre a queda do petróleo com sinais de arrefecimento no Golfo.",
-              "Convergência entre os veículos: Ambos evidenciam o peso da geopolítica sobre cadeias estratégicas de semicondutores e energia.",
-              "Divergência de ênfase: NYT privilegia a corrida tecnológica e estratégica de Pequim; FT olha para a precificação financeira imediata do barril em Wall Street."
+              "A cobertura global de negócios e geopolítica desta edição contrapõe duas forças opostas que moldam o custo da economia mundial em 2027: a rigidez da guerra tecnológica entre Estados Unidos e China e a possível acomodação do preço da energia no Oriente Médio. Na capa do The New York Times, Chris Buckley relata a partir de Taipei uma corrida descrita como implacável por semicondutores avançados de inteligência artificial. Segundo o diário, Pequim recorre a contrabando de componentes, espionagem industrial e cooptação agressiva de engenheiros para reduzir a vantagem obtida pelos EUA com o controle de projetos de chips de ponta.",
+              "Enquanto a disputa por silício eleva o custo de capital e empurra cadeias globais para uma fragmentação duradoura, o Financial Times traz em sua manchete (p. 1) uma sinalização de alívio no front energético. Grandes bancos de Wall Street projetam queda do petróleo em 2027 sob a expectativa de que o abrandamento do conflito no Golfo libere uma onda de oferta global: o Goldman Sachs trabalha com o barril Brent na casa dos US$ 70 até o fim de 2027, e o Morgan Stanley projeta US$ 75 no quarto trimestre.",
+              "O próprio FT, contudo, adverte em suas páginas internas (p. 4) que o risco geopolítico permanece agudo e pode frustrar qualquer cenário benigno: antes mesmo da trégua de Natal, bombardeios russos em seis ondas atingiram infraestrutura crítica da Ucrânia, deixando pelo menos 16 mortos e cortes de energia e água. A insegurança energética na Europa Oriental convive, assim, com o otimismo prudente dos mercados sobre o Golfo.",
+              "Em conjunto, NYT e FT mostram que o ciclo econômico de 2027 não será decidido apenas por juros ou metas fiscais domésticas, mas pelo equilíbrio entre uma potencial desinflação vinda do petróleo mais barato e os choques persistentes de cadeias tecnológicas cindidas e conflitos regionais."
+            ],
+            "como_noticiaram": "O New York Times priorizou a investigação de campo em Taipei sobre o esforço clandestino e de talentos da China para contornar o bloqueio de chips de IA. O Financial Times abriu pelo ângulo financeiro — projeções de Goldman Sachs e Morgan Stanley para o petróleo Brent em 2027 — e equilibrou o otimismo com a cobertura de guerra na Ucrânia (p. 4).",
+            "analise": "Fato: Goldman Sachs projeta Brent na faixa de US$ 70 até o fim de 2027 e Morgan Stanley aponta US$ 75 no 4º trimestre; o NYT documenta a ofensiva chinesa por talentos e componentes de IA em Taiwan. Opinião/Projeção: a tese de 'inundação de oferta' de petróleo reflete cenários condicionais de Wall Street sujeitos a reversão militar no Golfo. Bastidor: o controle de exportação de chips de IA força redes paralelas de intermediação e aumenta a pressão sobre Taiwan como elo estratégico. Defesa/Lacuna: as projeções bancárias não contabilizam eventuais cortes coordenados da Opep+ nem uma escalada inesperada na Europa Oriental.",
+            "por_que_importa": "O preço do petróleo impacta diretamente a inflação global, o câmbio e a política de combustíveis no Brasil, enquanto o bloqueio de chips de IA redefine quem lidera a próxima onda de produtividade e defesa.",
+            "aprofundamento": {
+              "contexto": "A guerra comercial tecnológica deixou de se limitar a tarifas e passou a operar sobre semicondutores avançados, talento humano e segurança energética marítima.",
+              "o_que_observar": "Novas restrições de exportação de Washington sobre IA, reação de preços da Opep+ em 2027 e desdobramentos militares no Golfo e na Ucrânia."
+            },
+            "fontes": [
+              {
+                "fonte": "The New York Times",
+                "pais": "Estados Unidos",
+                "perfil": "jornal de referência, centro-esquerda",
+                "acesso": "Edição impressa (PDF privado).",
+                "enfoque": "Reportagem de Taipei sobre a corrida chinesa por chips de IA via contrabando e talentos (p. 1).",
+                "pagina_pdf": 1,
+                "url": ""
+              },
+              {
+                "fonte": "Financial Times",
+                "pais": "Reino Unido",
+                "perfil": "jornal de economia, centro",
+                "acesso": "Edição impressa (PDF privado).",
+                "enfoque": "Projeções de Goldman Sachs e Morgan Stanley para queda do Brent em 2027 (p. 1) e ataques na Ucrânia (p. 4).",
+                "pagina_pdf": 1,
+                "url": ""
+              }
             ]
           }
         ]
