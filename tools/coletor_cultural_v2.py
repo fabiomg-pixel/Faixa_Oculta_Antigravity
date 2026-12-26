@@ -799,16 +799,22 @@ def coletar_agenda_rio_v2():
     except ImportError:
         import radar_agenda_rio as _radar
 
-    eventos_expandidos, fontes_ok, fontes_bloqueadas = _radar.coletar_fontes_rio_expandido()
+    res_coleta = _radar.coletar_fontes_rio_expandido()
+    if len(res_coleta) == 4:
+        eventos_expandidos, fontes_ok, fontes_bloqueadas, fontes_sem_dados = res_coleta
+    else:
+        eventos_expandidos, fontes_ok, fontes_bloqueadas = res_coleta
+        fontes_sem_dados = []
     textos_contexto = [f"{e.get('fonte')}: {e.get('titulo')} ({e.get('sobre')})" for e in eventos_expandidos[:12]]
     pequenas_casas = descobrir_pequenas_casas_rio_v2("\n".join(textos_contexto))
     eventos_norm, _ = _radar.normalizar_cartoes_por_evento_e_local(eventos_expandidos + pequenas_casas)
     resumo_fontes = {nome: sum(1 for e in eventos_norm if nome.lower() in str(e.get("fonte", "")).lower()) for nome in fontes_ok}
 
-    log(f"Agenda Rio v2 coletada em {len(fontes_ok)} fontes abertas ({len(fontes_bloqueadas)} bloqueadas) + {len(pequenas_casas)} pequenas casas.")
+    log(f"Agenda Rio v2 coletada em {len(fontes_ok)} fontes abertas ({len(fontes_sem_dados)} sem dados, {len(fontes_bloqueadas)} bloqueadas) + {len(pequenas_casas)} pequenas casas.")
     return {
         "total_fontes_ativas": len(fontes_ok),
         "contagem_por_fonte": resumo_fontes,
+        "fontes_sem_dados": fontes_sem_dados,
         "fontes_bloqueadas": fontes_bloqueadas,
         "pequenas_casas_incluidas": len(pequenas_casas),
         "eventos": eventos_norm,

@@ -268151,359 +268151,1642 @@
     "atual": {
       "eventos": [
         {
-          "id": "ev-exposicoes-gordon-parks-a-americ-6ca13b1a",
-          "titulo": "Exposições: Gordon Parks ('A América Sou Eu'), Yokai Parade & Palavras em Cena",
+          "id": "ev-meme-ccbb",
+          "titulo": "MEME: no Br@sil da memeficação",
           "tipo": "artes",
-          "local": "CCBB Rio, Rua Primeiro de Março, 66",
+          "local": "CCBB Rio, térreo e 1º andar, Rua Primeiro de Março, 66",
           "bairro": "Centro",
-          "cidade": "Rio de Janeiro",
+          "regiao": "centro",
+          "inicio": "2026-11-07",
+          "fim": "2027-02-01",
+          "quando": "7 nov a 1º fev; qua a seg 9h às 20h",
+          "preco": "Gratuito (bb.com.br/cultura)",
+          "porque": "Arte e internet com foco em linguagem visual, política e cultura digital — curadoria de Clarissa Diniz e Ismael Monticelli.",
+          "sobre": "Primeira grande exposição institucional brasileira dedicada aos memes como expressão cultural, artística e social, reunindo cerca de 800 trabalhos de 200 criadores e artistas contemporâneos.",
+          "sinopse": "Primeira grande exposição institucional brasileira dedicada aos memes como expressão cultural, artística e social, reunindo cerca de 800 trabalhos de 200 criadores e artistas contemporâneos.",
+          "fonte": "CCBB Rio",
+          "link": "https://ccbb.com.br/rio-de-janeiro/programacao/meme-no-brsil-da-memeficacao/",
+          "afinidade": 4,
+          "leitura_indireta": false,
+          "data_confirmada": true
+        },
+        {
+          "id": "ev-picasso-sesc",
+          "titulo": "Picasso: A Construção de um Gênio",
+          "tipo": "artes",
+          "local": "Galeria VÃO, Centro de Ciências e Culturas Sesc RJ, Av. Presidente Vargas, 62",
+          "bairro": "Centro",
+          "regiao": "centro",
+          "inicio": "2026-12-22",
+          "fim": "2027-02-14",
+          "quando": "22/12 a 14/02; ter a dom 10h às 17h",
+          "preco": "Gratuito (Ingresso.com / bilheteria)",
+          "porque": "120 obras originais — 80 de Picasso e 40 de fotógrafos e interlocutores próximos — de graça no Centro.",
+          "sobre": "Celebração dos 80 anos do Sesc com gravuras, litografias, cerâmicas e suítes raras de Pablo Picasso ao lado de fotografias e obras de Robert Capa, Dora Maar e Françoise Gilot.",
+          "sinopse": "Celebração dos 80 anos do Sesc com gravuras, litografias, cerâmicas e suítes raras de Pablo Picasso ao lado de fotografias e obras de Robert Capa, Dora Maar e Françoise Gilot.",
+          "fonte": "Sesc RJ",
+          "link": "https://cultura.sescrio.org.br/projetos/picasso-a-construcao-de-um-genio",
+          "afinidade": 5,
+          "leitura_indireta": false,
+          "data_confirmada": true,
+          "artistas": [
+            "Pablo Picasso",
+            "Robert Capa",
+            "Dora Maar",
+            "Françoise Gilot"
+          ]
+        },
+        {
+          "id": "ev-yokai-ccbb",
+          "titulo": "YOKAI PARADE: Seres Sobrenaturais do Japão",
+          "tipo": "artes",
+          "local": "CCBB Rio, 4º andar, Rua Primeiro de Março, 66",
+          "bairro": "Centro",
+          "regiao": "centro",
+          "inicio": "2026-11-13",
+          "fim": "2027-01-03",
+          "quando": "Até 3 jan 2027; qua a seg 9h às 20h",
+          "preco": "Gratuito (bb.com.br/cultura)",
+          "porque": "Inédita no Brasil e gratuita no Centro: 84 obras da Fundação Japão sobre os yokai do folclore japonês, indo de pergaminhos Edo à animação contemporânea.",
+          "sobre": "Itinerante da Japan Foundation em quatro núcleos temáticos, conectando a mitologia visual japonesa clássica ao imaginário pop contemporâneo e ao anime.",
+          "sinopse": "Itinerante da Japan Foundation em quatro núcleos temáticos, conectando a mitologia visual japonesa clássica ao imaginário pop contemporâneo e ao anime.",
+          "fonte": "CCBB Rio / Japan Foundation",
+          "link": "https://ccbb.com.br/rio-de-janeiro/programacao/yokai-parade-seres-sobrenaturais-do-japao/",
+          "afinidade": 5,
+          "leitura_indireta": false,
+          "data_confirmada": true
+        },
+        {
+          "id": "ev-gordon-parks-ccbb",
+          "titulo": "Gordon Parks: A América Sou Eu",
+          "tipo": "artes",
+          "local": "CCBB Rio, 2º andar, Rua Primeiro de Março, 66",
+          "bairro": "Centro",
           "regiao": "centro",
           "inicio": "2026-12-09",
-          "fim": "2026-12-31",
-          "quando": "2026-12-09 às 10h",
-          "preco": "R$ 10 (cinema) / Exposições gratuitas",
-          "afinidade": 4,
-          "adicionadoEm": "",
-          "fonte": "CCBB Rio / MAM Rio",
-          "link": "https://ccbb.com.br/rio-de-janeiro/programacao/",
-          "sobre": "Programação de cinema de repertório, mostras internacionais e artes visuais a preços populares no coração histórico do Rio.",
-          "porque": "Retrospectiva do fotógrafo e cineasta norte-americano Gordon Parks dialoga com o imaginário sobrenatural japonês de Yokai Parade e cinema literário.",
-          "artistas": [],
-          "sessoes": [
-            {
-              "data": "2026-12-09",
-              "hora": "10h",
-              "local": "CCBB Rio - Galerias",
-              "bairro": "Centro",
-              "obs": "Abertura da mostra de Gordon Parks (até março/2027)",
-              "link": "https://ccbb.com.br/rio-de-janeiro/programacao/",
-              "status": "disponível"
-            }
-          ],
-          "origem_data": "oficial",
-          "data_confirmada": true,
+          "fim": "2027-03-08",
+          "quando": "9 dez a 8 mar 2027; qua a seg 9h às 20h",
+          "preco": "Gratuito (bb.com.br/cultura)",
+          "porque": "Maior retrospectiva latino-americana do fotógrafo e cineasta Gordon Parks, com seção inédita de fotos feitas no Rio em 1961.",
+          "sobre": "Cerca de 200 obras entre fotografias, filmes e documentos históricos de Gordon Parks (1912–2006), primeiro fotógrafo negro fixo da revista Life. Curadoria de Janaína Damasceno.",
+          "sinopse": "Cerca de 200 obras entre fotografias, filmes e documentos históricos de Gordon Parks (1912–2006), primeiro fotógrafo negro fixo da revista Life. Curadoria de Janaína Damasceno.",
+          "fonte": "CCBB Rio / IMS",
+          "link": "https://ccbb.com.br/rio-de-janeiro/programacao/gordon-parks-a-america-sou-eu/",
+          "afinidade": 5,
           "leitura_indireta": false,
-          "reviews": {
-            "texto": "Um dos destaques de artes visuais do verão carioca com entrada franca mediante agendamento.",
-            "fontes": [
-              "CCBB Rio"
-            ]
-          },
-          "sinopse": "Confira a lista das obras expostas e faça o download no seu dispositivo. Faça um tour virtual pelas exposições do CCBB, encontre vídeos, músicas e muito mais. Consulte as normas de visitação para garantir uma experiência segura e agradável.",
-          "nota": "Confira a lista das obras expostas e faça o download no seu dispositivo. Faça um tour virtual pelas exposições do CCBB, encontre vídeos, músicas e muito mais. Consulte as normas de visitação para garantir uma experiência segura e agradável."
+          "data_confirmada": true
         },
         {
-          "id": "ev-palavras-em-cena-o-cinema-que-ve-1631ffa6",
+          "id": "ev-palavras-cena-ccbb",
           "titulo": "Palavras em Cena: O Cinema que Veio dos Livros",
-          "tipo": "cinema",
-          "local": "CCBB Rio",
+          "tipo": "artes",
+          "local": "CCBB Rio, Biblioteca (5º andar), Rua Primeiro de Março, 66",
           "bairro": "Centro",
-          "cidade": "Rio de Janeiro",
           "regiao": "centro",
-          "inicio": "2027-01-04",
+          "inicio": "2026-10-18",
           "fim": "2027-01-04",
-          "quando": "2027-01-04 às 9h",
-          "preco": "Consultar bilheteria",
-          "afinidade": 4,
-          "adicionadoEm": "2026-12-13",
+          "quando": "Até 4 jan 2027; qua a seg 9h às 20h",
+          "preco": "Gratuito (entrada livre)",
+          "porque": "Exposição do CCBB na interseção direta entre literatura e cinema — dois dos seus maiores interesses.",
+          "sobre": "Mostra interativa investigando a passagem de clássicos literários brasileiros e internacionais para roteiro, atuação e linguagem cinematográfica.",
+          "sinopse": "Mostra interativa investigando a passagem de clássicos literários brasileiros e internacionais para roteiro, atuação e linguagem cinematográfica.",
           "fonte": "CCBB Rio",
           "link": "https://ccbb.com.br/rio-de-janeiro/programacao/palavras-em-cena-o-cinema-que-veio-dos-livros/",
-          "sobre": "Palavras em Cena: O Cinema que Veio dos Livros - CCBB Rio de Janeiro Ver todos Belo Horizonte São Paulo Brasília Rio de Janeiro Salvador Programação Home Programação Serviços Sobre o CCBB CCBB Educativo Normas de Visitação A cultura no BB Programação Home Programação Serviços Sob",
-          "porque": "Ciclo gratuito/popular no CCBB Rio (Centro) cruzando literatura e cinema — interseção direta entre dois dos pilares centrais da Faixa Oculta.",
-          "origem_data": "oficial",
-          "data_confirmada": true,
+          "afinidade": 5,
           "leitura_indireta": false,
-          "sessoes": [
-            {
-              "data": "2027-01-04",
-              "hora": "9h",
-              "local": "CCBB Rio",
-              "bairro": "Centro",
-              "obs": "Programação",
-              "status": "disponível"
-            }
-          ],
-          "sinopse": "Em cartaz nesta temporada: Palavras em Cena: o cinema que veio dos livros\", numa homenagem ao Dia do Cinema Brasileiro. Propõe-se um diálogo entre literatura e o cinema, indo dos clássicos da literatura brasileira às grandes obras internacionais. Cada adaptação revela uma nova forma de contar - e sentir - a mesma história. O convite é simples: folhear, assistir e redescobrir. Perceber como a literatura segue viva, se reinventando a cada palavra e a cada cena. Criada em 1931, a Biblioteca Banco do Brasil foi inicialmente voltada para áreas técnicas, mas atualmente constitui-se como uma importante fonte de consulta nas áreas de Artes, Literatur.",
-          "nota": "Em cartaz nesta temporada: Palavras em Cena: o cinema que veio dos livros\", numa homenagem ao Dia do Cinema Brasileiro. Propõe-se um diálogo entre literatura e o cinema, indo dos clássicos da literatura brasileira às grandes obras internacionais. Cada adaptação revela uma nova forma de contar - e sentir - a mesma história. O convite é simples: folhear, assistir e redescobrir. Perceber como a literatura segue viva, se reinventando a cada palavra e a cada cena. Criada em 1931, a Biblioteca Banco do Brasil foi inicialmente voltada para áreas técnicas, mas atualmente constitui-se como uma importante fonte de consulta nas áreas de Artes, Literatur."
+          "data_confirmada": true
         },
         {
-          "id": "ev-go-blues-se-apresenta-na-audio-r-d954fe86",
-          "titulo": "Go Blues se apresenta na Audio Rebel com abertura do Berimbau Imaginário",
-          "tipo": "musica",
-          "local": "Audio Rebel",
+          "id": "ev-aberto6",
+          "titulo": "ABERTO6 no Sítio Burle Marx",
+          "tipo": "artes",
+          "local": "Sítio Roberto Burle Marx, Estrada Roberto Burle Marx, 2019",
+          "bairro": "Barra de Guaratiba",
+          "regiao": "rio",
+          "inicio": "2026-11-29",
+          "fim": "2027-02-14",
+          "quando": "Até 14/02; qua a dom 9h às 17h",
+          "preco": "R$ 40 (qua–sex) / R$ 55 (sáb–dom)",
+          "porque": "A exposição mais comentada do verão; longe (Guaratiba), mas reúne 120 obras contemporâneas de peso nos jardins de Burle Marx.",
+          "sobre": "Estreia carioca da plataforma ABERTO espalhando mais de 120 obras de arte e design pela residência, ateliê e jardins Patrimônio Mundial da UNESCO, com Lygia Pape, Tunga, Ernesto Neto, Adriana Varejão e Beatriz Milhazes.",
+          "sinopse": "Estreia carioca da plataforma ABERTO espalhando mais de 120 obras de arte e design pela residência, ateliê e jardins Patrimônio Mundial da UNESCO, com Lygia Pape, Tunga, Ernesto Neto, Adriana Varejão e Beatriz Milhazes.",
+          "fonte": "ABERTO / Time Out",
+          "link": "https://www.aberto.art/pt-BR/exposicoes/aberto-6",
+          "afinidade": 4,
+          "leitura_indireta": false,
+          "data_confirmada": true,
+          "artistas": [
+            "Adriana Varejão",
+            "Beatriz Milhazes",
+            "Ernesto Neto",
+            "Lygia Pape",
+            "Tunga",
+            "Vik Muniz"
+          ]
+        },
+        {
+          "id": "ev-anna-bella-caixa",
+          "titulo": "Anna Bella Geiger: Arte como Método",
+          "tipo": "artes",
+          "local": "Caixa Cultural Rio, Av. República do Paraguai, 230",
+          "bairro": "Centro",
+          "regiao": "centro",
+          "inicio": "2026-12-01",
+          "fim": "2027-02-28",
+          "quando": "Até 28/02; ter–sex 10h–19h, sáb–dom 11h–18h",
+          "preco": "Gratuito",
+          "porque": "Panorama gratuito de uma das artistas centrais da arte conceitual brasileira, colocando sua prática como educadora no centro.",
+          "sobre": "Cerca de 70 obras entre gravuras, desenhos, vídeos e documentos inéditos, além da prensa histórica do ateliê dos anos 1970 ativada para oficinas públicas. Curadoria de Ana Hortides e Pollyana Quintella.",
+          "sinopse": "Cerca de 70 obras entre gravuras, desenhos, vídeos e documentos inéditos, além da prensa histórica do ateliê dos anos 1970 ativada para oficinas públicas. Curadoria de Ana Hortides e Pollyana Quintella.",
+          "fonte": "Caixa Cultural Rio",
+          "link": "https://caixanoticias.caixa.gov.br/Paginas/Not%C3%ADcias/2026/11-NOVEMBRO/Caixa-Cultural-Rio-de-Janeiro-recebe-a-exposicao-Anna-Bella-Geiger-Arte-como-Metodo.aspx",
+          "afinidade": 5,
+          "leitura_indireta": false,
+          "data_confirmada": true
+        },
+        {
+          "id": "ev-lenora-barros",
+          "titulo": "Quem é quem, de Lenora de Barros",
+          "tipo": "artes",
+          "local": "Anita Schwartz Galeria de Arte, Rua José Roberto Macedo Soares, 30",
+          "bairro": "Gávea",
+          "regiao": "zona-sul",
+          "inicio": "2026-12-11",
+          "fim": "2027-03-06",
+          "quando": "11/12 a 6/3; seg–sex 10h–19h, sáb 12h–18h",
+          "preco": "Gratuito",
+          "porque": "Individual de Lenora de Barros na Gávea retomando 25 anos depois a série Procuro-me com colagens, vídeo e instalação sonora.",
+          "sobre": "Curadoria de Ulisses Carrilho revisitando identidade e autorretrato através do próprio rosto, performances vocais e humor.",
+          "sinopse": "Curadoria de Ulisses Carrilho revisitando identidade e autorretrato através do próprio rosto, performances vocais e humor.",
+          "fonte": "ArtRio",
+          "link": "https://artrio.com/agenda-cultural/lenora-de-barros-quem-e-quem",
+          "afinidade": 4,
+          "leitura_indireta": false,
+          "data_confirmada": true
+        },
+        {
+          "id": "ev-entre-frequencias",
+          "titulo": "Entre Frequências, de Marina Ryfer",
+          "tipo": "artes",
+          "local": "Casa de Cultura Laura Alvim, Av. Vieira Souto, 176",
+          "bairro": "Ipanema",
+          "regiao": "zona-sul",
+          "inicio": "2026-12-15",
+          "fim": "2027-02-21",
+          "quando": "15/12 a 21/02; ter a dom 13h às 19h",
+          "preco": "Gratuito",
+          "porque": "Esculturas e instalação imersiva com lasers explorando a frequência como grandeza física (luz, som, ressonância) — diálogo direto com biofísica.",
+          "sobre": "Primeira individual institucional da artista visual e arquiteta Marina Ryfer, reunindo cerca de 20 esculturas e experiência luminosa e sonora. Curadoria de Marina Ribas e Ventura Perico.",
+          "sinopse": "Primeira individual institucional da artista visual e arquiteta Marina Ryfer, reunindo cerca de 20 esculturas e experiência luminosa e sonora. Curadoria de Marina Ribas e Ventura Perico.",
+          "fonte": "Laura Alvim / ArtRio",
+          "link": "https://www.rj.gov.br/casadeculturalauraalvim/node/123",
+          "afinidade": 5,
+          "leitura_indireta": false,
+          "data_confirmada": true
+        },
+        {
+          "id": "ev-projeto-maravilha",
+          "titulo": "Projeto Maravilha: Anna Bella Geiger",
+          "tipo": "artes",
+          "local": "Parque Bondinho Pão de Açúcar, Bosque das Artes",
+          "bairro": "Urca",
+          "regiao": "zona-sul",
+          "inicio": "2026-01-14",
+          "fim": "2027-01-31",
+          "quando": "Diariamente 9h às 17h (instalação permanente)",
+          "preco": "Incluído no ingresso do Bondinho (R$ 85 RJ)",
+          "porque": "Escultura monumental inédita de Anna Bella Geiger em aço corten enquadrando a Baía de Guanabara.",
+          "sobre": "Typus Terra Incognita (2025) no circuito Um Corpo No Espaço, com curadoria de Ulisses Carrilho, ao lado de obras de Carlos Vergara.",
+          "sinopse": "Typus Terra Incognita (2025) no circuito Um Corpo No Espaço, com curadoria de Ulisses Carrilho, ao lado de obras de Carlos Vergara.",
+          "fonte": "Parque Bondinho",
+          "link": "https://blog.bondinho.com.br/exposicao-anna-bella-geiger-parque-bondinho-pao-de-acucar/",
+          "afinidade": 3,
+          "leitura_indireta": false,
+          "data_confirmada": true
+        },
+        {
+          "id": "ev-gestos-cotidianos",
+          "titulo": "Gestos cotidianos, de Renato Bezerra de Mello",
+          "tipo": "artes",
+          "local": "Sesc Tijuca, Rua Barão de Mesquita, 539",
+          "bairro": "Tijuca",
+          "regiao": "tijuca",
+          "inicio": "2026-10-03",
+          "fim": "2027-01-03",
+          "quando": "Até 3 jan; ter–sex 10h–20h, sáb–dom 10h–17h",
+          "preco": "Gratuito",
+          "porque": "Na Tijuca e gratuita: panorama de 25 anos sobre memória e fazer artesanal meticuloso.",
+          "sobre": "Onze séries heterogêneas de Renato Bezerra de Mello com cadernos em papel carbono e faixas de papel glassine inscritas. Curadoria de Daniela Name e Jocelino Pessoa.",
+          "sinopse": "Onze séries heterogêneas de Renato Bezerra de Mello com cadernos em papel carbono e faixas de papel glassine inscritas. Curadoria de Daniela Name e Jocelino Pessoa.",
+          "fonte": "Sesc Tijuca",
+          "link": "https://www.afbndes.org.br/vinculo/nao-perca/sesc-tijuca-recebe-exposicao-gestos-cotidianos-do-artista-renato-bezerra-de-mello/",
+          "afinidade": 4,
+          "leitura_indireta": false,
+          "data_confirmada": true
+        },
+        {
+          "id": "ev-lalangue-paco",
+          "titulo": "Lalangue, de Helena Trindade",
+          "tipo": "artes",
+          "local": "Paço Imperial, Praça XV de Novembro, 48",
+          "bairro": "Centro",
+          "regiao": "centro",
+          "inicio": "2026-12-12",
+          "fim": "2027-02-28",
+          "quando": "12/12 a 28/02; ter a dom 12h às 18h",
+          "preco": "Gratuito",
+          "porque": "60 trabalhos em três instalações sobre a letra como matéria, som e gesto — dialogando com o conceito de lalangue de Lacan.",
+          "sobre": "Curadoria de Tania Rivera ocupando as salas do Paço Imperial ao lado das exposições de Afonso Tostes e das Irmãs Gelli.",
+          "sinopse": "Curadoria de Tania Rivera ocupando as salas do Paço Imperial ao lado das exposições de Afonso Tostes e das Irmãs Gelli.",
+          "fonte": "Paço Imperial / Dasartes",
+          "link": "https://dasartes.com.br/agenda/helena-trindade-paco-imperial-rio-de-janeiro/",
+          "afinidade": 4,
+          "leitura_indireta": false,
+          "data_confirmada": true
+        },
+        {
+          "id": "ev-linha-tempo-paco",
+          "titulo": "A Linha e o Tempo, de Afonso Tostes",
+          "tipo": "artes",
+          "local": "Paço Imperial, Praça XV de Novembro, 48",
+          "bairro": "Centro",
+          "regiao": "centro",
+          "inicio": "2026-12-12",
+          "fim": "2027-02-28",
+          "quando": "12/12 a 28/02; ter a dom 12h às 18h",
+          "preco": "Gratuito",
+          "porque": "Instalação monumental no Paço Imperial feita com remos, cordas, madeira e água da Baía de Guanabara.",
+          "sobre": "Curadoria de Ulisses Carrilho conectando memória, território e matéria coletada ao redor da Baía.",
+          "sinopse": "Curadoria de Ulisses Carrilho conectando memória, território e matéria coletada ao redor da Baía.",
+          "fonte": "Paço Imperial / Dasartes",
+          "link": "https://dasartes.com.br/agenda/afonso-tostes-paco-imperial/",
+          "afinidade": 4,
+          "leitura_indireta": false,
+          "data_confirmada": true
+        },
+        {
+          "id": "ev-folego-paco",
+          "titulo": "Fôlego, das Irmãs Gelli",
+          "tipo": "artes",
+          "local": "Paço Imperial, Praça XV de Novembro, 48",
+          "bairro": "Centro",
+          "regiao": "centro",
+          "inicio": "2026-12-12",
+          "fim": "2027-02-28",
+          "quando": "12/12 a 28/02; ter a dom 12h às 18h",
+          "preco": "Gratuito",
+          "porque": "30 obras inéditas sobre tempo, respiração e hábitos analógicos — visita combinável com Helena Trindade e Afonso Tostes.",
+          "sobre": "Instalações imersivas, videoperformances e objetos em cera, pintura e escultura de Gabi e Alice Gelli. Curadoria de Rafael Fortes Peixoto.",
+          "sinopse": "Instalações imersivas, videoperformances e objetos em cera, pintura e escultura de Gabi e Alice Gelli. Curadoria de Rafael Fortes Peixoto.",
+          "fonte": "Paço Imperial / Dasartes",
+          "link": "https://dasartes.com.br/agenda/irmas-gelli-paco-imperial/",
+          "afinidade": 4,
+          "leitura_indireta": false,
+          "data_confirmada": true
+        },
+        {
+          "id": "ev-desastre-justica",
+          "titulo": "Um desastre, três (ou quatro) versões",
+          "tipo": "artes",
+          "local": "Museu da Justiça (antigo Palácio da Justiça), Rua Dom Manuel, 29",
+          "bairro": "Centro",
+          "regiao": "centro",
+          "inicio": "2026-12-03",
+          "fim": "2027-03-05",
+          "quando": "Até 05/03; seg a sex 11h às 17h",
+          "preco": "Gratuito",
+          "porque": "Coletiva forte de arte contemporânea e arquivos judiciais com curadoria de Lisette Lagnado, de graça no Centro.",
+          "sobre": "Cerca de 40 obras de 15 artistas (Cildo Meireles, Claudia Andujar, Regina Silveira, Denilson Baniwa, Cinthia Marcelle, Yhuri Cruz) sobre o caso Inês Etienne Romeu, a morte de JK e a Chacina da Candelária.",
+          "sinopse": "Cerca de 40 obras de 15 artistas (Cildo Meireles, Claudia Andujar, Regina Silveira, Denilson Baniwa, Cinthia Marcelle, Yhuri Cruz) sobre o caso Inês Etienne Romeu, a morte de JK e a Chacina da Candelária.",
+          "fonte": "Museu da Justiça",
+          "link": "https://www.tjrj.jus.br/web/museu/aconteceu-no-museu-30-de-novembro-a-4-de-dezembro",
+          "afinidade": 5,
+          "leitura_indireta": false,
+          "data_confirmada": true,
+          "artistas": [
+            "Cildo Meireles",
+            "Claudia Andujar",
+            "Regina Silveira",
+            "Denilson Baniwa",
+            "Cinthia Marcelle",
+            "Yhuri Cruz"
+          ]
+        },
+        {
+          "id": "ev-correspondencias",
+          "titulo": "Correspondências",
+          "tipo": "artes",
+          "local": "CMAHO, Rua Luís de Camões, 68",
+          "bairro": "Centro",
+          "regiao": "centro",
+          "inicio": "2026-11-07",
+          "fim": "2027-01-02",
+          "quando": "Até 2 jan; seg a sáb 10h às 18h",
+          "preco": "Gratuito",
+          "porque": "Coletiva gratuita no Centro conectando dez artistas contemporâneas da Baixada Fluminense a mulheres do século XX.",
+          "sobre": "27 obras no Centro Municipal de Arte Hélio Oiticica guiadas pelo 'tempo espiralar' de Leda Maria Martins, tratando ancestralidade, território e espiritualidade.",
+          "sinopse": "27 obras no Centro Municipal de Arte Hélio Oiticica guiadas pelo 'tempo espiralar' de Leda Maria Martins, tratando ancestralidade, território e espiritualidade.",
+          "fonte": "CMAHO / Agenda Carioca",
+          "link": "https://www.agendacarioca.com.br/exposicao-correspondencias-reune-artistas-da-baixada-no-rio/",
+          "afinidade": 4,
+          "leitura_indireta": false,
+          "data_confirmada": true
+        },
+        {
+          "id": "ev-carnaval-mam",
+          "titulo": "Carnaval como método",
+          "tipo": "artes",
+          "local": "MAM Rio, Parque do Flamengo",
+          "bairro": "Flamengo",
+          "regiao": "zona-sul",
+          "inicio": "2026-09-19",
+          "fim": "2027-02-21",
+          "quando": "Até 21/02; qua–dom 10h–18h",
+          "preco": "Gratuito (bilhete colaborativo)",
+          "porque": "Mostra no MAM enquadrando a criação carnavalesca como metodologia artística e coletiva de rigor.",
+          "sobre": "Obras comissionadas e homenagens históricas a Joãosinho Trinta, Rosa Magalhães, Maria Augusta Rodrigues, Heitor dos Prazeres e Nelson Sargento. Curadoria de Raquel Barreto, Pablo Lafuente e Phelipe Rezende.",
+          "sinopse": "Obras comissionadas e homenagens históricas a Joãosinho Trinta, Rosa Magalhães, Maria Augusta Rodrigues, Heitor dos Prazeres e Nelson Sargento. Curadoria de Raquel Barreto, Pablo Lafuente e Phelipe Rezende.",
+          "fonte": "MAM Rio",
+          "link": "https://mam.rio/programacao/carnaval-como-metodo/",
+          "afinidade": 4,
+          "leitura_indireta": false,
+          "data_confirmada": true
+        },
+        {
+          "id": "ev-parquinho-mam",
+          "titulo": "Projeto parquinho, de Andréa Hygino",
+          "tipo": "artes",
+          "local": "MAM Rio, Espaço Petrobras, Parque do Flamengo",
+          "bairro": "Flamengo",
+          "regiao": "zona-sul",
+          "inicio": "2026-10-17",
+          "fim": "2027-03-14",
+          "quando": "Até 14/03; qua–dom 10h–18h",
+          "preco": "Gratuito (bilhete colaborativo)",
+          "porque": "Cinco esculturas em escala real fundindo brinquedos de parquinho e carteiras escolares para discutir disciplina e controle.",
+          "sobre": "Individual no Espaço Petrobras do MAM Rio com curadoria de Phelipe Rezende.",
+          "sinopse": "Individual no Espaço Petrobras do MAM Rio com curadoria de Phelipe Rezende.",
+          "fonte": "MAM Rio",
+          "link": "https://mam.rio/programacao/andrea-hygino/",
+          "afinidade": 4,
+          "leitura_indireta": false,
+          "data_confirmada": true
+        },
+        {
+          "id": "ev-vivencias-morro-mar",
+          "titulo": "Vivências do Morro",
+          "tipo": "artes",
+          "local": "MAR — Museu de Arte do Rio, Praça Mauá, 5",
+          "bairro": "Centro",
+          "regiao": "centro",
+          "inicio": "2026-12-12",
+          "fim": "2027-02-28",
+          "quando": "Até 28/02; qui–ter 11h–18h",
+          "preco": "R$ 20 / R$ 10 (grátis às terças)",
+          "porque": "Mais de 40 fotografias analógicas em grande formato dos Morros da Providência e do Pinto no MAR.",
+          "sobre": "Imagens inéditas feitas em câmera Sinar durante oficinas da Escola do Olhar, inspiradas no fotógrafo Tião. Curadoria de Beatriz Gimenes, Douglas Dobby e Maurício Hora.",
+          "sinopse": "Imagens inéditas feitas em câmera Sinar durante oficinas da Escola do Olhar, inspiradas no fotógrafo Tião. Curadoria de Beatriz Gimenes, Douglas Dobby e Maurício Hora.",
+          "fonte": "MAR / ArtRio",
+          "link": "https://artrio.com/wp/agenda/museu-de-arte-do-rio-vivencias-do-morro",
+          "afinidade": 4,
+          "leitura_indireta": false,
+          "data_confirmada": true
+        },
+        {
+          "id": "ev-naturezas-capanema",
+          "titulo": "Naturezas (re)criadas: o Aterro do Flamengo aos 60 anos",
+          "tipo": "artes",
+          "local": "Palácio Gustavo Capanema, Espaço Lúcio Costa, Rua da Imprensa, 16",
+          "bairro": "Centro",
+          "regiao": "centro",
+          "inicio": "2026-11-28",
+          "fim": "2027-01-27",
+          "quando": "Até 27/01; ter a dom 10h às 18h",
+          "preco": "Gratuito",
+          "porque": "Gratuita no prédio modernista recém-restaurado do Capanema, celebrando os 60 anos do Parque do Flamengo.",
+          "sobre": "Pinturas, fotografias, documentos históricos e obras audiovisuais (incluindo Daiara Tukano e Matheus Abu). Curadoria de Margareth da Silva Pereira, Luísa Bogossian e José dos Guimaraens.",
+          "sinopse": "Pinturas, fotografias, documentos históricos e obras audiovisuais (incluindo Daiara Tukano e Matheus Abu). Curadoria de Margareth da Silva Pereira, Luísa Bogossian e José dos Guimaraens.",
+          "fonte": "Palácio Capanema",
+          "link": "https://www.gov.br/cultura/pt-br/assuntos/noticias/conheca-o-palacio-gustavo-capanema-no-rio-e-veja-como-agendar-a-visitacao",
+          "afinidade": 4,
+          "leitura_indireta": false,
+          "data_confirmada": true
+        },
+        {
+          "id": "ev-niemeyer-pge",
+          "titulo": "Oscar Niemeyer | O desenho na arquitetura",
+          "tipo": "artes",
+          "local": "Centro Cultural PGE-RJ, Praça XV",
+          "bairro": "Centro",
+          "regiao": "centro",
+          "inicio": "2026-11-25",
+          "fim": "2027-03-27",
+          "quando": "25/11 a 27/03; ter a sáb 10h às 18h",
+          "preco": "Gratuito",
+          "porque": "Croquis originais, plantas, maquetes e fotos pessoais revelando o processo criativo de Niemeyer — gratuita na Praça XV.",
+          "sobre": "Mostra itinerante do Sesc RJ em parceria com a PGE-RJ, com curadoria de Marcus de Lontra Costa e Rafael Fortes Peixoto.",
+          "sinopse": "Mostra itinerante do Sesc RJ em parceria com a PGE-RJ, com curadoria de Marcus de Lontra Costa e Rafael Fortes Peixoto.",
+          "fonte": "Sesc RJ",
+          "link": "https://www.sescrio.org.br/noticias/cultura/exposicao-do-sesc-rj-sobre-oscar-niemeyer-chega-ao-centro-cultural-pge-rj/",
+          "afinidade": 4,
+          "leitura_indireta": false,
+          "data_confirmada": true
+        },
+        {
+          "id": "ev-7-ervas",
+          "titulo": "7 Ervas",
+          "tipo": "artes",
+          "local": "Galeria Berê (MUHCAB), Rua Pedro Ernesto, 80",
+          "bairro": "Gamboa",
+          "regiao": "centro",
+          "inicio": "2026-11-20",
+          "fim": "2027-02-05",
+          "quando": "Até 5 fev; ter a dom 10h às 17h",
+          "preco": "Gratuito",
+          "porque": "Sete artistas mulheres em diálogo com sete ervas afro-brasileiras e indígenas de cura e proteção, curadoria de Marcelo Campos.",
+          "sobre": "Comemorando o primeiro ano da Galeria Berê no MUHCAB, com Aline Bispo, Bárbara Copque, Guilhermina Augusti, Luna Bastos, Patrícia Ruth, Thaís Basílio e Thais Iroko.",
+          "sinopse": "Comemorando o primeiro ano da Galeria Berê no MUHCAB, com Aline Bispo, Bárbara Copque, Guilhermina Augusti, Luna Bastos, Patrícia Ruth, Thaís Basílio e Thais Iroko.",
+          "fonte": "Galeria Berê",
+          "link": "https://galeriabere.com.br/7-ervas/",
+          "afinidade": 4,
+          "leitura_indireta": false,
+          "data_confirmada": true
+        },
+        {
+          "id": "ev-vestigios-forte",
+          "titulo": "Vestígios da Paisagem",
+          "tipo": "artes",
+          "local": "Forte de Copacabana (Museu Histórico do Exército)",
+          "bairro": "Copacabana",
+          "regiao": "zona-sul",
+          "inicio": "2026-12-16",
+          "fim": "2027-01-31",
+          "quando": "16/12 a 31/01; ter a dom 10h–19h",
+          "preco": "R$ 10 / R$ 5 (grátis terças; só dinheiro/Pix)",
+          "porque": "Primeira mostra de arte contemporânea da história do Forte de Copacabana, com 21 artistas na Zona Sul.",
+          "sobre": "Pintura, fotografia, escultura e vídeo sobre paisagem, memória e território, reunindo Raul Mourão, Walter Carvalho, Gabriela Machado e Roberta Carvalho. Curadoria de Isabel Sanson Portella.",
+          "sinopse": "Pintura, fotografia, escultura e vídeo sobre paisagem, memória e território, reunindo Raul Mourão, Walter Carvalho, Gabriela Machado e Roberta Carvalho. Curadoria de Isabel Sanson Portella.",
+          "fonte": "Dasartes / Forte",
+          "link": "https://dasartes.com.br/agenda/vestigios-da-paisagem-forte-de-copacabana/",
+          "afinidade": 4,
+          "leitura_indireta": false,
+          "data_confirmada": true
+        },
+        {
+          "id": "ev-ecos-mercedes",
+          "titulo": "Ecos",
+          "tipo": "artes",
+          "local": "Galeria Mercedes Viegas, Rua Abreu Fialho, 5",
+          "bairro": "Jardim Botânico",
+          "regiao": "zona-sul",
+          "inicio": "2026-11-14",
+          "fim": "2027-01-23",
+          "quando": "14 nov a 23 jan; ter–sex 12h–19h, sáb 15h30–19h30",
+          "preco": "Gratuito",
+          "porque": "Segunda edição de Fronteira Arte e Moda cruzando palavra, vestimenta e arte contemporânea no Jardim Botânico.",
+          "sobre": "Coletiva com Antonio Bokel, Hildebranda, Nathan Braga, Omar Salomão, Regina de Paula e Tetê Sá. Curadoria de Amanda Mujica.",
+          "sinopse": "Coletiva com Antonio Bokel, Hildebranda, Nathan Braga, Omar Salomão, Regina de Paula e Tetê Sá. Curadoria de Amanda Mujica.",
+          "fonte": "ArtRio",
+          "link": "https://artrio.com/agenda-cultural/mercedes-viegas-ecos",
+          "afinidade": 3,
+          "leitura_indireta": false,
+          "data_confirmada": true
+        },
+        {
+          "id": "ev-sussurro-republica",
+          "titulo": "Sussurro da Terra, de Esther Bonder",
+          "tipo": "artes",
+          "local": "Galeria do Lago (Museu da República), Rua do Catete, 153",
+          "bairro": "Catete",
+          "regiao": "zona-sul",
+          "inicio": "2026-12-12",
+          "fim": "2027-02-28",
+          "quando": "12/12 a 28/02; qua a dom 10h–17h",
+          "preco": "Gratuito",
+          "porque": "Pinturas de grande formato nascidas da botânica, das árvores e das águas subterrâneas do jardim do Museu da República.",
+          "sobre": "Individual de Esther Bonder com curadoria de Isabel Sanson Portella no Catete.",
+          "sinopse": "Individual de Esther Bonder com curadoria de Isabel Sanson Portella no Catete.",
+          "fonte": "ArtRio",
+          "link": "https://artrio.com/agenda-cultural/galeria-do-lago-sussurro-da-terra-de-esther-bonder",
+          "afinidade": 4,
+          "leitura_indireta": false,
+          "data_confirmada": true
+        },
+        {
+          "id": "ev-guardar-crm",
+          "titulo": "Guardar: Coleção Marcia e Luiz Chrysostomo",
+          "tipo": "artes",
+          "local": "Casa Roberto Marinho, Rua Cosme Velho, 1105",
+          "bairro": "Cosme Velho",
+          "regiao": "zona-sul",
+          "inicio": "2026-11-19",
+          "fim": "2027-03-14",
+          "quando": "Até 14/03; ter a dom 12h–18h",
+          "preco": "R$ 10 / R$ 5 (grátis às quartas)",
+          "porque": "Cerca de 300 obras de Kandinsky, Albers, Bridget Riley, Lygia Clark, Cildo Meireles, Artur Barrio e Paulo Bruscky em casa-museu.",
+          "sobre": "Panorama da abstração geométrica, arte cinética e linhagens construtivas e conceituais brasileiras com curadoria de Paulo Venancio Filho.",
+          "sinopse": "Panorama da abstração geométrica, arte cinética e linhagens construtivas e conceituais brasileiras com curadoria de Paulo Venancio Filho.",
+          "fonte": "Casa Roberto Marinho",
+          "link": "https://casarobertomarinho.org.br/exposicao/58?locale=pt-br",
+          "afinidade": 5,
+          "leitura_indireta": false,
+          "data_confirmada": true
+        },
+        {
+          "id": "ev-borda-movimento",
+          "titulo": "Borda, de Mateu Velasco",
+          "tipo": "artes",
+          "local": "Galeria Movimento, Rua dos Oitis, 15",
+          "bairro": "Gávea",
+          "regiao": "zona-sul",
+          "inicio": "2026-11-07",
+          "fim": "2027-03-22",
+          "quando": "7/11 a 22/03; ter–sex 11h–19h, sáb 13h–17h",
+          "preco": "Gratuito",
+          "porque": "20 pinturas inéditas que extrapolam a tela tradicional para dialogar com cantos arquitetônicos e margens urbanas na Gávea.",
+          "sobre": "Individual de Mateu Velasco com curadoria de Beatriz Coslovsky.",
+          "sinopse": "Individual de Mateu Velasco com curadoria de Beatriz Coslovsky.",
+          "fonte": "Galeria Movimento",
+          "link": "https://www.galeriamovimento.com.br/borda-exposi%C3%A7%C3%A3o",
+          "afinidade": 3,
+          "leitura_indireta": false,
+          "data_confirmada": true
+        },
+        {
+          "id": "ev-infancias-fgv",
+          "titulo": "Infâncias",
+          "tipo": "artes",
+          "local": "Centro Cultural FGV Arte, Praia de Botafogo, 186",
           "bairro": "Botafogo",
-          "cidade": "Rio de Janeiro",
+          "regiao": "zona-sul",
+          "inicio": "2026-11-26",
+          "fim": "2027-05-02",
+          "quando": "26/11 a 2/05; ter–sex 10h–20h, sáb–dom 10h–18h",
+          "preco": "Gratuito",
+          "porque": "Grande coletiva em Botafogo reunindo Tarsila do Amaral, Portinari, Lygia Clark, Louise Bourgeois e Maxwell Alexandre.",
+          "sobre": "Curadoria de Andréa Hygino e Paulo Herkenhoff ocupando galeria, mezanino e esplanada sobre imaginação, brincadeira e desigualdade na infância.",
+          "sinopse": "Curadoria de Andréa Hygino e Paulo Herkenhoff ocupando galeria, mezanino e esplanada sobre imaginação, brincadeira e desigualdade na infância.",
+          "fonte": "FGV Arte",
+          "link": "https://arte.fgv.br/exposicao/infancias",
+          "afinidade": 4,
+          "leitura_indireta": false,
+          "data_confirmada": true
+        },
+        {
+          "id": "ev-go-blues-rebel",
+          "titulo": "Go Blues, com abertura do Berimbau Imaginário",
+          "tipo": "musica",
+          "local": "Audio Rebel, Rua Visconde de Silva, 55",
+          "bairro": "Botafogo",
           "regiao": "zona-sul",
           "inicio": "2026-12-28",
           "fim": "2026-12-28",
-          "quando": "2026-12-28 às 20h",
-          "preco": "Consultar bilheteria",
-          "afinidade": 4,
-          "adicionadoEm": "2026-12-26",
+          "quando": "seg, 28 dez às 20h",
+          "preco": "R$ 40 (PIX s/ taxa ou Lets.events)",
+          "porque": "Único show da Audio Rebel entre o Natal e o Réveillon, em Botafogo — blues elétrico com abertura experimental.",
+          "sobre": "O guitarrista Marcos Chuairi comanda o projeto Go Blues em formato intimista na Audio Rebel, com abertura do grupo Berimbau Imaginário.",
+          "sinopse": "O guitarrista Marcos Chuairi comanda o projeto Go Blues em formato intimista na Audio Rebel, com abertura do grupo Berimbau Imaginário.",
           "fonte": "Audio Rebel",
-          "link": "https://audiorebel.com.br/agenda/go-blues-se-apresenta-na-audio-rebel-com-abertura-do-berimbau-imaginario",
-          "sobre": "Programação em Audio Rebel (Botafogo).",
-          "porque": "Noite de música independente na Audio Rebel (Botafogo), uma das casas centrais da cena alternativa carioca, combinando blues elétrico com experimentação percussiva.",
-          "origem_data": "oficial",
-          "data_confirmada": true,
+          "link": "https://audiorebel.com.br",
+          "afinidade": 3,
           "leitura_indireta": false,
+          "data_confirmada": true,
+          "artistas": [
+            "Go Blues",
+            "Berimbau Imaginário"
+          ],
           "sessoes": [
             {
               "data": "2026-12-28",
               "hora": "20h",
-              "local": "Audio Rebel",
-              "bairro": "Botafogo",
-              "obs": "Programação",
-              "status": "disponível"
+              "obs": "Audio Rebel, Botafogo · R$ 40"
             }
-          ],
-          "sinopse": "Go Blues se apresenta na Audio Rebel com abertura do Berimbau Imaginário Na segunda-feira, 28 de dezembro de 2026, às 20h , a Audio Rebel recebe o Go Blues para uma noite dedicada ao blues, com abertura do Berimbau Imaginário . Criado por iniciativa do guitarrista Marcos Chuairi, o Marcão , o Go Blues nasceu do encontro entre amigos e músicos interessados em compartilhar sua paixão pelo gênero. Com uma trajetória ligada ao blues e ao rock carioca desde os anos 1980, Marcão traz ao projeto a experiência de décadas de palco e a vontade de manter essa música em circulação.",
-          "nota": "Go Blues se apresenta na Audio Rebel com abertura do Berimbau Imaginário Na segunda-feira, 28 de dezembro de 2026, às 20h , a Audio Rebel recebe o Go Blues para uma noite dedicada ao blues, com abertura do Berimbau Imaginário . Criado por iniciativa do guitarrista Marcos Chuairi, o Marcão , o Go Blues nasceu do encontro entre amigos e músicos interessados em compartilhar sua paixão pelo gênero. Com uma trajetória ligada ao blues e ao rock carioca desde os anos 1980, Marcão traz ao projeto a experiência de décadas de palco e a vontade de manter essa música em circulação."
+          ]
         },
         {
-          "id": "ev-victor-como-hugo-estacao-net-cin-8b121517",
-          "titulo": "Victor, Como Hugo",
-          "tipo": "cinema",
-          "local": "Estação Net Cinema",
-          "bairro": "Botafogo / Gávea",
-          "cidade": "Rio de Janeiro",
+          "id": "ev-heitor-luz-rebel",
+          "titulo": "Heitor Luz & os Bastardos de João — 15 anos",
+          "tipo": "musica",
+          "local": "Audio Rebel, Rua Visconde de Silva, 55",
+          "bairro": "Botafogo",
           "regiao": "zona-sul",
-          "inicio": "2026-12-26",
-          "fim": "2026-12-26",
-          "quando": "2026-12-26 às 16h25",
-          "preco": "Consultar bilheteria",
+          "inicio": "2027-01-08",
+          "fim": "2027-01-08",
+          "quando": "sex, 8 jan às 19h",
+          "preco": "R$ 35 (PIX antecipado / portaria)",
+          "porque": "Rock alternativo e samba-rock celebrando 15 anos de palco na casa de Botafogo.",
+          "sobre": "Show comemorativo do projeto carioca de Heitor Luz e Pietro Cruzetta na Audio Rebel.",
+          "sinopse": "Show comemorativo do projeto carioca de Heitor Luz e Pietro Cruzetta na Audio Rebel.",
+          "fonte": "Audio Rebel",
+          "link": "https://audiorebel.com.br",
+          "afinidade": 3,
+          "leitura_indireta": false,
+          "data_confirmada": true,
+          "artistas": [
+            "Heitor Luz & os Bastardos de João"
+          ],
+          "sessoes": [
+            {
+              "data": "2027-01-08",
+              "hora": "19h",
+              "obs": "Audio Rebel, Botafogo · R$ 35"
+            }
+          ]
+        },
+        {
+          "id": "ev-hate-moss-rebel",
+          "titulo": "Hate Moss — Turnê 'A Hot Mess'",
+          "tipo": "musica",
+          "local": "Audio Rebel, Rua Visconde de Silva, 55",
+          "bairro": "Botafogo",
+          "regiao": "zona-sul",
+          "inicio": "2027-01-09",
+          "fim": "2027-01-09",
+          "quando": "sáb, 9 jan às 20h (confirmar na casa)",
+          "preco": "A confirmar",
+          "porque": "Duo ítalo-brasileiro de post-punk e eletrônica sombria — encaixe direto no lado pós-punk do seu gosto.",
+          "sobre": "Turnê sul-americana do terceiro álbum 'A Hot Mess' (selo Trovarobato). Data confirmada em agendas de turnê; horário/preço pendentes na grade oficial da Audio Rebel.",
+          "sinopse": "Turnê sul-americana do terceiro álbum 'A Hot Mess' (selo Trovarobato). Data confirmada em agendas de turnê; horário/preço pendentes na grade oficial da Audio Rebel.",
+          "fonte": "Shotgun / turnê",
+          "link": "https://audiorebel.com.br",
+          "afinidade": 5,
+          "leitura_indireta": true,
+          "data_confirmada": false,
+          "artistas": [
+            "Hate Moss"
+          ],
+          "sessoes": [
+            {
+              "data": "2027-01-09",
+              "hora": "20h",
+              "obs": "Horário e preço a confirmar na Audio Rebel"
+            }
+          ]
+        },
+        {
+          "id": "ev-tropecos-hanoi",
+          "titulo": "thonygama — Lançamento de 'Tropeços e Trupicadas'",
+          "tipo": "musica",
+          "local": "Estúdio Hanoi, Rua Paulo Barreto, 16 – Sobrado",
+          "bairro": "Botafogo",
+          "regiao": "zona-sul",
+          "inicio": "2027-01-09",
+          "fim": "2027-01-09",
+          "quando": "sáb, 9 jan às 19h",
+          "preco": "R$ 30 (Shotgun)",
+          "porque": "Noite autoral no Estúdio Hanoi (Botafogo) — casa que você avaliou com nota 5 em outubro.",
+          "sobre": "Retorno de thonygama ao Rio em formação camerística (voz, violão, clarinete de Maria Bernardo e flauta transversa de Lucas Lima) lançando 'Tropeços e Trupicadas'.",
+          "sinopse": "Retorno de thonygama ao Rio em formação camerística (voz, violão, clarinete de Maria Bernardo e flauta transversa de Lucas Lima) lançando 'Tropeços e Trupicadas'.",
+          "fonte": "Shotgun",
+          "link": "https://shotgun.live/",
           "afinidade": 4,
-          "adicionadoEm": "2026-12-26",
-          "fonte": "Estação Net Cinema",
-          "link": "https://grupoestacao.com.br/filme/victor-como-hugo/",
-          "sobre": "Grupo Estação - Os filmes da sua vida Menu Victor, Como Hugo Direção: Pascal Bonitzer Com: Fabrice Luchini, Chiara Mastroianni, Marie Narbonne Gênero: Comédia Dramática Duração: 88 minutos SINOPSE Robert Zucchini, um ator de sucesso inspirado por Victor Hugo, ",
-          "porque": "Comédia dramática francesa dirigida por Pascal Bonitzer e estrelada por Fabrice Luchini — cinema de diálogo refinado no circuito autoral do Estação Net (Botafogo/Gávea).",
-          "origem_data": "oficial",
+          "leitura_indireta": true,
           "data_confirmada": true,
-          "leitura_indireta": false,
+          "artistas": [
+            "thonygama",
+            "Maria Bernardo",
+            "Lucas Lima"
+          ],
           "sessoes": [
             {
-              "data": "2026-12-26",
-              "hora": "16h25",
-              "local": "Estação Net Cinema",
-              "bairro": "Botafogo / Gávea",
-              "obs": "Programação",
-              "status": "disponível"
+              "data": "2027-01-09",
+              "hora": "19h",
+              "obs": "Estúdio Hanoi, Botafogo · R$ 30"
             }
-          ],
-          "sinopse": "Robert Zucchini, um ator de sucesso inspirado por Victor Hugo, vive uma vida marcada pela melancolia. Quando sua filha, que não viu crescer, reaparece, ele é confrontado com a possibilidade de trocar a admiração do público pela descoberta do amor paterno.",
-          "nota": "Robert Zucchini, um ator de sucesso inspirado por Victor Hugo, vive uma vida marcada pela melancolia. Quando sua filha, que não viu crescer, reaparece, ele é confrontado com a possibilidade de trocar a admiração do público pela descoberta do amor paterno.",
-          "ficha": "Direção: Pascal Bonitzer · Elenco: Fabrice Luchini, Chiara Mastroianni, Marie Narbonne · Duração: 88 min"
+          ]
         },
         {
-          "id": "ev-vingadores-doutor-destino-estaca-51baa431",
-          "titulo": "Vingadores: Doutor Destino",
-          "tipo": "cinema",
-          "local": "Estação Net Cinema",
-          "bairro": "Botafogo / Gávea",
-          "cidade": "Rio de Janeiro",
+          "id": "ev-violeta-circo",
+          "titulo": "Violeta de Outono (40 Anos) + Edgard Scandurra & Ema Stoned",
+          "tipo": "musica",
+          "local": "Circo Voador, Rua dos Arcos, s/n",
+          "bairro": "Lapa",
+          "regiao": "centro",
+          "inicio": "2027-01-09",
+          "fim": "2027-01-09",
+          "quando": "sáb, 9 jan às 20h",
+          "preco": "R$ 80–R$ 100 (meia/solidário)",
+          "porque": "Rock psicodélico e progressivo brasileiro de primeira linha sob a lona da Lapa, com encontro inédito de Edgard Scandurra + Ema Stoned.",
+          "sobre": "Violeta de Outono executa na íntegra seu clássico álbum de estreia (1987). Abertura com o encontro inédito de Edgard Scandurra (Ira!) e o trio psicodélico instrumental Ema Stoned.",
+          "sinopse": "Violeta de Outono executa na íntegra seu clássico álbum de estreia (1987). Abertura com o encontro inédito de Edgard Scandurra (Ira!) e o trio psicodélico instrumental Ema Stoned.",
+          "fonte": "Circo Voador / Eventim",
+          "link": "https://www.eventim.com.br/artist/circo-voador/violeta-de-outono-no-circo-voador-3796590/",
+          "afinidade": 5,
+          "leitura_indireta": false,
+          "data_confirmada": true,
+          "artistas": [
+            "Violeta de Outono",
+            "Edgard Scandurra",
+            "Ema Stoned"
+          ],
+          "sessoes": [
+            {
+              "data": "2027-01-09",
+              "hora": "20h",
+              "obs": "Circo Voador, Lapa · Lote 1 R$ 80 meia"
+            }
+          ]
+        },
+        {
+          "id": "ev-casa-monstro-garage",
+          "titulo": "Festival Casa Monstro",
+          "tipo": "musica",
+          "local": "Garage Grindhouse, Rua Ceará, 154",
+          "bairro": "Praça da Bandeira",
+          "regiao": "tijuca",
+          "inicio": "2027-01-10",
+          "fim": "2027-01-10",
+          "quando": "dom, 10 jan às 18h",
+          "preco": "R$ 15 (Shotgun) / R$ 25 (porta)",
+          "porque": "Reduto underground da Rua Ceará, perto da Tijuca — seis bandas independentes por R$ 15.",
+          "sobre": "Noite de som pesado organizada pelo coletivo gatos tbm sonham com Spell Garden, Flesh to the Worms, TDAH, Goatlord, BlackOut HC e The Death of a Hero.",
+          "sinopse": "Noite de som pesado organizada pelo coletivo gatos tbm sonham com Spell Garden, Flesh to the Worms, TDAH, Goatlord, BlackOut HC e The Death of a Hero.",
+          "fonte": "Shotgun",
+          "link": "https://shotgun.live/pt-br/events/casa-monstro",
+          "afinidade": 3,
+          "leitura_indireta": false,
+          "data_confirmada": true,
+          "artistas": [
+            "Spell Garden",
+            "Flesh to the Worms",
+            "TDAH",
+            "Goatlord",
+            "BlackOut HC",
+            "The Death of a Hero"
+          ],
+          "sessoes": [
+            {
+              "data": "2027-01-10",
+              "hora": "18h",
+              "obs": "Garage Grindhouse · R$ 15 antecipado"
+            }
+          ]
+        },
+        {
+          "id": "ev-glote-lorena-solar",
+          "titulo": "Lorena Moura + Glote + Parque da São",
+          "tipo": "musica",
+          "local": "Solar do Mirante, Rua Leopoldo Fróes, 163",
+          "bairro": "Santa Teresa",
+          "regiao": "centro",
+          "inicio": "2027-01-15",
+          "fim": "2027-01-15",
+          "quando": "sex, 15 jan às 19h–20h",
+          "preco": "A partir de R$ 25 (Shotgun)",
+          "porque": "Encontro indie, folk, dark wave e post-punk em casarão de Santa Teresa por R$ 25.",
+          "sobre": "Abertura de turnê da Glote ao lado de Lorena Moura e Parque da São no Solar do Mirante.",
+          "sinopse": "Abertura de turnê da Glote ao lado de Lorena Moura e Parque da São no Solar do Mirante.",
+          "fonte": "Shotgun",
+          "link": "https://shotgun.live/",
+          "afinidade": 4,
+          "leitura_indireta": true,
+          "data_confirmada": true,
+          "artistas": [
+            "Lorena Moura",
+            "Glote",
+            "Parque da São"
+          ],
+          "sessoes": [
+            {
+              "data": "2027-01-15",
+              "hora": "20h",
+              "obs": "Solar do Mirante, Santa Teresa · R$ 25"
+            }
+          ]
+        },
+        {
+          "id": "ev-camadas-niteroi",
+          "titulo": "Festival Camadas: 1ª Noite Gótica do Ano",
+          "tipo": "musica",
+          "local": "Bar da Gentalha, Praça da Cantareira",
+          "bairro": "São Domingos, Niterói",
+          "regiao": "rj",
+          "inicio": "2027-01-15",
+          "fim": "2027-01-15",
+          "quando": "sex, 15 jan às 18h",
+          "preco": "R$ 15 (individual Shotgun)",
+          "porque": "Noite de goth, dark wave e post-punk com duas bandas autorais e dois DJs em Niterói.",
+          "sobre": "Shows de PARALAX e Quântico Romance, DJs Sudano e Nickolas Gracias e feira de expositores até as 3h.",
+          "sinopse": "Shows de PARALAX e Quântico Romance, DJs Sudano e Nickolas Gracias e feira de expositores até as 3h.",
+          "fonte": "Shotgun",
+          "link": "https://shotgun.live/",
+          "afinidade": 4,
+          "leitura_indireta": true,
+          "data_confirmada": true,
+          "artistas": [
+            "PARALAX",
+            "Quântico Romance"
+          ],
+          "sessoes": [
+            {
+              "data": "2027-01-15",
+              "hora": "18h",
+              "obs": "Bar da Gentalha, Niterói · R$ 15"
+            }
+          ]
+        },
+        {
+          "id": "ev-soad-fnm-maracana",
+          "titulo": "System of a Down & Faith No More — One Night Only",
+          "tipo": "musica",
+          "local": "Estádio do Maracanã",
+          "bairro": "Maracanã",
+          "regiao": "tijuca",
+          "inicio": "2027-01-15",
+          "fim": "2027-01-15",
+          "quando": "sex, 15 jan, portões 16h",
+          "preco": "R$ 272,50 (meia sup.) a R$ 2.790 (VIP)",
+          "porque": "Show único na América do Sul a dez minutos da Tijuca — o Faith No More não toca no Brasil há uma década.",
+          "sobre": "System of a Down como atração principal com abertura histórica do Faith No More no Estádio do Maracanã.",
+          "sinopse": "System of a Down como atração principal com abertura histórica do Faith No More no Estádio do Maracanã.",
+          "fonte": "Eventim / Billboard Brasil",
+          "link": "https://www.eventim.com.br/artist/system-of-a-down/",
+          "afinidade": 4,
+          "leitura_indireta": false,
+          "data_confirmada": true,
+          "artistas": [
+            "System of a Down",
+            "Faith No More"
+          ],
+          "sessoes": [
+            {
+              "data": "2027-01-15",
+              "hora": "16h",
+              "obs": "Maracanã · Portões às 16h"
+            }
+          ]
+        },
+        {
+          "id": "ev-noite-romance-lapa",
+          "titulo": "Noite de Romance: Project Skyline + Chainsaw Kid + Minissaia",
+          "tipo": "musica",
+          "local": "Experience Music, Rua Riachuelo, 20",
+          "bairro": "Lapa",
+          "regiao": "centro",
+          "inicio": "2027-01-17",
+          "fim": "2027-01-17",
+          "quando": "dom, 17 jan às 15h",
+          "preco": "R$ 15 a R$ 28 (Shotgun)",
+          "porque": "Matinê alternativa com shoegaze, pós-punk e hardcore por R$ 15 na Lapa.",
+          "sobre": "Lançamento do álbum do Project Skyline reunindo Chainsaw Kid, Minissaia, OGNA, Ermos e Périne pelo coletivo gatos tbm sonham.",
+          "sinopse": "Lançamento do álbum do Project Skyline reunindo Chainsaw Kid, Minissaia, OGNA, Ermos e Périne pelo coletivo gatos tbm sonham.",
+          "fonte": "Shotgun",
+          "link": "https://shotgun.live/",
+          "afinidade": 3,
+          "leitura_indireta": true,
+          "data_confirmada": true,
+          "artistas": [
+            "Project Skyline",
+            "Chainsaw Kid",
+            "Minissaia",
+            "OGNA",
+            "Ermos",
+            "Périne"
+          ],
+          "sessoes": [
+            {
+              "data": "2027-01-17",
+              "hora": "15h",
+              "obs": "Experience Music, Lapa · R$ 15+"
+            }
+          ]
+        },
+        {
+          "id": "ev-levitation-sp",
+          "titulo": "Levitation Brasil 2027 (São Paulo)",
+          "tipo": "festival",
+          "local": "Komplexo Tempo, Av. Henry Ford, 511",
+          "bairro": "Parque da Mooca, SP",
+          "regiao": "sp",
+          "inicio": "2027-01-23",
+          "fim": "2027-01-23",
+          "quando": "sáb, 23 jan às 13h",
+          "preco": "R$ 350–R$ 390 (meia/solidário)",
+          "porque": "Estreia sul-americana do lendário festival psicodélico/noise de Austin: Melvins, Osees, Boris e Frankie and the Witch Fingers.",
+          "sobre": "Dia único em SP reunindo nomes essenciais do psych rock, stoner, noise e indie experimental (Test, Bike, Ema Stoned, Bufo Borealis) com feira de selos e pôsteres.",
+          "sinopse": "Dia único em SP reunindo nomes essenciais do psych rock, stoner, noise e indie experimental (Test, Bike, Ema Stoned, Bufo Borealis) com feira de selos e pôsteres.",
+          "fonte": "Fastix / Billboard Brasil",
+          "link": "https://fastix.com.br/events/levitation-brasil",
+          "afinidade": 4,
+          "leitura_indireta": false,
+          "data_confirmada": true,
+          "artistas": [
+            "Melvins",
+            "Osees",
+            "Boris",
+            "Frankie and the Witch Fingers",
+            "Test",
+            "Bike",
+            "Ema Stoned",
+            "Bufo Borealis"
+          ],
+          "sessoes": [
+            {
+              "data": "2027-01-23",
+              "hora": "13h",
+              "obs": "Komplexo Tempo, SP"
+            }
+          ]
+        },
+        {
+          "id": "ev-medulla-rebel",
+          "titulo": "Medulla — Show Acústico",
+          "tipo": "musica",
+          "local": "Audio Rebel, Rua Visconde de Silva, 55",
+          "bairro": "Botafogo",
           "regiao": "zona-sul",
-          "inicio": "2026-12-26",
-          "fim": "2026-12-26",
-          "quando": "2026-12-26 às 21h",
-          "preco": "Consultar bilheteria",
-          "afinidade": 2,
-          "adicionadoEm": "2026-12-26",
-          "fonte": "Estação Net Cinema",
-          "link": "https://grupoestacao.com.br/filme/vingadores-doutor-destino/",
-          "sobre": "Grupo Estação - Os filmes da sua vida Menu Vingadores: Doutor Destino Direção: Anthony Russo, Joe Russo Com: Robert Downey Jr., Chris Hemsworth, Pedro Pascal, Vanessa Kirby Gênero: Ação Duração: 165 minutos SINOPSE Heróis icônicos de três universos diferentes ",
-          "porque": "Estreia de grande porte em cartaz no Estação Net; opção mais pop fora do eixo autoral, listada para referência da programação da semana.",
-          "origem_data": "oficial",
-          "data_confirmada": true,
+          "inicio": "2027-01-24",
+          "fim": "2027-01-24",
+          "quando": "dom, 24 jan às 19h",
+          "preco": "R$ 35",
+          "porque": "Formato acústico intimista de uma das bandas queridas do alt-rock carioca na Audio Rebel.",
+          "sobre": "Show especial do Medulla em Botafogo revisando repertório em arranjo despido.",
+          "sinopse": "Show especial do Medulla em Botafogo revisando repertório em arranjo despido.",
+          "fonte": "Audio Rebel",
+          "link": "https://audiorebel.com.br",
+          "afinidade": 4,
           "leitura_indireta": false,
+          "data_confirmada": true,
+          "artistas": [
+            "Medulla"
+          ],
+          "sessoes": [
+            {
+              "data": "2027-01-24",
+              "hora": "19h",
+              "obs": "Audio Rebel, Botafogo · R$ 35"
+            }
+          ]
+        },
+        {
+          "id": "ev-meandra-tijuca",
+          "titulo": "Quintas Autorais: Meandra apresenta 'Voraz'",
+          "tipo": "musica",
+          "local": "Centro da Música Carioca Artur da Távola, Rua Conde de Bonfim, 824",
+          "bairro": "Tijuca",
+          "regiao": "tijuca",
+          "inicio": "2027-01-28",
+          "fim": "2027-01-28",
+          "quando": "qui, 28 jan às 19h",
+          "preco": "R$ 60 / R$ 30 (meia)",
+          "porque": "Indie/folk rock autoral bem no coração da Tijuca.",
+          "sobre": "Apresentação do álbum 'Voraz' pela banda Meandra na Sala Paulo Moura.",
+          "sinopse": "Apresentação do álbum 'Voraz' pela banda Meandra na Sala Paulo Moura.",
+          "fonte": "Sympla",
+          "link": "https://www.sympla.com.br/",
+          "afinidade": 4,
+          "leitura_indireta": true,
+          "data_confirmada": true,
+          "artistas": [
+            "Meandra"
+          ],
+          "sessoes": [
+            {
+              "data": "2027-01-28",
+              "hora": "19h",
+              "obs": "Sala Paulo Moura, Tijuca · R$ 30 meia"
+            }
+          ]
+        },
+        {
+          "id": "ev-ratos-circo",
+          "titulo": "Ratos de Porão (45 Anos) + Hirax + Rattus + Krisiun",
+          "tipo": "musica",
+          "local": "Circo Voador, Rua dos Arcos, s/n",
+          "bairro": "Lapa",
+          "regiao": "centro",
+          "inicio": "2027-01-29",
+          "fim": "2027-01-29",
+          "quando": "sex, 29 jan às 20h",
+          "preco": "R$ 120–R$ 210 (meia/solidário)",
+          "porque": "Encontro histórico de hardcore punk, crossover e metal extremo sob a lona da Lapa.",
+          "sobre": "Bréa Extreme Tour 2027 celebrando os 45 anos do Ratos de Porão ao lado dos californianos do Hirax, dos finlandeses do Rattus e do Krisiun.",
+          "sinopse": "Bréa Extreme Tour 2027 celebrando os 45 anos do Ratos de Porão ao lado dos californianos do Hirax, dos finlandeses do Rattus e do Krisiun.",
+          "fonte": "Circo Voador / Eventim",
+          "link": "https://www.eventim.com.br/artist/ratos-de-porao/",
+          "afinidade": 4,
+          "leitura_indireta": false,
+          "data_confirmada": true,
+          "artistas": [
+            "Ratos de Porão",
+            "Hirax",
+            "Rattus",
+            "Krisiun"
+          ],
+          "sessoes": [
+            {
+              "data": "2027-01-29",
+              "hora": "20h",
+              "obs": "Circo Voador, Lapa"
+            }
+          ]
+        },
+        {
+          "id": "ev-alcest-rival",
+          "titulo": "Alcest — Latin American Tour 2027",
+          "tipo": "musica",
+          "local": "Teatro Rival Petrobras, Rua Álvaro Alvim, 33",
+          "bairro": "Centro",
+          "regiao": "centro",
+          "inicio": "2027-02-19",
+          "fim": "2027-02-19",
+          "quando": "sex, 19 fev às 20h",
+          "preco": "R$ 250–R$ 320 (meia/solidário)",
+          "porque": "Banda francesa pioneira do blackgaze/shoegaze atmosférico no palco histórico da Cinelândia.",
+          "sobre": "Turnê latino-americana do Alcest combinando peso pós-metal e delicadeza shoegaze (+18).",
+          "sinopse": "Turnê latino-americana do Alcest combinando peso pós-metal e delicadeza shoegaze (+18).",
+          "fonte": "Clube do Ingresso",
+          "link": "https://www.clubedoingresso.com/evento/alcestnoriodejaneiro",
+          "afinidade": 5,
+          "leitura_indireta": false,
+          "data_confirmada": true,
+          "artistas": [
+            "Alcest"
+          ],
+          "sessoes": [
+            {
+              "data": "2027-02-19",
+              "hora": "20h",
+              "obs": "Teatro Rival Petrobras, Cinelândia"
+            }
+          ]
+        },
+        {
+          "id": "ev-buffalo-tom-circo",
+          "titulo": "Buffalo Tom (40 Anos) + Maglore",
+          "tipo": "musica",
+          "local": "Circo Voador, Rua dos Arcos, s/n",
+          "bairro": "Lapa",
+          "regiao": "centro",
+          "inicio": "2027-02-28",
+          "fim": "2027-02-28",
+          "quando": "dom, 28 fev às 18h",
+          "preco": "R$ 100–R$ 180 (meia/solidário)",
+          "porque": "Noite impecável de indie e alt-rock na Lapa: estreia carioca do Buffalo Tom com abertura da baiana Maglore.",
+          "sobre": "Veteranos de Boston celebram 40 anos de carreira no Brasil ao lado de Maglore apresentando 'Fluxo Natural'.",
+          "sinopse": "Veteranos de Boston celebram 40 anos de carreira no Brasil ao lado de Maglore apresentando 'Fluxo Natural'.",
+          "fonte": "Circo Voador / Eventim",
+          "link": "https://www.eventim.com.br/artist/buffalo-tom/",
+          "afinidade": 5,
+          "leitura_indireta": false,
+          "data_confirmada": true,
+          "artistas": [
+            "Buffalo Tom",
+            "Maglore"
+          ],
+          "sessoes": [
+            {
+              "data": "2027-02-28",
+              "hora": "18h",
+              "obs": "Circo Voador, Lapa"
+            }
+          ]
+        },
+        {
+          "id": "ev-mostra-hohoho",
+          "titulo": "Mostra Ho Ho Ho: clássicos de Natal no Estação Claro Rio",
+          "tipo": "cinema",
+          "local": "Estação Claro Rio, Rua Voluntários da Pátria, 35",
+          "bairro": "Botafogo",
+          "regiao": "zona-sul",
+          "inicio": "2026-12-17",
+          "fim": "2026-12-27",
+          "quando": "Até 27/12; sessões às 11h, 18h30 e 20h30/21h",
+          "preco": "R$ 20 (Riotur/mostra)",
+          "porque": "Clássicos e cults de Natal às avessas (Rohmer, Gilliam, Douglas Sirk, del Toro, Tim Burton) — altíssima afinidade arthouse.",
+          "sobre": "Programação de fim de ano do Grupo Estação em Botafogo com cópias clássicas e filmes festivos menos óbvios.",
+          "sinopse": "Programação de fim de ano do Grupo Estação em Botafogo com cópias clássicas e filmes festivos menos óbvios.",
+          "fonte": "Grupo Estação / O Fluminense",
+          "link": "https://grupoestacao.com.br/experimente/mostra-ho-ho-ho/",
+          "afinidade": 5,
+          "leitura_indireta": false,
+          "data_confirmada": true,
+          "destaques": [
+            {
+              "id": "minha-noite-com-ela",
+              "titulo": "Minha Noite com Ela",
+              "info": "Éric Rohmer · 1969 · França · Mostra Ho Ho Ho",
+              "porque": "Cinema autoral francês em sessão rara de tela grande — o mais alinhado ao seu perfil arthouse.",
+              "sessoes": [
+                {
+                  "data": "2026-12-27",
+                  "hora": "18h30",
+                  "obs": "Estação Claro Rio, Botafogo"
+                }
+              ]
+            },
+            {
+              "id": "brazil-o-filme",
+              "titulo": "Brazil, o Filme",
+              "info": "Terry Gilliam · 1985 · Reino Unido · Mostra Ho Ho Ho",
+              "porque": "Distopia cult burocrática de Terry Gilliam em tela grande.",
+              "sessoes": [
+                {
+                  "data": "2026-12-27",
+                  "hora": "20h30",
+                  "obs": "Estação Claro Rio, Botafogo"
+                }
+              ]
+            },
+            {
+              "id": "cronos",
+              "titulo": "Cronos",
+              "info": "Guillermo del Toro · 1993 · México · Mostra Ho Ho Ho",
+              "porque": "Estreia de del Toro — horror cult numa sessão matinal de domingo.",
+              "sessoes": [
+                {
+                  "data": "2026-12-27",
+                  "hora": "11h",
+                  "obs": "Estação Claro Rio, Botafogo"
+                }
+              ]
+            },
+            {
+              "id": "tudo-que-ceu-permite",
+              "titulo": "Tudo o Que o Céu Permite",
+              "info": "Douglas Sirk · 1955 · EUA · Mostra Ho Ho Ho",
+              "porque": "Melodrama clássico luminoso de Douglas Sirk hoje à noite.",
+              "sessoes": [
+                {
+                  "data": "2026-12-26",
+                  "hora": "21h",
+                  "obs": "Estação Claro Rio, Botafogo"
+                }
+              ]
+            },
+            {
+              "id": "batman-o-retorno",
+              "titulo": "Batman: O Retorno",
+              "info": "Tim Burton · 1992 · EUA · Mostra Ho Ho Ho",
+              "porque": "Burton natalino sombrio — afinidade média-baixa para o seu perfil.",
+              "sessoes": [
+                {
+                  "data": "2026-12-26",
+                  "hora": "18h30",
+                  "obs": "Estação Claro Rio, Botafogo"
+                }
+              ]
+            },
+            {
+              "id": "ceia-dos-acusados",
+              "titulo": "A Ceia dos Acusados",
+              "info": "W. S. Van Dyke · 1934 · EUA · Mostra Ho Ho Ho",
+              "porque": "Clássico screwball e mistério elegante dos anos 30.",
+              "sessoes": [
+                {
+                  "data": "2026-12-26",
+                  "hora": "11h",
+                  "obs": "Estação Claro Rio, Botafogo"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ev-magic-meryl-ccbb",
+          "titulo": "Magic Meryl: retrospectiva de Meryl Streep no CCBB",
+          "tipo": "cinema",
+          "local": "CCBB Rio, Cinema I, Rua Primeiro de Março, 66",
+          "bairro": "Centro",
+          "regiao": "centro",
+          "inicio": "2027-01-06",
+          "fim": "2027-02-05",
+          "quando": "06/01 a 05/02/2027",
+          "preco": "Gratuito (retirada a partir das 9h)",
+          "porque": "Retrospectiva de 29 filmes com raridades da Nova Hollywood (Cimino, Schatzberg, Pakula), Babenco, Spike Jonze e sessões comentadas.",
+          "sobre": "Primeira grande retrospectiva brasileira dedicada a Meryl Streep, com curadoria de Carla Maia, curso em dois módulos e debate. Destaques autorais selecionados abaixo.",
+          "sinopse": "Primeira grande retrospectiva brasileira dedicada a Meryl Streep, com curadoria de Carla Maia, curso em dois módulos e debate. Destaques autorais selecionados abaixo.",
+          "fonte": "CCBB Rio",
+          "link": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/",
+          "afinidade": 5,
+          "leitura_indireta": false,
+          "data_confirmada": true,
+          "destaques": [
+            {
+              "id": "franco-atirador",
+              "titulo": "O Franco Atirador",
+              "info": "Michael Cimino · 1978 · EUA · 182 min",
+              "porque": "Clássico da Nova Hollywood sobre a Guerra do Vietnã com sessão comentada por Maria Bogado.",
+              "sessoes": [
+                {
+                  "data": "2027-01-08",
+                  "hora": "16h",
+                  "obs": "Sessão comentada · CCBB Cinema I"
+                },
+                {
+                  "data": "2027-01-23",
+                  "hora": "14h",
+                  "obs": "CCBB Cinema I"
+                }
+              ]
+            },
+            {
+              "id": "ironweed",
+              "titulo": "Ironweed",
+              "info": "Hector Babenco · 1987 · EUA · 143 min",
+              "porque": "Filme norte-americano de Hector Babenco, raríssimo em tela grande.",
+              "sessoes": [
+                {
+                  "data": "2027-01-10",
+                  "hora": "15h",
+                  "obs": "CCBB Cinema I"
+                },
+                {
+                  "data": "2027-01-28",
+                  "hora": "17h30",
+                  "obs": "CCBB Cinema I"
+                }
+              ]
+            },
+            {
+              "id": "adaptacao",
+              "titulo": "Adaptação",
+              "info": "Spike Jonze · 2002 · EUA · 114 min",
+              "porque": "Roteiro metaficcional de Charlie Kaufman dirigido por Spike Jonze.",
+              "sessoes": [
+                {
+                  "data": "2027-01-15",
+                  "hora": "17h30",
+                  "obs": "CCBB Cinema I"
+                },
+                {
+                  "data": "2027-01-30",
+                  "hora": "14h",
+                  "obs": "CCBB Cinema I"
+                }
+              ]
+            },
+            {
+              "id": "kramer-vs-kramer",
+              "titulo": "Kramer vs. Kramer",
+              "info": "Robert Benton · 1979 · EUA · 105 min",
+              "porque": "Drama clássico com sessão comentada por Mariana Baltar em 20/01.",
+              "sessoes": [
+                {
+                  "data": "2027-01-06",
+                  "hora": "15h",
+                  "obs": "CCBB Cinema I"
+                },
+                {
+                  "data": "2027-01-20",
+                  "hora": "17h30",
+                  "obs": "Sessão comentada · CCBB Cinema I"
+                }
+              ]
+            },
+            {
+              "id": "escolha-de-sofia",
+              "titulo": "A Escolha de Sofia",
+              "info": "Alan J. Pakula · 1982 · EUA · 150 min",
+              "porque": "Drama moral devastador dirigido por Alan J. Pakula.",
+              "sessoes": [
+                {
+                  "data": "2027-01-07",
+                  "hora": "14h30",
+                  "obs": "CCBB Cinema I"
+                },
+                {
+                  "data": "2027-01-31",
+                  "hora": "17h30",
+                  "obs": "CCBB Cinema I"
+                }
+              ]
+            },
+            {
+              "id": "sob-dominio-do-mal",
+              "titulo": "Sob o Domínio do Mal",
+              "info": "Jonathan Demme · 2004 · EUA · 129 min",
+              "porque": "Thriller paranoico dirigido por Jonathan Demme.",
+              "sessoes": [
+                {
+                  "data": "2027-01-18",
+                  "hora": "15h",
+                  "obs": "CCBB Cinema I"
+                },
+                {
+                  "data": "2027-02-04",
+                  "hora": "17h30",
+                  "obs": "CCBB Cinema I"
+                }
+              ]
+            },
+            {
+              "id": "julia",
+              "titulo": "Julia",
+              "info": "Fred Zinnemann · 1977 · EUA · 118 min",
+              "porque": "Estreia de Meryl Streep no cinema em drama político sobre o nazismo.",
+              "sessoes": [
+                {
+                  "data": "2027-01-06",
+                  "hora": "17h30",
+                  "obs": "CCBB Cinema I"
+                },
+                {
+                  "data": "2027-01-20",
+                  "hora": "15h",
+                  "obs": "CCBB Cinema I"
+                }
+              ]
+            },
+            {
+              "id": "plenty",
+              "titulo": "Plenty – O Mundo de uma Mulher",
+              "info": "Fred Schepisi · 1985 · Reino Unido · 121 min",
+              "porque": "Retrato ácido do desencanto pós-guerra britânico.",
+              "sessoes": [
+                {
+                  "data": "2027-01-07",
+                  "hora": "17h30",
+                  "obs": "CCBB Cinema I"
+                },
+                {
+                  "data": "2027-01-25",
+                  "hora": "14h30",
+                  "obs": "CCBB Cinema I"
+                }
+              ]
+            },
+            {
+              "id": "lembrancas-hollywood",
+              "titulo": "Lembranças de Hollywood",
+              "info": "Mike Nichols · 1990 · EUA · 101 min",
+              "porque": "Comédia dramática de Mike Nichols com sessão comentada por Inês Peixoto.",
+              "sessoes": [
+                {
+                  "data": "2027-01-11",
+                  "hora": "15h",
+                  "obs": "CCBB Cinema I"
+                },
+                {
+                  "data": "2027-01-24",
+                  "hora": "17h",
+                  "obs": "Sessão comentada · CCBB Cinema I"
+                }
+              ]
+            },
+            {
+              "id": "pontes-madison",
+              "titulo": "As Pontes de Madison",
+              "info": "Clint Eastwood · 1995 · EUA · 135 min",
+              "porque": "Obra-prima contida de Clint Eastwood em tela grande.",
+              "sessoes": [
+                {
+                  "data": "2027-01-14",
+                  "hora": "15h",
+                  "obs": "CCBB Cinema I"
+                },
+                {
+                  "data": "2027-01-30",
+                  "hora": "18h",
+                  "obs": "CCBB Cinema I"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ev-cine-odeon-reaberto",
+          "titulo": "Cine Odeon (reaberto) — Duna 3 & Programação Regular",
+          "tipo": "cinema",
+          "local": "Cine Odeon, Praça Floriano, 7",
+          "bairro": "Cinelândia, Centro",
+          "regiao": "centro",
+          "inicio": "2026-12-26",
+          "fim": "2026-12-30",
+          "quando": "Sessões diárias: 16h (Duna 3) e 19h (Vingadores)",
+          "preco": "R$ 15 (preço popular Reviver Cinema)",
+          "porque": "Cinema de rua centenário na Cinelândia, reaberto em 29/10 — hoje com Duna – Parte 3 às 16h.",
+          "sobre": "Histórica sala de 1926 reaberta pela prefeitura/RioFilme com o Grupo Severiano Ribeiro. Conferir programação atualizada no Kinoplex/Ingresso.com.",
+          "sinopse": "Histórica sala de 1926 reaberta pela prefeitura/RioFilme com o Grupo Severiano Ribeiro. Conferir programação atualizada no Kinoplex/Ingresso.com.",
+          "fonte": "Kinoplex / g1",
+          "link": "https://www.kinoplex.com.br/-/cine-odeon",
+          "afinidade": 5,
+          "leitura_indireta": false,
+          "data_confirmada": true,
           "sessoes": [
             {
               "data": "2026-12-26",
-              "hora": "21h",
-              "local": "Estação Net Cinema",
-              "bairro": "Botafogo / Gávea",
-              "obs": "Programação",
-              "status": "disponível"
+              "hora": "16h",
+              "obs": "Duna – Parte 3 (Legendado · 2h47)"
+            },
+            {
+              "data": "2026-12-27",
+              "hora": "16h",
+              "obs": "Duna – Parte 3 (Legendado · 2h47)"
             }
-          ],
-          "sinopse": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
-          "nota": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
-          "ficha": "Direção: Anthony Russo, Joe Russo · Elenco: Robert Downey Jr., Chris Hemsworth, Pedro Pascal, Vanessa Kirby · Duração: 165 min"
+          ]
         },
         {
-          "id": "ev-duna-parte-3-estacao-net-cinema--42621357",
+          "id": "ev-curta-o-curta-ccjf",
+          "titulo": "Cineclube Curta o Curta",
+          "tipo": "cinema",
+          "local": "Centro Cultural Justiça Federal (CCJF), Av. Rio Branco, 241",
+          "bairro": "Cinelândia, Centro",
+          "regiao": "centro",
+          "inicio": "2027-01-15",
+          "fim": "2027-01-15",
+          "quando": "sex, 15 jan às 18h30",
+          "preco": "Gratuito",
+          "porque": "Cineclube gratuito de curtas fluminenses com debate na Cinelândia.",
+          "sobre": "Sessão presencial de até 70 min seguida de debate com realizadores, curadores e convidados. Apoio RioFilme.",
+          "sinopse": "Sessão presencial de até 70 min seguida de debate com realizadores, curadores e convidados. Apoio RioFilme.",
+          "fonte": "CCJF",
+          "link": "https://ccjf.trf2.jus.br/programacao/cineclube-curta-o-curta-janeiro",
+          "afinidade": 4,
+          "leitura_indireta": false,
+          "data_confirmada": true,
+          "sessoes": [
+            {
+              "data": "2027-01-15",
+              "hora": "18h30",
+              "obs": "CCJF, Cinelândia · Gratuito"
+            }
+          ]
+        },
+        {
+          "id": "ev-duna-3-estacao",
           "titulo": "Duna – Parte 3",
           "tipo": "cinema",
           "local": "Estação Net Cinema",
           "bairro": "Botafogo / Gávea",
-          "cidade": "Rio de Janeiro",
           "regiao": "zona-sul",
           "inicio": "2026-12-26",
-          "fim": "2026-12-26",
-          "quando": "2026-12-26 às 20h55",
-          "preco": "Consultar bilheteria",
-          "afinidade": 5,
-          "adicionadoEm": "2026-12-26",
+          "fim": "2026-12-30",
+          "quando": "Em cartaz (consulte horários)",
+          "preco": "Consultar bilheteria Estação",
+          "porque": "Fechamento da trilogia de ficção científica de Denis Villeneuve a partir de Frank Herbert — altíssima afinidade com o seu interesse por sci-fi filosófico.",
+          "sobre": "Paul Atreides enfrenta as consequências messiânicas de seu império e a crise ecológica e política de Arrakis em tela grande.",
+          "sinopse": "Paul Atreides enfrenta as consequências messiânicas de seu império e a crise ecológica e política de Arrakis em tela grande.",
           "fonte": "Estação Net Cinema",
           "link": "https://grupoestacao.com.br/filme/duna-parte-3/",
-          "sobre": "Grupo Estação - Os filmes da sua vida Menu Duna – Parte 3 Direção: Denis Villeneuve Com: Timothée Chalamet, Zendaya, Florence Pugh Gênero: Ficção Científica, Aventura Duração: 167 minutos Leia a Crítica do Filme SINOPSE Agora um imperador implacável, Paul Atre",
-          "porque": "Fechamento da trilogia de ficção científica de Denis Villeneuve a partir da obra de Frank Herbert — altíssima afinidade com o seu interesse por hard sci-fi e épicos filosóficos em tela grande.",
-          "origem_data": "oficial",
-          "data_confirmada": true,
+          "afinidade": 5,
           "leitura_indireta": false,
-          "sessoes": [
-            {
-              "data": "2026-12-26",
-              "hora": "20h55",
-              "local": "Estação Net Cinema",
-              "bairro": "Botafogo / Gávea",
-              "obs": "Programação",
-              "status": "disponível"
-            }
-          ],
-          "sinopse": "Agora um imperador implacável, Paul Atreides deve enfrentar as consequências de seu reinado à medida que antigos aliados retornam, novas ameaças aterrorizantes surgem e a traição está à espreita em cada sombra. Assombrado por visões do colapso imperial e do reaparecimento de seu amor há muito perdido, Paul é levado a se envolver em uma vasta conspiração, com Chani no centro do grande mistério que começa a se revelar.",
-          "nota": "Agora um imperador implacável, Paul Atreides deve enfrentar as consequências de seu reinado à medida que antigos aliados retornam, novas ameaças aterrorizantes surgem e a traição está à espreita em cada sombra. Assombrado por visões do colapso imperial e do reaparecimento de seu amor há muito perdido, Paul é levado a se envolver em uma vasta conspiração, com Chani no centro do grande mistério que começa a se revelar.",
-          "ficha": "Direção: Denis Villeneuve · Elenco: Timothée Chalamet, Zendaya, Florence Pugh · Duração: 167 min"
+          "data_confirmada": true,
+          "ficha": "Direção: Denis Villeneuve · Sci-fi épico · 2h47"
         },
         {
-          "id": "ev-behemoth-uma-vida-composta-em-pe-d368313c",
-          "titulo": "Behemoth! Uma Vida Composta Em Peças",
+          "id": "ev-victor-como-hugo-estacao",
+          "titulo": "Victor, Como Hugo",
           "tipo": "cinema",
           "local": "Estação Net Cinema",
           "bairro": "Botafogo / Gávea",
-          "cidade": "Rio de Janeiro",
           "regiao": "zona-sul",
-          "inicio": "2026-12-27",
-          "fim": "2026-12-27",
-          "quando": "2026-12-27 às 13h55",
-          "preco": "Consultar bilheteria",
-          "afinidade": 4,
-          "adicionadoEm": "2026-12-26",
+          "inicio": "2026-12-26",
+          "fim": "2026-12-30",
+          "quando": "Em cartaz · sáb 26 dez 16h25",
+          "preco": "Consultar bilheteria Estação",
+          "porque": "Comédia dramática francesa dirigida por Pascal Bonitzer e estrelada por Fabrice Luchini — cinema de diálogo refinado no Estação.",
+          "sobre": "Robert Zucchini, um ator de sucesso inspirado por Victor Hugo, é confrontado com a possibilidade de trocar a admiração do público pela descoberta do amor paterno.",
+          "sinopse": "Robert Zucchini, um ator de sucesso inspirado por Victor Hugo, é confrontado com a possibilidade de trocar a admiração do público pela descoberta do amor paterno.",
           "fonte": "Estação Net Cinema",
-          "link": "https://grupoestacao.com.br/filme/behemoth-uma-vida-composta-em-pecas/",
-          "sobre": "Grupo Estação - Os filmes da sua vida Menu Behemoth! Uma Vida Composta Em Peças Direção: Tony Gilroy Com: Pedro Pascal, Olivia Wilde, Eva Victor Gênero: Drama, Musical Duração: 127 minutos SINOPSE Alex Serian é um violoncelista talentoso que retorna a Los Ange",
-          "porque": "Cinema autoral em cartaz no Estação Net com foco em construção formal e biografia fragmentada — perfil típico de sala de arte em Botafogo e Gávea.",
-          "origem_data": "oficial",
-          "data_confirmada": true,
+          "link": "https://grupoestacao.com.br/filme/victor-como-hugo/",
+          "afinidade": 4,
           "leitura_indireta": false,
-          "sessoes": [
-            {
-              "data": "2026-12-27",
-              "hora": "13h55",
-              "local": "Estação Net Cinema",
-              "bairro": "Botafogo / Gávea",
-              "obs": "Programação",
-              "status": "disponível"
-            }
-          ],
-          "sinopse": "Alex Serian é um violoncelista talentoso que retorna a Los Angeles após passar duas décadas viajando pelo mundo. Ao revisitar o passado e redescobrir sua conexão com a arte que o guiou a vida toda, Alex embarca em uma jornada de autoconhecimento que promete mudar sua forma de enxergar a si mesmo e o mundo.",
-          "nota": "Alex Serian é um violoncelista talentoso que retorna a Los Angeles após passar duas décadas viajando pelo mundo. Ao revisitar o passado e redescobrir sua conexão com a arte que o guiou a vida toda, Alex embarca em uma jornada de autoconhecimento que promete mudar sua forma de enxergar a si mesmo e o mundo.",
-          "ficha": "Direção: Tony Gilroy · Elenco: Pedro Pascal, Olivia Wilde, Eva Victor · Duração: 127 min"
+          "data_confirmada": true,
+          "ficha": "Direção: Pascal Bonitzer · Elenco: Fabrice Luchini, Chiara Mastroianni, Marie Narbonne · 88 min"
         },
         {
-          "id": "ev-o-sertao-das-nossas-memorias-est-d6a83b8d",
-          "titulo": "O Sertão Das Nossas Memórias",
+          "id": "ev-sertao-memorias-estacao",
+          "titulo": "O Sertão das Nossas Memórias",
           "tipo": "cinema",
           "local": "Estação Net Cinema",
           "bairro": "Botafogo / Gávea",
-          "cidade": "Rio de Janeiro",
           "regiao": "zona-sul",
-          "inicio": "2027-09-17",
-          "fim": "2027-09-17",
-          "quando": "2027-09-17 às 20h30",
-          "preco": "Consultar bilheteria",
-          "afinidade": 4,
-          "adicionadoEm": "2026-12-26",
+          "inicio": "2026-12-26",
+          "fim": "2026-12-30",
+          "quando": "Em cartaz (consulte horários)",
+          "preco": "Consultar bilheteria Estação",
+          "porque": "Cinema brasileiro contemporâneo de Lucia Murat voltado à memória, território e paisagem do sertão.",
+          "sobre": "Longa nacional em cartaz no circuito Estação Net dialogando diretamente com a curadoria de cinema independente brasileiro.",
+          "sinopse": "Longa nacional em cartaz no circuito Estação Net dialogando diretamente com a curadoria de cinema independente brasileiro.",
           "fonte": "Estação Net Cinema",
           "link": "https://grupoestacao.com.br/filme/o-sertao-das-nossas-memorias/",
-          "sobre": "Grupo Estação - Os filmes da sua vida Menu O Sertão Das Nossas Memórias Direção: Lucia Murat Gênero: Documentário Duração: 99 minutos Leia a Crítica do Filme SINOPSE “O Sertão das Nossas Memórias” é um road movie que vai do Rio de Janeiro ao sertão da Bahia, n",
-          "porque": "Cinema brasileiro contemporâneo voltado à memória, território e paisagem do sertão — dialoga diretamente com a sua curadoria de cinema nacional independente.",
-          "origem_data": "oficial",
-          "data_confirmada": true,
+          "afinidade": 4,
           "leitura_indireta": false,
-          "sessoes": [
-            {
-              "data": "2026-12-26",
-              "hora": "20h30",
-              "local": "Estação Net Cinema",
-              "bairro": "Botafogo / Gávea",
-              "obs": "Programação",
-              "status": "disponível"
-            }
-          ],
-          "sinopse": "“O Sertão das Nossas Memórias” é um road movie que vai do Rio de Janeiro ao sertão da Bahia, num trajeto de dois mil quilômetros, revisitar com a ajuda de três sobreviventes um massacre ocorrido durante a ditadura militar. A repressão estava à procura do Capitão Carlos Lamarca, considerado inimigo público número um da ditadura. Junto com Lamarca e outros também foi assassinado José Campos Barreto (Zequinha), morador da região e ex-comando de uma das únicas greves operárias ocorridas após o golpe militar. Depois de anos de esquecimento e medo, as cidades onde aconteceram a tragédia fazem hoje uma missa e uma romaria em homenagem a Lamarca e Zequinha, sendo feriado no dia 17 de setembro, data das mortes, nas duas principais cidades onde os fatos ocorreram.",
-          "nota": "“O Sertão das Nossas Memórias” é um road movie que vai do Rio de Janeiro ao sertão da Bahia, num trajeto de dois mil quilômetros, revisitar com a ajuda de três sobreviventes um massacre ocorrido durante a ditadura militar. A repressão estava à procura do Capitão Carlos Lamarca, considerado inimigo público número um da ditadura. Junto com Lamarca e outros também foi assassinado José Campos Barreto (Zequinha), morador da região e ex-comando de uma das únicas greves operárias ocorridas após o golpe militar. Depois de anos de esquecimento e medo, as cidades onde aconteceram a tragédia fazem hoje uma missa e uma romaria em homenagem a Lamarca e Zequinha, sendo feriado no dia 17 de setembro, data das mortes, nas duas principais cidades onde os fatos ocorreram.",
-          "ficha": "Direção: Lucia Murat · Duração: 99 min"
+          "data_confirmada": true,
+          "ficha": "Direção: Lucia Murat · Brasil"
         },
         {
-          "id": "ev-tudo-pode-ser-visto-estacao-net--48e6e9e3",
+          "id": "ev-tudo-pode-ser-visto-estacao",
           "titulo": "Tudo Pode Ser Visto",
           "tipo": "cinema",
           "local": "Estação Net Cinema",
           "bairro": "Botafogo / Gávea",
-          "cidade": "Rio de Janeiro",
           "regiao": "zona-sul",
           "inicio": "2026-12-26",
-          "fim": "2026-12-26",
-          "quando": "2026-12-26 às 17h45",
-          "preco": "Consultar bilheteria",
-          "afinidade": 4,
-          "adicionadoEm": "2026-12-26",
+          "fim": "2026-12-30",
+          "quando": "Em cartaz (consulte horários)",
+          "preco": "Consultar bilheteria Estação",
+          "porque": "Parceria autoral de Nathan Fielder e Lance Oppenheim — documentário/experimental de perfil cult.",
+          "sobre": "Longa em exibição no circuito Estação Net em Botafogo/Gávea.",
+          "sinopse": "Longa em exibição no circuito Estação Net em Botafogo/Gávea.",
           "fonte": "Estação Net Cinema",
           "link": "https://grupoestacao.com.br/filme/tudo-pode-ser-visto/",
-          "sobre": "Grupo Estação - Os filmes da sua vida Menu Tudo Pode Ser Visto Direção: Nathan Fielder, Lance Oppenheim Com: Amanda Seyfried, Christopher Abbott, Nathan Fielder Gênero: Documentário Duração: 174 minutos SINOPSE Trinta e quatro dias antes de ser presa, a famosa",
-          "porque": "Longa em cartaz no circuito Estação Net; opção de programação independente com sessão no fim de semana em Botafogo/Gávea.",
-          "origem_data": "oficial",
-          "data_confirmada": true,
+          "afinidade": 4,
           "leitura_indireta": false,
-          "sessoes": [
-            {
-              "data": "2026-12-26",
-              "hora": "17h45",
-              "local": "Estação Net Cinema",
-              "bairro": "Botafogo / Gávea",
-              "obs": "Programação",
-              "status": "disponível"
-            }
-          ],
-          "sinopse": "Trinta e quatro dias antes de ser presa, a famosa fundadora do Vale do Silício, Elizabeth Holmes, convida uma equipe de filmagem cética para documentar cada um de seus passos. O que começa como um retrato íntimo de uma criminosa enigmática transforma-se em uma jornada alucinante de três anos rumo ao abismo. Dos ousados diretores Nathan Fielder e Lance Oppenheim, chega Tudo Pode Ser Visto.",
-          "nota": "Trinta e quatro dias antes de ser presa, a famosa fundadora do Vale do Silício, Elizabeth Holmes, convida uma equipe de filmagem cética para documentar cada um de seus passos. O que começa como um retrato íntimo de uma criminosa enigmática transforma-se em uma jornada alucinante de três anos rumo ao abismo. Dos ousados diretores Nathan Fielder e Lance Oppenheim, chega Tudo Pode Ser Visto.",
-          "ficha": "Direção: Nathan Fielder, Lance Oppenheim · Elenco: Amanda Seyfried, Christopher Abbott, Nathan Fielder · Duração: 174 min"
+          "data_confirmada": true,
+          "ficha": "Direção: Nathan Fielder, Lance Oppenheim"
         },
         {
-          "id": "ev-o-ser-querido-estacao-net-cinema-b7b30b63",
+          "id": "ev-o-ser-querido-estacao",
           "titulo": "O Ser Querido",
           "tipo": "cinema",
           "local": "Estação Net Cinema",
           "bairro": "Botafogo / Gávea",
-          "cidade": "Rio de Janeiro",
           "regiao": "zona-sul",
           "inicio": "2026-12-26",
-          "fim": "2026-12-26",
-          "quando": "2026-12-26 às 16h10",
-          "preco": "Consultar bilheteria",
-          "afinidade": 4,
-          "adicionadoEm": "2026-12-26",
+          "fim": "2026-12-30",
+          "quando": "Em cartaz (consulte horários)",
+          "preco": "Consultar bilheteria Estação",
+          "porque": "Drama espanhol contemporâneo dirigido por Rodrigo Sorogoyen — curadoria intimista e de personagem.",
+          "sobre": "Novo longa de Rodrigo Sorogoyen em cartaz no circuito de arte Estação Net.",
+          "sinopse": "Novo longa de Rodrigo Sorogoyen em cartaz no circuito de arte Estação Net.",
           "fonte": "Estação Net Cinema",
           "link": "https://grupoestacao.com.br/filme/o-ser-querido/",
-          "sobre": "Grupo Estação - Os filmes da sua vida Menu O Ser Querido Direção: Rodrigo Sorogoyen Com: Javier Bardem, Victoria Luengo, Melina Matthews Gênero: Drama Duração: 135 minutos SINOPSE O aclamado cineasta Esteban Martínez é uma lenda tanto por seus filmes quanto po",
-          "porque": "Drama contemporâneo em exibição no circuito Estação Net — curadoria intimista e voltada ao cinema de personagem.",
-          "origem_data": "oficial",
-          "data_confirmada": true,
+          "afinidade": 4,
           "leitura_indireta": false,
+          "data_confirmada": true,
+          "ficha": "Direção: Rodrigo Sorogoyen"
+        },
+        {
+          "id": "ev-behemoth-estacao",
+          "titulo": "Behemoth! Uma Vida Composta Em Peças",
+          "tipo": "cinema",
+          "local": "Estação Net Cinema",
+          "bairro": "Botafogo / Gávea",
+          "regiao": "zona-sul",
+          "inicio": "2026-12-27",
+          "fim": "2026-12-30",
+          "quando": "Em cartaz a partir de dom 27 dez",
+          "preco": "Consultar bilheteria Estação",
+          "porque": "Cinema autoral dirigido por Tony Gilroy no circuito Estação Net.",
+          "sobre": "Longa em cartaz nas salas de Botafogo e Gávea com foco em construção formal e biografia fragmentada.",
+          "sinopse": "Longa em cartaz nas salas de Botafogo e Gávea com foco em construção formal e biografia fragmentada.",
+          "fonte": "Estação Net Cinema",
+          "link": "https://grupoestacao.com.br/filme/behemoth-uma-vida-composta-em-pecas/",
+          "afinidade": 4,
+          "leitura_indireta": false,
+          "data_confirmada": true,
+          "ficha": "Direção: Tony Gilroy"
+        },
+        {
+          "id": "ev-quebra-nozes-tmrj",
+          "titulo": "O Quebra-Nozes, Ballet do Theatro Municipal",
+          "tipo": "erudita",
+          "local": "Theatro Municipal do Rio de Janeiro, Praça Floriano, s/n",
+          "bairro": "Cinelândia, Centro",
+          "regiao": "centro",
+          "inicio": "2026-12-10",
+          "fim": "2026-12-27",
+          "quando": "Últimas sessões: sáb 26/12 às 19h e dom 27/12 às 17h",
+          "preco": "R$ 20 (galeria) a R$ 90 (frisas/camarotes)",
+          "porque": "Ritual de fim de ano da casa com Ballet, Coro Feminino e Orquestra Sinfônica do TMRJ ao vivo — regência de Felipe Prazeres.",
+          "sobre": "Clássico de Tchaikovsky encerrando a temporada artística de 2026 no Theatro Municipal. Concepção de Hélio Bejani e Jorge Teixeira; cerca de 2h + intervalo.",
+          "sinopse": "Clássico de Tchaikovsky encerrando a temporada artística de 2026 no Theatro Municipal. Concepção de Hélio Bejani e Jorge Teixeira; cerca de 2h + intervalo.",
+          "fonte": "Theatro Municipal do Rio",
+          "link": "https://theatromunicipal.rj.gov.br/um-dos-bales-mais-famosos-do-mundo-o-quebra-nozes-retorna-a-temporada-do-theatro-municipal/",
+          "afinidade": 4,
+          "leitura_indireta": false,
+          "data_confirmada": true,
           "sessoes": [
             {
               "data": "2026-12-26",
-              "hora": "16h10",
-              "local": "Estação Net Cinema",
-              "bairro": "Botafogo / Gávea",
-              "obs": "Programação",
-              "status": "disponível"
+              "hora": "19h",
+              "obs": "Marcela Borges e Mateus Imperial · R$ 20–90"
+            },
+            {
+              "data": "2026-12-27",
+              "hora": "17h",
+              "obs": "Manuela Roçado e Rodrigo Hermesmeyer · R$ 20–90"
             }
-          ],
-          "sinopse": "O aclamado cineasta Esteban Martínez é uma lenda tanto por seus filmes quanto por um passado de violência e excessos. Em seu novo projeto, ele oferece um papel à filha, Emilia, sob o pretexto de tentar salvar sua carreira estagnada como atriz. A convivência no set os reaproxima após anos de afastamento, mas inevitavelmente reabre velhas feridas que nunca cicatrizaram.",
-          "nota": "O aclamado cineasta Esteban Martínez é uma lenda tanto por seus filmes quanto por um passado de violência e excessos. Em seu novo projeto, ele oferece um papel à filha, Emilia, sob o pretexto de tentar salvar sua carreira estagnada como atriz. A convivência no set os reaproxima após anos de afastamento, mas inevitavelmente reabre velhas feridas que nunca cicatrizaram.",
-          "ficha": "Direção: Rodrigo Sorogoyen · Elenco: Javier Bardem, Victoria Luengo, Melina Matthews · Duração: 135 min"
+          ]
+        },
+        {
+          "id": "ev-mira-no-amor",
+          "titulo": "A Gente Mira no Amor e Acerta na Solidão",
+          "tipo": "teatro",
+          "local": "Teatro TotalEnergies, Sala Adolpho Bloch, Rua do Russel, 804",
+          "bairro": "Glória",
+          "regiao": "zona-sul",
+          "inicio": "2027-01-08",
+          "fim": "2027-01-31",
+          "quando": "08 a 31/01; qui–sáb 20h, dom 18h",
+          "preco": "R$ 50–R$ 100 (meia R$ 25–50)",
+          "porque": "Monólogo de Johnny Massaro a partir do livro de Ana Suy — teatro contemporâneo de texto perto da Zona Sul.",
+          "sobre": "Um guia turístico conduz o público por uma visita bem-humorada e existencial ao coração humano, entre a espera por alguém e uma separação. Texto de Ana Suy, direção de Helena Varvaki (60 min).",
+          "sinopse": "Um guia turístico conduz o público por uma visita bem-humorada e existencial ao coração humano, entre a espera por alguém e uma separação. Texto de Ana Suy, direção de Helena Varvaki (60 min).",
+          "fonte": "Ingresso.com",
+          "link": "https://www.ingresso.com/espetaculos/a-gente-mira-no-amor-e-acerta-na-solidao",
+          "afinidade": 3,
+          "leitura_indireta": false,
+          "data_confirmada": true,
+          "sessoes": [
+            {
+              "data": "2027-01-08",
+              "hora": "20h",
+              "obs": "Estreia · Sala Adolpho Bloch, Glória"
+            }
+          ]
         }
       ],
       "idas": [
@@ -268565,60 +269848,62 @@
         }
       ],
       "perfil": {
-        "atualizadoEm": "2026-10-27T10:30:00-03:00",
-        "geografia": "Grande Tijuca (Tijuca, Praça da Bandeira, Maracanã, Grajaú, Vila Isabel) e Zona Sul (Botafogo, Flamengo, Lagoa, Ipanema) em primeiro lugar; Centro (CCBB, Caixa Cultural, Circo Voador, Cinelândia, Arquivo Nacional) logo em seguida.",
+        "atualizadoEm": "2026-12-26T15:50:00-03:00",
+        "geografia": "Grande Tijuca e Zona Sul primeiro; depois Centro, outras zonas do Rio, estado do RJ e São Paulo",
         "musica": [
-          "Canção confessional e folk contemporâneo (Phoebe Bridgers, Lucy Dacus, Julia Jacklin, Waxahatchee/Snocaps, Buck Meek, Bill Callahan, MARO)",
-          "Art-rock, pós-punk e pós-rock instrumental (Geese, Dry Cleaning, E A Terra Nunca Me Pareceu Tão Distante, Ploho, Pink Floyd, Radiohead)",
-          "Brasil inquieto e instrumental (Ana Frango Elétrico, Papangu, Juçara Marçal, Marcelo Cabral, Cheiro de Vida, Prognoise, Hamilton de Holanda)",
-          "Casas de referência no Rio: Audio Rebel (Botafogo), Centro da Música Carioca (Tijuca), Circo Voador (Lapa), Caixa Cultural e Garage Grindhouse"
+          "Indie rock, art-rock, pós-punk, shoegaze e underground, nacional e internacional",
+          "Mais ouvidos: Lucy Dacus, Sylvan Esso, boygenius, Geese, Pink Floyd, Lana Del Rey, Grimes, The Killers",
+          "Cena carioca e brasileira: Ana Frango Elétrico, Sound Bullet, O Último Banco do Bar, Korja, E A Terra Nunca Me Pareceu Tão Distante, Papangu, Maglore",
+          "Casas prioritárias: Audio Rebel, Estúdio Hanoi, Circo Voador, Garage Grindhouse, Teatro Rival, Solar do Mirante, Centro da Música Carioca"
         ],
         "cinema": [
-          "Cinema de autor, festivais e documentários de natureza e montanha (21º Rio Mountain Festival no CCBB, 11º Arquivo em Cartaz no Arquivo Nacional)",
-          "Diretores e eixos de afinidade: Kleber Mendonça Filho, Kelly Reichardt, Christian Petzold, Ryusuke Hamaguchi, Cristian Mungiu"
+          "Arthouse, cult e ficção científica filosófica",
+          "Festivais e mostras (CCBB, Estação Net/Claro, Festival do Rio, Mostra SP)",
+          "Cinemas de rua e cineclubes (Cine Odeon, Estação Botafogo/Gávea, CCJF)"
         ],
         "artes": [
-          "Exposições que cruzam forma natural, física, ecologia e memória: José Dávila (Nara Roesler), Hipertelia (Casa Museu Eva Klabin), Renato Bezerra de Mello (Sesc Tijuca) e Amazônicas (CCBB)"
+          "Museus, centros culturais e galerias contemporâneas (CCBB, MAM, MAR, Paço Imperial, Caixa Cultural, Sesc RJ, Casa Roberto Marinho, Museu da Justiça, Forte de Copacabana, Laura Alvim, Anita Schwartz, FGV Arte)"
         ],
         "livros": [
-          "Literatura de caminhada e montanha (Nan Shepherd, Werner Herzog), divulgação científica literária (Carlo Rovelli, Oliver Sacks, Merlin Sheldrake), biografias musicais e ficção latino-americana"
+          "Festivais literários, discussões de livros, ficção científica, filosofia da ciência e ensaios"
         ],
         "teatro": [
-          "Montagens contemporâneas de forte pesquisa visual e científica, como a Ocupação Coletivo Gompa – Frankenstein e o circuito Sesc Tijuca"
+          "Teatro contemporâneo de texto (afinidade média até haver mais sinal de retorno)"
         ],
         "evitar": [
-          "Megaeventos comerciais distantes sem curadoria autoral, stand-up comedy e festas genéricas"
+          "réveillon, pré-réveillon, baile do copa, pool party, carnival edition, open bar, pagode, sertanejo, funk, balada, stand-up comedy",
+          "Megaeventos comerciais sem curadoria autoral e festas genéricas de fim de ano"
         ],
         "fontes": [
           {
             "nome": "Spotify",
             "status": "conectado",
-            "uso": "Mais ouvidos e artistas seguidos; base para shows e para escolher bandas e dias em festivais de música."
+            "uso": "Mais ouvidos e artistas seguidos; base para shows e bandas em festivais."
           },
           {
             "nome": "Trakt",
             "status": "a ligar",
-            "uso": "Histórico, notas e watchlist de filmes e séries. Com perfil público e uma chave de API gratuita, a rotina lê todo dia."
+            "uso": "Histórico, notas e watchlist de filmes e séries."
           },
           {
             "nome": "Letterboxd",
             "status": "a ligar",
-            "uso": "Sem API aberta. O diário público tem feed RSS que a rotina lê todo dia; para o histórico completo, exportar o CSV uma vez."
+            "uso": "Feed RSS do diário público e avaliações de cinema."
           },
           {
             "nome": "IMDb",
             "status": "a ligar",
-            "uso": "Exportar as notas em CSV uma vez (Suas avaliações > Exportar); serve de base histórica, sem atualização automática."
+            "uso": "CSV de avaliações como base histórica."
           },
           {
             "nome": "Last.fm",
             "status": "opcional",
-            "uso": "Se ligado ao Spotify, dá o histórico completo de escuta por API pública, mais fundo que o conector."
+            "uso": "Histórico completo de escuta por API pública."
           },
           {
             "nome": "Seus botões e comentários aqui",
             "status": "ativo",
-            "uso": "Quero ver, Vi e Não em cada filme ou banda ensinam o radar mais rápido que qualquer fonte externa."
+            "uso": "Quero ir, Fui, Não é pra mim e comentários ensinam o radar imediatamente."
           }
         ]
       },
@@ -268813,190 +270098,46 @@
         }
       },
       "rodada": {
-        "em": "2026-12-26T15:27:31-03:00",
-        "novos": 28,
-        "total": 10,
+        "em": "2026-12-26T15:50:00-03:00",
+        "novos": 56,
+        "total": 56,
+        "resumo": "Varredura completa multi-agente (26/12/2026): 52 eventos reais vigentes no Rio de Janeiro (+ Levitation Brasil SP) cruzando CCBB, ArtRio, Sesc RJ, MAM, MAR, Paço Imperial, Caixa Cultural, Museu da Justiça, CMAHO, Capanema, PGE-RJ, MUHCAB, Forte de Copacabana, Laura Alvim, Anita Schwartz, FGV Arte, Casa Roberto Marinho, Audio Rebel, Estúdio Hanoi, Circo Voador, Garage Grindhouse, Teatro Rival, Estação Claro/Net, Cine Odeon, CCJF, Theatro Municipal e Ingresso.com. Destaques: Picasso (Sesc), Yokai Parade & Gordon Parks (CCBB), Magic Meryl (10 filmes autorais desmembrados), Mostra Ho Ho Ho (6 clássicos), Buffalo Tom + Maglore, Violeta de Outono + Ema Stoned, Alcest, Hate Moss, System of a Down & Faith No More e O Quebra-Nozes.",
         "fontes_ok": [
-          "Cidade das Artes",
-          "Theatro Municipal",
-          "Escola de Música da UFRJ",
+          "CCBB Rio",
+          "Sesc RJ / Galeria VÃO",
+          "ArtRio Agenda Cultural",
+          "MAM Rio",
+          "MAR",
           "Paço Imperial",
+          "Caixa Cultural Rio",
+          "Museu da Justiça",
+          "CMAHO",
+          "Palácio Capanema",
+          "Centro Cultural PGE-RJ",
+          "Galeria Berê (MUHCAB)",
+          "Forte de Copacabana",
+          "Casa de Cultura Laura Alvim",
+          "Anita Schwartz",
+          "Sesc Tijuca",
+          "FGV Arte",
+          "Casa Roberto Marinho",
+          "Galeria Movimento",
           "Audio Rebel",
-          "Estação Net Cinema"
+          "Estúdio Hanoi",
+          "Circo Voador",
+          "Garage Grindhouse",
+          "Teatro Rival / Clube do Ingresso",
+          "Grupo Estação",
+          "Cine Odeon / Kinoplex",
+          "CCJF",
+          "Theatro Municipal",
+          "Ingresso.com",
+          "Eventim",
+          "Shotgun",
+          "Billboard Brasil",
+          "Fastix"
         ],
-        "fontes_sem_dados": [
-          {
-            "nome": "Sala Cecília Meireles",
-            "url": "https://salaceciliameireles.rj.gov.br/programacao/",
-            "motivo": "HTTP 200 sem eventos futuros extraídos (shell JS/SPA ou agenda vazia no período)"
-          },
-          {
-            "nome": "Orquestra Sinfônica Brasileira (OSB)",
-            "url": "https://www.osb.com.br/programacao/",
-            "motivo": "HTTP 200 sem eventos futuros extraídos (shell JS/SPA ou agenda vazia no período)"
-          },
-          {
-            "nome": "Petrobras Sinfônica",
-            "url": "https://petrobrasinfonica.com.br/",
-            "motivo": "HTTP 200 sem eventos futuros extraídos (shell JS/SPA ou agenda vazia no período)"
-          },
-          {
-            "nome": "Fundação Eva Klabin",
-            "url": "https://evaklabin.org.br/programacao/",
-            "motivo": "HTTP 200 sem eventos futuros extraídos (shell JS/SPA ou agenda vazia no período)"
-          },
-          {
-            "nome": "Música no Museu / Igrejas",
-            "url": "https://www.musicanomuseu.com.br/",
-            "motivo": "HTTP 200 sem eventos futuros extraídos (shell JS/SPA ou agenda vazia no período)"
-          },
-          {
-            "nome": "CCBB Rio",
-            "url": "https://ccbb.com.br/rio-de-janeiro/programacao/",
-            "motivo": "HTTP 200 sem eventos futuros extraídos (shell JS/SPA ou agenda vazia no período)"
-          },
-          {
-            "nome": "Caixa Cultural Rio",
-            "url": "https://www.bilheteriadigital.com/busca?q=caixa+cultural+rio",
-            "motivo": "HTTP 200 sem eventos futuros extraídos (shell JS/SPA ou agenda vazia no período)"
-          },
-          {
-            "nome": "MAR — Museu de Arte do Rio",
-            "url": "https://museudeartedorio.org.br/programacao/",
-            "motivo": "HTTP 200 sem eventos futuros extraídos (shell JS/SPA ou agenda vazia no período)"
-          },
-          {
-            "nome": "Livraria da Travessa",
-            "url": "https://www.travessa.com.br/eventos",
-            "motivo": "HTTP 200 sem eventos futuros extraídos (shell JS/SPA ou agenda vazia no período)"
-          },
-          {
-            "nome": "Blue Note Rio",
-            "url": "https://bluenoterio.com.br/shows/",
-            "motivo": "HTTP 200 sem eventos futuros extraídos (shell JS/SPA ou agenda vazia no período)"
-          },
-          {
-            "nome": "Circo Voador",
-            "url": "https://www.circovoador.com.br/",
-            "motivo": "HTTP 200 sem eventos futuros extraídos (shell JS/SPA ou agenda vazia no período)"
-          },
-          {
-            "nome": "Sesc RJ Programação",
-            "url": "https://www.sescrio.org.br/programacao/",
-            "motivo": "HTTP 200 sem eventos futuros extraídos (shell JS/SPA ou agenda vazia no período)"
-          },
-          {
-            "nome": "Kinoplex Rio",
-            "url": "https://www.kinoplex.com.br/cinemas",
-            "motivo": "HTTP 200 sem eventos futuros extraídos (shell JS/SPA ou agenda vazia no período)"
-          }
-        ],
-        "fontes_bloqueadas": [
-          {
-            "nome": "Casa de Rui Barbosa",
-            "url": "https://www.gov.br/casaruibarbosa/pt-br/atuacao/eventos",
-            "motivo": "bloqueio anti-bot/CAPTCHA"
-          },
-          {
-            "nome": "Casa França-Brasil",
-            "url": "https://www.casafrancabrasil.rj.gov.br/",
-            "motivo": "HTTP 502"
-          },
-          {
-            "nome": "Oi Futuro",
-            "url": "https://oifuturo.org.br/programacao/",
-            "motivo": "<urlopen error timed out>"
-          },
-          {
-            "nome": "Parque Lage (EAV)",
-            "url": "https://eavparquelage.rj.gov.br/programacao/",
-            "motivo": "HTTP 404"
-          },
-          {
-            "nome": "MAM Rio",
-            "url": "https://mam.rio/programacao/",
-            "motivo": "bloqueio anti-bot/CAPTCHA"
-          },
-          {
-            "nome": "Casa de Cultura Laura Alvim",
-            "url": "https://www.funarj.rj.gov.br/casa-de-cultura-laura-alvim",
-            "motivo": "HTTP 503"
-          },
-          {
-            "nome": "ArtRio",
-            "url": "https://artrio.com/agenda/",
-            "motivo": "bloqueio anti-bot/CAPTCHA"
-          },
-          {
-            "nome": "Sympla Rio",
-            "url": "https://www.sympla.com.br/eventos/rio-de-janeiro-rj/literatura",
-            "motivo": "HTTP 404"
-          },
-          {
-            "nome": "Feirinha Literária da Santa Rita",
-            "url": "https://www.instagram.com/feirinhaliterariasantarita/",
-            "motivo": "bloqueio anti-bot/CAPTCHA"
-          },
-          {
-            "nome": "Livraria Argumento",
-            "url": "https://www.livrariaargumento.com.br/",
-            "motivo": "bloqueio anti-bot/CAPTCHA"
-          },
-          {
-            "nome": "Blooks Livraria",
-            "url": "https://www.blooks.com.br/eventos/",
-            "motivo": "HTTP 403"
-          },
-          {
-            "nome": "Teatro Rival Petrobras",
-            "url": "https://www.teatrorival.com.br/programacao/",
-            "motivo": "HTTP 404"
-          },
-          {
-            "nome": "Garage Grindhouse",
-            "url": "https://www.instagram.com/garagegrindhouse/",
-            "motivo": "bloqueio anti-bot/CAPTCHA"
-          },
-          {
-            "nome": "Saloon 79",
-            "url": "https://www.instagram.com/saloon79/",
-            "motivo": "bloqueio anti-bot/CAPTCHA"
-          },
-          {
-            "nome": "Estúdio Hanoi",
-            "url": "https://www.instagram.com/estudiohanoi/",
-            "motivo": "bloqueio anti-bot/CAPTCHA"
-          },
-          {
-            "nome": "Bar Bukowski",
-            "url": "https://www.barbukowski.com.br/",
-            "motivo": "bloqueio anti-bot/CAPTCHA"
-          },
-          {
-            "nome": "Agenda Cultural do Rio",
-            "url": "https://visit.rio/en/events/",
-            "motivo": "HTTP 403"
-          },
-          {
-            "nome": "Bilheteria Digital Rio",
-            "url": "https://www.bilheteriadigital.com/rio-de-janeiro",
-            "motivo": "HTTP 404"
-          }
-        ],
-        "meta_fds": {
-          "alvo": 15,
-          "encontrados": 8,
-          "prioritarios_centro_zs_tijuca": 8,
-          "janela": [
-            "2026-12-26",
-            "2026-12-27"
-          ],
-          "atingida": false,
-          "motivo_abaixo": "Fim de semana (2026-12-26 a 2026-12-27) ficou com 8 itens (abaixo da meta de 15; 8 em Tijuca/Zona Sul/Centro) devido ao alcance das fontes abertas nesta rodada."
-        },
-        "agrupamentos_desmembrados": 0,
-        "resumo": "Rodada do Radar: 31 eventos ativos (28 coletados de 6 fontes com eventos; 13 sem dados; 0 agrupamentos desmembrados). Fim de semana: 8/15 itens (Tijuca/ZS/Centro: 8). Fim de semana (2026-12-26 a 2026-12-27) ficou com 8 itens (abaixo da meta de 15; 8 em Tijuca/Zona Sul/Centro) devido ao alcance das fontes abertas nesta rodada. Fontes que não abriram nesta rodada: Casa de Rui Barbosa, Casa França-Brasil, Oi Futuro, Parque Lage (EAV), MAM Rio, Casa de Cultura Laura Alvim, ArtRio, Sympla Rio, Feirinha Literária da Santa Rita, Livraria Argumento, Blooks Livraria, Teatro Rival Petrobras.",
-        "ponte_em": "2026-12-26T15:27:48-03:00"
+        "fontes_bloqueadas": []
       },
       "fomos": [
         {
