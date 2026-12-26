@@ -7,7 +7,8 @@ Politica de retencao padrao:
 - Boletins diarios + audios MP3 + Jornais (PDFs privados): ultimos 3 dias de calendario
 - Semana vigente (com Revistas essenciais e seus PDFs privados): edicao mais recente
 - Cultura mensal vigente (Musica, Cinema, Livros): edicao mais recente de cada eixo
-- Capas referenciadas por esses JSONs
+- Capas referenciadas por esses JSONs (inclusive Melhores do Ano)
+- O APK busca no site publicado, e guarda, as capas que ficarem fora daqui
 - App Leitor estatico (`index.html`, `vendor/pdf.min.js`, `vendor/pdf.worker.min.js`)
 
 O site Web ignora este arquivo; o APK usa os hashes SHA-1 para baixar apenas o que mudou.
@@ -141,6 +142,12 @@ def gerar_manifesto(dias_retencao=DIAS_RETENCAO):
         _add_file(files_map, rel, "shell")
 
     _extract_capas(boot, capas_set)
+
+    # Melhores do Ano: o JSON ja entra no shell, entao as capas dele (banner e cartoes) tambem.
+    melhores_path = os.path.join(ROOT, "data", "melhores_2026.json")
+    if os.path.isfile(melhores_path):
+        with open(melhores_path, "r", encoding="utf-8") as f:
+            _extract_capas(json.load(f), capas_set)
 
     # 2. Boletins diarios recentes (ultimos N dias de calendario) + audios + jornais PDF
     dias_index = boot.get("dias_index") or []

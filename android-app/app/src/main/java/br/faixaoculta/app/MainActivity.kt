@@ -25,9 +25,13 @@ import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import java.io.ByteArrayInputStream
 import java.io.File
 import java.io.FileInputStream
+import java.net.HttpURLConnection
+import java.net.URL
 import java.net.URLDecoder
+import java.net.URLEncoder
 import java.util.Locale
 
 class MainActivity : AppCompatActivity() {
@@ -37,6 +41,11 @@ class MainActivity : AppCompatActivity() {
         private const val FAIXA_ENTRY = "https://$LOCAL_HOST/faixa/index.html"
         private const val LEITOR_ENTRY = "https://$LOCAL_HOST/leitor/index.html"
         private const val LEITOR_REMOTE_PREFIX = "https://fabiomg-pixel.github.io/leitor/"
+        // Copia publicada do site: usada quando um arquivo nao esta no pacote offline
+        // (capas de edicoes antigas, Melhores do Ano, arquivo, guias de meses anteriores).
+        private const val FAIXA_REMOTE_BASE = "https://fabiomg-pixel.github.io/Faixa_Oculta_Antigravity/"
+        private const val LEITOR_REMOTE_BASE = "https://fabiomg-pixel.github.io/leitor/"
+        private val CAPA_RE = Regex("^capas/[0-9a-f]{32}\\.jpg$")
     }
 
     private lateinit var store: OfflineStore
@@ -121,11 +130,17 @@ class MainActivity : AppCompatActivity() {
                     val path = uri.path ?: return null
                     if (path.startsWith("/faixa/")) {
                         val rel = path.removePrefix("/faixa/").ifEmpty { "index.html" }
-                        return serveLocalFile(store.localFaixaFile(rel))
+                        val local = store.localFaixaFile(rel)
+                        if (local.isFile) return serveLocalFile(local)
+                        // Fora do pacote offline: busca no site publicado (se houver rede).
+                        // Capas sao imutaveis (nome = MD5), entao ficam guardadas para uso offline.
+                        return serveRemoteFile(FAIXA_REMOTE_BASE, rel, if (CAPA_RE.matches(rel)) local else null)
                     }
                     if (path.startsWith("/leitor/")) {
                         val rel = path.removePrefix("/leitor/").ifEmpty { "index.html" }
-                        return serveLocalFile(store.localLeitorFile(rel))
+                        val local = store.localLeitorFile(rel)
+                        if (local.isFile) return serveLocalFile(local)
+                        return serveRemoteFile(LEITOR_REMOTE_BASE, rel, null)
                     }
                 }
 
@@ -237,6 +252,45 @@ class MainActivity : AppCompatActivity() {
             ),
             FileInputStream(file)
         )
+    }
+
+    /**
+     * Busca no site publicado um arquivo que nao veio no pacote offline.
+     * Sem rede ou com erro, devolve 404 (a pagina mostra o marcador da capa, como no site).
+     * Se [cacheTo] for dado, grava uma copia local para as proximas aberturas.
+     */
+    private fun serveRemoteFile(base: String, rel: String, cacheTo: File?): WebResourceResponse {
+        val headers = mapOf("Access-Control-Allow-Origin" to "*", "Cache-Control" to "no-cache")
+        val notFound = WebResourceResponse("text/plain", "UTF-8", 404, "Not Found", headers, ByteArrayInputStream(ByteArray(0)))
+        if (rel.split('/').any { it == ".." || it.isEmpty() }) return notFound
+        val url = base + rel.split('/').joinToString("/") { URLEncoder.encode(it, "UTF-8").replace("+", "%20") }
+        var conn: HttpURLConnection? = null
+        return try {
+            conn = (URL(url).openConnection() as HttpURLConnection).apply {
+                connectTimeout = 10000
+                readTimeout = 20000
+                instanceFollowRedirects = true
+                setRequestProperty("User-Agent", "FaixaOcultaAndroid/1.0")
+            }
+            if (conn.responseCode !in 200..299) return notFound
+            val bytes = conn.inputStream.use { it.readBytes() }
+            if (cacheTo != null && bytes.isNotEmpty()) {
+                try {
+                    cacheTo.parentFile?.mkdirs()
+                    val tmp = File(cacheTo.parentFile, "${cacheTo.name}.tmp")
+                    tmp.writeBytes(bytes)
+                    if (!tmp.renameTo(cacheTo)) { tmp.copyTo(cacheTo, overwrite = true); tmp.delete() }
+                } catch (_: Exception) { }
+            }
+            val mime = guessMime(rel.substringAfterLast('/'))
+            val encoding = if (mime.startsWith("text/") || mime == "application/json" ||
+                mime == "application/javascript" || mime == "image/svg+xml") "UTF-8" else null
+            WebResourceResponse(mime, encoding, 200, "OK", headers, ByteArrayInputStream(bytes))
+        } catch (_: Exception) {
+            notFound
+        } finally {
+            conn?.disconnect()
+        }
     }
 
     private fun guessMime(name: String): String {
