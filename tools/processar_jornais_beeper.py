@@ -315,6 +315,368 @@ PADROES_CABECALHO_LIXO = [
 ]
 
 
+_BOILERPLATE_LEITOR = (
+    "siga esta seção",
+    "follow this section",
+    "a edição contemporânea do ",
+    "acesso à íntegra da reportagem",
+    "o despacho original publicado",
+    "para conferir a apuração em língua",
+)
+
+
+def _sanitizar_paragrafos_leitor(paras):
+    """Remove ruído de UI, boilerplate proibido e URLs cruas inline dos parágrafos do Leitor."""
+    if not paras:
+        return []
+    if isinstance(paras, str):
+        lista = [paras]
+    elif isinstance(paras, (list, tuple)):
+        lista = list(paras)
+    else:
+        return []
+    limpos = []
+    for item in lista:
+        if item is None:
+            continue
+        p = str(item).strip()
+        if not p:
+            continue
+        p_low = p.lower()
+        if any(marker in p_low for marker in _BOILERPLATE_LEITOR):
+            continue
+        # Remove URLs cruas inline (inclusive entre parênteses/colchetes) e limpa vazios/espaços sobrando
+        p = re.sub(r"\(\s*https?://[^)\s]+\s*\)", "", p)
+        p = re.sub(r"\[\s*https?://[^\]\s]+\s*\]", "", p)
+        p = re.sub(r"https?://\S+", "", p)
+        p = re.sub(r"\(\s*\)", "", p)
+        p = re.sub(r"\[\s*\]", "", p)
+        p = re.sub(r"\s+([,.;:!?])", r"\1", p)
+        p = re.sub(r"\s{2,}", " ", p).strip()
+        if not p or not re.search(r"[A-Za-zÀ-ÿ0-9]", p):
+            continue
+        limpos.append(p)
+    return limpos
+
+
+def _sanitizar_publicacao(pub):
+    """Aplica sanitização de parágrafos em todos os campos textuais de um jornal ou revista."""
+    if not isinstance(pub, dict):
+        return pub
+    if "resumo_edicao" in pub and pub["resumo_edicao"]:
+        pub["resumo_edicao"] = _sanitizar_paragrafos_leitor(pub["resumo_edicao"])
+    if "panorama_critico" in pub and pub["panorama_critico"]:
+        pub["panorama_critico"] = _sanitizar_paragrafos_leitor(pub["panorama_critico"])
+    if isinstance(pub.get("editorial"), dict) and pub["editorial"].get("texto"):
+        pub["editorial"]["texto"] = _sanitizar_paragrafos_leitor(pub["editorial"]["texto"])
+    for rep in pub.get("reportagens", []) or []:
+        if not isinstance(rep, dict):
+            continue
+        if "texto_integral" in rep and rep["texto_integral"]:
+            rep["texto_integral"] = _sanitizar_paragrafos_leitor(rep["texto_integral"])
+        if "texto" in rep and rep["texto"]:
+            rep["texto"] = _sanitizar_paragrafos_leitor(rep["texto"])
+        if "pontos" in rep and rep["pontos"]:
+            rep["pontos"] = _sanitizar_paragrafos_leitor(rep["pontos"])
+    for col in pub.get("colunistas", []) or []:
+        if not isinstance(col, dict):
+            continue
+        if "texto_integral" in col and col["texto_integral"]:
+            col["texto_integral"] = _sanitizar_paragrafos_leitor(col["texto_integral"])
+        if "texto" in col and col["texto"]:
+            col["texto"] = _sanitizar_paragrafos_leitor(col["texto"])
+    return pub
+
+
+def sintetizar_destaques_jornais(manchetes_auto):
+    """Agrupa deterministicamente manchetes/reportagens reais de jornais distintos em até 4 dossiês canônicos."""
+    if not manchetes_auto:
+        return []
+
+    buckets_cfg = [
+        (
+            "Economia & Mercados",
+            (
+                "econom", "juro", "infla", "fiscal", "dívida", "divida", "mercado", "banco",
+                "dólar", "dolar", "pib", "tarifa", "orçamento", "orcamento", "fazenda",
+                "tax", "budget", "market", "bank", "rate", "trade", "gdp", "fed", "ecb",
+                "dollar", "investment", "inflation", "debt", "revenue", "price", "growth",
+            ),
+        ),
+        (
+            "Política & Instituições",
+            (
+                "govern", "congresso", "senad", "câmara", "camara", "stf", "eleiç", "eleic",
+                "president", "ministr", "partid", "reform", "tribunal", "justiç", "justic",
+                "parliament", "senate", "vote", "election", "court", "white house", "trump",
+                "lula", "congress", "minister", "coalition", "law", "bill", "supreme",
+            ),
+        ),
+        (
+            "Mundo & Geopolítica",
+            (
+                "guerra", "conflito", "ucrânia", "ucrania", "rússia", "russia", "china",
+                "gaza", "israel", "irã", "ira", "otan", "onu", "diplomac", "europa", "eua",
+                "war", "conflict", "ukraine", "middle east", "nato", "diplomacy", "europe",
+                "iran", "peace", "ceasefire", "tariff", "border", "global", "foreign",
+            ),
+        ),
+        (
+            "Sociedade, Ciência & Cultura",
+            (
+                "clima", "saúde", "saude", "ciência", "ciencia", "educa", "cultura", "arte",
+                "livro", "filme", "energia", "tecnolog", "inteligência artificial", " ia ",
+                "climate", "health", "science", "culture", "education", "energy", "tech",
+                "ai ", "book", "film", "city", "public", "social",
+            ),
+        ),
+    ]
+
+    candidatos = []
+    vistos = set()
+    for m in manchetes_auto:
+        if not isinstance(m, dict):
+            continue
+        j_nome = (m.get("jornal") or m.get("revista") or "").strip()
+        if not j_nome:
+            continue
+        escopo = m.get("escopo", "nacional")
+        pais = m.get("pais") or PAISES_POR_JORNAL.get(j_nome, "Brasil" if escopo == "nacional" else "Internacional")
+        site = m.get("site") or SITES_OFICIAIS.get(j_nome, "")
+        reps = m.get("reportagens") or []
+        tit = (m.get("manchete") or (reps[0].get("titulo") if reps else "") or "").strip()
+        resumo_p = _sanitizar_paragrafos_leitor(
+            (reps[0].get("texto_integral") if reps else None)
+            or m.get("resumo_edicao")
+            or ([m.get("nota")] if m.get("nota") else [])
+        )
+        url = (reps[0].get("url") if reps and reps[0].get("url") else "") or site
+        if tit and (j_nome, tit.lower()[:60]) not in vistos:
+            vistos.add((j_nome, tit.lower()[:60]))
+            candidatos.append({
+                "jornal": j_nome,
+                "pais": pais,
+                "escopo": escopo,
+                "titulo": tit,
+                "resumo": resumo_p[0] if resumo_p else (m.get("nota") or tit),
+                "texto_integral": resumo_p[:3] if resumo_p else [tit],
+                "url": url,
+            })
+
+    if not candidatos:
+        return []
+
+    grupos = {nome: [] for nome, _ in buckets_cfg}
+    sobras = []
+    for c in candidatos:
+        alvo = f"{c['titulo']} {c['resumo']}".lower()
+        melhor_nome = None
+        melhor_score = 0
+        for b_nome, kws in buckets_cfg:
+            sc = sum(1 for kw in kws if kw in alvo)
+            if sc > melhor_score:
+                melhor_score = sc
+                melhor_nome = b_nome
+        if melhor_nome and melhor_score > 0:
+            grupos[melhor_nome].append(c)
+        else:
+            sobras.append(c)
+
+    for c in sobras:
+        # Aloca no bucket com menos itens para garantir cobertura equilibrada
+        menor = min(grupos.keys(), key=lambda k: len(grupos[k]))
+        grupos[menor].append(c)
+
+    # Se algum bucket ficou vazio mas há buckets com mais de 2 itens, redistribui 1 item
+    for b_nome, _ in buckets_cfg:
+        if not grupos[b_nome]:
+            doador = max(grupos.keys(), key=lambda k: len(grupos[k]))
+            if len(grupos[doador]) > 1:
+                grupos[b_nome].append(grupos[doador].pop())
+
+    dossies = []
+    for b_nome, _ in buckets_cfg:
+        itens_b = grupos[b_nome]
+        if not itens_b:
+            continue
+        # Prioriza jornais distintos no mesmo dossiê
+        selecionados = []
+        j_vistos = set()
+        for it in itens_b:
+            if it["jornal"] not in j_vistos:
+                selecionados.append(it)
+                j_vistos.add(it["jornal"])
+            if len(selecionados) >= 5:
+                break
+        nomes_jornais = [it["jornal"] for it in selecionados]
+        tit_principal = selecionados[0]["titulo"]
+        tit_dossie = tit_principal if len(selecionados) == 1 else f"{b_nome}: {tit_principal[:110]}"
+        trechos = [f"Na cobertura de {it['jornal']}, o destaque é \"{it['titulo']}\"." for it in selecionados[:4]]
+        texto_sintese = " ".join(trechos)
+        if len(selecionados) > 1:
+            como_noticiaram = (
+                "Convergência temática entre "
+                + ", ".join(nomes_jornais)
+                + ": "
+                + " | ".join(f"{it['jornal']} destaca \"{it['titulo'][:85]}\"" for it in selecionados[:4])
+                + "."
+            )
+        else:
+            como_noticiaram = f"{nomes_jornais[0]} abriu a pauta com enfoque em \"{tit_principal[:110]}\"."
+        analise = (
+            f"Fato: {len(selecionados)} veículo(s) ({', '.join(nomes_jornais)}) pautaram este eixo na edição impressa. "
+            "Bastidor: o recorte comparado evidencia prioridades distintas entre imprensa nacional e internacional; "
+            "detalhes documentais adicionais devem ser acompanhados nas matérias integrais de cada jornal."
+        )
+        paras_completo = _sanitizar_paragrafos_leitor(
+            [texto_sintese, como_noticiaram, analise]
+            + [f"{it['jornal']}: {it['resumo']}" for it in selecionados[:4]]
+        )
+        fontes = []
+        for it in selecionados:
+            fontes.append({
+                "fonte": it["jornal"],
+                "veiculo": it["jornal"],
+                "perfil": f"{it['pais']} · {'imprensa nacional' if it['escopo'] == 'nacional' else 'imprensa internacional'}",
+                "enfoque": f"Capa/destaque sobre {it['titulo'][:100]}",
+                "url": it["url"],
+                "titulo": it["titulo"],
+                "texto_integral": it["texto_integral"],
+            })
+        dossies.append({
+            "editoria": b_nome,
+            "titulo": tit_dossie,
+            "texto": texto_sintese,
+            "como_noticiaram": como_noticiaram,
+            "analise": analise,
+            "jornais": nomes_jornais,
+            "texto_completo": paras_completo,
+            "fontes": fontes,
+        })
+        if len(dossies) >= 4:
+            break
+    return dossies
+
+
+def _normalizar_destaques_jornais(destaques, manchetes_auto=None):
+    """Converte destaques legados ({tema, resumo, veiculos, convergencia, divergencia}) para o schema canônico."""
+    manchetes_auto = manchetes_auto or []
+    if not isinstance(destaques, list) or not destaques:
+        return sintetizar_destaques_jornais(manchetes_auto)
+
+    mapa_jornais = {}
+    for m in manchetes_auto:
+        if isinstance(m, dict):
+            jn = (m.get("jornal") or m.get("revista") or "").strip()
+            if jn:
+                mapa_jornais[jn] = m
+
+    normalizados = []
+    for d in destaques:
+        if not isinstance(d, dict):
+            continue
+        editoria = str(d.get("editoria") or d.get("tema") or "Impresso").strip()
+        titulo = str(d.get("titulo") or d.get("tema") or "Destaque da banca impressa").strip()
+
+        jornais_raw = d.get("jornais") or d.get("veiculos") or []
+        if isinstance(jornais_raw, str):
+            jornais = [j.strip() for j in re.split(r"[,;/]+", jornais_raw) if j.strip()]
+        else:
+            jornais = [str(j).strip() for j in jornais_raw if str(j).strip()]
+
+        resumo_raw = d.get("resumo")
+        if isinstance(d.get("texto"), str) and d.get("texto").strip():
+            texto = d["texto"].strip()
+        elif isinstance(resumo_raw, str) and resumo_raw.strip():
+            texto = resumo_raw.strip()
+        elif isinstance(resumo_raw, list) and resumo_raw:
+            texto = " ".join(_sanitizar_paragrafos_leitor(resumo_raw[:2])).strip()
+        else:
+            texto = f"Síntese cruzada dos jornais {', '.join(jornais) or 'da banca'} sobre {titulo}."
+        texto_limpo = _sanitizar_paragrafos_leitor([texto])
+        texto = texto_limpo[0] if texto_limpo else titulo
+
+        conv = str(d.get("convergencia") or "").strip()
+        div = str(d.get("divergencia") or "").strip()
+        if isinstance(d.get("como_noticiaram"), str) and d.get("como_noticiaram").strip():
+            como_noticiaram = d["como_noticiaram"].strip()
+        else:
+            partes_cn = []
+            if conv:
+                partes_cn.append(f"Convergência: {conv}")
+            if div:
+                partes_cn.append(f"Divergência: {div}")
+            como_noticiaram = " ".join(partes_cn).strip() or (
+                f"Cobertura comparada entre {', '.join(jornais)} na edição impressa."
+                if jornais
+                else "Cobertura comparada entre os diários processados."
+            )
+        cn_limpo = _sanitizar_paragrafos_leitor([como_noticiaram])
+        como_noticiaram = cn_limpo[0] if cn_limpo else como_noticiaram
+
+        if isinstance(d.get("analise"), str) and d.get("analise").strip():
+            analise = d["analise"].strip()
+        elif div:
+            analise = f"Fato: tema central da banca do dia. Opinião/Divergência editorial: {div}"
+        elif conv:
+            analise = f"Fato: convergência editorial registrada entre os diários — {conv}"
+        else:
+            analise = f"Fato: dossiê consolidado a partir de {', '.join(jornais) or 'fontes impressas da edição'}."
+        an_limpo = _sanitizar_paragrafos_leitor([analise])
+        analise = an_limpo[0] if an_limpo else analise
+
+        if isinstance(d.get("texto_completo"), list) and d.get("texto_completo"):
+            texto_completo = _sanitizar_paragrafos_leitor(d["texto_completo"])
+        elif isinstance(resumo_raw, list) and resumo_raw:
+            texto_completo = _sanitizar_paragrafos_leitor(list(resumo_raw) + [como_noticiaram, analise])
+        else:
+            texto_completo = _sanitizar_paragrafos_leitor([texto, como_noticiaram, analise])
+        if not texto_completo:
+            texto_completo = [texto]
+
+        fontes_raw = d.get("fontes")
+        if isinstance(fontes_raw, list) and fontes_raw:
+            fontes = fontes_raw
+        else:
+            fontes = []
+            for jn in jornais:
+                m = mapa_jornais.get(jn, {})
+                reps_m = m.get("reportagens") or []
+                escopo_m = m.get("escopo", "nacional")
+                pais_m = m.get("pais") or PAISES_POR_JORNAL.get(jn, "Brasil" if escopo_m == "nacional" else "Internacional")
+                url_m = (reps_m[0].get("url") if reps_m and reps_m[0].get("url") else "") or m.get("site") or SITES_OFICIAIS.get(jn, "")
+                tit_m = m.get("manchete") or (reps_m[0].get("titulo") if reps_m else titulo)
+                ti_m = _sanitizar_paragrafos_leitor(
+                    (reps_m[0].get("texto_integral") if reps_m else None)
+                    or m.get("resumo_edicao")
+                    or [texto]
+                )
+                fontes.append({
+                    "fonte": jn,
+                    "veiculo": jn,
+                    "perfil": f"{pais_m} · {'imprensa nacional' if escopo_m == 'nacional' else 'imprensa internacional'}",
+                    "enfoque": f"Abordagem de {jn} sobre {editoria}",
+                    "url": url_m,
+                    "titulo": tit_m,
+                    "texto_integral": ti_m or [texto],
+                })
+
+        normalizados.append({
+            "editoria": editoria,
+            "titulo": titulo,
+            "texto": texto,
+            "como_noticiaram": como_noticiaram,
+            "analise": analise,
+            "jornais": jornais,
+            "texto_completo": texto_completo,
+            "fontes": fontes,
+        })
+
+    if not normalizados:
+        return sintetizar_destaques_jornais(manchetes_auto)
+    return normalizados
+
+
 def log(msg):
     print(f"[{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] [BeeperPress] {msg}", flush=True)
 
@@ -406,6 +768,9 @@ def obter_edicao_lemonde_rss():
                 "Despacho resumido do feed RSS do Le Monde; a cobertura completa está disponível no botão 'Ler publicação original' abaixo."
             )
 
+        texto_integral = _sanitizar_paragrafos_leitor(texto_integral)
+        if not texto_integral and desc_pt:
+            texto_integral = _sanitizar_paragrafos_leitor([desc_pt])
         texto = list(texto_integral)
         lide = (desc_pt or (texto_integral[0] if texto_integral else ""))[:240]
 
@@ -1004,6 +1369,18 @@ def publicar_banca_jornais(digest_resultado):
             }
 
     if bloco_jornais:
+        for m_pub in bloco_jornais.get("manchetes", []) or []:
+            _sanitizar_publicacao(m_pub)
+        for item_l in bloco_jornais.get("leitura", []) or []:
+            if isinstance(item_l, dict):
+                if item_l.get("texto_integral"):
+                    item_l["texto_integral"] = _sanitizar_paragrafos_leitor(item_l["texto_integral"])
+                if item_l.get("pontos"):
+                    item_l["pontos"] = _sanitizar_paragrafos_leitor(item_l["pontos"])
+        bloco_jornais["destaques"] = _normalizar_destaques_jornais(
+            bloco_jornais.get("destaques"),
+            bloco_jornais.get("manchetes", []),
+        )
         try:
             import recortar_paginas_pdf
             criados_rec, vinc_rec = recortar_paginas_pdf.gerar_recortes_para_manchetes(
@@ -1112,19 +1489,21 @@ def publicar_revistas_semana(digest_resultado):
         for rep in obj.get("reportagens", []):
             ti = rep.get("texto_integral") or rep.get("texto") or []
             if ti:
-                rep["texto_integral"] = ti
+                rep["texto_integral"] = _sanitizar_paragrafos_leitor(ti)
                 rep.pop("texto", None)
-                if not rep.get("pontos"):
+                if not rep.get("pontos") and rep["texto_integral"]:
+                    ti_limpo = rep["texto_integral"]
                     try:
                         from tools.extrator_pdf_layout_v2 import extrair_pontos_chave
-                        rep["pontos"] = extrair_pontos_chave(ti)
+                        rep["pontos"] = extrair_pontos_chave(ti_limpo)
                     except Exception:
-                        alvo_pt = str(ti[1] if len(ti) > 1 else ti[0]).strip()
+                        alvo_pt = str(ti_limpo[1] if len(ti_limpo) > 1 else ti_limpo[0]).strip()
                         s1 = re.split(r"(?<=[.!?])\s+", alvo_pt)[0]
-                        if len(ti) == 1 and len(s1) > 80:
+                        if len(ti_limpo) == 1 and len(s1) > 80:
                             rep["pontos"] = [f"Análise em detalhes: {rep.get('titulo', 'Artigo da edição')[:140]}."]
                         else:
                             rep["pontos"] = [s1 if len(s1) <= 220 else s1[:217].rsplit(" ", 1)[0] + "..."]
+        _sanitizar_publicacao(obj)
         extraidas.append(obj)
 
     if not extraidas:
@@ -1165,6 +1544,7 @@ def publicar_revistas_semana(digest_resultado):
         rn = p.get("revista") or p.get("jornal")
         if rn and not p.get("periodicidade") and PERIODICIDADE_REVISTAS.get(rn):
             p["periodicidade"] = PERIODICIDADE_REVISTAS[rn]
+        _sanitizar_publicacao(p)
     pubs_ordenadas.sort(key=lambda p: (prioridade.get(p.get("revista") or p.get("jornal"), 999), p.get("revista") or ""))
 
     sem_obj["revistas"] = {

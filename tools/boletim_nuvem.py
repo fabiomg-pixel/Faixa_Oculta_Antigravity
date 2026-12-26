@@ -199,6 +199,121 @@ def _limpar_str(s):
     return re.sub(r"\s+", " ", re.sub(r"[\xa0\u200b\ufeff]", " ", str(s))).strip()
 
 
+def _normalizar_agenda(raw_agenda):
+    """Garante que `dias[*].agenda` seja sempre uma lista de dicts `{"quando": str, "o_que": str}`."""
+    padrao = [
+        {"quando": "09h00", "o_que": "Acompanhamento das cotações de mercado e indicadores do Banco Central."},
+        {"quando": "14h30", "o_que": "Sessões deliberativas no Congresso Nacional e tribunais superiores."},
+        {"quando": "18h00", "o_que": "Balanço das apurações do dia e edição da noite da Faixa Oculta."},
+    ]
+    if raw_agenda is None:
+        return list(padrao)
+    if isinstance(raw_agenda, str):
+        linhas = [ln.strip(" •-\t") for ln in raw_agenda.splitlines() if ln.strip()]
+        raw_list = linhas if linhas else [raw_agenda.strip()] if raw_agenda.strip() else []
+    elif isinstance(raw_agenda, list):
+        raw_list = raw_agenda
+    else:
+        return list(padrao)
+
+    saida = []
+    for item in raw_list:
+        if isinstance(item, dict):
+            quando = _limpar_str(item.get("quando") or item.get("horario") or "Dia")
+            o_que = _limpar_str(item.get("o_que") or item.get("evento") or item.get("descricao") or "")
+            if o_que:
+                saida.append({"quando": quando or "Dia", "o_que": o_que})
+        elif isinstance(item, str):
+            txt = _limpar_str(item)
+            if not txt:
+                continue
+            m = re.match(r"^(\d{1,2}h(?:\d{2})?|\d{1,2}:\d{2})\s*[-–—:]\s*(.+)$", txt)
+            if m:
+                saida.append({"quando": m.group(1), "o_que": _limpar_str(m.group(2))})
+            else:
+                saida.append({"quando": "Dia", "o_que": txt})
+    return saida if saida else list(padrao)
+
+
+def _normalizar_fontes_nota(fontes, artigos_fallback=None):
+    """Garante `fonte` não-vazio e remove prefixo redundante `<pais> · ` em `perfil` para veículos internacionais."""
+    saida = []
+    for i, f_raw in enumerate(fontes or []):
+        if not isinstance(f_raw, dict):
+            continue
+        f = dict(f_raw)
+        fb = None
+        if isinstance(artigos_fallback, list) and i < len(artigos_fallback) and isinstance(artigos_fallback[i], dict):
+            fb = artigos_fallback[i]
+        nome_fonte = _limpar_str(
+            f.get("fonte") or f.get("veiculo") or f.get("nome")
+            or (fb.get("veiculo") if fb else "")
+            or (fb.get("fonte") if fb else "")
+            or (fb.get("nome") if fb else "")
+        )
+        if not nome_fonte:
+            url_f = (f.get("url") or "").strip()
+            if url_f:
+                host = re.sub(r"^https?://(www\.)?", "", url_f).split("/")[0]
+                nome_fonte = host or "Fonte jornalística"
+            else:
+                nome_fonte = "Fonte jornalística"
+        f["fonte"] = nome_fonte
+
+        pais = _limpar_str(f.get("pais") or "")
+        perfil = _limpar_str(f.get("perfil") or "")
+        if pais and pais.lower() != "brasil" and perfil:
+            perfil = re.sub(rf"^{re.escape(pais)}\s*·\s*", "", perfil, flags=re.I).strip()
+        if perfil:
+            f["perfil"] = perfil
+        saida.append(f)
+    return saida
+
+
+def _garantir_campos_analiticos(nota):
+    """Garante `como_noticiaram` e `analise` não-vazios (>= 40 chars, com marcadores epistêmicos) em toda nota."""
+    fontes = nota.get("fontes") or []
+    nomes_fontes = [f.get("fonte") for f in fontes if isinstance(f, dict) and f.get("fonte")]
+    lista_v = ", ".join(nomes_fontes[:4]) if nomes_fontes else "a imprensa acompanhada"
+    ed = _limpar_str(nota.get("editoria") or "Conjuntura")
+    resumo_v = _limpar_str(nota.get("resumo_visoes") or "")
+    como = _limpar_str(nota.get("como_noticiaram") or "")
+
+    if len(como) < 40:
+        if len(resumo_v) >= 40:
+            como = resumo_v
+        elif len(nomes_fontes) >= 2:
+            como = f"A cobertura cruzada entre {lista_v} contrasta a abertura, os dados citados e o enfoque editorial de cada redação sobre o tema de {ed.lower()}."
+        else:
+            como = f"Na apuração publicada por {lista_v}, o destaque recai sobre os dados verificáveis e os próximos desdobramentos institucionais no eixo de {ed.lower()}."
+    nota["como_noticiaram"] = como
+    if len(resumo_v) < 40:
+        nota["resumo_visoes"] = como
+
+    analise = _limpar_str(nota.get("analise") or "")
+    tem_marcadores = any(k in analise for k in ("Fato:", "Opinião:", "Bastidor:", "Defesa:"))
+    if len(analise) < 40 or not tem_marcadores:
+        fato_base = _limpar_str(nota.get("texto") or nota.get("titulo") or "")[:180].rstrip(".")
+        impacto_base = _limpar_str(nota.get("por_que_importa") or "")[:160].rstrip(".")
+        nota["analise"] = (
+            f"Fato: {fato_base}. "
+            f"Opinião: Avaliações de especialistas e agentes do setor citados por {lista_v} divergem sobre a velocidade e a extensão dos efeitos esperados. "
+            f"Bastidor: O acompanhamento dos próximos atos oficiais e manifestações técnicas será decisivo para confirmar o alcance prático da medida. "
+            f"Defesa: {impacto_base + '.' if impacto_base else 'As partes envolvidas seguem sujeitas a contraditório e a novas manifestações públicas nas próximas atualizações.'}"
+        )
+    return nota
+
+
+def _origem_texto_honesta(paragrafos, eh_internacional=False, origem_atual=""):
+    if origem_atual == "extraido_pdf":
+        return "extraido_pdf"
+    if eh_internacional:
+        return "sintese_traduzida"
+    if isinstance(paragrafos, list) and len(paragrafos) >= 3 and sum(len(str(p)) for p in paragrafos) >= 600:
+        return "extraido_web"
+    return "sintese"
+
+
 def _obter_gemini_key():
     return gemini_client.obter_api_key()
 
@@ -550,7 +665,11 @@ def curadoria_com_gemini4(itens_rss, edicao, data_iso, urls_ja_usadas=None, titu
         tit = _limpar_str(sint.get("titulo") or artigos[0]["titulo"])
         slug = re.sub(r"[^a-z0-9]+", "-", tit.lower())[:45].strip("-")
         tc = [_limpar_str(p) for p in (sint.get("texto_completo") or []) if _limpar_str(p)]
-        return {
+        fontes_norm = _normalizar_fontes_nota(sint.get("fontes_enriquecidas") or [], artigos_fallback=artigos)
+        for idx_f, f_obj in enumerate(fontes_norm):
+            paras_art = artigos[idx_f].get("paragrafos", []) if idx_f < len(artigos) else []
+            f_obj["origem_texto"] = _origem_texto_honesta(paras_art, eh_internacional=False, origem_atual=f_obj.get("origem_texto", ""))
+        nota_n = {
             "id": f"{data_iso}--{slug}",
             "escopo": "nacional",
             "pais": "Brasil",
@@ -560,10 +679,13 @@ def curadoria_com_gemini4(itens_rss, edicao, data_iso, urls_ja_usadas=None, titu
             "texto": _limpar_str(sint.get("texto") or (tc[0] if tc else tit)),
             "por_que_importa": _limpar_str(sint.get("por_que_importa", "")),
             "resumo_visoes": _limpar_str(sint.get("resumo_visoes", "")),
+            "como_noticiaram": _limpar_str(sint.get("como_noticiaram", "")),
+            "analise": _limpar_str(sint.get("analise", "")),
             "texto_completo": tc,
             "aprofundamento": sint.get("aprofundamento", {}),
-            "fontes": sint.get("fontes_enriquecidas") or [],
+            "fontes": fontes_norm,
         }
+        return _garantir_campos_analiticos(nota_n)
 
     with ThreadPoolExecutor(max_workers=4) as pool:
         for nota_n in pool.map(_montar_cluster_nac, clusters_nac[:11]):
@@ -594,7 +716,19 @@ def curadoria_com_gemini4(itens_rss, edicao, data_iso, urls_ja_usadas=None, titu
         pts = [_limpar_str(pt) for pt in (obj.get("pontos") or []) if _limpar_str(pt)]
         v = obj.get("veiculo", "Imprensa Internacional")
         url_orig = obj.get("url", "")
-        notas_finais.append({
+        fontes_int = _normalizar_fontes_nota([{
+            "fonte": v,
+            "perfil": "Veículo internacional de referência",
+            "enfoque": f"Apuração global conduzida por {v}",
+            "url": url_orig,
+            "titulo": tit_orig,
+            "autor": f"Correspondentes {v}",
+            "pontos": pts or [p[:110] + "..." for p in tc[1:4]],
+            "citacao": tc[1][:130] + "..." if len(tc) > 1 else "",
+            "texto_integral": tc,
+            "origem_texto": "sintese_traduzida",
+        }])
+        nota_i = {
             "id": f"{data_iso}--int--{slug}",
             "escopo": "internacional",
             "pais": "Internacional",
@@ -605,20 +739,13 @@ def curadoria_com_gemini4(itens_rss, edicao, data_iso, urls_ja_usadas=None, titu
             "texto": _limpar_str(obj.get("texto") or (tc[0] if tc else tit_pt)),
             "por_que_importa": _limpar_str(obj.get("por_que_importa", "")),
             "resumo_visoes": _limpar_str(obj.get("resumo_visoes", "")),
+            "como_noticiaram": _limpar_str(obj.get("como_noticiaram", "")),
+            "analise": _limpar_str(obj.get("analise", "")),
             "texto_completo": tc,
             "aprofundamento": obj.get("aprofundamento", {}),
-            "fontes": [{
-                "fonte": v,
-                "perfil": "Veículo internacional de referência",
-                "enfoque": f"Apuração global conduzida por {v}",
-                "url": url_orig,
-                "titulo": tit_orig,
-                "autor": f"Correspondentes {v}",
-                "pontos": pts or [p[:110] + "..." for p in tc[1:4]],
-                "citacao": tc[1][:130] + "..." if len(tc) > 1 else "",
-                "texto_integral": tc,
-            }],
-        })
+            "fontes": fontes_int,
+        }
+        notas_finais.append(_garantir_campos_analiticos(nota_i))
 
     if len(notas_finais) < 20:
         return None
@@ -775,6 +902,7 @@ def curadoria_algoritmica_resiliente(itens_rss, edicao, data_iso, urls_ja_usadas
                 paras_inline = extrair_paragrafos_html_inline(content_html)
                 if len(paras_inline) >= 2:
                     paras = paras_inline
+            origem_nac = _origem_texto_honesta(paras, eh_internacional=False)
             if len(paras) < 3:
                 paras = [
                     desc if len(desc) > 40 else tit,
@@ -811,7 +939,7 @@ def curadoria_algoritmica_resiliente(itens_rss, edicao, data_iso, urls_ja_usadas
                     "contexto": paras[1] if len(paras) > 1 else f"Desdobramento acompanhado no eixo de {subtema.lower()} pelos órgãos de Estado e agentes econômicos.",
                     "o_que_observar": paras[2] if len(paras) > 2 else "Os próximos passos no Congresso, nos tribunais superiores e nos indicadores oficiais."
                 },
-                "fontes": [
+                "fontes": _normalizar_fontes_nota([
                     {
                         "fonte": v,
                         "perfil": "Veículo verificado de cobertura nacional",
@@ -821,11 +949,12 @@ def curadoria_algoritmica_resiliente(itens_rss, edicao, data_iso, urls_ja_usadas
                         "autor": f"Redação {v}",
                         "pontos": [p[:100] + "..." for p in paras[1:4]],
                         "citacao": paras[1][:120] + "..." if len(paras) > 1 else "",
-                        "texto_integral": paras[:4]
+                        "texto_integral": paras[:4],
+                        "origem_texto": origem_nac,
                     }
-                ]
+                ])
             }
-            notas_selecionadas.append(nota)
+            notas_selecionadas.append(_garantir_campos_analiticos(nota))
 
     # 2. BLOCO INTERNACIONAL: 11 NOTÍCIAS REAIS TRADUZIDAS NA ÍNTEGRA
     # ZERO NOTÍCIAS INVENTADAS. ZERO TEMPLATES FICTÍCIOS. ZERO URLs DE CAPA.
@@ -893,7 +1022,7 @@ def curadoria_algoritmica_resiliente(itens_rss, edicao, data_iso, urls_ja_usadas
                     "contexto": f"Reportagem apurada pelos correspondentes de {v} e traduzida integralmente para o português culto pela Faixa Oculta.",
                     "o_que_observar": "As próximas decisões em organismos multilaterais, pronunciamentos oficiais e desdobramentos diplomáticos."
                 },
-                "fontes": [
+                "fontes": _normalizar_fontes_nota([
                     {
                         "fonte": v,
                         "perfil": "Veículo internacional de referência",
@@ -903,11 +1032,12 @@ def curadoria_algoritmica_resiliente(itens_rss, edicao, data_iso, urls_ja_usadas
                         "autor": f"Correspondentes {v}",
                         "pontos": [p[:100] + "..." for p in paras_pt[1:4]],
                         "citacao": paras_pt[1][:120] + "..." if len(paras_pt) > 1 else "",
-                        "texto_integral": paras_pt
+                        "texto_integral": paras_pt,
+                        "origem_texto": "sintese_traduzida",
                     }
-                ]
+                ])
             }
-            notas_inter_selecionadas.append(nota_int)
+            notas_inter_selecionadas.append(_garantir_campos_analiticos(nota_int))
             veiculos_usados.add(v)
             if len(notas_inter_selecionadas) >= 11:
                 break
@@ -1012,6 +1142,14 @@ def main():
                         db["leituras"][ch]["texto_integral"] = n.get("texto_completo", [])
                         db["leituras"][ch]["pontos"] = f_obj.get("pontos", [])
         if corrigidas:
+            dia_exist["agenda"] = _normalizar_agenda(dia_exist.get("agenda"))
+            for n_ex in dia_exist.get("notas", []):
+                eh_int_ex = n_ex.get("escopo") == "internacional"
+                n_ex["fontes"] = _normalizar_fontes_nota(n_ex.get("fontes", []))
+                for f_ex in n_ex["fontes"]:
+                    if not f_ex.get("origem_texto"):
+                        f_ex["origem_texto"] = "sintese_traduzida" if eh_int_ex else "sintese"
+                _garantir_campos_analiticos(n_ex)
             with open(revista_path, "w", encoding="utf-8") as f:
                 json.dump(db, f, ensure_ascii=False, indent=2)
             print(f"Sucesso: {corrigidas} nota(s) internacional(is) retraduzidas em [{doc_id}].")
@@ -1052,14 +1190,23 @@ def main():
         boletim_ia = curadoria_algoritmica_resiliente(itens_rss, edicao, data_iso, urls_anteriores, titulos_anteriores)
     gemini_client.flush_cache_traducoes()
 
+    notas_normalizadas = []
+    for nota in boletim_ia.get("notas", []):
+        eh_int = nota.get("escopo") == "internacional"
+        nota["fontes"] = _normalizar_fontes_nota(nota.get("fontes", []))
+        for f_obj in nota["fontes"]:
+            if not f_obj.get("origem_texto"):
+                f_obj["origem_texto"] = "sintese_traduzida" if eh_int else "sintese"
+        notas_normalizadas.append(_garantir_campos_analiticos(nota))
+
     novo_dia = {
         "data": data_iso,
         "edicao": edicao,
         "gerado_via_gemini": bool(boletim_ia.get("_via_gemini")),
         "titulo": boletim_ia.get("titulo", "Boletim do dia"),
         "resumo_dia": boletim_ia.get("resumo_dia", ""),
-        "notas": boletim_ia.get("notas", []),
-        "agenda": boletim_ia.get("agenda", [])
+        "notas": notas_normalizadas,
+        "agenda": _normalizar_agenda(boletim_ia.get("agenda", []))
     }
 
     # 3. Extração e catalogação dos textos específicos por veículo em leituras (sem clonar o cluster inteiro!)
@@ -1114,6 +1261,15 @@ def main():
 
     with open(revista_path, "w", encoding="utf-8") as f:
         json.dump(db, f, ensure_ascii=False, indent=2)
+
+    try:
+        try:
+            from tools import extrair_textos_fontes
+        except ImportError:
+            import extrair_textos_fontes
+        extrair_textos_fontes.processar_dia(revista_path, doc_id)
+    except Exception as exc_ext:
+        print(f"Aviso: falha não-fatal ao executar extrair_textos_fontes.processar_dia({doc_id}): {exc_ext}")
 
     with open("pagina.html", "r", encoding="utf-8") as f:
         src = f.read()

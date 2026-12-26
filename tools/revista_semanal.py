@@ -85,20 +85,84 @@ def gerar_edicao_semanal_dinamica(db, inicio_iso, fim_iso):
         vistas.add(tit)
         if len(temas) >= 8:
             break
-        paras = n.get("texto_completo") or [n.get("texto") or n.get("resumo", "")]
+        paras_raw = n.get("texto_completo") or [n.get("texto") or n.get("resumo", "")]
+        if isinstance(paras_raw, str):
+            paras = [paras_raw.strip()] if paras_raw.strip() else []
+        elif isinstance(paras_raw, list):
+            paras = [str(p).strip() for p in paras_raw if str(p).strip()]
+        else:
+            paras = [str(paras_raw).strip()] if paras_raw else []
+        if not paras:
+            paras = [tit]
+
+        linha_fina_raw = n.get("texto") or n.get("resumo") or ""
+        if isinstance(linha_fina_raw, list):
+            linha_fina = str(linha_fina_raw[0]).strip() if linha_fina_raw else ""
+        else:
+            linha_fina = str(linha_fina_raw).strip()
+        if not linha_fina:
+            linha_fina = paras[0]
+
         fontes_orig = n.get("fontes", [])
         cobertura = []
         for f in fontes_orig:
-            nome_f = f.get("fonte") or f.get("veiculo") or f.get("nome") or "Veículo"
+            nome_f = str(f.get("fonte") or f.get("veiculo") or f.get("nome") or "").strip()
+            if not nome_f or nome_f.lower() == "imprensa":
+                nome_f = str(n.get("veiculo") or n.get("fonte") or "Redação Faixa Oculta").strip()
+                if nome_f.lower() == "imprensa":
+                    nome_f = "Redação Faixa Oculta"
+            enfoque_f = str(
+                f.get("enfoque")
+                or n.get("como_noticiaram")
+                or n.get("resumo_visoes")
+                or f"Apuração de {nome_f} sobre {tit[:80]}"
+            ).strip()
+            ti_f = f.get("texto_integral")
+            if isinstance(ti_f, str):
+                ti_f = [ti_f.strip()] if ti_f.strip() else None
+            elif isinstance(ti_f, list):
+                ti_f = [str(p).strip() for p in ti_f if str(p).strip()]
             cobertura.append({
                 "fonte": nome_f,
                 "perfil": f.get("perfil") or "Cobertura Analítica e Institucional",
-                "enfoque": f.get("enfoque") or n.get("como_noticiaram") or n.get("resumo_visoes") or "",
+                "enfoque": enfoque_f,
                 "url": f.get("url", ""),
                 "titulo": f.get("titulo") or tit,
-                "texto_integral": f.get("texto_integral") or paras,
+                "texto_integral": ti_f or paras,
                 "pontos": f.get("pontos") or [],
             })
+        if not cobertura:
+            nome_fb = str(n.get("fonte") or n.get("veiculo") or "Redação Faixa Oculta").strip()
+            if nome_fb.lower() == "imprensa":
+                nome_fb = "Redação Faixa Oculta"
+            cobertura.append({
+                "fonte": nome_fb,
+                "perfil": "Cobertura Analítica e Institucional",
+                "enfoque": str(n.get("como_noticiaram") or n.get("resumo_visoes") or f"Apuração de {nome_fb} sobre {tit[:80]}").strip(),
+                "url": n.get("url", ""),
+                "titulo": tit,
+                "texto_integral": paras,
+                "pontos": [],
+            })
+
+        aprofundar = []
+        vistos_aprof = set()
+        for cob_item in cobertura:
+            u_cob = str(cob_item.get("url") or "").strip()
+            if u_cob and u_cob not in vistos_aprof:
+                vistos_aprof.add(u_cob)
+                aprofundar.append({
+                    "titulo": cob_item.get("titulo") or tit,
+                    "fonte": cob_item.get("fonte"),
+                    "url": u_cob,
+                })
+        if not aprofundar:
+            aprofundar.append({
+                "titulo": f"Contexto e desdobramentos: {tit[:90]}",
+                "fonte": cobertura[0]["fonte"],
+                "url": "",
+            })
+
         aprof_raw = n.get("aprofundamento")
         if isinstance(aprof_raw, dict):
             falta_str = " ".join(str(x).strip() for x in [aprof_raw.get("o_que_observar"), aprof_raw.get("contexto")] if x).strip()
@@ -106,19 +170,22 @@ def gerar_edicao_semanal_dinamica(db, inicio_iso, fim_iso):
             falta_str = str(aprof_raw or "").strip()
         if not falta_str:
             falta_str = "A cobertura diária concentrou-se no embate imediato, deixando em aberto o detalhamento documental e os efeitos estruturais de médio prazo."
+        pergunta_obs = (
+            str(aprof_raw.get("o_que_observar")).strip()
+            if isinstance(aprof_raw, dict) and aprof_raw.get("o_que_observar")
+            else "Quais serão os desdobramentos nas votações do Congresso e decisões das cortes na próxima semana?"
+        )
         temas.append({
             "id": f"sem-{fim_iso}-t{len(temas)+1}",
             "editoria": n.get("editoria") or n.get("categoria", "Política & Economia"),
             "titulo": tit,
-            "linha_fina": n.get("texto") or n.get("resumo", ""),
-            "resumo": paras if isinstance(paras, list) else [str(paras)],
+            "linha_fina": linha_fina,
+            "resumo": paras,
             "por_que_importa": n.get("por_que_importa") or n.get("resumo_visoes") or "",
             "vieses": n.get("como_noticiaram") or n.get("resumo_visoes") or "Divergência entre a leitura fiscalista de mercado e a ênfase social e institucional das bancadas e cortes superiores.",
             "o_que_falta": falta_str,
-            "perguntas": [
-                str(aprof_raw.get("o_que_observar")) if isinstance(aprof_raw, dict) and aprof_raw.get("o_que_observar") else "Quais serão os desdobramentos nas votações do Congresso e decisões das cortes na próxima semana?"
-            ],
-            "aprofundar": [],
+            "perguntas": [pergunta_obs],
+            "aprofundar": aprofundar,
             "cobertura": cobertura
         })
 
@@ -162,15 +229,38 @@ def gerar_edicao_semanal_dinamica(db, inicio_iso, fim_iso):
             "nota": ev.get("sinopse") or ev.get("resumo") or ""
         })
 
+    # Síntese em lista de parágrafos (1 a 3 parágrafos) com destaques nacionais e internacionais
+    tits_nac = [
+        n.get("titulo", "").strip()
+        for n in notas_semana
+        if n.get("titulo", "").strip() and (n.get("escopo") or "nacional") == "nacional"
+    ][:3]
+    tits_int = [
+        n.get("titulo", "").strip()
+        for n in notas_semana
+        if n.get("titulo", "").strip() and n.get("escopo") == "internacional"
+    ][:3]
+    panorama_paras = [
+        (
+            f"A semana de {inicio_iso} a {fim_iso} foi marcada pelo cruzamento entre as tensões fiscais e institucionais em Brasília "
+            "e os realinhamentos geopolíticos e econômicos globais, confrontando a cobertura dos diários com os ensaios das revistas semanais."
+        )
+    ]
+    if tits_nac:
+        panorama_paras.append(
+            "No front nacional, o noticiário concentrou-se em: " + "; ".join(tits_nac) + "."
+        )
+    if tits_int:
+        panorama_paras.append(
+            "Na frente internacional, os principais eixos de cobertura envolveram: " + "; ".join(tits_int) + "."
+        )
+
     out_sem = {
         "id": fim_iso,
         "inicio": inicio_iso,
         "fim": fim_iso,
         "titulo": f"Síntese da Semana · {inicio_iso[8:10]}/{inicio_iso[5:7]} a {fim_iso[8:10]}/{fim_iso[5:7]}/{fim_iso[:4]}",
-        "panorama": (
-            f"A semana de {inicio_iso} a {fim_iso} foi marcada pelo cruzamento entre as tensões fiscais e institucionais em Brasília "
-            "e os realinhamentos geopolíticos e econômicos globais, confrontando a cobertura dos diários com os ensaios das revistas semanais."
-        ),
+        "panorama": panorama_paras,
         "temas": temas,
         "trilha_sugerida": trilha,
         "fim_de_semana": fds_lista
@@ -200,6 +290,14 @@ def atualizar_leituras_semanais(db, semana):
             if not url:
                 continue
             chave = f"sem-{tema.get('id')}-{url_chave(url)[:30]}"
+            ti_cob = cob.get("texto_integral")
+            if isinstance(ti_cob, str):
+                ti_cob = [ti_cob.strip()] if ti_cob.strip() else []
+            elif isinstance(ti_cob, list):
+                ti_cob = [str(p).strip() for p in ti_cob if str(p).strip()]
+            else:
+                ti_cob = []
+            texto_integral_final = ti_cob if ti_cob else tema.get("resumo", [])
             db["leituras"][chave] = {
                 "url": url,
                 "fonte": cob.get("fonte", "Fonte"),
@@ -210,7 +308,7 @@ def atualizar_leituras_semanais(db, semana):
                     f"Enfoque analítico da apuração: {cob.get('enfoque')}",
                     f"Enquadramento editorial: {cob.get('perfil')}"
                 ] + tema.get("resumo", []),
-                "texto_integral": tema.get("resumo", []),
+                "texto_integral": texto_integral_final,
                 "pontos": [
                     f"Enfoque da apuração: {cob.get('enfoque')}",
                     f"Visão dos vieses em disputa: {tema.get('vieses')}",
@@ -231,8 +329,29 @@ def main():
 
     forcar = os.environ.get("FORCAR_EXECUCAO", "").strip().lower() in ("1", "true", "sim") or "--forcar" in sys.argv
     sem_existente = db.get("semanas", {}).get(doc_id, {})
-    if not forcar and sem_existente and sem_existente.get("temas"):
-        print(f"Revista da semana [{doc_id}] já existe em {revista_path} com {len(sem_existente['temas'])} tema(s). Nada a fazer.")
+    temas_ex = sem_existente.get("temas") if isinstance(sem_existente, dict) else None
+    semana_valida = (
+        isinstance(sem_existente, dict)
+        and isinstance(sem_existente.get("panorama"), list)
+        and len(sem_existente.get("panorama", [])) > 0
+        and isinstance(temas_ex, list)
+        and len(temas_ex) > 0
+        and all(
+            isinstance(t, dict)
+            and isinstance(t.get("linha_fina"), str) and t.get("linha_fina").strip()
+            and isinstance(t.get("resumo"), list) and len(t.get("resumo")) > 0
+            and isinstance(t.get("cobertura"), list) and len(t.get("cobertura")) > 0
+            and all(
+                isinstance(c, dict)
+                and str(c.get("fonte") or "").strip() not in ("", "Imprensa")
+                and str(c.get("enfoque") or "").strip()
+                for c in t.get("cobertura", [])
+            )
+            for t in temas_ex
+        )
+    )
+    if not forcar and semana_valida:
+        print(f"Revista da semana [{doc_id}] já existe e é válida em {revista_path} com {len(temas_ex)} tema(s). Nada a fazer.")
         return
 
     db["semanas"][doc_id] = nova_semana

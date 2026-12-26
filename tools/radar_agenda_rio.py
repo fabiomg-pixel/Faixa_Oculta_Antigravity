@@ -347,11 +347,75 @@ def _evento_fora_do_rio(texto, fonte_nome=""):
     return False
 
 
-def _inferir_tipo_e_regiao_evento(titulo, desc, local, padrao):
+def _normalizar_espacos_camelcase(texto):
+    """Insere espaço em junções CamelCase de HTML colado (ex.: 'CuradoriaClaudia' -> 'Curadoria Claudia'), preservando marcas curtas como 'ArtRio'."""
+    if not texto:
+        return ""
+    return re.sub(r"([a-zà-öø-ÿ]{4,})([A-ZÀ-ÖØ-Þ][a-zà-öø-ÿ]{2,})", r"\1 \2", str(texto))
+
+
+def _deduplicar_titulo_repetido(titulo):
+    """Remove repetição literal de título/prefixo (ex.: 'ArtRio 17a. edição ArtRio 17a. edição')."""
+    t = re.sub(r"\s+", " ", str(titulo or "")).strip()
+    m = re.match(r"^(.{6,}?)\s+(?:\1)$", t, flags=re.I)
+    if m:
+        return m.group(1).strip()
+    m2 = re.match(r"^(.{8,45}?)\s+\1\b(.*)$", t, flags=re.I)
+    if m2:
+        return (m2.group(1) + m2.group(2)).strip()
+    return t
+
+
+def _limpar_local_nome(local):
+    s = re.sub(r"\s+", " ", str(local or "")).strip()
+    s = re.sub(r"\s*\(pr[oó]ximo\s+m[eê]s\)\s*$", "", s, flags=re.I).strip()
+    s = re.sub(r"\bRio de Janeiro\s*\.\s*RJ\b", "Rio de Janeiro", s, flags=re.I)
+    return s
+
+
+def _eh_noticia_clipping(link, texto=""):
+    l = str(link or "").lower()
+    if "/noticias/" not in l and "/noticia/" not in l:
+        return False
+    t = norm_texto(texto)
+    return bool(
+        re.search(r"\bpor\b.{0,80}@oglobo\.com\.br", str(texto or ""), flags=re.I)
+        or "segundo caderno" in t
+        or re.search(r"\bpor\b.{0,60}@[a-z0-9.-]+\.(com|br|org)", str(texto or ""), flags=re.I)
+    )
+
+
+def _limpar_texto_wp_rss(txt):
+    t = str(txt or "")
+    t = re.sub(r"\s*The post\b.*?appeared first on\b[^.]*\.?\s*", " ", t, flags=re.I | re.S)
+    t = re.sub(r"\s+", " ", t).strip()
+    return t
+
+
+def _combinar_excerpt_content(excerpt_html, content_html):
+    exc = _limpar_texto_wp_rss(BeautifulSoup(excerpt_html or "", "html.parser").get_text(" "))
+    cnt = _limpar_texto_wp_rss(BeautifulSoup(content_html or "", "html.parser").get_text(" "))
+    if cnt and exc:
+        exc_base = re.sub(r"\s*(\[…\]|\[\.\.\.\]|…|\.\.\.)\s*$", "", exc).strip()
+        if exc_base and norm_texto(cnt).startswith(norm_texto(exc_base)[:80]):
+            return cnt
+        if norm_texto(exc_base) and norm_texto(exc_base) in norm_texto(cnt):
+            return cnt
+        return f"{exc_base} {cnt}".strip()
+    return cnt or exc
+
+
+def _inferir_tipo_e_regiao_evento(titulo, desc, local, padrao, json_ld_type=""):
     blob = norm_texto(f"{titulo} {desc} {local}")
     tipo = padrao["tipo"]
     nome_f = norm_texto(padrao["nome"])
-    if any(k in nome_f for k in ("sympla", "bilheteria", "sesc", "agenda cultural", "songkick")):
+    eh_music_event = "musicevent" in str(json_ld_type or "").lower()
+    if "songkick" in nome_f or eh_music_event:
+        if any(w in blob for w in ("sinfon", "orquestra", "recital", "opera", "bale", "camara", "violino", "piano", "quebra nozes", "concerto")):
+            tipo = "erudita"
+        else:
+            tipo = "musica"
+    elif any(k in nome_f for k in ("sympla", "bilheteria", "sesc", "agenda cultural")):
         if any(w in blob for w in ("sinfon", "orquestra", "recital", "opera", "bale", "camara", "violino", "piano", "quebra nozes", "concerto")):
             tipo = "erudita"
         elif any(w in blob for w in ("livro", "literat", "lancamento de livro", "bienal do livro", "feira literaria", "autografos", "clube de leitura")):
@@ -371,6 +435,10 @@ def _inferir_tipo_e_regiao_evento(titulo, desc, local, padrao):
 _TERMOS_AVISO_EDITORIAL = (
     "encerrada",
     "inscricoes",
+    "incricoes",
+    "incricoes abertas",
+    "envie o seu projeto",
+    "envie seu projeto",
     "matricula",
     "processo seletivo",
     "fechada",
@@ -387,12 +455,18 @@ def _eh_aviso_editorial(texto):
     return any(re.search(r"\b" + re.escape(t) + r"\b", blob) for t in _TERMOS_AVISO_EDITORIAL)
 
 
-def _parse_data_br_ou_extenso(raw_str, ano_padrao=None, permitir_bump=True):
+def _deve_rolar_proximo_ano(mes_evento, hoje_date=None):
+    """Só permite rolar data sem ano para ano+1 quando estamos em nov/dez e o evento é em jan–mar."""
+    ref = hoje_date or datetime.date.today()
+    return ref.month in (11, 12) and mes_evento in (1, 2, 3)
+
+
+def _parse_data_br_ou_extenso(raw_str, ano_padrao=None, permitir_bump=True, hoje_date=None):
     """Converte uma data BR (DD/MM[/YY|YYYY]), ISO (YYYY-MM-DD) ou por extenso em YYYY-MM-DD."""
     if not raw_str:
         return None
-    agora = datetime.datetime.now()
-    ano_ref = ano_padrao or agora.year
+    ref_date = hoje_date or datetime.date.today()
+    ano_ref = ano_padrao or ref_date.year
     s = raw_str.strip().lower()
     m_iso = re.match(r"^(20\d{2})-(\d{2})-(\d{2})$", s)
     if m_iso:
@@ -411,7 +485,7 @@ def _parse_data_br_ou_extenso(raw_str, ano_padrao=None, permitir_bump=True):
         if m and 1 <= d <= 31:
             try:
                 cand = datetime.date(ano, m, d)
-                if permitir_bump and not m_ext.group(3) and cand < agora.date() - datetime.timedelta(days=45):
+                if permitir_bump and not m_ext.group(3) and _deve_rolar_proximo_ano(m, ref_date):
                     cand = datetime.date(ano + 1, m, d)
                 return cand.isoformat()
             except ValueError:
@@ -423,7 +497,7 @@ def _parse_data_br_ou_extenso(raw_str, ano_padrao=None, permitir_bump=True):
         if 1 <= m <= 12 and 1 <= d <= 31:
             try:
                 cand = datetime.date(ano, m, d)
-                if permitir_bump and not y and cand < agora.date() - datetime.timedelta(days=45):
+                if permitir_bump and not y and _deve_rolar_proximo_ano(m, ref_date):
                     cand = datetime.date(ano + 1, m, d)
                 return cand.isoformat()
             except ValueError:
@@ -431,13 +505,12 @@ def _parse_data_br_ou_extenso(raw_str, ano_padrao=None, permitir_bump=True):
     return None
 
 
-def _extrair_intervalo_datas_texto(texto, hoje_iso=None):
-    """Extrai intervalo (inicio, fim, hora) de texto livre: 'DD/MM[/YY] a DD/MM[/YY]', 'Até DD/MM[/YY]' ou data simples."""
+def _extrair_intervalo_datas_texto(texto, hoje_iso=None, permitir_bump=True):
+    """Extrai intervalo (inicio, fim, hora) de texto livre: 'DD/MM[/YY] a DD/MM[/YY]', 'de 22 a 25 de setembro', 'Até DD/MM[/YY]' ou data simples."""
     if not texto:
         return None, None, None
     hoje = hoje_iso or datetime.date.today().isoformat()
-    ano_explicito = bool(re.search(r"\b(2024|2025|2026)\b", texto))
-    permitir_bump = not ano_explicito
+    hoje_date = datetime.date.fromisoformat(hoje[:10])
     dt_ini = None
     dt_fim = None
 
@@ -448,16 +521,33 @@ def _extrair_intervalo_datas_texto(texto, hoje_iso=None):
         flags=re.I,
     )
     if m_rng_br:
-        d1 = _parse_data_br_ou_extenso(m_rng_br.group(1), permitir_bump=permitir_bump)
-        d2 = _parse_data_br_ou_extenso(m_rng_br.group(2), permitir_bump=permitir_bump)
+        d1 = _parse_data_br_ou_extenso(m_rng_br.group(1), ano_padrao=hoje_date.year, permitir_bump=permitir_bump, hoje_date=hoje_date)
+        d2 = _parse_data_br_ou_extenso(m_rng_br.group(2), ano_padrao=hoje_date.year, permitir_bump=permitir_bump, hoje_date=hoje_date)
         if d1 and d2:
             if d2 < d1 and not re.search(r"/(?:20\d{2}|\d{2})$", m_rng_br.group(2)):
-                try:
-                    dt2 = datetime.date.fromisoformat(d2)
-                    d2 = datetime.date(dt2.year + 1, dt2.month, dt2.day).isoformat()
-                except ValueError:
-                    pass
+                dt1_obj = datetime.date.fromisoformat(d1)
+                dt2_obj = datetime.date.fromisoformat(d2)
+                if dt1_obj.month >= 10 and dt2_obj.month <= 3:
+                    try:
+                        d2 = datetime.date(dt2_obj.year + 1, dt2_obj.month, dt2_obj.day).isoformat()
+                    except ValueError:
+                        pass
             dt_ini, dt_fim = d1, d2
+
+    # Intervalo mesmo mês: "de 22 a 25 de setembro [de 2027]" ou "8 a 12 de setembro [de 2027]"
+    if not dt_ini:
+        m_rng_mes = re.search(
+            r"\b(?:de\s+)?(\d{1,2})\s*(?:a|at[eé]|[–—-])\s*(\d{1,2})\s*(?:de\s+)?(janeiro|fevereiro|mar[cç]o|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro|jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)(?:\s*(?:de\s+)?(20\d{2}))?\b",
+            texto,
+            flags=re.I,
+        )
+        if m_rng_mes:
+            d1_s = f"{m_rng_mes.group(1)} de {m_rng_mes.group(3)}" + (f" de {m_rng_mes.group(4)}" if m_rng_mes.group(4) else "")
+            d2_s = f"{m_rng_mes.group(2)} de {m_rng_mes.group(3)}" + (f" de {m_rng_mes.group(4)}" if m_rng_mes.group(4) else "")
+            d1 = _parse_data_br_ou_extenso(d1_s, ano_padrao=hoje_date.year, permitir_bump=permitir_bump, hoje_date=hoje_date)
+            d2 = _parse_data_br_ou_extenso(d2_s, ano_padrao=hoje_date.year, permitir_bump=permitir_bump, hoje_date=hoje_date)
+            if d1 and d2:
+                dt_ini, dt_fim = d1, d2
 
     # Intervalo por extenso: "10 de dezembro a 25 de janeiro de 2027"
     if not dt_ini:
@@ -467,15 +557,17 @@ def _extrair_intervalo_datas_texto(texto, hoje_iso=None):
             flags=re.I,
         )
         if m_rng_ext:
-            d1 = _parse_data_br_ou_extenso(m_rng_ext.group(1), permitir_bump=permitir_bump)
-            d2 = _parse_data_br_ou_extenso(m_rng_ext.group(2), permitir_bump=permitir_bump)
+            d1 = _parse_data_br_ou_extenso(m_rng_ext.group(1), ano_padrao=hoje_date.year, permitir_bump=permitir_bump, hoje_date=hoje_date)
+            d2 = _parse_data_br_ou_extenso(m_rng_ext.group(2), ano_padrao=hoje_date.year, permitir_bump=permitir_bump, hoje_date=hoje_date)
             if d1 and d2:
                 if d2 < d1 and not re.search(r"20\d{2}$", m_rng_ext.group(2)):
-                    try:
-                        dt2 = datetime.date.fromisoformat(d2)
-                        d2 = datetime.date(dt2.year + 1, dt2.month, dt2.day).isoformat()
-                    except ValueError:
-                        pass
+                    dt1_obj = datetime.date.fromisoformat(d1)
+                    dt2_obj = datetime.date.fromisoformat(d2)
+                    if dt1_obj.month >= 10 and dt2_obj.month <= 3:
+                        try:
+                            d2 = datetime.date(dt2_obj.year + 1, dt2_obj.month, dt2_obj.day).isoformat()
+                        except ValueError:
+                            pass
                 dt_ini, dt_fim = d1, d2
 
     # "Até DD/MM[/YY|YYYY]" ou "Até DD de mês"
@@ -486,24 +578,23 @@ def _extrair_intervalo_datas_texto(texto, hoje_iso=None):
             flags=re.I,
         )
         if m_ate:
-            d_ate = _parse_data_br_ou_extenso(m_ate.group(1), permitir_bump=permitir_bump)
+            d_ate = _parse_data_br_ou_extenso(m_ate.group(1), ano_padrao=hoje_date.year, permitir_bump=permitir_bump, hoje_date=hoje_date)
             if d_ate:
                 dt_ini = hoje
                 dt_fim = d_ate
 
-    dt_simples, hora = _extrair_datas_horas_texto(texto)
+    dt_simples, hora = _extrair_datas_horas_texto(texto, hoje_iso=hoje, permitir_bump=permitir_bump)
     if not dt_ini:
         dt_ini = dt_simples
         dt_fim = dt_simples
     return dt_ini, dt_fim, hora
 
 
-def _extrair_datas_horas_texto(texto):
+def _extrair_datas_horas_texto(texto, hoje_iso=None, permitir_bump=True):
     """Extrai data ISO (YYYY-MM-DD) e hora ('20h', '19h30') de texto livre, incluindo meses em português."""
     if not texto:
         return None, None
-    agora = datetime.datetime.now()
-    tem_ano_explicito_proximo = bool(re.search(r"\b(2024|2025|2026)\b", texto))
+    ref_date = datetime.date.fromisoformat(hoje_iso[:10]) if hoje_iso else datetime.date.today()
     dt_iso = None
     m_iso = re.search(r"(20\d{2}-\d{2}-\d{2})", texto)
     if m_iso:
@@ -517,11 +608,11 @@ def _extrair_datas_horas_texto(texto):
             d = int(m_ext.group(1))
             m_str = norm_texto(m_ext.group(2))
             m = MESES_PT.get(m_str)
-            ano = int(m_ext.group(3)) if m_ext.group(3) else agora.year
+            ano = int(m_ext.group(3)) if m_ext.group(3) else ref_date.year
             if m and 1 <= d <= 31:
                 try:
                     cand = datetime.date(ano, m, d)
-                    if not m_ext.group(3) and not tem_ano_explicito_proximo and cand < agora.date() - datetime.timedelta(days=45):
+                    if permitir_bump and not m_ext.group(3) and _deve_rolar_proximo_ano(m, ref_date):
                         cand = datetime.date(ano + 1, m, d)
                     dt_iso = cand.isoformat()
                 except ValueError:
@@ -530,11 +621,11 @@ def _extrair_datas_horas_texto(texto):
             m_br = re.search(r"\b(\d{1,2})/(\d{1,2})(?:/(20\d{2}|\d{2}))?\b", texto)
             if m_br:
                 d, m, y = int(m_br.group(1)), int(m_br.group(2)), m_br.group(3)
-                ano = int(y) if y and len(y) == 4 else (2000 + int(y) if y else agora.year)
+                ano = int(y) if y and len(y) == 4 else (2000 + int(y) if y else ref_date.year)
                 if 1 <= m <= 12 and 1 <= d <= 31:
                     try:
                         cand = datetime.date(ano, m, d)
-                        if not y and not tem_ano_explicito_proximo and cand < agora.date() - datetime.timedelta(days=45):
+                        if permitir_bump and not y and _deve_rolar_proximo_ano(m, ref_date):
                             cand = datetime.date(ano + 1, m, d)
                         dt_iso = cand.isoformat()
                     except ValueError:
@@ -567,7 +658,9 @@ def _extrair_json_ld_eventos(soup, base_url, padrao):
             t_type = str(obj.get("@type", ""))
             if "Event" not in t_type:
                 continue
-            titulo = re.sub(r"\s+", " ", str(obj.get("name") or "")).strip()
+            titulo = _deduplicar_titulo_repetido(
+                _normalizar_espacos_camelcase(re.sub(r"\s+", " ", str(obj.get("name") or "")).strip())
+            )
             if len(titulo) < 4:
                 continue
             st = str(obj.get("startDate") or "")
@@ -586,19 +679,22 @@ def _extrair_json_ld_eventos(soup, base_url, padrao):
             local_nome = padrao["nome"]
             if isinstance(loc, dict) and loc.get("name"):
                 local_nome = str(loc.get("name")).strip()
+            local_nome = _limpar_local_nome(local_nome)
             link = obj.get("url") or base_url
             if link.startswith("/"):
                 u = urllib.parse.urlparse(base_url)
                 link = f"{u.scheme}://{u.netloc}{link}"
-            desc = re.sub(r"\s+", " ", str(obj.get("description") or "")).strip()
+            desc = _normalizar_espacos_camelcase(re.sub(r"\s+", " ", str(obj.get("description") or "")).strip())
+            desc = re.sub(r"\bRio de Janeiro\s*\.\s*RJ\b", "Rio de Janeiro", desc, flags=re.I)
             if (
                 _titulo_eh_lixo(titulo, link)
                 or _eh_aviso_editorial(titulo)
+                or _eh_noticia_clipping(link, f"{titulo} {desc}")
                 or _evento_fora_do_rio(f"{titulo} {desc} {local_nome}", padrao["nome"])
                 or _eh_evento_comercial_evitar(titulo, desc, local_nome, padrao["nome"])
             ):
                 continue
-            tipo_inf, reg_inf = _inferir_tipo_e_regiao_evento(titulo, desc, local_nome, padrao)
+            tipo_inf, reg_inf = _inferir_tipo_e_regiao_evento(titulo, desc, local_nome, padrao, json_ld_type=t_type)
             out.append({
                 "titulo": titulo[:120],
                 "inicio": dt_ini,
@@ -667,18 +763,53 @@ def _extrair_ccbb_detalhes(html, base_url, padrao):
         tit = re.sub(r"\s+", " ", h1.get_text()).strip() if h1 else fallback_tit
         if not tit or _titulo_eh_lixo(tit, sub_url) or _eh_aviso_editorial(tit):
             continue
-        main_el = sub_soup.find("main") or sub_soup.find("article") or sub_soup
+        main_el = sub_soup.find("article") or sub_soup.find("main") or sub_soup
+        # Remove cards relacionados/sidebars/carrosséis dentro do container para não herdar datas de outros eventos
+        for rel in main_el.find_all(["aside", "section", "div", "ul"]):
+            if not getattr(rel, "attrs", None):
+                continue
+            ident = " ".join(
+                [str(rel.get("id") or "")]
+                + ([str(c) for c in (rel.get("class") or [])])
+            ).lower()
+            if re.search(r"(relacionad|related|sidebar|outras|tambem|veja-mais|carrossel|carousel|slider|swiper|other-events|mais-eventos|proximos|newsletter|cookie)", ident):
+                rel.decompose()
         corpo_txt = re.sub(r"\s+", " ", main_el.get_text(" ")).strip()
+        # Corta seções editoriais finais ("Veja também", "Outras atrações", "Você também pode gostar")
+        corpo_txt = re.split(
+            r"\b(?:veja\s+tamb[eé]m|outras\s+atra[cç][oõ]es|voc[eê]\s+tamb[eé]m\s+pode\s+gostar|programa[cç][aã]o\s+relacionada|outros\s+eventos)\b",
+            corpo_txt,
+            maxsplit=1,
+            flags=re.I,
+        )[0].strip()
         dt_ini, dt_fim, hora = _extrair_intervalo_datas_texto(corpo_txt, hoje_iso=hoje_iso)
+        eh_permanente = bool(re.search(r"\bpermanente\b", corpo_txt[:400], flags=re.I))
+        if eh_permanente and not dt_ini:
+            dt_ini = hoje_iso
+            dt_fim = hoje_iso
         if not dt_ini:
             continue
         if dt_fim and dt_fim < hoje_iso:
             continue
-        tipo_ev = "erudita" if any(w in norm_texto(tit + " " + corpo_txt[:400]) for w in ("orquestra", "recital", "camara", "sinfon", "pian", "violino", "concert")) else "artes"
-        if "cinema" in norm_texto(tit + " " + corpo_txt[:400]) or "mostra" in norm_texto(tit):
+        sobre_limpo = re.sub(
+            r"^\s*(?:Ingressos\s*(?:[L?]|1[02468])?\s*)?(?:Classifica[cç][aã]o\s+(?:Livre|1[02468]\s*anos?|\?)\s*)?(?:Comprar\s+ingressos?\s*)?",
+            "",
+            corpo_txt,
+            flags=re.I,
+        ).strip()
+        sobre_limpo = re.sub(r"\bIngressos\s+[L?]\s+Classifica[cç][aã]o\s+(?:Livre|\?|\d+)\b", " ", sobre_limpo, flags=re.I)
+        sobre_limpo = _normalizar_espacos_camelcase(re.sub(r"\s+", " ", sobre_limpo).strip())
+        ctx_class = norm_texto(tit + " " + sobre_limpo[:400])
+        if any(w in ctx_class for w in ("orquestra", "recital", "camara", "sinfon", "pian", "violino", "concert")):
+            tipo_ev = "erudita"
+        elif any(w in norm_texto(tit) for w in ("exposicao", "exposi", "mostra de arte")) or re.search(r"\bexposi[cç][aã]o\b", sobre_limpo[:250], flags=re.I):
+            tipo_ev = "artes"
+        elif "cinema" in ctx_class or "mostra" in norm_texto(tit):
             tipo_ev = "cinema"
+        else:
+            tipo_ev = "artes"
         evs.append({
-            "titulo": tit[:120],
+            "titulo": _deduplicar_titulo_repetido(_normalizar_espacos_camelcase(tit))[:120],
             "inicio": dt_ini,
             "fim": dt_fim or dt_ini,
             "hora": hora,
@@ -688,7 +819,7 @@ def _extrair_ccbb_detalhes(html, base_url, padrao):
             "regiao": "centro",
             "tipo": tipo_ev,
             "link": sub_url,
-            "sobre": corpo_txt[:280],
+            "sobre": (sobre_limpo or corpo_txt)[:280],
             "origem_data": "oficial",
             "leitura_indireta": False,
         })
@@ -715,11 +846,7 @@ def _extrair_artequeacontece_wp(payload, base_url, padrao, hoje_iso=None):
         link = str(item.get("link") or base_url).strip()
         excerpt_html = str((item.get("excerpt") or {}).get("rendered") or "")
         content_html = str((item.get("content") or {}).get("rendered") or "")
-        texto_limpo = re.sub(
-            r"\s+",
-            " ",
-            BeautifulSoup(f"{excerpt_html} {content_html}", "html.parser").get_text(" "),
-        ).strip()
+        texto_limpo = _combinar_excerpt_content(excerpt_html, content_html)
         dt_ini, dt_fim, hora = _extrair_intervalo_datas_texto(texto_limpo, hoje_iso=hoje)
         if not dt_ini:
             continue
@@ -766,11 +893,7 @@ def _extrair_rss_eventos(xml_text, base_url, padrao, hoje_iso=None):
             continue
         desc_html = str(it.findtext("description") or "")
         enc_html = str(it.findtext("content:encoded", namespaces=ns) or "")
-        texto = re.sub(
-            r"\s+",
-            " ",
-            BeautifulSoup(f"{desc_html} {enc_html}", "html.parser").get_text(" "),
-        ).strip()
+        texto = _combinar_excerpt_content(desc_html, enc_html)
         dt_ini, dt_fim, hora = _extrair_intervalo_datas_texto(texto, hoje_iso=hoje)
         if not dt_ini:
             continue
@@ -831,19 +954,59 @@ def _extrair_estacao_detalhes(html, base_url, padrao, hoje_iso=None):
         if not h_tit or _titulo_eh_lixo(h_tit, sub_url):
             continue
         corpo = re.sub(r"\s+", " ", sub_soup.get_text(" ")).strip()
+        # Limpa cabeçalho/menu e texto promocional do Grupo Estação
+        corpo = re.sub(r"Grupo\s+Esta[cç][aã]o\s*[-–—]\s*Os\s+filmes\s+da\s+sua\s+vida\s*(?:Menu\b)?", " ", corpo, flags=re.I)
+        corpo = re.sub(r"\bLeia\s+a\s+Cr[ií]tica\s+do\s+Filme\b", " ", corpo, flags=re.I)
+        corpo = re.sub(r"\s+", " ", corpo).strip()
+
         sinopse = ""
-        m_sin = re.search(r"SINOPSE\s+(.{20,320}?)(?:\s+COMPARTILHAR|\s+Buscar:|\s+Copyright|$)", corpo, flags=re.I)
+        m_sin = re.search(
+            r"SINOPSE\s+(.{15,600}?)(?:\s+(?:Dire[cç][aã]o|Elenco|Dura[cç][aã]o)\s*:|\s+Estreia\b|\s+(?:SEGUNDA|TER[CÇ]A|QUARTA|QUINTA|SEXTA|S[AÁ]BADO|DOMINGO)\s+\d{1,2}/\d{1,2}|\s+Esta[cç][aã]o\s+(?:Claro|NET)\b|\s+N[aã]o\s+h[aá]\s+sess[oõ]es|\s+COMPARTILHAR|\s+Buscar:|\s+Copyright|\s+FICHA\s+T[EÉ]CNICA|$)",
+            corpo,
+            flags=re.I,
+        )
         if m_sin:
             sinopse = m_sin.group(1).strip()
         elif corpo:
-            sinopse = corpo[:260]
-        dt_iso, hora = _extrair_datas_horas_texto(corpo)
-        if dt_iso and dt_iso < hoje:
-            continue
+            # Remove prefixo repetido do título caso não haja marcador SINOPSE
+            tmp = re.sub(r"^" + re.escape(h_tit) + r"\s*", "", corpo, flags=re.I).strip()
+            tmp = re.split(
+                r"\b(?:(?:SEGUNDA|TER[CÇ]A|QUARTA|QUINTA|SEXTA|S[AÁ]BADO|DOMINGO)\s+\d{1,2}/\d{1,2}|Esta[cç][aã]o\s+(?:Claro|NET)\b|N[aã]o\s+h[aá]\s+sess[oõ]es|COMPARTILHAR|Buscar:|Copyright)\b",
+                tmp,
+                maxsplit=1,
+                flags=re.I,
+            )[0].strip()
+            sinopse = tmp[:280]
+        # Strip trailing schedule junk if any slipped in
+        sinopse = re.split(
+            r"\b(?:(?:SEGUNDA|TER[CÇ]A|QUARTA|QUINTA|SEXTA|S[AÁ]BADO|DOMINGO)\s+\d{1,2}/\d{1,2}|Esta[cç][aã]o\s+(?:Claro|NET)\b|N[aã]o\s+h[aá]\s+sess[oõ]es)\b",
+            sinopse,
+            maxsplit=1,
+            flags=re.I,
+        )[0].strip()
+        sinopse = re.sub(r"\bLeia\s+a\s+Cr[ií]tica\s+do\s+Filme\b", " ", sinopse, flags=re.I)
+        sinopse = re.sub(r"\s+", " ", sinopse).strip()
+
+        # Extrair ficha compacta (Direção / Elenco / Duração) quando disponível
+        ficha_parts = []
+        for rotulo in ("Dire[cç][aã]o", "Elenco", "Dura[cç][aã]o"):
+            m_f = re.search(rf"\b({rotulo})\s*:?\s*([^|•\n]{{3,80}}?)(?=\s+(?:Dire[cç][aã]o|Elenco|Dura[cç][aã]o|G[eê]nero|Pa[ií]s|Estreia|SINOPSE|COMPARTILHAR|Esta[cç][aã]o|N[aã]o h[aá]|S[AÁ]BADO|DOMINGO|SEGUNDA|TER[CÇ]A|QUARTA|QUINTA|SEXTA)\b|$)", corpo, flags=re.I)
+            if m_f:
+                val = re.sub(r"\s+", " ", m_f.group(2)).strip(" .,-:")
+                if val and norm_texto(val) not in norm_texto(sinopse):
+                    ficha_parts.append(f"{m_f.group(1)}: {val}")
+        sobre_final = sinopse
+        if ficha_parts and len(sobre_final) < 260:
+            ficha_txt = " · ".join(ficha_parts)
+            sobre_final = f"{sobre_final} ({ficha_txt})" if sobre_final else ficha_txt
+
+        # Não rolar datas passadas de estreia (ex: 17/09) para 2027-09-17; filmes em cartaz ficam em hoje
+        dt_iso, hora = _extrair_datas_horas_texto(corpo, hoje_iso=hoje, permitir_bump=False)
+        data_inicio = hoje if (not dt_iso or dt_iso < hoje) else dt_iso
         evs.append({
             "titulo": h_tit[:120],
-            "inicio": dt_iso or hoje,
-            "fim": dt_iso or hoje,
+            "inicio": data_inicio,
+            "fim": data_inicio,
             "hora": hora or "consultar sessão",
             "ate": None,
             "local": "Estação Net Cinema",
@@ -852,7 +1015,7 @@ def _extrair_estacao_detalhes(html, base_url, padrao, hoje_iso=None):
             "tipo": "cinema",
             "afinidade": 4,
             "link": sub_url,
-            "sobre": sinopse[:320] or "Em cartaz no Estação Net Cinema (Botafogo / Gávea).",
+            "sobre": sobre_final[:320] or "Em cartaz no Estação Net Cinema (Botafogo / Gávea).",
             "origem_data": "oficial",
             "leitura_indireta": False,
         })
@@ -1004,23 +1167,28 @@ def _extrair_ssr_generico(soup, base_url, padrao, hoje_iso=None):
         low = norm_texto(txt)
         if any(s in low for s in ("cookie", "privacidade", "newsletter", "cadastre", "login", "todos os direitos", "fale conosco", "acessibilidade", "politica de")):
             continue
-        dt_iso, hora = _extrair_datas_horas_texto(txt)
+        dt_ini, dt_fim, hora = _extrair_intervalo_datas_texto(txt, hoje_iso=hoje)
         # Exige pelo menos data real extraída no texto e prioriza eventos futuros (não conta passados)
-        if not dt_iso or dt_iso < hoje:
+        if not dt_ini or (dt_fim and dt_fim < hoje):
             continue
         h_el = tag.find(["h2", "h3", "h4", "strong"]) if tag.name != "a" else tag
-        tit = re.sub(r"\s+", " ", h_el.get_text()).strip() if h_el else txt[:90]
+        tit = _deduplicar_titulo_repetido(
+            _normalizar_espacos_camelcase(re.sub(r"\s+", " ", h_el.get_text()).strip() if h_el else txt[:90])
+        )
         a_el = tag if tag.name == "a" else tag.find("a", href=True)
         href = (a_el.get("href") if a_el else None) or base_url
         if href.startswith("/"):
             href = f"{u.scheme}://{u.netloc}{href}"
         if not href.startswith("http"):
             href = base_url
+        local_limpo = _limpar_local_nome(padrao["nome"])
         if (
             _titulo_eh_lixo(tit, href)
             or _eh_aviso_editorial(tit)
-            or _evento_fora_do_rio(f"{tit} {txt}", padrao["nome"])
-            or _eh_evento_comercial_evitar(tit, txt, padrao["nome"], padrao["nome"])
+            or _eh_aviso_editorial(txt)
+            or _eh_noticia_clipping(href, txt)
+            or _evento_fora_do_rio(f"{tit} {txt}", local_limpo)
+            or _eh_evento_comercial_evitar(tit, txt, local_limpo, local_limpo)
         ):
             continue
         if href != base_url and href in urls_vistas:
@@ -1028,19 +1196,19 @@ def _extrair_ssr_generico(soup, base_url, padrao, hoje_iso=None):
         if any(norm_texto(e["titulo"]) == norm_texto(tit) for e in evs):
             continue
         urls_vistas.add(href)
-        tipo_inf, reg_inf = _inferir_tipo_e_regiao_evento(tit, txt, padrao["nome"], padrao)
+        tipo_inf, reg_inf = _inferir_tipo_e_regiao_evento(tit, txt, local_limpo, padrao)
         evs.append({
             "titulo": tit[:120],
-            "inicio": dt_iso,
-            "fim": dt_iso,
+            "inicio": dt_ini,
+            "fim": dt_fim or dt_ini,
             "hora": hora,
             "ate": None,
-            "local": padrao["nome"],
+            "local": local_limpo,
             "bairro": padrao["bairro"],
             "regiao": reg_inf,
             "tipo": tipo_inf,
             "link": href,
-            "sobre": f"Programação em {padrao['nome']} ({padrao['bairro']}).",
+            "sobre": f"Programação em {local_limpo} ({padrao['bairro']}).",
             "origem_data": padrao["origem_data"],
             "leitura_indireta": padrao.get("leitura_indireta", False),
         })
@@ -1064,7 +1232,7 @@ def _construir_evento_canonico(raw, padrao=None):
     hora = raw.get("hora") or ("a confirmar" if not data_conf else "")
     ate = raw.get("ate")
 
-    local = str(raw.get("local") or (padrao["nome"] if padrao else "Rio de Janeiro")).strip()
+    local = _limpar_local_nome(raw.get("local") or (padrao["nome"] if padrao else "Rio de Janeiro"))
     bairro = str(raw.get("bairro") or (padrao["bairro"] if padrao else "")).strip()
     regiao = norm_regiao(raw.get("regiao") or (padrao["regiao"] if padrao else "rio"), bairro, local)
 
@@ -1083,7 +1251,7 @@ def _construir_evento_canonico(raw, padrao=None):
     if not data_conf and "confirmar" not in str(quando_txt).lower():
         quando_txt = f"{quando_txt} (a confirmar em página oficial)"
 
-    fonte_nome = str(raw.get("fonte") or (padrao["nome"] if padrao else local))
+    fonte_nome = _limpar_local_nome(raw.get("fonte") or (padrao["nome"] if padrao else local))
     if leitura_indireta and "(via " not in fonte_nome and "indireta" not in fonte_nome.lower():
         fonte_nome = f"{fonte_nome} (leitura indireta)"
 
@@ -1101,9 +1269,10 @@ def _construir_evento_canonico(raw, padrao=None):
             ses["ate"] = ate
         sessoes.append(ses)
 
+    titulo_limpo = _deduplicar_titulo_repetido(_normalizar_espacos_camelcase(raw["titulo"]))
     ev = {
-        "id": slug_id("ev", f"{raw['titulo']}|{local}|{inicio}"),
-        "titulo": str(raw["titulo"]).strip(),
+        "id": slug_id("ev", f"{titulo_limpo}|{local}|{inicio}"),
+        "titulo": titulo_limpo,
         "tipo": tipo,
         "local": local,
         "bairro": bairro,

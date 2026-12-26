@@ -67,14 +67,26 @@ def main():
     )
     extra_args = ["--forcar"] if forcar else []
 
+    if 5 <= hora < 17:
+        turno_id = data_iso
+    elif hora >= 17:
+        turno_id = f"{data_iso}-noite"
+    else:
+        ontem_iso = (agora - datetime.timedelta(days=1)).strftime("%Y-%m-%d")
+        turno_id = f"{ontem_iso}-noite"
+
     print("=================================================================")
     print(f" ORQUESTRADOR FAIXA OCULTA · {data_iso} ({agora.strftime('%H:%M')} BRT)")
-    print(f" Dia da semana: {dia_semana} | Dia do mês: {dia_mes} | Forçar: {forcar} | Sem Beeper: {sem_beeper}")
+    print(f" Turno: {turno_id} | Dia da semana: {dia_semana} | Dia do mês: {dia_mes} | Forçar: {forcar} | Sem Beeper: {sem_beeper}")
     print("=================================================================")
 
     # 1. BOLETIM DIÁRIO (Roda sempre: manhã e noite)
     print("\n[1/9] Verificando Boletim Diário (Notícias Clássicas Nacionais + Internacionais)...")
     rodar_script("tools/boletim_nuvem.py", extra_args)
+
+    # 1b. EXTRAÇÃO REAL DE TEXTO ABERTO DAS FONTES NACIONAIS DO TURNO
+    print(f"\n[1b/9] Extraindo textos abertos reais das fontes nacionais ({turno_id})...")
+    rodar_script("tools/extrair_textos_fontes.py", ["--dia", turno_id])
 
     # 2. JORNAIS DO DIA NO MODO LEITOR (Somente quando Beeper local está disponível)
     if sem_beeper:
@@ -85,13 +97,6 @@ def main():
 
     # 3. ÁUDIO DO BOLETIM DIÁRIO (Gera narração em áudio da edição integral do turno atual)
     print("\n[3/9] Gerando/Verificando Áudio Narrado do Boletim Diário...")
-    if 5 <= hora < 17:
-        turno_id = data_iso
-    elif hora >= 17:
-        turno_id = f"{data_iso}-noite"
-    else:
-        ontem_iso = (agora - datetime.timedelta(days=1)).strftime("%Y-%m-%d")
-        turno_id = f"{ontem_iso}-noite"
     rodar_script("tools/gerar_audio_boletim.py", ["--dia", turno_id] + extra_args)
 
     # Carregar banco para verificar se edições semanais/mensais já constam e garantir carry-forward de jornais
@@ -131,8 +136,8 @@ def main():
         print(f"\n[5/9] Cultura Mensal ({mes_iso}): edição do mês já publicada e íntegra.")
 
     # 6. PONTE DO RADAR CULTURAL & PLAYLISTS DA AGENDA DO RIO
-    # A ponte roda em todo boletim da noite (>= 17h BRT); a coleta expandida roda às segundas e quintas (ou --forcar).
-    if hora >= 17 or dia_semana in (0, 3) or forcar:
+    # A ponte roda em todo boletim da noite (turno_id termina em -noite, incluindo recuperação pós-meia-noite); a coleta expandida roda às segundas e quintas (ou --forcar).
+    if turno_id.endswith("-noite") or dia_semana in (0, 3) or forcar:
         ponte_args = ["--coletar"] if (dia_semana in (0, 3) or forcar) else []
         print("\n[6/9] Executando Ponte do Radar Cultural (idas, fotos, locais, pedidos e coleta de eventos)...")
         rodar_script("tools/ponte_radar.py", ponte_args)
@@ -161,6 +166,11 @@ def main():
     except Exception as e:
         print(f"Erro ao sincronizar index.html: {e}")
         sys.exit(1)
+
+    # 8b. Sincronização de PDFs reais privados (somente quando Beeper/Drive local está disponível)
+    if not sem_beeper:
+        print("\n[8b/9] Sincronizando PDFs privados para o App Leitor (tools/sincronizar_pdfs_privados.py)...")
+        rodar_script("tools/sincronizar_pdfs_privados.py")
 
     # 9. PARTICIONAMENTO DE DADOS V2.1 (Gera data/boot.json <= 150 KB + data/agenda.json + arquivo_index.json + shards)
     print("\n[9/9] Gerando Manifesto de Boot Rápido, Agenda e Shards v2.1...")

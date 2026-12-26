@@ -185,12 +185,13 @@ def processar_dia(caminho_json: str, dia_id: str, workers: int = 8):
                 if src.get("origem_texto") != "extraido_pdf":
                     src["origem_texto"] = "sintese_traduzida"
                 continue
-            if url.startswith(("http://", "https://")) and (len(ti) < 3 or chars < 650):
+            origem_atual = src.get("origem_texto")
+            if origem_atual in ("extraido_web", "extraido_pdf") and len(ti) >= 3 and chars >= 600:
+                continue
+            if url.startswith(("http://", "https://")):
                 alvos.append((ni, fi, src.get("fonte") or src.get("veiculo") or "?", url))
-            elif chars >= 650 and len(ti) >= 3:
-                src["origem_texto"] = src.get("origem_texto") or "extraido_web"
-            else:
-                src["origem_texto"] = src.get("origem_texto") or "sintese"
+            elif not origem_atual:
+                src["origem_texto"] = "sintese"
 
     print(f"[Extrator] Dia {dia_id}: {len(alvos)} fontes nacionais abertas para tentativa de extração...")
 
