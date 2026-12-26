@@ -348,6 +348,8 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .jr-jornal a:hover { color: var(--ink); }
 .jr-jornal i { font-style: normal; color: var(--muted); }
 .jr-ed-data { font-size: 10px; padding: 1px 6px; border: 1px solid var(--rule); background: var(--card); color: var(--muted); border-radius: 2px; letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; }
+.jr-aviso-antiga { margin: 10px 0 14px; padding: 9px 12px; border: 1px solid var(--rule); border-left: 3px solid var(--sec); background: var(--card); color: var(--ink); font-size: var(--fs-xs); line-height: 1.45; }
+.jr-aviso-antiga b { color: var(--sec); font-weight: 700; text-transform: uppercase; letter-spacing: .04em; margin-right: 6px; }
 .jr-capas b { font: 800 20px/1.12 var(--f-display); font-stretch: 75%; }
 .jr-capas small { color: var(--muted); font-size: var(--fs-s); line-height: 1.35; }
 .jr-contraste, .jr-leitura { margin-top: var(--sp-4); max-width: 760px; }
@@ -3360,7 +3362,7 @@ dialog.texto.convite-dlg {
       })));
     const fim = h("div", { class: "wrap", style: "padding-block:8px 32px" },
       h("button", { class: "ler", type: "button", onclick: () => trocarAba("noticias") }, "A revista da semana: grandes temas, cobertura e vieses"));
-    return [head, blocoAudioBoletim(d), blocoJornais(d.jornais), grade, fim];
+    return [head, blocoAudioBoletim(d), blocoJornais(d.jornais, d.data || d._id), grade, fim];
   }
 
   // ---------- Integração nativa do PDF original com o app Leitor (https://fabiomg-pixel.github.io/leitor/) ----------
@@ -3590,12 +3592,18 @@ dialog.texto.convite-dlg {
   }
 
   // The day's printed papers: front pages, main stories per paper in Modo Leitor, how each paper played the big stories, and what is worth reading in full.
-  function blocoJornais(j) {
+  function blocoJornais(j, dataBoletim) {
     if (!j || (!arr(j.manchetes).length && !arr(j.destaques).length)) return null;
+    const dtBol = str(dataBoletim).replace(/-noite$/, "").slice(0, 10);
+    const dtJor = str(j.data_edicao).slice(0, 10);
+    const edicaoAntiga = Boolean(j.herdado_anterior || (dtBol && dtJor && /^\d{4}-\d{2}-\d{2}$/.test(dtBol) && /^\d{4}-\d{2}-\d{2}$/.test(dtJor) && dtJor < dtBol));
     return h("section", { class: "wrap secao jr", id: "jornais", style: "margin-block:16px 28px;padding-top:16px;border-top:2px solid var(--rule);" },
       h("div", { class: "sec-head" }, h("span", { class: "num", "aria-hidden": "true" }, arr(j.manchetes).length || ""),
         h("h3", null, "nos jornais do dia · primeiras páginas & reportagens"),
         h("p", null, [j.data_edicao ? `Edições de ${rotuloDia(j.data_edicao)}.` : "", str(j.resumo)].filter(Boolean).join(" "))),
+      edicaoAntiga ? h("p", { class: "jr-aviso-antiga mono", role: "status" },
+        h("b", null, "Edição antiga"),
+        `Exibindo a última edição disponível dos jornais impressos${dtJor ? ` (de ${fmtData(dtJor)})` : ""}. A extração dos PDFs do Beeper está pendente de execução no computador local.`) : null,
       arr(j.manchetes).length ? h("ol", { class: "jr-capas" }, arr(j.manchetes).map((m) => {
         const img = safeUrl(m.imagem), reps = arr(m.reportagens);
         const abrir = () => abrirJornalCompleto(m, j, null);

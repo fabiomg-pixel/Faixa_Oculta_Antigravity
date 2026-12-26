@@ -16,6 +16,7 @@ DIRETRIZES MANDATÓRIAS INVIOLÁVEIS:
 
 import os
 import sys
+import copy
 import json
 import time
 import gzip
@@ -1085,13 +1086,25 @@ def main():
                 "citacao": f.get("citacao", ""),
             }
 
-    # 4. Preserva jornais e áudio existentes (ou herda jornais da edição da manhã do mesmo dia)
+    # 4. Preserva jornais e áudio existentes (ou herda a última edição válida de jornais para execução remota sem Beeper)
     anterior = db.get("dias", {}).get(doc_id, {})
     dia_manha = db.get("dias", {}).get(data_iso, {})
-    if anterior.get("jornais"):
+    if anterior.get("jornais") and (anterior["jornais"].get("manchetes") or []):
         novo_dia["jornais"] = anterior["jornais"]
-    elif dia_manha.get("jornais"):
-        novo_dia["jornais"] = dia_manha["jornais"]
+    elif dia_manha.get("jornais") and (dia_manha["jornais"].get("manchetes") or []):
+        novo_dia["jornais"] = copy.deepcopy(dia_manha["jornais"])
+    else:
+        for k_ant in sorted(db.get("dias", {}).keys(), reverse=True):
+            if k_ant == doc_id:
+                continue
+            j_ant = (db["dias"].get(k_ant) or {}).get("jornais")
+            if j_ant and (j_ant.get("manchetes") or []):
+                j_copy = copy.deepcopy(j_ant)
+                j_copy["herdado_anterior"] = True
+                j_copy.setdefault("data_edicao", k_ant[:10])
+                novo_dia["jornais"] = j_copy
+                print(f"Aviso: herdando última edição válida de jornais ({j_copy.get('data_edicao')}) — extração local do Beeper pendente.")
+                break
     if anterior.get("audio"):
         novo_dia["audio"] = anterior["audio"]
     if anterior.get("audio_duracao"):

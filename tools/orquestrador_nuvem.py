@@ -13,9 +13,33 @@ Coordena na ordem correta todas as rotinas automatizadas:
 
 import os
 import sys
+import copy
 import json
 import datetime
 import subprocess
+
+
+def garantir_jornais_carry_forward(db, turno_id):
+    """Se o turno atual não tiver jornais válidos, mantém a última edição disponível (sem Beeper)."""
+    dias = db.get("dias", {})
+    atual = dias.get(turno_id)
+    if not isinstance(atual, dict):
+        return False
+    j_atual = atual.get("jornais") or {}
+    if j_atual.get("manchetes"):
+        return False
+    for k_ant in sorted(dias.keys(), reverse=True):
+        if k_ant == turno_id:
+            continue
+        j_ant = (dias.get(k_ant) or {}).get("jornais") or {}
+        if j_ant.get("manchetes"):
+            j_copy = copy.deepcopy(j_ant)
+            j_copy["herdado_anterior"] = True
+            j_copy.setdefault("data_edicao", k_ant[:10])
+            atual["jornais"] = j_copy
+            print(f"  [Carry-forward] Mantendo última edição válida dos jornais ({j_copy.get('data_edicao')}) em [{turno_id}].")
+            return True
+    return False
 
 
 def rodar_script(caminho_script, args=None):
@@ -36,20 +60,28 @@ def main():
     hora = agora.hour
 
     forcar = os.environ.get("FORCAR_EXECUCAO", "").strip().lower() in ("1", "true", "sim") or "--forcar" in sys.argv
+    sem_beeper = (
+        os.environ.get("SEM_BEEPER", "").strip().lower() in ("1", "true", "sim")
+        or "--sem-beeper" in sys.argv
+        or os.environ.get("GITHUB_ACTIONS", "").strip().lower() == "true"
+    )
     extra_args = ["--forcar"] if forcar else []
 
     print("=================================================================")
     print(f" ORQUESTRADOR FAIXA OCULTA · {data_iso} ({agora.strftime('%H:%M')} BRT)")
-    print(f" Dia da semana: {dia_semana} | Dia do mês: {dia_mes} | Forçar: {forcar}")
+    print(f" Dia da semana: {dia_semana} | Dia do mês: {dia_mes} | Forçar: {forcar} | Sem Beeper: {sem_beeper}")
     print("=================================================================")
 
     # 1. BOLETIM DIÁRIO (Roda sempre: manhã e noite)
     print("\n[1/9] Verificando Boletim Diário (Notícias Clássicas Nacionais + Internacionais)...")
     rodar_script("tools/boletim_nuvem.py", extra_args)
 
-    # 2. JORNAIS DO DIA NO MODO LEITOR (Roda APÓS o boletim para injetar destaques, editoriais e reportagens na edição criada)
-    print("\n[2/9] Processando Jornais do Dia para o Modo Leitor (Beeper / Multi-Caderno + Drive PDF)...")
-    rodar_script("tools/processar_jornais_beeper.py", ["--perfil", "diario", "--pages", "64"])
+    # 2. JORNAIS DO DIA NO MODO LEITOR (Somente quando Beeper local está disponível)
+    if sem_beeper:
+        print("\n[2/9] Modo remoto (--sem-beeper): extração dos PDFs do Beeper pendente no computador local. Mantendo última edição válida.")
+    else:
+        print("\n[2/9] Processando Jornais do Dia para o Modo Leitor (Beeper / Multi-Caderno + Drive PDF)...")
+        rodar_script("tools/processar_jornais_beeper.py", ["--perfil", "diario", "--pages", "64"])
 
     # 3. ÁUDIO DO BOLETIM DIÁRIO (Gera narração em áudio da edição integral do turno atual)
     print("\n[3/9] Gerando/Verificando Áudio Narrado do Boletim Diário...")
@@ -62,7 +94,7 @@ def main():
         turno_id = f"{ontem_iso}-noite"
     rodar_script("tools/gerar_audio_boletim.py", ["--dia", turno_id] + extra_args)
 
-    # Carregar banco para verificar se edições semanais/mensais já constam
+    # Carregar banco para verificar se edições semanais/mensais já constam e garantir carry-forward de jornais
     try:
         with open("data/revista.json", "r", encoding="utf-8") as f:
             db = json.load(f)
@@ -70,11 +102,18 @@ def main():
         print(f"Erro ao ler data/revista.json: {e}")
         sys.exit(1)
 
+    if garantir_jornais_carry_forward(db, turno_id):
+        with open("data/revista.json", "w", encoding="utf-8") as f:
+            json.dump(db, f, ensure_ascii=False, indent=2)
+
     # 4. REVISTA DA SEMANA (Quinta à noite >= 18h ou Sexta-feira)
     eh_janela_semanal = (dia_semana == 3 and hora >= 18) or (dia_semana == 4)
     if eh_janela_semanal or forcar:
         print("\n[4/9] Janela da Revista da Semana ativa! Processando revistas semanais e compilação...")
-        rodar_script("tools/processar_jornais_beeper.py", ["--perfil", "semana", "--pages", "64"])
+        if not sem_beeper:
+            rodar_script("tools/processar_jornais_beeper.py", ["--perfil", "semana", "--pages", "64"])
+        else:
+            print("  [Aviso] --sem-beeper ativo: pulando extração local das revistas semanais no Beeper.")
         rodar_script("tools/revista_semanal.py", extra_args)
     else:
         print("\n[4/9] Revista da Semana: fora da janela de quinta à noite / sexta (mantendo edição atual).")
@@ -83,7 +122,10 @@ def main():
     falta_mes_atual = mes_iso not in db.get("edicoes", {})
     if dia_mes == 1 or falta_mes_atual:
         print(f"\n[5/9] Janela da Cultura Mensal ({mes_iso}) ativa! Verificando safra de Música, Cinema, Livros e Agenda...")
-        rodar_script("tools/processar_jornais_beeper.py", ["--perfil", "cultura", "--pages", "12"])
+        if not sem_beeper:
+            rodar_script("tools/processar_jornais_beeper.py", ["--perfil", "cultura", "--pages", "12"])
+        else:
+            print("  [Aviso] --sem-beeper ativo: pulando extração local de suplementos culturais no Beeper.")
         rodar_script("tools/cultura_mensal.py", extra_args)
     else:
         print(f"\n[5/9] Cultura Mensal ({mes_iso}): edição do mês já publicada e íntegra.")

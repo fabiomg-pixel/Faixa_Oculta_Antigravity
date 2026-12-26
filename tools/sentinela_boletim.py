@@ -325,16 +325,93 @@ def disparar_nuvem():
         return False
 
 
+def verificar_boletim_remoto_publicado(doc_id):
+    """Retorna True se o boletim do turno já foi publicado (ex.: via GitHub Actions), mesmo com jornais herdados."""
+    ctx = _criar_ctx_ssl()
+    dia_url = f"https://fabiomg-pixel.github.io/Faixa_Oculta_Antigravity/data/dias/{doc_id}.json"
+    req = urllib.request.Request(
+        f"{dia_url}?t={int(time.time())}",
+        headers={"User-Agent": "FaixaOculta-Sentinela/1.0", "Cache-Control": "no-cache"}
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=12, context=ctx) as r:
+            d = json.loads(r.read().decode("utf-8"))
+        return bool(d and len(d.get("notas") or []) >= 18)
+    except Exception:
+        return False
+
+
+def executar_apenas_beeper_local(doc_id, turno):
+    """Quando o boletim já veio da nuvem, roda apenas a extração local do Beeper + PDFs privados + particionamento + push."""
+    db_beeper = os.path.expanduser("~/Library/Application Support/BeeperTexts/index.db")
+    if not os.path.exists(db_beeper):
+        log("Beeper local indisponível neste computador. Mantendo última edição publicada com aviso de edição antiga.")
+        return False
+
+    log(f"Boletim [{doc_id}] já publicado na nuvem. Executando apenas extração local do Beeper...")
+    marcar_execucao()
+    sincronizar_repositorio_local()
+
+    env = os.environ.copy()
+    chave = obter_chave_gemini()
+    if chave:
+        env["GEMINI_API_KEY"] = chave
+
+    agora = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3)))
+    eh_janela_semanal = (agora.weekday() == 3 and agora.hour >= 18) or (agora.weekday() == 4)
+
+    etapas = [
+        [PYTHON_BIN, os.path.join(WORKSPACE_DIR, "tools/processar_jornais_beeper.py"), "--perfil", "diario", "--pages", "64"],
+    ]
+    if eh_janela_semanal:
+        etapas.append([PYTHON_BIN, os.path.join(WORKSPACE_DIR, "tools/processar_jornais_beeper.py"), "--perfil", "semana", "--pages", "64"])
+    etapas.extend([
+        [PYTHON_BIN, os.path.join(WORKSPACE_DIR, "tools/sincronizar_pdfs_privados.py")],
+        [PYTHON_BIN, os.path.join(WORKSPACE_DIR, "tools/otimizar_midias.py")],
+        [PYTHON_BIN, os.path.join(WORKSPACE_DIR, "tools/particionar_dados_v2.py")],
+        [PYTHON_BIN, os.path.join(WORKSPACE_DIR, "tools/validar_edicao.py")],
+    ])
+
+    for cmd in etapas:
+        log(f"Executando etapa híbrida: {' '.join(cmd)}")
+        r = subprocess.run(cmd, cwd=WORKSPACE_DIR, env=env, capture_output=True, text=True, timeout=600)
+        if r.returncode != 0:
+            log(f"Etapa retornou código {r.returncode}: {(r.stderr or r.stdout).strip()[:400]}")
+            if cmd[-1].endswith(("particionar_dados_v2.py", "validar_edicao.py")):
+                return False
+
+    _limpar_estado_git_preso()
+    subprocess.run([GIT_BIN, "-C", WORKSPACE_DIR, "add", "-A", "data/", "index.html", "pagina.html", "audios/", "capas/"], check=False)
+    subprocess.run(
+        [GIT_BIN, "-C", WORKSPACE_DIR, "commit", "-m", f"Atualização local dos PDFs do Beeper ({turno}) [skip ci]"],
+        check=False
+    )
+    push_res = subprocess.run([GIT_BIN, "-C", WORKSPACE_DIR, "push", "origin", "main"], capture_output=True, text=True, timeout=120)
+    if push_res.returncode == 0:
+        log("SUCESSO: PDFs do Beeper atualizados e publicados sem regerar o boletim remoto!")
+        return True
+    log(f"Aviso no git push (etapa Beeper): {push_res.stderr.strip()}")
+    return False
+
+
 def main():
     doc_id, turno = obter_turno_esperado()
     log(f"Checagem do sentinela: turno atual [{doc_id}] ({turno})...")
 
     if verificar_site_publicado(doc_id):
         if precisa_reprocessar_jornais_do_dia(doc_id, turno) and not ja_executado_recentemente():
-            executar_localmente(turno)
+            executar_apenas_beeper_local(doc_id, turno)
             return
         log(f"OK: Edição [{doc_id}] já está publicada e acessível no ar. Nada a fazer.")
         sincronizar_repositorio_local()
+        return
+
+    if verificar_boletim_remoto_publicado(doc_id):
+        log(f"Boletim [{doc_id}] já está publicado (remoto), mas jornais do Beeper ainda estão pendentes.")
+        if ja_executado_recentemente():
+            log(f"Execução já solicitada recentemente (cooldown de {COOLDOWN_SEGUNDOS // 60}m). Aguardando conclusão.")
+            return
+        executar_apenas_beeper_local(doc_id, turno)
         return
 
     log(f"Edição [{doc_id}] ainda NÃO está no ar.")
