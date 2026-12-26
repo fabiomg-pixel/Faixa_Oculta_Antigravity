@@ -234,7 +234,13 @@ def main():
         retorno = atual.setdefault("retorno", {})
         evs_norm, migrados = radar.normalizar_cartoes_por_evento_e_local(atual.get("eventos", []), retorno=retorno)
         hoje_iso = datetime.date.today().isoformat()
-        evs_norm = [e for e in evs_norm if not e.get("fim") or str(e.get("fim"))[:10] >= hoje_iso]
+        evs_norm = [
+            e for e in evs_norm
+            if (not e.get("fim") or str(e.get("fim"))[:10] >= hoje_iso)
+            and not radar._eh_evento_comercial_evitar(
+                e.get("titulo", ""), e.get("sobre", ""), e.get("local", ""), e.get("fonte", "")
+            )
+        ]
         atual["eventos"] = evs_norm
         meta_fds = radar.avaliar_meta_fds(evs_norm)
         rod = atual.setdefault("rodada", {})

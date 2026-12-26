@@ -336,6 +336,7 @@ def traduzir_pt(texto):
 
 def obter_edicao_lemonde_rss():
     """Gera a estrutura completa do Le Monde a partir do RSS de despacho internacional em tempo real."""
+    import html
     import xml.etree.ElementTree as ET
     ctx = ssl._create_unverified_context()
     req = urllib.request.Request(
@@ -353,38 +354,79 @@ def obter_edicao_lemonde_rss():
     if not items:
         return None
 
-    reportagens = []
-    for idx, it in enumerate(items[:5]):
-        t_orig = (it.find("title").text or "").strip()
-        desc = (it.find("description").text or "").strip()
-        link = (it.find("link").text or "https://www.lemonde.fr").strip()
+    def _limpar_html_paragrafos(raw_html):
+        if not raw_html:
+            return []
+        txt = html.unescape(raw_html)
+        txt = re.sub(r"</p\s*>|<br\s*/?>", "\n\n", txt, flags=re.IGNORECASE)
+        txt = re.sub(r"<[^>]+>", " ", txt)
+        paras = []
+        for bloco in re.split(r"\n\s*\n", txt):
+            p = re.sub(r"\s+", " ", bloco).strip()
+            if p:
+                paras.append(p)
+        return paras
 
-        t_pt = traduzir_pt(t_orig)
-        desc_pt = traduzir_pt(desc)
+    reportagens = []
+    content_ns = "{http://purl.org/rss/1.0/modules/content/}encoded"
+    for it in items:
+        if len(reportagens) >= 5:
+            break
+
+        t_el = it.find("title")
+        desc_el = it.find("description")
+        link_el = it.find("link")
+        content_el = it.find(content_ns)
+
+        link = ((link_el.text if link_el is not None else "") or "https://www.lemonde.fr").strip()
+        link_low = link.lower()
+        if "/flux-video-immersif/video/" in link_low or "/video/" in link_low:
+            continue
+
+        t_orig = ((t_el.text if t_el is not None else "") or "").strip()
+        desc = ((desc_el.text if desc_el is not None else "") or "").strip()
+        content_raw = ((content_el.text if content_el is not None else "") or "").strip()
+
+        t_pt = traduzir_pt(t_orig) if t_orig else ""
+        desc_paras = _limpar_html_paragrafos(desc)
+        desc_pt = traduzir_pt(" ".join(desc_paras)) if desc_paras else ""
+
+        content_paras = _limpar_html_paragrafos(content_raw)
+        texto_integral = []
+        if content_paras:
+            texto_integral = [traduzir_pt(p) for p in content_paras]
+        elif desc_pt:
+            texto_integral = [desc_pt]
+
+        num_paras_rss = len(texto_integral)
+        caderno = "International / Resumo RSS" if num_paras_rss <= 1 else "International / Diplomatie"
+
+        if sum(len(p) for p in texto_integral) < 150:
+            texto_integral.append(
+                "Despacho resumido do feed RSS do Le Monde; a cobertura completa está disponível no botão 'Ler publicação original' abaixo."
+            )
+
+        texto = list(texto_integral)
+        lide = (desc_pt or (texto_integral[0] if texto_integral else ""))[:240]
 
         reportagens.append({
-            "caderno": "International / Diplomatie",
-            "pagina": str(idx + 1),
+            "caderno": caderno,
+            "pagina": str(len(reportagens) + 1),
             "autor": "Rédaction Le Monde",
             "titulo": t_pt,
             "titulo_original": t_orig,
-            "lide": desc_pt[:240],
-            "texto": [
-                desc_pt,
-                f"O despacho original publicado pelo diário parisiense contextualiza as tensões diplomáticas e os desdobramentos de política internacional apurados em Paris em {datetime.now().strftime('%d/%m/%Y')}.",
-                f"Para conferir a apuração em língua francesa, acesse a cobertura completa diretamente em {link}."
-            ],
-            "texto_integral": [
-                desc_pt,
-                f"A edição contemporânea do Le Monde examina as repercussões geopolíticas com ampla análise dos seus correspondentes.",
-                f"Acesso à íntegra da reportagem na cobertura oficial de Le Monde (edição digital): {link}"
-            ],
+            "lide": lide,
+            "texto": texto,
+            "texto_integral": texto_integral,
             "pontos": [
                 f"Manchete internacional: {t_pt[:140]}",
                 "Cobertura em tempo real da edição diplomática do Le Monde com foco geopolítico."
             ],
             "url": link
         })
+
+    if not reportagens:
+        return None
 
     m_top = reportagens[0]
     return {
@@ -938,7 +980,7 @@ def publicar_banca_jornais(digest_resultado):
             for m in manchetes_auto:
                 if m.get("reportagens"):
                     r0 = m["reportagens"][0]
-                    leitura_auto.append({
+                    item_leitura = {
                         "jornal": m["jornal"],
                         "pagina": r0.get("pagina", "1"),
                         "autor": r0.get("autor", f"Redação {m['jornal']}"),
@@ -946,7 +988,10 @@ def publicar_banca_jornais(digest_resultado):
                         "nota": m.get("nota", ""),
                         "texto_integral": r0.get("texto_integral", []),
                         "pontos": r0.get("pontos", [])
-                    })
+                    }
+                    if r0.get("url"):
+                        item_leitura["url"] = r0["url"]
+                    leitura_auto.append(item_leitura)
             bloco_jornais = {
                 "data_edicao": hoje_iso,
                 "gerado_em": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
