@@ -4901,6 +4901,11 @@ dialog.texto.convite-dlg {
           h("p", { class: "mono", style: "font-size:11.5px;color:var(--muted);margin:8px 0 4px;" }, ficha)
         ] : null,
 
+        (d?.aprofundamento || ev.aprofundamento) ? [
+          h("h4", { class: "convite-secao-tit" }, "Aprofundamento & Contexto"),
+          h("p", { class: "convite-desc", style: "text-align:justify;hyphens:auto;" }, str(d?.aprofundamento || ev.aprofundamento))
+        ] : null,
+
         artistas.length ? [
           h("h4", { class: "convite-secao-tit" }, `Line-up & Ouça as bandas (${artistas.length})`),
           h("div", { class: "convite-artistas-lista" }, artistas.map((nome) => chipArtista(nome)))
@@ -4908,12 +4913,14 @@ dialog.texto.convite-dlg {
 
         reviews && (reviews.texto || (Array.isArray(reviews) && reviews.length)) ? [
           h("h4", { class: "convite-secao-tit" }, "Recepção Crítica / Reviews"),
-          Array.isArray(reviews) ? h("div", { class: "convite-review-box", style: "display:grid;gap:8px;" },
+          Array.isArray(reviews) ? h("div", { class: "convite-review-box", style: "display:grid;gap:12px;" },
             reviews.map((rv) => typeof rv === "string"
               ? h("p", { style: "margin:0;text-align:justify;hyphens:auto;" }, `“${rv}”`)
-              : h("div", null,
+              : h("div", { style: "display:grid;gap:4px;" },
                   rv.texto ? h("p", { style: "margin:0;text-align:justify;hyphens:auto;" }, `“${str(rv.texto)}”`) : null,
-                  (rv.fonte || rv.veiculo || rv.autor) ? h("span", { class: "convite-review-fontes" }, [rv.fonte || rv.veiculo, rv.autor].filter(Boolean).join(" · ")) : null))
+                  h("div", { style: "display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;" },
+                    (rv.fonte || rv.veiculo || rv.autor) ? h("span", { class: "convite-review-fontes" }, [rv.fonte || rv.veiculo, rv.autor].filter(Boolean).join(" · ")) : h("span"),
+                    safeUrl(rv.url) ? h("a", { href: safeUrl(rv.url), target: "_blank", rel: "noopener", class: "mono", style: "font-size:11px;font-weight:600;text-decoration:underline;text-underline-offset:2px;color:var(--sec);" }, "Ler crítica ↗") : null)))
           ) : h("div", { class: "convite-review-box" },
             h("p", { style: "text-align:justify;hyphens:auto;" }, `“${reviews.texto}”`),
             arr(reviews.fontes).length ? h("span", { class: "convite-review-fontes" }, `Fontes: ${arr(reviews.fontes).map((f) => typeof f === "string" ? f : (f.nome || "")).filter(Boolean).join(", ")}`) : null)

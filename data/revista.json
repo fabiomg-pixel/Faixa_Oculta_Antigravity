@@ -268168,7 +268168,20 @@
           "link": "https://ccbb.com.br/rio-de-janeiro/programacao/meme-no-brsil-da-memeficacao/",
           "afinidade": 4,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Com curadoria de Clarissa Diniz e Ismael Monticelli em parceria com o #MUSEUdeMEMES (UFF) e o perfil @newmemeseum, a mostra reúne cerca de 800 criações de 200 produtores e artistas para investigar o meme como linguagem complexa e ferramenta de crítica social e política. A tese curatorial situa a 'vocação memética' brasileira em uma linhagem histórica anterior à internet — conectando o humor digital ao Carnaval, a bordões televisivos, à pichação e à imprensa alternativa como O Pasquim — e promove o cruzamento entre memes virais e obras de nomes como Anna Maria Maiolino, Nelson Leirner, Augusto de Campos e Regina Silveira.",
+          "reviews": [
+            {
+              "fonte": "ArtRio",
+              "texto": "Destaca o mérito da curadoria crítica ao borrar as fronteiras entre alta cultura e cultura digital, articulando mecanismos como paródia, sátira e deslocamento de sentidos para negociar tensões sociais e políticas.",
+              "url": ""
+            },
+            {
+              "fonte": "EBC / CCBB Rio",
+              "texto": "Ressalta a concepção surgida durante o isolamento da pandemia e o percurso multimídia que vai de releituras táteis na rotunda a entrevistas analíticas com criadores e pesquisadores sobre o riso ético e político.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-picasso-sesc",
@@ -268194,6 +268207,19 @@
             "Robert Capa",
             "Dora Maar",
             "Françoise Gilot"
+          ],
+          "aprofundamento": "Curada pelo historiador de arte italiano Luca Baroni com parte do acervo vinda do Museo d'Arte Rubini Vesin (MARV), de Gradara, a exposição integra as celebrações dos 80 anos do Sesc RJ reunindo 120 obras originais e documentos na Galeria VÃO. Em vez de focar apenas nas telas icônicas de Pablo Picasso, a mostra prioriza sua produção gráfica — incluindo séries completas raras como Suite des Saltimbanques e Tauromaquia — em diálogo com 40 obras de figuras de seu círculo afetivo e intelectual, como Robert Capa, Dora Maar e Françoise Gilot.",
+          "reviews": [
+            {
+              "fonte": "Dasartes / Exame",
+              "texto": "Elogiam o recorte que contextualiza Picasso por meio de sua argúcia gráfica (gravuras, litografias, aquatintas e cerâmicas) e das tensões e trocas humanas com artistas próximos, fugindo de clichês puramente cubistas.",
+              "url": ""
+            },
+            {
+              "fonte": "EBC / Sesc RJ",
+              "texto": "Sublinham a expografia adaptada ao público sul-americano, com cores vibrantes, recursos táteis e instalações interativas que contrastam com o minimalismo europeu, além da alta procura pela entrada gratuita.",
+              "url": ""
+            }
           ]
         },
         {
@@ -268214,7 +268240,15 @@
           "link": "https://ccbb.com.br/rio-de-janeiro/programacao/yokai-parade-seres-sobrenaturais-do-japao/",
           "afinidade": 5,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Em sua primeira montagem no Brasil com curadoria da Fundação Japão, a mostra reúne 84 obras no 4º andar do CCBB Rio para mapear o universo dos yokai, criaturas e espíritos do folclore japonês que habitam a fronteira entre o mundo humano e o espiritual. Organizada em quatro núcleos — de rolos pictóricos tradicionais e gravuras coloridas a brinquedos e animações contemporâneas —, a exposição evidencia como essas figuras nascidas da imaginação popular para explicar fenômenos inexplicáveis moldaram a cultura pop global, dos animes aos mangás.",
+          "reviews": [
+            {
+              "fonte": "CCBB Rio / Espaço do Povo",
+              "texto": "Apontam a amplitude histórica do percurso curatorial, que conecta pergaminhos tradicionais e cartas clássicas à permanência estética e narrativa dessas criaturas cômicas, assustadoras ou cativantes na cultura contemporânea.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-gordon-parks-ccbb",
@@ -268234,7 +268268,20 @@
           "link": "https://ccbb.com.br/rio-de-janeiro/programacao/gordon-parks-a-america-sou-eu/",
           "afinidade": 5,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Maior retrospectiva latino-americana dedicada a Gordon Parks (1912–2006), primeiro fotógrafo negro da revista Life e referência do cinema blaxploitation com Shaft (1971), a mostra tem curadoria de Janaina Damaceno e assistência de Iliriana Fontoura Rodrigues. Reunindo cerca de 200 obras entre séries sobre o regime Jim Crow, retratos de lideranças como Martin Luther King Jr. e Malcolm X e um núcleo especial sobre sua passagem pelo Rio em 1961 (incluindo fotos inéditas e o caso de Flávio da Silva), a curadoria rejeita o olhar miserabilista para afirmar a dignidade, o autoamor e os diálogos diaspóricos entre Brasil e EUA.",
+          "reviews": [
+            {
+              "fonte": "ArtRio",
+              "texto": "Aclama a curadoria por se afastar de leituras formalistas frias, dando centralidade à agência política dos corpos negros fotografados e revelando registros inéditos produzidos por Parks no Rio de Janeiro em 1961.",
+              "url": ""
+            },
+            {
+              "fonte": "EBC / CCBB Rio",
+              "texto": "Destacam a ponte afetiva e genealógica criada entre o legado documental norte-americano e o Brasil — exemplificada pelas fotos de Parks em 2000 com Zózimo Bulbul por Vantoen Pereira Jr. e pelos ecos estéticos no funk carioca.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-palavras-cena-ccbb",
@@ -268254,7 +268301,15 @@
           "link": "https://ccbb.com.br/rio-de-janeiro/programacao/palavras-em-cena-o-cinema-que-veio-dos-livros/",
           "afinidade": 5,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Realizada na Biblioteca do CCBB Rio, no 5º andar do edifício histórico, a exposição dedica-se a examinar as pontes entre a literatura e a sétima arte ao reunir clássicos da escrita brasileira e internacional que ganharam adaptações cinematográficas. O projeto curatorial investiga como uma mesma narrativa se transforma, se reinventa e adquire novas camadas sensoriais e estruturais na passagem das páginas literárias para a tela.",
+          "reviews": [
+            {
+              "fonte": "CCBB Rio / Cultura em Movimento",
+              "texto": "Destacam o caráter acessível da programação gratuita na biblioteca, celebrando a troca contínua entre palavra impressa e linguagem cinematográfica junto ao público frequentador do Centro.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-aberto6",
@@ -268282,6 +268337,19 @@
             "Lygia Pape",
             "Tunga",
             "Vik Muniz"
+          ],
+          "aprofundamento": "Primeira edição carioca da plataforma itinerante ABERTO, a mostra ocupa o Sítio Roberto Burle Marx — Patrimônio Mundial pela UNESCO em Barra de Guaratiba — sob curadoria de Filipe Assis, Claudia Moreira Salles, Kiki Mazzucchelli e do curador convidado Lauro Cavalcanti. Reunindo mais de 120 obras de arte e design de mais de 60 artistas (incluindo Lygia Pape, Tunga, Adriana Varejão, Lucas Arruda e o próprio Burle Marx) entre Residência, Ateliê, Cozinha de Pedra e Jardim de Esculturas, a exposição estabelece um diálogo site-specific entre produção contemporânea, arquitetura modernista e coleção botânica.",
+          "reviews": [
+            {
+              "fonte": "Veja Rio / Forbes Brasil",
+              "texto": "Ressaltam o ineditismo da visitação livre ao sítio e destaques comissionados como a ocupação silenciosa de Lucas Arruda na Capela Santo Antônio da Bica e as telas de Adriana Varejão dialogando com o verde tropical.",
+              "url": ""
+            },
+            {
+              "fonte": "UOL / Bravo!",
+              "texto": "Sublinham como a curadoria de Lauro Cavalcanti e da equipe da Aberto ilumina a faceta múltipla de Burle Marx como pintor, botânico, ecologista e colecionador de arte sacra, popular e pré-colombiana.",
+              "url": ""
+            }
           ]
         },
         {
@@ -268302,7 +268370,20 @@
           "link": "https://caixanoticias.caixa.gov.br/Paginas/Not%C3%ADcias/2026/11-NOVEMBRO/Caixa-Cultural-Rio-de-Janeiro-recebe-a-exposicao-Anna-Bella-Geiger-Arte-como-Metodo.aspx",
           "afinidade": 5,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Com curadoria de Ana Hortides e Pollyana Quintella na CAIXA Cultural Rio de Janeiro, a mostra propõe um recorte inédito sobre as mais de sete décadas de trajetória de Anna Bella Geiger ao demonstrar que sua prática docente nunca se dissociou da criação artística. Reunindo entre 70 e 90 trabalhos — dos desenhos orientados por Fayga Ostrower nos anos 1950 às videoartes e obras conceituais dos anos 1970, além de registros de suas aulas no MAM Rio ao lado de Lygia Pape e da prensa histórica de seu ateliê —, a exposição reposiciona o ensino como eixo estruturante da vanguarda brasileira.",
+          "reviews": [
+            {
+              "fonte": "Dasartes / Caixa Cultural",
+              "texto": "Enfatizam o caráter pioneiro da pesquisa curatorial ao retirar a docência do papel de nota biográfica e integrá-la ao centro do método artístico de Geiger, inclusive com ativações públicas em sua prensa histórica.",
+              "url": ""
+            },
+            {
+              "fonte": "EBC / Correio da Manhã",
+              "texto": "Destacam a relevância documental dos materiais inéditos e registros de aulas no MAM Rio, evidenciando o papel formador de Geiger para gerações da arte contemporânea no país.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-lenora-barros",
@@ -268322,7 +268403,15 @@
           "link": "https://artrio.com/agenda-cultural/lenora-de-barros-quem-e-quem",
           "afinidade": 4,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Curada por Ulisses Carrilho na Anita Schwartz Galeria de Arte, a individual da poeta e artista visual paulistana Lenora de Barros retoma, 25 anos depois, as questões de Procuro-me (2001), obra seminal criada após os atentados de 11 de setembro que parodiava cartazes de desaparecidos. Por meio de trabalhos inéditos de grande formato, fotografias, intervenções espaciais e performances vocais e sonoras, a artista recorta, sobrepõe e apaga o próprio rosto com humor e rigor experimental para tensionar a ideia de identidade fixa e presença.",
+          "reviews": [
+            {
+              "fonte": "ArtRio / Dasartes",
+              "texto": "Destacam a atualidade do diálogo com Procuro-me e o uso inventivo do autorretrato fragmentado e da dimensão sonora da linguagem como ferramentas para questionar reconhecimento, apagamento e subjetividade.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-entre-frequencias",
@@ -268342,7 +268431,15 @@
           "link": "https://www.rj.gov.br/casadeculturalauraalvim/node/123",
           "afinidade": 5,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Primeira individual institucional da artista visual e arquiteta carioca Marina Ryfer, a mostra na Casa de Cultura Laura Alvim tem curadoria de Marina Ribas e Ventura Perico e texto crítico de Daniela Avellar. Reunindo cerca de 20 esculturas e uma instalação imersiva a laser, Ryfer mobiliza materiais da construção civil — cimento, metais, conduítes, molas, ímãs e LEDs — para transformar a frequência física em matéria plástica, contrapondo a gravidade do concreto à imaterialidade da luz, do som e dos limites da percepção.",
+          "reviews": [
+            {
+              "fonte": "ArtRio / Dasartes",
+              "texto": "Apontam como a formação arquitetônica de Ryfer sustenta sistemas precisos de tensão, equilíbrio e movimento, investigando as fronteiras entre o visível e o invisível por meio de fenômenos luminosos e vibracionais.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-projeto-maravilha",
@@ -268362,7 +268459,20 @@
           "link": "https://blog.bondinho.com.br/exposicao-anna-bella-geiger-parque-bondinho-pao-de-acucar/",
           "afinidade": 3,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Idealizado por Fabio Szwarcwald com curadoria de Ulisses Carrilho no Bosque das Artes do Parque Bondinho Pão de Açúcar, o Projeto Maravilha dedica sua segunda edição à pioneira da arte conceitual e da videoarte Anna Bella Geiger, aos 92 anos. A peça central, Typus Terra Incognita (2025), reinterpreta em aço corten uma gaveta de arquivo com mapa-múndi vazado que remete à série histórica Fronteiriços, convidando o visitante a enquadrar a Baía de Guanabara sob uma lente crítica sobre cartografia, geopolítica e representação territorial.",
+          "reviews": [
+            {
+              "fonte": "ArtRio / Dasartes",
+              "texto": "Elogiam o diálogo site-specific entre a escultura monumental de Geiger e a Mata Atlântica da Urca, atualizando suas investigações dos anos 1970 sobre fronteiras, corpo e paisagem carioca.",
+              "url": ""
+            },
+            {
+              "fonte": "Veja Rio / Abril",
+              "texto": "Destaca o circuito complementar Um Corpo no Espaço, que espalha reproduções e totens pela natureza do morro para retomar pesquisas históricas da artista sobre território e representação oficial.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-gestos-cotidianos",
@@ -268382,7 +268492,15 @@
           "link": "https://www.afbndes.org.br/vinculo/nao-perca/sesc-tijuca-recebe-exposicao-gestos-cotidianos-do-artista-renato-bezerra-de-mello/",
           "afinidade": 4,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Curada por Daniela Name e Jocelino Pessoa na galeria do Sesc Tijuca, a individual inédita do artista pernambucano radicado no Rio Renato Bezerra de Mello reúne 11 conjuntos de obras distribuídos por chão, paredes, mesas e teto. A partir de trabalhos como Lembranças e esquecimentos (2005), Cópia da cópia (2006) e objetos feitos com nós minuciosos, papel perfurado e giz lixado manualmente, a curadoria contrapõe o caráter anacrônico, afetivo e obsessivo do fazer artesanal à saturação digital contemporânea.",
+          "reviews": [
+            {
+              "fonte": "ArtRio / Dasartes",
+              "texto": "Ressaltam a potência poética e autobiográfica da repetição laboriosa no ateliê, valorizando a delicadeza espacial das instalações que investigam memória familiar e o progressivo desuso da escrita física.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-lalangue-paco",
@@ -268402,7 +268520,15 @@
           "link": "https://dasartes.com.br/agenda/helena-trindade-paco-imperial-rio-de-janeiro/",
           "afinidade": 4,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Com curadoria da psicanalista e crítica Tania Rivera no Paço Imperial, a exposição sintetiza quase 35 anos de pesquisa de Helena Trindade em cerca de 60 obras articuladas em três instalações. Inspirada no conceito lacaniano de lalangue — ligado à lalação infantil e à dimensão sonora e afetiva da fala anterior ao sentido fechado —, a mostra desloca a letra do suporte meramente comunicativo para explorá-la como corpo, gesto, volume e ritmo no espaço.",
+          "reviews": [
+            {
+              "fonte": "ArtRio / Bolsa de Arte",
+              "texto": "Sublinham a consistência de três décadas e meia de investigação plástica sobre a materialidade da escrita, destacando como a curadoria de Tania Rivera evidencia a musicalidade e o corpo presentes nos signos gráficos.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-linha-tempo-paco",
@@ -268422,7 +268548,20 @@
           "link": "https://dasartes.com.br/agenda/afonso-tostes-paco-imperial/",
           "afinidade": 4,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Curada por Ulisses Carrilho, a individual marca o retorno do escultor Afonso Tostes ao Paço Imperial mais de duas décadas após suas exposições de 2002 e 2003 no espaço. O núcleo da mostra é uma instalação monumental de 20 por 6 metros que atravessa três salas como um grande varal, articulando remos, cabaças, postes e galhos a elementos coletados no entorno — como água da Baía de Guanabara, areia e penas — para investigar memória, desgaste e agência da matéria.",
+          "reviews": [
+            {
+              "fonte": "Artsoul / ArtRio",
+              "texto": "Destacam o impacto espacial da estrutura que costura três salões históricos e incorpora vestígios orgânicos e urbanos colhidos na própria região da Praça XV e da Baía de Guanabara.",
+              "url": ""
+            },
+            {
+              "fonte": "Veja Rio / RotaCult",
+              "texto": "Pontuam o diálogo entre a escultura contemporânea e as marcas temporais do edifício colonial, observando como objetos cotidianos e naturais ganham peso simbólico na trama suspensa por fios e cordas.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-folego-paco",
@@ -268442,7 +268581,15 @@
           "link": "https://dasartes.com.br/agenda/irmas-gelli-paco-imperial/",
           "afinidade": 4,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Com curadoria de Rafael Peixoto no Paço Imperial, a individual do duo carioca Irmãs Gelli (Alice e Gabi Gelli) apresenta 30 obras inéditas que tensionam saúde mental, respiração e hiperconexão digital. Entre a pintura escavada em cera pigmentada, a escultura e instalações imersivas — como Só um minuto, com 1.440 blocos de cera do tamanho de celulares representando os minutos de um dia, e o cubo sensorial Oco —, as artistas propõem uma desaceleração tátil diante do excesso de telas.",
+          "reviews": [
+            {
+              "fonte": "Dasartes / Agenda Carioca",
+              "texto": "Elogiam o uso inventivo da cera pigmentada em camadas sobrepostas e o vigor conceitual de instalações como Só um minuto e Oco ao materializar em escala física dados sobre sono, tempo e fadiga digital.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-desastre-justica",
@@ -268470,6 +268617,19 @@
             "Denilson Baniwa",
             "Cinthia Marcelle",
             "Yhuri Cruz"
+          ],
+          "aprofundamento": "Curada por Lisette Lagnado para marcar o centenário do Palácio da Justiça no Rio de Janeiro, a mostra reúne cerca de 40 obras de 15 artistas — entre eles Cildo Meireles, Claudia Andujar, Regina Silveira, Denilson Baniwa e Cinthia Marcelle — em fricção direta com autos processuais do acervo do TJRJ. Tomando como eixos a luta da ex-presa política Inês Etienne Romeu, a morte de Juscelino Kubitschek (cuja manchete no Jornal do Brasil em 1976 inspira o título) e a Chacina da Candelária, a exposição interroga arte, verdade jurídica e violência de Estado.",
+          "reviews": [
+            {
+              "fonte": "ArtRio / TJRJ",
+              "texto": "Destacam a relevância institucional de abrir os arquivos do tribunal ao olhar da arte contemporânea, confrontando versões oficiais e silenciamentos históricos entre a ditadura militar e o pós-1988.",
+              "url": ""
+            },
+            {
+              "fonte": "BitsMag / Diário do Rio",
+              "texto": "Ressaltam a força da seleção intergeracional e do diálogo entre documentos judiciais originais, obras comissionadas e registros da série Brasil Visual para pensar justiça e memória coletiva.",
+              "url": ""
+            }
           ]
         },
         {
@@ -268490,7 +268650,15 @@
           "link": "https://www.agendacarioca.com.br/exposicao-correspondencias-reune-artistas-da-baixada-no-rio/",
           "afinidade": 4,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Com curadoria de Tamara Campos, João Paulo Ovídio e Beatriz Roza no Centro Municipal de Arte Hélio Oiticica, a coletiva apresenta 27 obras de dez artistas mulheres contemporâneas da Baixada Fluminense em linguagens que vão da pintura e xilogravura à videoarte. Guiada pelo conceito de tempo espiralar da pensadora Leda Maria Martins, a mostra estabelece correspondências visuais entre a produção periférica atual — atravessada por vivências negras, trans, com deficiência e de diáspora — e matrizes femininas da arte do século XX.",
+          "reviews": [
+            {
+              "fonte": "Labcema / Agenda Carioca",
+              "texto": "Valorizam o protagonismo de criadoras de municípios como Duque de Caxias, Nova Iguaçu e São João de Meriti no circuito central do Rio, articulando ancestralidade, território e experimentação plástica.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-carnaval-mam",
@@ -268510,7 +268678,20 @@
           "link": "https://mam.rio/programacao/carnaval-como-metodo/",
           "afinidade": 4,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Com curadoria de Raquel Barreto, Pablo Lafuente e Phelipe Rezende no MAM Rio, a exposição reposiciona os desfiles das escolas de samba como um método rigoroso de criação visual, e não como mero tema folclórico. Invertendo a lógica da Sapucaí — no museu, é o público que caminha pelo Salão Monumental entre obras inéditas de carnavalescos contemporâneos como Gabriel Haddad, Leonardo Bora, Annik Salmon e André Rodrigues —, a mostra cruza projetos de barracão com acervos históricos de Joãosinho Trinta, Rosa Magalhães, Maria Augusta, Heitor dos Prazeres e Nelson Sargento.",
+          "reviews": [
+            {
+              "fonte": "Artsoul / SP-Arte",
+              "texto": "Elogiam a correção de uma dívida histórica dos museus ao legitimar carnavalescos como artistas visuais centrais, evidenciando a sofisticação estética e coletiva desenvolvida nos barracões.",
+              "url": ""
+            },
+            {
+              "fonte": "Veja Rio / MAM Rio",
+              "texto": "Apontam a continuidade madura entre a mostra e marcos históricos do próprio museu — como Opinião 65 e os Parangolés de Hélio Oiticica —, destacando a inversão cenográfica do percurso no Salão Monumental.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-parquinho-mam",
@@ -268530,7 +268711,15 @@
           "link": "https://mam.rio/programacao/andrea-hygino/",
           "afinidade": 4,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Com curadoria de Phelipe Rezende para o Espaço Petrobras do MAM Rio, a instalação da artista e arte-educadora carioca Andréa Hygino apresenta cinco estruturas híbridas em escala real que fundem brinquedos de parquinho (escorrega, balanço, gangorra, gira-gira e trepa-trepa) a mobiliário escolar. Pintadas em branco monocromático e deliberadamente modificadas para impedir a brincadeira, as peças prolongam a pesquisa de mais de uma década de Hygino sobre educação, denunciando os mecanismos de disciplina, padronização e controle corporal na escola.",
+          "reviews": [
+            {
+              "fonte": "ArtRio / Dasartes",
+              "texto": "Destacam a eficácia formal da estética asséptica e monocromática para subverter o imaginário lúdico infantil em crítica institucional sobre pedagogia e normatização dos corpos.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-vivencias-morro-mar",
@@ -268550,7 +268739,15 @@
           "link": "https://artrio.com/wp/agenda/museu-de-arte-do-rio-vivencias-do-morro",
           "afinidade": 4,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Resultado de oficinas do Programa de Vizinhos da Escola do Olhar do MAR inspiradas na mostra sobre Tião, um fotógrafo da Providência, a coletiva tem curadoria compartilhada pelos fotógrafos e moradores Beatriz Gimenes, Douglas Dobby e Maurício Hora. Reunindo mais de 40 fotografias inéditas produzidas com uma câmera analógica Sinar durante caminhadas pelos morros da Providência e do Pinto, a montagem se espalha de forma fluida por escadas, halls e rampas para escapar de narrativas únicas sobre a favela.",
+          "reviews": [
+            {
+              "fonte": "Dasartes / ArtRio",
+              "texto": "Ressaltam a horizontalidade do processo educativo e a recusa a núcleos temáticos rígidos, permitindo que o espectador construa um percurso próprio pela intimidade, arquitetura e afetos da vizinhança do museu.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-naturezas-capanema",
@@ -268570,7 +268767,15 @@
           "link": "https://www.gov.br/cultura/pt-br/assuntos/noticias/conheca-o-palacio-gustavo-capanema-no-rio-e-veja-como-agendar-a-visitacao",
           "afinidade": 4,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Curada por Margareth da Silva Pereira, Luísa Bogossian e José dos Guimaraens na Sala Espaço Lúcio Costa do Palácio Gustavo Capanema — cujo jardim suspenso de Burle Marx antecipou o parque —, a mostra celebra os 60 anos do Aterro do Flamengo. Dez anos depois da exposição do cinquentenário, o recorte extrapola engenharia e paisagismo para abordar o parque como arena de disputas políticas e ideias conduzidas por Lota Macedo Soares e sua equipe, incorporando obras de Adriana Varejão, Matheus Abu e Daiara Tukano sobre a memória ancestral da Baía de Guanabara.",
+          "reviews": [
+            {
+              "fonte": "R7 / Jornal O Gonçalense",
+              "texto": "Destacam a ampliação crítica do olhar em relação à mostra de 2015, integrando documentação histórica e arte contemporânea indígena para recontextualizar a transformação urbana e ecológica da Guanabara.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-niemeyer-pge",
@@ -268590,7 +268795,15 @@
           "link": "https://www.sescrio.org.br/noticias/cultura/exposicao-do-sesc-rj-sobre-oscar-niemeyer-chega-ao-centro-cultural-pge-rj/",
           "afinidade": 4,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Realizada pelo Sesc RJ em parceria com o Centro Cultural da PGE-RJ no histórico prédio do Convento do Carmo, a exposição ilumina a gênese gráfica da obra de Oscar Niemeyer por meio de croquis, rascunhos, plantas técnicas assinadas, maquetes, esculturas e fotos pessoais de acervo familiar. Estruturada em cinco eixos — do traço inicial aos projetos brasileiros, cariocas e fluminenses como o Sambódromo, os CIEPs e o MAC de Niterói, passando por sua atuação internacional e cívica —, a mostra enfatiza o desenho como pensamento plástico e político.",
+          "reviews": [
+            {
+              "fonte": "O Fluminense / Veja Rio",
+              "texto": "Valorizam o acesso a esboços originais e documentos do acervo familiar que revelam o processo intuitivo de criação por trás de marcos arquitetônicos do Rio, do Brasil e do exterior.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-7-ervas",
@@ -268610,7 +268823,15 @@
           "link": "https://galeriabere.com.br/7-ervas/",
           "afinidade": 4,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Celebrando o primeiro ano da Galeria Berê nas dependências do MUHCAB, na Pequena África (Gamboa), a coletiva curada por Marcelo Campos reúne trabalhos de sete artistas mulheres: Aline Bispo, Thais Iroko, Luna Bastos, Bárbara Copque, Patrícia Ruth, Guilhermina Augusti e Thaís Basílio. A exposição investiga saberes ancestrais de cura, proteção e espiritualidade ligados ao uso de ervas, banhos e chás, afirmando a transmissão feminina dessas práticas como tecnologia cultural de resistência afro-brasileira.",
+          "reviews": [
+            {
+              "fonte": "ArtRio / Dasartes",
+              "texto": "Destacam o papel simbólico da mostra ao consolidar o primeiro aniversário da Galeria Berê no MUHCAB por meio de poéticas contemporâneas ancoradas no cuidado comunitário e na botânica sagrada.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-vestigios-forte",
@@ -268630,7 +268851,15 @@
           "link": "https://dasartes.com.br/agenda/vestigios-da-paisagem-forte-de-copacabana/",
           "afinidade": 4,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Primeira exposição de arte contemporânea na história do Museu Histórico do Exército e Forte de Copacabana, a coletiva curada por Isabel Sanson Portella reúne 21 artistas — entre eles Walter Carvalho, Raul Mourão, Gabriela Machado e Tatiana Bertrand — em pinturas, fotografias, esculturas, pirografias e videoarte. Aproveitando a posição geopolítica e arquitetônica do Forte entre o oceano e a cidade, a curadoria trata a paisagem não como cenário contemplativo, mas como campo de tensões entre natureza, ocupação humana, história e memória.",
+          "reviews": [
+            {
+              "fonte": "Dasartes / Zeronanaldo",
+              "texto": "Sublinham o marco institucional da abertura do Salão Exército Brasileiro à arte contemporânea e a pertinência de obras criadas especialmente para dialogar com as marcas históricas do promontório de Copacabana.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-ecos-mercedes",
@@ -268650,7 +268879,15 @@
           "link": "https://artrio.com/agenda-cultural/mercedes-viegas-ecos",
           "afinidade": 3,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Segunda edição do projeto Fronteira Arte e Moda, idealizado pela estilista Kitty Saladini com curadoria de Amanda Mujica e co-curadoria de Fabricio Guimarães na Galeria Mercedes Viegas, a mostra parte da palavra para investigar seus desdobramentos além do papel. Reunindo pinturas, esculturas, vídeos e instalações de artistas como Antônio Bokel, Omar Salomão, Regina de Paula, Nathan Braga e Eduardo Srur a partir do acervo de Saladini — além de uma coleção-cápsula de vestuário —, a exposição examina as conexões entre linguagem, corpo e colecionismo.",
+          "reviews": [
+            {
+              "fonte": "Agenda Carioca / Zeronanaldo",
+              "texto": "Destacam o diálogo fluido entre artes visuais e moda autoral ao transformar palavras escritas, faladas ou costuradas em objetos vestíveis e experiências de acervo contemporâneo.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-sussurro-republica",
@@ -268670,7 +268907,15 @@
           "link": "https://artrio.com/agenda-cultural/galeria-do-lago-sussurro-da-terra-de-esther-bonder",
           "afinidade": 4,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Curada por Isabel Portella na Galeria do Lago do Museu da República, a individual da artista, arquiteta e paisagista Esther Bonder nasce de uma imersão nos 12.000 m² dos jardins históricos do Catete, desenhados por Antoine Glaziou. Mobilizando o pigmento magenta PR 122 em referência ao tapete das flores de jambeiro e recuperando memórias geográficas invisíveis — como o antigo traçado do mar e o curso subterrâneo do Rio Carioca —, suas telas de grande escala ecoam a formação ecológica de Bonder ao lado de Roberto Burle Marx.",
+          "reviews": [
+            {
+              "fonte": "Estadão / Dasartes",
+              "texto": "Destacam a escuta botânica e geológica da artista sobre o território do Catete, traduzindo camadas históricas subterrâneas e espécies emblemáticas do parque em universos pictóricos oníricos de grande formato.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-guardar-crm",
@@ -268690,7 +268935,20 @@
           "link": "https://casarobertomarinho.org.br/exposicao/58?locale=pt-br",
           "afinidade": 5,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Inaugurando o programa da Casa Roberto Marinho dedicado a revelar grandes acervos privados ao público, a exposição tem curadoria de Paulo Venancio Filho e toma emprestado o título do poema homônimo de Antonio Cícero (1996) para definir o colecionismo como gesto de cuidado e memória. Entre os mais de dois mil itens reunidos desde 1993 por Marcia e Luiz Chrysostomo, cerca de 300 obras traçam uma 'constelação viva' centrada na arte construtiva, cinética e geométrica — abrindo com Josef Albers e Max Bill ao lado de Lygia Clark, Hélio Oiticica, Ivan Serpa, Bridget Riley e Vera Molnár.",
+          "reviews": [
+            {
+              "fonte": "ArtRio / Casa Roberto Marinho",
+              "texto": "Elogiam a leitura curatorial de Venancio Filho que preserva a fisionomia orgânica e afetiva da coleção, contrapondo o colecionismo cívico e íntimo do casal à lógica puramente especulativa de mercado.",
+              "url": ""
+            },
+            {
+              "fonte": "Veja Rio / Artsoul",
+              "texto": "Ressaltam a escala rara das cerca de 300 peças exibidas no casarão do Cosme Velho e os diálogos transversais entre concretismo, neoconcretismo, arquitetura moderna e livros de artista.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-borda-movimento",
@@ -268710,7 +268968,15 @@
           "link": "https://www.galeriamovimento.com.br/borda-exposi%C3%A7%C3%A3o",
           "afinidade": 3,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Com curadoria e texto crítico de Beatriz Coslovsky na Galeria Movimento (Gávea), a individual do artista visual e designer carioca nascido em Nova York Mateu Velasco reúne cerca de 20 pinturas inéditas. Afastando-se temporariamente dos grandes murais públicos e intervenções urbanas que marcam sua trajetória, Velasco volta o olhar para fragmentos banais do cotidiano — caminhadas, lembranças de viagem e detalhes naturais ou urbanos periféricos —, elaborando uma pintura contemplativa sobre o que normalmente escapa à atenção.",
+          "reviews": [
+            {
+              "fonte": "Veja Rio / ArtRio",
+              "texto": "Pontuam o amadurecimento intimista de Velasco na passagem do muralismo urbano para a pintura de cavalete, valorizando a observação silenciosa de elementos comuns e paisagens cotidianas.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-infancias-fgv",
@@ -268730,7 +268996,15 @@
           "link": "https://arte.fgv.br/exposicao/infancias",
           "afinidade": 4,
           "leitura_indireta": false,
-          "data_confirmada": true
+          "data_confirmada": true,
+          "aprofundamento": "Com curadoria de Andréa Hygino e Paulo Herkenhoff na FGV Arte, a mostra parte da premissa de que não existe uma infância universal, investigando como classe, raça, tecnologia e políticas públicas moldam múltiplas vivências infantis. Ocupando galeria, mezanino, fachada e esplanada com obras modernas e contemporâneas de Tarsila do Amaral (A Boneca, 1928), Candido Portinari, Lygia Clark, Louise Bourgeois, Maxwell Alexandre, Cinthia Marcelle e Denilson Baniwa, a exposição cruza o universo lúdico com debates urgentes sobre desigualdade e direitos.",
+          "reviews": [
+            {
+              "fonte": "FGV Arte / Artsoul",
+              "texto": "Destacam o fôlego histórico e intergeracional do recorte que coloca ícones do modernismo brasileiro em diálogo direto com instalações contemporâneas sobre educação, violência e imaginação infantil.",
+              "url": ""
+            }
+          ]
         },
         {
           "id": "ev-go-blues-rebel",
@@ -268760,6 +269034,19 @@
               "data": "2026-12-28",
               "hora": "20h",
               "obs": "Audio Rebel, Botafogo · R$ 40"
+            }
+          ],
+          "aprofundamento": "Liderado pelo guitarrista e compositor carioca Marcos Chuairi (Marcão), ativo na cena de rock, blues e jazz do Rio de Janeiro desde os anos 1980 — com passagens por grupos como Os Basílios, Suburblues e O Trem, presente na inauguração do Circo Voador em 1982 —, o Go Blues aposta no formato de trio voltado ao blues-rock, jazz e improvisação instrumental. Na Audio Rebel, o projeto divide a programação com a abertura do Berimbau Imaginário, mantendo viva a tradição de guitarra blueseira e jams intimistas no circuito independente de Botafogo.",
+          "reviews": [
+            {
+              "fonte": "Cenário Minas",
+              "texto": "Perfil destaca a trajetória de mais de quatro décadas de Marcos Chuairi no circuito carioca de blues, rock e jazz, ressaltando sua conexão histórica com o Circo Voador e nomes como Celso Blues Boy.",
+              "url": "https://cenariominas.com.br/cenario-rio/marcos-chuairi-o-som-que-vem-da-alma/"
+            },
+            {
+              "fonte": "Audio Rebel",
+              "texto": "A divulgação oficial da casa descreve o show do projeto de Marcos Chuairi como uma apresentação que mescla blues, rock e jazz com foco em solos instrumentais e improvisação ao vivo.",
+              "url": "https://audiorebel.com.br/agenda/go-blues-se-apresenta-na-audio-rebel-com-abertura-do-berimbau-imaginario"
             }
           ]
         },
@@ -268791,6 +269078,19 @@
               "hora": "19h",
               "obs": "Audio Rebel, Botafogo · R$ 35"
             }
+          ],
+          "aprofundamento": "Projeto carioca capitaneado pelo cantor, compositor e escritor Heitor Luz ao lado de Pietro Cruzetta, Os Bastardos de João articulam uma fusão irreverente entre riffs pesados de rock, samba, samba-rock, choro e rap. Com produção autoral contínua desde a estreia em 2021 até o álbum 'Antiguidades Contemporâneas' (2024), o grupo consolida no circuito independente do Rio uma linguagem híbrida que tensiona a energia do rock com o suingue da música popular brasileira.",
+          "reviews": [
+            {
+              "fonte": "Tenho Mais Discos Que Amigos!",
+              "texto": "Cobertura destaca 'Antiguidades Contemporâneas' (2024) e a capacidade do projeto de cruzar o peso do rock com samba-rock, choro e referências urbanas em colaborações com músicos da cena independente.",
+              "url": "https://www.tenhomaisdiscosqueamigos.com/2024/09/11/pense-igor-colombo-heitor-luz-os-bastardos-de-joao-igor-carvalho/"
+            },
+            {
+              "fonte": "Tenho Mais Discos Que Amigos!",
+              "texto": "O portal também ressaltou a versatilidade rítmica do grupo ao mesclar rock, jazz e samba em lançamentos anteriores e parcerias com artistas da cena nacional.",
+              "url": "https://www.tenhomaisdiscosqueamigos.com/2022/04/14/heitor-luz-e-os-bastardos-de-joao-imitaveis-teco-martins/"
+            }
           ]
         },
         {
@@ -268820,6 +269120,19 @@
               "data": "2027-01-09",
               "hora": "20h",
               "obs": "Horário e preço a confirmar na Audio Rebel"
+            }
+          ],
+          "aprofundamento": "Formado por Ian Carvalho e Tina Galassi, o duo ítalo-brasileiro Hate Moss construiu identidade própria entre a América do Sul e a Europa ao cruzar EBM, synth-punk, trip-hop, electroclash e sonoridades industriais com ética DIY. Lançado em janeiro de 2026 pelo selo bolonhês Trovarobato, o álbum 'A Hot Mess' condensa vivências de turnês internacionais em letras multilíngues — do português ao italiano, inglês, espanhol e dialeto toscano — e crônicas ácidas sobre precariedade e tensão política contemporânea.",
+          "reviews": [
+            {
+              "fonte": "OndaRock",
+              "texto": "A crítica italiana destaca a mistura inquieta de industrial, synth-punk e italo-disco sombria em 'A Hot Mess', sublinhando o peso político das letras e a energia rítmica construída pela dupla.",
+              "url": "https://www.ondarock.it/recensioni/2026-hate-moss-a-hot-mess/"
+            },
+            {
+              "fonte": "Minuto Indie",
+              "texto": "A resenha descreve 'A Hot Mess' como um trabalho pulsante e multilíngue que traduz o caos contemporâneo em faixas voltadas à pista e à tensão pós-industrial, com destaque para os singles 'Mentiras' e 'Bianca'.",
+              "url": "https://minutoindie.com/hate-moss-mergulha-no-caos-contemporaneo-em-a-hot-mess/"
             }
           ]
         },
@@ -268853,6 +269166,14 @@
               "hora": "19h",
               "obs": "Estúdio Hanoi, Botafogo · R$ 30"
             }
+          ],
+          "aprofundamento": "Artista independente carioca radicado entre o Rio de Janeiro e Caruaru (PE), thonygama (Anthony Gama) estreou em disco com 'Tropeços e Trupicadas', conjunto de oito faixas em cerca de 25 minutos gravado integralmente pelo celular. Combinando voz, violão e percussão minimalista em estética lo-fi, o trabalho transforma deslocamentos geográficos e dilemas dos vinte e poucos anos em canções confessionais e diretas, ganhando força nos palcos intimistas.",
+          "reviews": [
+            {
+              "fonte": "Anota o Som",
+              "texto": "Resenha aponta 'Tropeços e Trupicadas' como uma estreia intimista e sincera, elogiando a crueza da gravação caseira feita no celular e a força da faixa-título 'tropeços' ao traduzir inseguranças e mudanças de vida da juventude.",
+              "url": "https://anotaosom.com/tropecos-e-trupicadas-thonygama/"
+            }
           ]
         },
         {
@@ -268884,6 +269205,19 @@
               "data": "2027-01-09",
               "hora": "20h",
               "obs": "Circo Voador, Lapa · Lote 1 R$ 80 meia"
+            }
+          ],
+          "aprofundamento": "Marco da psicodelia e do rock progressivo brasileiro na contramão da onda pop e new wave dos anos 1980, o álbum de estreia autointitulado do Violeta de Outono (1987) completa quatro décadas como obra de culto por sua combinação atmosférica de guitarras barrettianas, climas soturnos e faixas como 'Dia Eterno' e 'Outono'. No Circo Voador, a celebração ganha peso histórico ao reunir o trio paulista com Edgard Scandurra — guitarrista fundador do Ira! — e o power trio instrumental Ema Stoned, síntese da linhagem psicodélica e experimental de São Paulo.",
+          "reviews": [
+            {
+              "fonte": "Pequenos Clássicos Perdidos",
+              "texto": "Análise retrospectiva reavalia o disco de estreia de 1987 como uma das obras mais elegantes e originais do rock nacional oitentista, após ter sido recebido com estranhamento por parte da imprensa especializada à época do lançamento.",
+              "url": "https://pequenosclassicosperdidos.com.br/2013/06/28/violeta-de-outono-violeta-de-outono-1987-3/"
+            },
+            {
+              "fonte": "Música Instantânea",
+              "texto": "Em crítica sobre 'Devaneio' (2023), da Ema Stoned, o portal elogia o trio instrumental paulistano pela densidade psicodélica, improvisação e texturas de guitarra que dialogam diretamente com a herança experimental de Edgard Scandurra.",
+              "url": "https://musicainstantanea.com.br/critica-ema-stoned-devaneio/"
             }
           ]
         },
@@ -268920,6 +269254,19 @@
               "hora": "18h",
               "obs": "Garage Grindhouse · R$ 15 antecipado"
             }
+          ],
+          "aprofundamento": "Voltado ao circuito extremo independente na região da Praça da Bandeira, o Festival Casa Monstro no Garage Grindhouse reúne vertentes que vão do doom e stoner/sludge metal ao death metal e hardcore. O cartaz coloca em destaque nomes ativos do underground fluminense como a Spell Garden — formada em 2022 e elogiada fora do país por unir peso sabbáthico, sludge e ocultismo — ao lado da brutalidade direta da Flesh to the Worms.",
+          "reviews": [
+            {
+              "fonte": "Apocalypse Later Music Reviews",
+              "texto": "A publicação internacional elogia a crueza orgânica e os riffs densos da Spell Garden na série 'Witches Coven', destacando o equilíbrio entre doom tradicional, sludge e passagens atmosféricas sem polimento artificial.",
+              "url": "https://www.apocalypselatermusic.com/2024/09/spell-garden-witches-coven-vol-2-2024.html"
+            },
+            {
+              "fonte": "Whiplash.net",
+              "texto": "Cobertura da cena pesada destaca a estética voltada ao ocultismo e folclore da Spell Garden e aponta a banda carioca como um dos nomes recentes do metal brasileiro com potencial de circulação internacional.",
+              "url": "https://whiplash.net/materias/news_704/354365-spellgarden.html"
+            }
           ]
         },
         {
@@ -268952,6 +269299,19 @@
               "hora": "20h",
               "obs": "Solar do Mirante, Santa Teresa · R$ 25"
             }
+          ],
+          "aprofundamento": "O encontro no Solar do Mirante, em Santa Teresa, cruza três frentes singulares da cena autoral carioca contemporânea: a cantora e instrumentista Lorena Moura, cujo debut 'Mata-Leão' (2025) entrelaça MPB setentista, blues e psicodelia vintage; o grupo Glote, oriundo da Zona Oeste (Realengo/Bangu) e ligado ao selo Creepmachine com o experimentalismo art-punk e math rock de 'MELANCOLIA-ULTRA' (2024); e o duo Parque da São, referência em folk sombrio e lo-fi.",
+          "reviews": [
+            {
+              "fonte": "Pop Fantasma",
+              "texto": "Resenha de 'Mata-Leão' define a estreia de Lorena Moura como um disco pop agridoce de atmosfera vintage, ressaltando o diálogo delicado entre MPB dos anos 1970/1980, blues e psicodelia.",
+              "url": "https://popfantasma.com.br/lorena-moura-mata-leao/"
+            },
+            {
+              "fonte": "NOIZE",
+              "texto": "Perfil sobre a Glote destaca a originalidade da formação com duas baterias e guitarras microtonais, celebrando 'MELANCOLIA-ULTRA' como expressão inventiva da cena DIY da Zona Oeste carioca.",
+              "url": "https://www.noize.com.br/glote-banda-rio-de-janeiro"
+            }
           ]
         },
         {
@@ -268983,6 +269343,19 @@
               "hora": "18h",
               "obs": "Bar da Gentalha, Niterói · R$ 15"
             }
+          ],
+          "aprofundamento": "Promovido na região da Cantareira/São Domingos, em Niterói, o Festival Camadas abre espaço para recortes temáticos da produção independente fluminense, dedicando esta edição às vertentes sombrias de pós-punk, darkwave e synthpop. Entre as atrações, a banda fluminense Paralax divide a noite com o projeto carioca Quântico Romance, ativo desde 2019 na cena gótica e retrowave cantada em português.",
+          "reviews": [
+            {
+              "fonte": "Pop Fantasma",
+              "texto": "Entrevista e cobertura editorial destacam a persistência estética do Quântico Romance no circuito gótico e dark pop do Rio, apontando sua estética oitentista, visual cyberpunk e conexão com selos independentes.",
+              "url": "https://popfantasma.com.br/entrevista-quantico-romance-banda-de-rock-gotico-do-rio-prepara-disco-para-breve/"
+            },
+            {
+              "fonte": "Fanzine Brasil",
+              "texto": "Matéria de perfil ressalta a trajetória autoral do Quântico Romance desde o EP 'Azul na Escuridão' (2019), sublinhando referências de pós-punk e synthpop que remetem a Joy Division, Suicide e Eurythmics.",
+              "url": "https://www.fanzinebrasil.com.br/2020/01/conheca-banda-quantico-romance.html"
+            }
           ]
         },
         {
@@ -269013,6 +269386,19 @@
               "data": "2027-01-15",
               "hora": "16h",
               "obs": "Maracanã · Portões às 16h"
+            }
+          ],
+          "aprofundamento": "Encontro geracional de peso máximo do metal alternativo no Maracanã, o show em formato 'One Night Only' reúne o Faith No More — pilar incontornável dos anos 1990 que redefiniu os limites do metal experimental em discos como 'Angel Dust' (1992) — e o System of a Down, herdeiro confesso da volátil inventividade vocal e estilística de Mike Patton que transformou essa matriz em hinos políticos de estádio como 'Toxicity' (2001). Para além da escala monumental, a apresentação marca o retorno do Faith No More aos palcos em aparição única sul-americana.",
+          "reviews": [
+            {
+              "fonte": "AllMusic",
+              "texto": "Na crítica de 'Angel Dust' (1992), o portal consagra o álbum do Faith No More como uma obra-prima bizarra e eclética que subverteu expectativas comerciais ao fundir metal, humor ácido, atmosferas cinematográficas e vanguarda.",
+              "url": "https://www.allmusic.com/album/angel-dust-mw0000073689"
+            },
+            {
+              "fonte": "AllMusic",
+              "texto": "Ao avaliar 'Toxicity' (2001), a publicação destaca como o System of a Down equilibrou caos rítmico e urgência política com forte apelo melódico, comparando a potência de 'Chop Suey!' ao impacto de 'Epic', do Faith No More.",
+              "url": "https://www.allmusic.com/album/toxicity-mw0000620587"
             }
           ]
         },
@@ -269048,6 +269434,19 @@
               "data": "2027-01-17",
               "hora": "15h",
               "obs": "Experience Music, Lapa · R$ 15+"
+            }
+          ],
+          "aprofundamento": "Realizada no Experience Music, na Lapa, a 'Noite de Romance' condensa novas frentes da música pesada fluminense em torno do show de lançamento do álbum 'Romance', da banda carioca de metalcore/shoegaze Project Skyline. O cartaz reúne ainda a Chainsaw Kid — nome da Zona Norte ligado à vertente 'metal mandrake', que cruza nu metal, hardcore e estética do funk — e a banda punk riot grrrl Minissaia, do Sul Fluminense, além de convidadas da cena independente.",
+          "reviews": [
+            {
+              "fonte": "Tenho Mais Discos Que Amigos!",
+              "texto": "Cobertura sobre a ascensão do 'metal mandrake' aponta a Chainsaw Kid como representante vital dessa cena carioca que funde nu metal e periferia urbana, destacando sua parceria com MC Taya em 'RJ GOMORRA'.",
+              "url": "https://www.tenhomaisdiscosqueamigos.com/2026/02/09/mc-taya-chainsaw-kid-caos-social-single-rj-gomorra/"
+            },
+            {
+              "fonte": "Headbangers Brasil",
+              "texto": "Resenha de show no Circo Voador (na abertura para D.R.I. e Ratos de Porão) elogia a entrega visceral e a atitude riot grrrl da Minissaia no palco.",
+              "url": "https://headbangersbr.com/dri-e-ratos-de-porao-dao-aula-de-crossover-no-circo-voador/"
             }
           ]
         },
@@ -269086,6 +269485,19 @@
               "hora": "13h",
               "obs": "Komplexo Tempo, SP"
             }
+          ],
+          "aprofundamento": "Nascido em 2008 em Austin (EUA) como Austin Psych Fest pelas mãos de integrantes do The Black Angels, o festival Levitation estreia no Brasil em janeiro de 2027, no Komplexo Tempo (São Paulo), com curadoria fiel à sua reputação internacional de unir psicodelia, noise, stoner e experimentalismo. O line-up coloca instituições históricas do som pesado — Melvins, Osees e o trio japonês Boris — ao lado de nomes de ponta da cena independente brasileira como Test, Bike e Ema Stoned.",
+          "reviews": [
+            {
+              "fonte": "Rolling Stone Brasil",
+              "texto": "A cobertura da chegada do festival à América do Sul ressalta o peso histórico da curadoria que evita line-ups genéricos ao cruzar lendas do noise e do metal experimental (Melvins, Boris, Osees) com destaques autorais brasileiros.",
+              "url": "https://rollingstone.com.br/musica/festival-levitation-chega-ao-brasil-com-melvins-osees-boris-e-mais/"
+            },
+            {
+              "fonte": "Tenho Mais Discos Que Amigos!",
+              "texto": "Matéria contextualiza o prestígio global do Levitation desde as origens como Austin Psych Fest, sublinhando sua relevância como vitrine de convergência entre o underground internacional e bandas nacionais.",
+              "url": "https://www.tenhomaisdiscosqueamigos.com/2026/10/21/levitation-festival-brasil-2027-historia/"
+            }
           ]
         },
         {
@@ -269116,6 +269528,19 @@
               "hora": "19h",
               "obs": "Audio Rebel, Botafogo · R$ 35"
             }
+          ],
+          "aprofundamento": "Formado no Rio de Janeiro pelos irmãos gêmeos Keops e Raony, o Medulla consolidou desde a estreia 'O Fim da Trégua' (2005) e o elogiado 'Deus e o Átomo' (2016) uma assinatura que transita entre rock alternativo, grunge, crônica urbana e rimas de rap. Em formato acústico, a banda desconstrói suas guitarras elétricas para enfatizar arranjos de violão, percussão, vocais e o caráter poético de seu repertório em contato próximo com o público.",
+          "reviews": [
+            {
+              "fonte": "89 FM A Rádio Rock",
+              "texto": "Perfil crítico da banda destaca a consistência de álbuns como 'Deus e o Átomo' (2016) e a capacidade do grupo carioca de fundir rock alternativo e rap sem se prender a rótulos rígidos.",
+              "url": "https://www.radiorock.com.br/rockbase/medulla"
+            },
+            {
+              "fonte": "Rock On Stage",
+              "texto": "Resenha da fase inicial e do trabalho 'MVMT' aponta a energia crua, o equilíbrio entre peso alternativo e flow vocal e a construção de uma base de público fiel no circuito independente.",
+              "url": "https://www.rockonstage.org/resenhas/cds/medulla-mvmt.htm"
+            }
           ]
         },
         {
@@ -269145,6 +269570,19 @@
               "data": "2027-01-28",
               "hora": "19h",
               "obs": "Sala Paulo Moura, Tijuca · R$ 30 meia"
+            }
+          ],
+          "aprofundamento": "Quarteto carioca integrado por Bel Carvalho (voz e piano/teclado), Thiago Terra (guitarra e violão), Theuso (contrabaixo) e Bruno Ferreira (bateria), a Meandra lançou em novembro de 2026 seu álbum de estreia 'Voraz', com direção musical de Sidney Sohn Jr. Apresentado dentro do projeto Quintas Autorais no Centro da Música Carioca (Tijuca), o disco costura rock alternativo, MPB, jazz e nuances progressivas em arranjos que vão do piano intimista a cordas friccionadas.",
+          "reviews": [
+            {
+              "fonte": "Agenda Rock RJ",
+              "texto": "Nota de destaque sobre a apresentação na Sala Paulo Moura ressalta o lançamento ao vivo de 'Voraz' dentro do ciclo Quintas Autorais, reforçando a inserção da Meandra no circuito autoral da Tijuca.",
+              "url": "https://agendarockrj.com/eventos/meandra-voraz-quintas-autorais-28-01/"
+            },
+            {
+              "fonte": "Sympla",
+              "texto": "O material curatorial do espetáculo descreve 'Voraz' como um trabalho conceitual de travessia e renascimento que equilibra a crueza do rock alternativo com sofisticação harmônica de jazz, MPB e arranjos de cordas.",
+              "url": "https://bileto.sympla.com.br/event/131758"
             }
           ]
         },
@@ -269179,6 +269617,19 @@
               "hora": "20h",
               "obs": "Circo Voador, Lapa"
             }
+          ],
+          "aprofundamento": "Abrindo a 'Bréa Extreme Tour 2027' no Circo Voador, o Ratos de Porão celebra 45 anos de trajetória como força seminal do punk/hardcore e do crossover sul-americano — legado inaugurado em 'Crucificados pelo Sistema' (1984) e consagrado internacionalmente em 'Brasil' (1988). A noite histórica reúne na Lapa outras duas lendas da primeira geração extrema mundial: os californianos do Hirax e os pioneiros finlandeses do hardcore punk Rattus (além do histórico da marca Bréa Extreme com nomes como o Krisiun em edições anteriores).",
+          "reviews": [
+            {
+              "fonte": "AllMusic",
+              "texto": "A enciclopédia crítica define 'Brasil' (1988) como um dos melhores álbuns de crossover já gravados e reconhece 'Crucificados pelo Sistema' (1984) como o primeiro disco de hardcore punk da América do Sul.",
+              "url": "https://www.allmusic.com/album/brasil-mw0000203806"
+            },
+            {
+              "fonte": "Rolling Stone Brasil",
+              "texto": "Além de eleger 'Crucificados pelo Sistema' o maior álbum do punk brasileiro, a revista ressalta em críticas de lançamentos recentes como 'Século Sinistro' a longevidade e a contundência política inalterada da banda.",
+              "url": "https://rollingstone.com.br/guia-cd/seculo-sinistro/"
+            }
           ]
         },
         {
@@ -269208,6 +269659,19 @@
               "data": "2027-02-19",
               "hora": "20h",
               "obs": "Teatro Rival Petrobras, Cinelândia"
+            }
+          ],
+          "aprofundamento": "Projeto francês liderado por Neige ao lado do baterista Winterhalter, o Alcest é amplamente reconhecido como pioneiro do blackgaze, fundindo a aspereza atmosférica do black metal com texturas luminosas de shoegaze, dream pop e pós-rock. Seu sétimo álbum de estúdio, 'Les Chants de l'Aurore' (2024), foi recebido como um retorno radiante às paisagens etéreas e melódicas que consolidaram o grupo como referência singular na música pesada contemporânea.",
+          "reviews": [
+            {
+              "fonte": "Metal Hammer",
+              "texto": "A resenha destaca 'Les Chants de l'Aurore' como um reencontro triunfante com a sonoridade clássica do blackgaze, elogiando como Neige suaviza as guitarras cortantes com cordas sinfônicas e vocais etéreos em faixas como 'Komorebi' e 'Flamme Jumelle'.",
+              "url": "https://www.loudersound.com/reviews/alcest-les-chants-de-laurore-album-review"
+            },
+            {
+              "fonte": "Kerrang!",
+              "texto": "Avaliando o álbum com nota 3/5, a revista observa que o disco dissipa o clima mais sombrio de 'Spiritual Instinct' em favor de uma luminosidade otimista, destacando a estrutura progressiva de 'L'Enfant de la Lune' e o blackgaze arquetípico de 'Améthyste'.",
+              "url": "https://www.kerrang.com/album-review-alcest-les-chants-de-laurore"
             }
           ]
         },
@@ -269239,6 +269703,19 @@
               "data": "2027-02-28",
               "hora": "18h",
               "obs": "Circo Voador, Lapa"
+            }
+          ],
+          "aprofundamento": "Formado em Massachusetts em 1986 e mantendo sua formação original intacta após quatro décadas — Bill Janovitz, Chris Colbourn e Tom Maginnis —, o Buffalo Tom construiu uma das discografias mais respeitadas do college e indie rock norte-americano nos anos 1990 com clássicos como 'Let Me Come Over' (1992) e 'Big Red Letter Day' (1993). Dividindo o cartaz com os baianos da Maglore, que apresentam a maturidade folk-rock e referências ao Clube da Esquina de 'Fluxo Natural' (2026), o encontro une duas gerações de cancionistas guitarrísticos.",
+          "reviews": [
+            {
+              "fonte": "AllMusic",
+              "texto": "A crítica define 'Let Me Come Over' (1992) como o grande salto criativo do Buffalo Tom, elogiando a passagem do ruído inicial para arranjos mais limpos e emotivos em canções como 'Taillights Fade' e 'Velvet Roof'.",
+              "url": "https://www.allmusic.com/album/let-me-come-over-mw0000678955"
+            },
+            {
+              "fonte": "Música Instantânea",
+              "texto": "Sobre 'Fluxo Natural' (2026), da Maglore, a crítica destaca o afastamento de nostalgias em favor do amadurecimento estético entre rock clássico, indie e homenagens explícitas a Lô Borges e ao Clube da Esquina.",
+              "url": "https://musicainstantanea.com.br/critica-maglore-fluxo-natural-2026/"
             }
           ]
         },
@@ -269339,6 +269816,19 @@
                   "obs": "Estação Claro Rio, Botafogo"
                 }
               ]
+            }
+          ],
+          "aprofundamento": "Tradicional programação de fim de ano do Grupo Estação no Rio de Janeiro, a Mostra Ho Ho Ho propõe um olhar não convencional e subversivo sobre o imaginário natalino e invernal no cinema. Ao reunir mestres de linhagens distintas — como o melodrama clássico de Douglas Sirk (Tudo o Que o Céu Permite), a distopia satírica de Terry Gilliam (Brazil, o Filme), a estética gótica de Tim Burton (Batman: O Retorno), o terror autoral de Guillermo del Toro (Cronos) e os contos morais de Éric Rohmer —, a curadoria contrapõe o espírito festivo comercial ao cinema de repertório.",
+          "reviews": [
+            {
+              "fonte": "Veja Rio",
+              "texto": "Destaca a iniciativa do Grupo Estação como alternativa criativa ao circuito natalino convencional, valorizando clássicos e filmes cult que exploram as festas de fim de ano sob ângulos sombrios, irônicos ou melancólicos.",
+              "url": "https://vejario.abril.com.br/programe-se/mostra-natalino-cinemas-estacao/"
+            },
+            {
+              "fonte": "Riotur",
+              "texto": "Registra a consolidação da mostra nos cinemas Estação (Botafogo e Gávea) como tradição cultural carioca de dezembro, equilibrando clássicos de culto, fantasia e títulos autorais fora do óbvio.",
+              "url": "https://www.riotur.rio/eventos/especial-ho-ho-ho"
             }
           ]
         },
@@ -269542,6 +270032,14 @@
                 }
               ]
             }
+          ],
+          "aprofundamento": "Com curadoria de Carla Maia e Bárbara Bello, a retrospectiva Magic Meryl no CCBB Rio de Janeiro celebra quase cinco décadas de trajetória de Meryl Streep, atriz recordista de indicações ao Oscar (21 indicações e 3 vitórias). Reúne cerca de 29 longas-metragens gratuitos — de sua estreia em Julia (1977) a marcos como Kramer vs. Kramer, A Escolha de Sofia, As Pontes de Madison e O Diabo Veste Prada — acompanhados de cursos e debates sobre o cinema norte-americano dos anos 1970 e 1980 e as representações femininas em sua filmografia.",
+          "reviews": [
+            {
+              "fonte": "CCBB Rio de Janeiro",
+              "texto": "Apresenta o recorte curatorial de Carla Maia e Bárbara Bello como um panorama formativo da versatilidade dramática, cômica e musical de Streep, articulando exibições em sala com debates críticos sobre maternidade, desejo e envelhecimento.",
+              "url": "https://ccbb.com.br/rio-de-janeiro/programacao/magic-meryl/"
+            }
           ]
         },
         {
@@ -269574,6 +270072,19 @@
               "hora": "16h",
               "obs": "Duna – Parte 3 (Legendado · 2h47)"
             }
+          ],
+          "aprofundamento": "Inaugurado originalmente em 1926 na Cinelândia e último remanescente do antigo quarteirão dos palácios de cinema do Centro do Rio, o Cine Odeon celebrou seu centenário em 2026 com papel duplo: sediou a abertura do 28º Festival do Rio e retomou a programação comercial diária em 29 de outubro. A reabertura integra o programa municipal Reviver Cinema (Prefeitura/RioFilme, em parceria com o Grupo Severiano Ribeiro / Kinoplex), reinaugurando sessões regulares com Feito Pipa, de Allan Deberton, e ingressos a preços populares.",
+          "reviews": [
+            {
+              "fonte": "g1 / O Globo",
+              "texto": "Relata a reabertura comercial do Odeon após seis anos sem sessões diárias regulares, destacando sessões inaugurais esgotadas e a política de ingressos acessíveis (a R$ 15) para reaproximar o público do Centro.",
+              "url": "https://g1.globo.com/guia/guia-rj/noticia/2026/10/29/cine-odeon-reabre-nesta-quinta-reinauguracao-tem-ingressos-esgotados-mas-sessoes-terao-precos-populares-ate-novembro.ghtml"
+            },
+            {
+              "fonte": "ABCINE",
+              "texto": "Enfatiza o marco histórico do centenário do espaço em 2026 como símbolo de resistência dos cinemas de rua e da cinematografia brasileira na Cinelândia.",
+              "url": "https://abcine.org.br/noticias/cine-odeon-na-cinelandia-centro-do-rio-completa-cem-anos-em-2026/"
+            }
           ]
         },
         {
@@ -269601,6 +270112,19 @@
               "hora": "18h30",
               "obs": "CCJF, Cinelândia · Gratuito"
             }
+          ],
+          "aprofundamento": "Idealizado pelo produtor e cineclubista Guilherme Whitaker — originalmente criado em 2000 como um dos primeiros portais brasileiros dedicados ao curta-metragem na internet —, o Cineclube Curta o Curta ocupa a sala do Centro Cultural Justiça Federal (CCJF), na Cinelândia, com sessões presenciais gratuitas e debates abertos. Com curadoria de Barbara Kahane, Christian Caselli e Vicente Duque Estrada, e apoio da RioFilme e da Política Nacional Aldir Blanc, o projeto fomenta a circulação do cinema independente nacional e fluminense.",
+          "reviews": [
+            {
+              "fonte": "Correio da Manhã",
+              "texto": "Destaca o papel do cineclube na formação de público e no encontro presencial gratuito entre espectadores, realizadores e curadores no Centro do Rio.",
+              "url": "https://www.correiodamanha.com.br/rio-de-janeiro/2026/12/340161-cineclube-curta-o-curta-encerra-2026-com-sessoes-gratuitas-em-dezembro-no-ccjf.html"
+            },
+            {
+              "fonte": "CCJF / TRF2",
+              "texto": "Sublinha a curadoria plural de ficção, documentário e experimental como janela contínua para a produção contemporânea de curtas-metragens.",
+              "url": "https://ccjf.trf2.jus.br/programacao/cineclube-curta-o-curta-dez-2026"
+            }
           ]
         },
         {
@@ -269622,7 +270146,20 @@
           "afinidade": 5,
           "leitura_indireta": false,
           "data_confirmada": true,
-          "ficha": "Direção: Denis Villeneuve · Sci-fi épico · 2h47"
+          "ficha": "Direção: Denis Villeneuve · Sci-fi épico · 2h47",
+          "aprofundamento": "Adaptação de O Messias de Duna, de Frank Herbert, Duna – Parte 3 (2026) conclui a trilogia de ficção científica dirigida por Denis Villeneuve, trocando o ímpeto épico dos capítulos anteriores por uma tragédia política sombria sobre fanatismo religioso e o custo do poder. Filmado em IMAX por Linus Sandgren e musicado por Hans Zimmer, o longa aprofunda os arcos de Timothée Chalamet, Zendaya e Anya Taylor-Joy, somando Robert Pattinson e o retorno de Jason Momoa em uma conclusão mais contemplativa e austera.",
+          "reviews": [
+            {
+              "fonte": "The Guardian",
+              "texto": "Avaliou o filme com 4 de 5 estrelas, descrevendo-o como uma fábula de ficção científica visualmente espetacular que vira do avesso o triunfo da Parte 2 para entregar uma conclusão monumental e de acabamento técnico impecável.",
+              "url": "https://www.theguardian.com/film/2026/dec/09/dune-part-three-review-timothee-chalamet-zendaya-robert-pattinsond-denis-villeneuve"
+            },
+            {
+              "fonte": "Omelete",
+              "texto": "Apontou a recepção mais dividida da trilogia no agregador Rotten Tomatoes (cerca de 76%–78% de aprovação, abaixo das partes 1 e 2), observando que o foco filosófico e o ritmo mais pesado exigem mais do espectador, ainda que sustentados por grande escala dramática.",
+              "url": "https://www.omelete.com.br/filmes/duna-parte-3-estreia-com-menor-nota-da-trilogia-no-rotten-tomatoes-veja"
+            }
+          ]
         },
         {
           "id": "ev-victor-como-hugo-estacao",
@@ -269643,7 +270180,20 @@
           "afinidade": 4,
           "leitura_indireta": false,
           "data_confirmada": true,
-          "ficha": "Direção: Pascal Bonitzer · Elenco: Fabrice Luchini, Chiara Mastroianni, Marie Narbonne · 88 min"
+          "ficha": "Direção: Pascal Bonitzer · Elenco: Fabrice Luchini, Chiara Mastroianni, Marie Narbonne · 88 min",
+          "aprofundamento": "Dirigido por Pascal Bonitzer a partir do último roteiro escrito pela cineasta Sophie Fillières antes de sua morte em 2023, Victor, Como Hugo (Victor comme tout le monde, 2026) espelha a própria persona artística de Fabrice Luchini. Na trama, um ator obcecado pela obra de Victor Hugo vê seus recitais teatrais contrastarem com sua inabilidade afetiva quando a filha distante (Marie Narbonne) reaparece, compondo uma comédia dramática literária ao lado de Chiara Mastroianni.",
+          "reviews": [
+            {
+              "fonte": "aVoir-aLire",
+              "texto": "Elogiou a delicadeza do roteiro póstumo de Sophie Fillières e a sensibilidade com que Bonitzer articula o amor pela literatura e o drama íntimo de reconciliação entre pai e filha.",
+              "url": "https://www.avoir-alire.com/victor-comme-tout-le-monde-pascal-bonitzer-critique"
+            },
+            {
+              "fonte": "SensCritique",
+              "texto": "Registra recepção dividida (média de 5,4/10 entre usuários), com elogios à maneira como o filme desconstrói os tiques de Luchini para revelar vulnerabilidade humana, mas críticas ao tom por vezes autorreferente e próximo a um espetáculo filmado.",
+              "url": "https://www.senscritique.com/film/victor_comme_tout_le_monde/119508197"
+            }
+          ]
         },
         {
           "id": "ev-sertao-memorias-estacao",
@@ -269664,7 +270214,20 @@
           "afinidade": 4,
           "leitura_indireta": false,
           "data_confirmada": true,
-          "ficha": "Direção: Lucia Murat · Brasil"
+          "ficha": "Direção: Lucia Murat · Brasil",
+          "aprofundamento": "Em O Sertão das Nossas Memórias (2026), Lúcia Murat dá sequência à sua obra fundamental sobre as marcas da ditadura militar brasileira — iniciada em Que Bom Te Ver Viva e aprofundada em Uma Longa Viagem e O Mensageiro — por meio de um road movie documental. Acompanhada dos ex-militantes octogenários Paulo Jabur e João Lopes Salgado, a diretora viaja do Rio ao interior da Bahia para revisitar os assassinatos de Carlos Lamarca e do líder operário Zequinha em 1971, em trajetória destacada na Première Brasil do Festival do Rio e na 50ª Mostra de São Paulo.",
+          "reviews": [
+            {
+              "fonte": "Folha de S.Paulo",
+              "texto": "Ressaltou o caráter emocional e afetivo da jornada de ex-guerrilheiros na casa dos 80 anos, em que o balanço geracional sobre resistência, passado e sobrevivência se sobrepõe ao registro meramente didático.",
+              "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/lucia-murat-faz-viagem-emocional-com-ex-guerrilheiros-em-filme.shtml"
+            },
+            {
+              "fonte": "Meio Amargo",
+              "texto": "Elogiou a informalidade das conversas de carro e o foco na amizade e na memória popular de Zequinha e Lamarca no sertão baiano, ponderando apenas certa nostalgia e momentos retóricos nos diálogos.",
+              "url": "https://meioamargo.com/critica-o-sertao-das-nossas-memorias-2026/"
+            }
+          ]
         },
         {
           "id": "ev-tudo-pode-ser-visto-estacao",
@@ -269685,7 +270248,20 @@
           "afinidade": 4,
           "leitura_indireta": false,
           "data_confirmada": true,
-          "ficha": "Direção: Nathan Fielder, Lance Oppenheim"
+          "ficha": "Direção: Nathan Fielder, Lance Oppenheim",
+          "aprofundamento": "Codirigido por Nathan Fielder (The Rehearsal, The Curse) e Lance Oppenheim e distribuído pela A24, Tudo Pode Ser Visto (You Can See Everything, 2026) acompanha Elizabeth Holmes, fundadora da Theranos, nos 34 dias que antecedem sua ida à prisão federal. Tensionando as fronteiras entre documentário, performance e reconstituição — inclusive com participações de Amanda Seyfried —, o longa tornou-se um fenômeno de bilheteria e gerou intenso debate na temporada de premiações 2026–2027 sobre ética e verdade documental.",
+          "reviews": [
+            {
+              "fonte": "The Guardian",
+              "texto": "Descreveu o filme como um labirinto de espelhos psicológicos desconcertante e de ritmo próximo ao thriller, que desestabiliza continuamente as certezas do espectador sobre manipulação e realidade.",
+              "url": "https://www.theguardian.com/film/2026/oct/01/you-can-see-everything-movie-review"
+            },
+            {
+              "fonte": "Sight and Sound",
+              "texto": "Analisou a obra como um retrato escorregadio em que verdade, identidade e responsabilidade se tornam instáveis, destacando como os diretores interrogam a fabricação das narrativas midiáticas.",
+              "url": "https://www.bfi.org.uk/sight-and-sound/reviews/you-can-see-everything-seeing-isnt-believing-nathan-fielder-lance-oppenheims-slippery-elizabeth-holmes-documentary"
+            }
+          ]
         },
         {
           "id": "ev-o-ser-querido-estacao",
@@ -269706,7 +270282,20 @@
           "afinidade": 4,
           "leitura_indireta": false,
           "data_confirmada": true,
-          "ficha": "Direção: Rodrigo Sorogoyen"
+          "ficha": "Direção: Rodrigo Sorogoyen",
+          "aprofundamento": "Selecionado para a Competição Oficial do 79º Festival de Cannes (2026), O Ser Querido (El ser querido) marca nova colaboração do cineasta espanhol Rodrigo Sorogoyen com a roteirista Isabel Peña após o êxito de As Bestas. Com Javier Bardem e Victoria Luengo nos papéis principais, o filme transforma um set de filmagem no deserto em campo de tensão psicológica entre um diretor célebre por seu autoritarismo e a filha atriz com quem esteve rompido por mais de uma década.",
+          "reviews": [
+            {
+              "fonte": "The Guardian",
+              "texto": "Peter Bradshaw concedeu 4 de 5 estrelas, destacando o drama tenso e sem sentimentalismo sobre o ego e a toxicidade de autores masculinos, além da atuação intimidadora de Javier Bardem.",
+              "url": "https://www.theguardian.com/film/2026/may/16/the-beloved-review-javier-bardem-turns-in-a-career-scariest-performance"
+            },
+            {
+              "fonte": "El País",
+              "texto": "Reconheceu o talento expressivo incontestável da direção de Sorogoyen e o duelo interpretativo entre Bardem e Luengo, apontando, porém, certa frieza que limita o envolvimento emocional diante do rigor formal.",
+              "url": "https://elpais.com/cultura/cine/2026-08-26/el-ser-querido-incontestable-talento-expresivo-escasa-emocion.html"
+            }
+          ]
         },
         {
           "id": "ev-behemoth-estacao",
@@ -269727,7 +270316,20 @@
           "afinidade": 4,
           "leitura_indireta": false,
           "data_confirmada": true,
-          "ficha": "Direção: Tony Gilroy"
+          "ficha": "Direção: Tony Gilroy",
+          "aprofundamento": "Estreado no Festival de Nova York (NYFF) e distribuído pela Searchlight Pictures em dezembro de 2026, Behemoth! marca o retorno de Tony Gilroy à direção de longas-metragens após o sucesso da série Andor. Estrelado por Pedro Pascal como um violoncelista em crise que retorna a Los Angeles para gravar trilhas sonoras, ao lado de Olivia Wilde, Eva Victor e Will Arnett, o filme adota estrutura não linear sustentada por partitura original criada por um coletivo de nove compositores, entre eles Michael Giacchino, James Newton Howard e Alan Silvestri.",
+          "reviews": [
+            {
+              "fonte": "RogerEbert.com",
+              "texto": "Elogiou a construção impressionista que espelha uma peça musical clássica e destacou o desempenho contido e naturalista de Pedro Pascal como o melhor trabalho de sua carreira no cinema.",
+              "url": "https://www.rogerebert.com/reviews/behemoth-pedro-pascal-film-review-2026"
+            },
+            {
+              "fonte": "The A.V. Club",
+              "texto": "Teceu crítica negativa, considerando o filme uma variação arrastada e menos incisiva sobre dramas musicais contemporâneos como Tár, apesar de reconhecer a ambição da trilha e o perfil elusivo do protagonista.",
+              "url": "https://www.avclub.com/behemoth-review-tony-gilroy-pedro-pascal-olivia-wilde"
+            }
+          ]
         },
         {
           "id": "ev-quebra-nozes-tmrj",
@@ -269759,6 +270361,19 @@
               "hora": "17h",
               "obs": "Manuela Roçado e Rodrigo Hermesmeyer · R$ 20–90"
             }
+          ],
+          "aprofundamento": "Tradicional marco de fim de ano na Cinelândia, a temporada de 2026 de O Quebra-Nozes no Theatro Municipal reuniu os três corpos artísticos estáveis da casa — Ballet, Coro Feminino e Orquestra Sinfônica sob regência de Felipe Prazeres — com direção coreográfica de Hélio Bejani e Jorge Teixeira e figurinos de Tania Agra. Com participações especiais como a de Gabriel Lopes (primeiro bailarino em Perm, na Rússia) ao lado de Juliana Valadão e projeções mapeadas na fachada, a montagem reafirmou o peso institucional da escola clássica brasileira em paralelo à estreia carioca da leitura contemporânea de Thiago Soares.",
+          "reviews": [
+            {
+              "fonte": "Correio da Manhã / EBC",
+              "texto": "Elogiam a imponência da reunião entre orquestra, coro feminino e corpo de baile e o brilho técnico dos solistas, consolidando o espetáculo como o evento mais concorrido do calendário natalino do Rio.",
+              "url": ""
+            },
+            {
+              "fonte": "Fever (avaliações do público)",
+              "texto": "Mantém média máxima de avaliações pela execução musical de Tchaikovsky, figurinos e desempenho do elenco, embora espectadores tenham apontado calor em setores superiores, gargalos na saída lateral e ruído na plateia.",
+              "url": ""
+            }
           ]
         },
         {
@@ -269785,6 +270400,19 @@
               "data": "2027-01-08",
               "hora": "20h",
               "obs": "Estreia · Sala Adolpho Bloch, Glória"
+            }
+          ],
+          "aprofundamento": "Primeiro espetáculo solo de Johnny Massaro, A Gente Mira no Amor e Acerta na Solidão adapta livremente o livro homônimo de ensaios da psicanalista Ana Suy, com dramaturgia de Júlia Portes, direção de Helena Varvaki e produção artística de Pablo Sanábio. Para evitar o tom de palestra ao transpor reflexões não lineares para o palco, a montagem cria a metáfora de um guia turístico conduzindo uma visita ao coração humano — trabalho que rendeu a Massaro indicação ao Prêmio APCA de melhor ator.",
+          "reviews": [
+            {
+              "fonte": "Veja São Paulo",
+              "texto": "Elogiou a segurança e a sensibilidade de Johnny Massaro em seu primeiro monólogo ao transitar entre humor, vulnerabilidade e diálogo com a plateia, ressaltando a indicação do ator ao Prêmio APCA.",
+              "url": "https://vejasp.abril.com.br/coluna/teatro/johnny-massaro-retorna-aos-palcos-com-solo-sobre-amor-e-solidao/"
+            },
+            {
+              "fonte": "Favo do Mellone",
+              "texto": "Destacou a invenção cênica de Helena Varvaki e Júlia Portes na tradução teatral da psicanálise de Ana Suy e o domínio de palco de Massaro ao conduzir o público pelos descaminhos afetivos.",
+              "url": "https://favodomellone.com.br/tag/a-gente-mira-no-amor-e-acerta-na-solidao/"
             }
           ]
         }
