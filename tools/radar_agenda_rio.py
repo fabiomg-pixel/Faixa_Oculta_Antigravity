@@ -66,7 +66,7 @@ def _url_audio_rebel_proximo_mes():
 
 
 # Cada tupla: (nome, url, bairro, regiao, tipo, origem_data, modo_leitura)
-# modo_leitura: "direto" | "ccbb_detalhe" | "bilheteria_indireta" | "sala_cecilia_detalhe" | "osb_elementor" | "estacao_detalhe" | "wp_tribe_events" | "rss_eventos"
+# modo_leitura: "direto" | "ccbb_detalhe" | "bilheteria_indireta" | "sala_cecilia_detalhe" | "osb_elementor" | "estacao_detalhe" | "wp_tribe_events" | "rss_eventos" | "artrio_agenda" | "fgv_arte"
 FONTES_RADAR_RIO = [
     # --- Música e arte erudita ---
     ("Sala Cecília Meireles", "https://salaceciliameireles.rj.gov.br/programacao/", "Lapa", "centro", "erudita", "oficial", "sala_cecilia_detalhe"),
@@ -91,9 +91,9 @@ FONTES_RADAR_RIO = [
     ("MAR — Museu de Arte do Rio", "https://museudeartedorio.org.br/programacao/", "Praça Mauá", "centro", "artes", "oficial", "direto"),
     ("MAM Rio", "https://mam.rio/programacao/", "Flamengo", "zona-sul", "artes", "oficial", "direto"),
     ("Casa de Cultura Laura Alvim", "https://www.funarj.rj.gov.br/casa-de-cultura-laura-alvim", "Ipanema", "zona-sul", "artes", "oficial", "direto"),
-    ("FGV Arte", "https://arte.fgv.br/agenda/exposicoes", "Botafogo", "zona-sul", "artes", "oficial", "direto"),
-    ("ArtRio", "https://artrio.com/agenda-cultural/", "Centro / Marina da Glória", "zona-sul", "artes", "oficial", "direto"),
-    ("ArteQueAcontece Rio", "https://artequeacontece.com.br/wp-json/wp/v2/tribe_events?tribe_events_cat=4795&per_page=30", "Rio de Janeiro", "rio", "artes", "jornal", "wp_tribe_events"),
+    ("FGV Arte", "https://arte.fgv.br/agenda/exposicoes", "Botafogo", "zona-sul", "artes", "oficial", "fgv_arte"),
+    ("ArtRio", "https://artrio.com/agenda-cultural/", "Centro / Marina da Glória", "zona-sul", "artes", "oficial", "artrio_agenda"),
+    ("ArteQueAcontece Rio", "https://artequeacontece.com.br/wp-json/wp/v2/tribe_events?tribe_events_cat=4795&per_page=20", "Rio de Janeiro", "rio", "artes", "jornal", "wp_tribe_events"),
 
     # --- Livros, teatro e eventos independentes ---
     ("Sympla Rio Teatro", "https://www.sympla.com.br/eventos/rio-de-janeiro-rj/teatro-espetaculo", "Rio de Janeiro", "rio", "teatro", "venda", "direto"),
@@ -260,6 +260,20 @@ MESES_PT = {
     "outubro": 10, "out": 10, "novembro": 11, "nov": 11, "dezembro": 12, "dez": 12,
 }
 
+MESES_PT_EN_ABBR = {
+    "jan": 1, "fev": 2, "feb": 2, "mar": 3, "abr": 4, "apr": 4,
+    "mai": 5, "may": 5, "jun": 6, "jul": 7, "ago": 8, "aug": 8,
+    "set": 9, "sep": 9, "out": 10, "oct": 10, "nov": 11, "dez": 12, "dec": 12,
+}
+
+_ARTRIO_NAO_RIO_TOKENS = (
+    "sao paulo", "porto alegre", "ibere", "pinakotheke sao paulo",
+    "luisa strina", "almeida dale", "almeida & dale", "fortes d aloia",
+    "fortes daloia", "brasilia", "belo horizonte", "salvador", "curitiba",
+    "recife", "tomie ohtake", "lasar segall", "barra funda", "jardins sp",
+    "vitoria", "florianopolis", "fortaleza", "goiania", "campinas",
+)
+
 CIDADES_FORA_RJ = (
     "ribeirao preto", "mossoro", "sao paulo", "campinas", "belo horizonte",
     "brasilia", "salvador", "curitiba", "porto alegre", "florianopolis",
@@ -355,7 +369,7 @@ def _normalizar_espacos_camelcase(texto):
 
 
 def _deduplicar_titulo_repetido(titulo):
-    """Remove repetição literal de título/prefixo (ex.: 'ArtRio 17a. edição ArtRio 17a. edição')."""
+    """Remove repetição literal de título/prefixo (ex.: 'ArtRio 17a. edição | ... ArtRio 17a. edição')."""
     t = re.sub(r"\s+", " ", str(titulo or "")).strip()
     m = re.match(r"^(.{6,}?)\s+(?:\1)$", t, flags=re.I)
     if m:
@@ -363,6 +377,11 @@ def _deduplicar_titulo_repetido(titulo):
     m2 = re.match(r"^(.{8,45}?)\s+\1\b(.*)$", t, flags=re.I)
     if m2:
         return (m2.group(1) + m2.group(2)).strip()
+    # Prefixo antes de '|' repetido no final da string
+    if "|" in t:
+        pref = t.split("|", 1)[0].strip()
+        if len(pref) >= 8 and t.lower().endswith(pref.lower()) and len(t) > len(pref) + 5:
+            t = t[:-len(pref)].rstrip(" |-–—").strip()
     return t
 
 
@@ -713,6 +732,231 @@ def _extrair_json_ld_eventos(soup, base_url, padrao):
     return out
 
 
+def _limpar_boilerplate_ccbb(texto):
+    s = _html_lib.unescape(str(texto or ""))
+    s = re.sub(
+        r"(?:Ingressos\s*)?(?:[L?]|1[02468])?\s*Classifica[cç][aã]o\s+(?:Livre|1[02468]\s*anos?|Verificar(?:\s+Programa[cç][aã]o)?|\?)\s*(?:Programa[cç][aã]o)?",
+        " ",
+        s,
+        flags=re.I,
+    )
+    s = re.sub(r"\bComprar\s+ingressos?\b", " ", s, flags=re.I)
+    s = re.sub(r"\bIngressos\s+(?:esgotados|dispon[ií]veis|gratuitos?)\b", " ", s, flags=re.I)
+    s = re.sub(r"\s+", " ", s).strip(" -–—|·:")
+    return s
+
+
+def _parse_data_abbr_pt_en(dd_str, mes_str, ref_date=None):
+    ref = ref_date or datetime.date.today()
+    m = MESES_PT_EN_ABBR.get(norm_texto(mes_str)[:3])
+    if not m:
+        return None
+    d = int(dd_str)
+    if not (1 <= d <= 31):
+        return None
+    ano = ref.year
+    if ref.month >= 11 and m <= 3:
+        ano += 1
+    try:
+        return datetime.date(ano, m, d).isoformat()
+    except ValueError:
+        return None
+
+
+def _extrair_artrio_agenda(html, base_url, padrao, hoje_iso=None):
+    """Extrai exposições do Rio de https://artrio.com/agenda-cultural/."""
+    hoje = hoje_iso or datetime.date.today().isoformat()
+    ref_date = datetime.date.fromisoformat(hoje[:10])
+    soup = BeautifulSoup(html, "html.parser")
+    u = urllib.parse.urlparse(base_url)
+    evs = []
+    vistas = set()
+
+    for h2 in soup.find_all("h2"):
+        h2_txt = re.sub(r"\s+", " ", h2.get_text(" ", strip=True)).strip()
+        if not h2_txt or norm_texto(h2_txt) in ("agenda cultural", "gostou") or "|" not in h2_txt:
+            continue
+        if "artrio 17a" in norm_texto(h2_txt):
+            continue
+
+        partes = [p.strip() for p in h2_txt.split("|", 1)]
+        local_card = _limpar_local_nome(partes[0])
+        titulo_card = _deduplicar_titulo_repetido(_normalizar_espacos_camelcase(partes[1]))
+        if not titulo_card or _titulo_eh_lixo(titulo_card):
+            continue
+
+        card_a = h2.find_parent("a", href=True)
+        card = card_a or h2.find_parent(["article", "li", "div"])
+        if not card:
+            continue
+
+        href = ""
+        if card_a and card_a.get("href"):
+            href = card_a["href"].strip()
+        else:
+            a_el = card.find("a", href=True)
+            if a_el:
+                href = a_el["href"].strip()
+        if href.startswith("/"):
+            href = f"{u.scheme}://{u.netloc}{href}"
+        if not href:
+            href = base_url
+
+        # Extrair datas como "15.DEC - 21.FEB", "12.DEC - 10.MAR", "07.NOV - 01.FEB" (PT ou EN)
+        card_txt = re.sub(r"\s+", " ", card.get_text(" ", strip=True))
+        dt_ini, dt_fim = None, None
+        m_rng = re.search(
+            r"\b(\d{1,2})[./\s]+([A-Za-zÀ-ÿ]{3})\.?\s*[–—-]\s*(\d{1,2})[./\s]+([A-Za-zÀ-ÿ]{3})\.?\b",
+            card_txt,
+        )
+        if m_rng:
+            d1_m = MESES_PT_EN_ABBR.get(norm_texto(m_rng.group(2))[:3])
+            d2_m = MESES_PT_EN_ABBR.get(norm_texto(m_rng.group(4))[:3])
+            if d1_m and d2_m:
+                d1_ano = ref_date.year
+                if ref_date.month <= 2 and d1_m >= 10:
+                    d1_ano -= 1
+                d2_ano = d1_ano + 1 if d2_m < d1_m else d1_ano
+                try:
+                    dt_ini = datetime.date(d1_ano, d1_m, int(m_rng.group(1))).isoformat()
+                    dt_fim = datetime.date(d2_ano, d2_m, int(m_rng.group(3))).isoformat()
+                except ValueError:
+                    dt_ini, dt_fim = None, None
+        if not dt_ini:
+            dt_ini, dt_fim, _ = _extrair_intervalo_datas_texto(card_txt, hoje_iso=hoje)
+        if not dt_ini:
+            continue
+        if dt_fim and dt_fim < hoje:
+            continue
+
+        # Sinopse e endereço (nos <small> ou <p> do card)
+        smalls = card.find_all("small")
+        sinopse = ""
+        endereco_txt = ""
+        for sm in smalls:
+            sm_txt = re.sub(r"\s+", " ", sm.get_text(" ", strip=True)).strip()
+            if sm.find("i"):
+                endereco_txt = sm_txt
+            elif not sinopse and len(sm_txt) > 20:
+                sinopse = sm_txt.lstrip(". ").strip()
+        if not sinopse:
+            p_el = card.find("p")
+            if p_el:
+                sinopse = re.sub(r"\s+", " ", p_el.get_text(" ", strip=True)).strip()
+
+        # Filtrar locais fora do Rio
+        blob_loc = norm_texto(f"{local_card} {endereco_txt}")
+        if any(tok in blob_loc for tok in _ARTRIO_NAO_RIO_TOKENS):
+            continue
+        # Checar sigla "SP" isolada no endereço/local
+        if re.search(r"\bsp\b", blob_loc) and "rio de janeiro" not in blob_loc and "rj" not in blob_loc.split():
+            continue
+        if _evento_fora_do_rio(f"{local_card} {endereco_txt}", padrao.get("nome", "")):
+            continue
+
+        chave = (norm_texto(titulo_card), norm_texto(local_card))
+        if chave in vistas:
+            continue
+        vistas.add(chave)
+
+        reg_inf = norm_regiao("", "", f"{local_card} {endereco_txt}")
+        bairro_inf = padrao.get("bairro", "Rio de Janeiro")
+        for b_cand in ("Ipanema", "Leblon", "Botafogo", "Flamengo", "Gávea", "Copacabana", "Jardim Botânico", "Tijuca", "Centro", "Lapa", "Praça Mauá", "Glória", "Catete", "Santa Teresa", "Urca"):
+            if norm_texto(b_cand) in norm_texto(f"{local_card} {endereco_txt}"):
+                bairro_inf = b_cand
+                break
+
+        evs.append({
+            "titulo": titulo_card[:120],
+            "inicio": dt_ini,
+            "fim": dt_fim or dt_ini,
+            "hora": None,
+            "ate": None,
+            "local": local_card,
+            "bairro": bairro_inf,
+            "regiao": reg_inf,
+            "tipo": "artes",
+            "link": href,
+            "sobre": (sinopse or f"Exposição em cartaz em {local_card}.")[:320],
+            "origem_data": padrao.get("origem_data", "oficial"),
+            "leitura_indireta": False,
+        })
+    return evs
+
+
+def _extrair_fgv_arte(html, base_url, padrao, hoje_iso=None):
+    """Extrai exposições ativas de https://arte.fgv.br/agenda/exposicoes."""
+    hoje = hoje_iso or datetime.date.today().isoformat()
+    soup = BeautifulSoup(html, "html.parser")
+    u = urllib.parse.urlparse(base_url)
+    links = []
+    vistas = set()
+    for a in soup.find_all("a", href=True):
+        href = a["href"].strip()
+        if "/exposicao/" not in href:
+            continue
+        if href.startswith("/"):
+            href = f"{u.scheme}://{u.netloc}{href}"
+        href = href.split("#")[0].rstrip("/")
+        if href in vistas:
+            continue
+        vistas.add(href)
+        links.append(href)
+        if len(links) >= 10:
+            break
+
+    evs = []
+    for sub_url in links:
+        st, sub_html = http_get_status(sub_url, timeout=10)
+        if st != 200:
+            continue
+        sub_soup = _limpar_soup_navegacao(BeautifulSoup(sub_html, "html.parser"))
+        h1 = sub_soup.find("h1")
+        if not h1:
+            continue
+        tit = _deduplicar_titulo_repetido(re.sub(r"\s+", " ", h1.get_text(" ", strip=True)).strip())
+        if not tit or _titulo_eh_lixo(tit, sub_url):
+            continue
+
+        main_el = sub_soup.find("main") or sub_soup.find("article") or sub_soup
+        corpo = re.sub(r"\s+", " ", main_el.get_text(" ", strip=True)).strip()
+        # Extrair intervalo de datas ("16 Novembro 2026 - 21 Fevereiro 2027" etc.)
+        dt_ini, dt_fim, hora = _extrair_intervalo_datas_texto(corpo[:1500], hoje_iso=hoje, permitir_bump=False)
+        if not dt_ini:
+            continue
+        if dt_fim and dt_fim < hoje:
+            continue
+
+        # Sinopse: primeiro <p> substancial da página de detalhes
+        sinopse = ""
+        for p_el in main_el.find_all("p"):
+            pt = re.sub(r"\s+", " ", p_el.get_text(" ", strip=True)).strip()
+            if len(pt) >= 60 and not re.search(r"enable javascript|cookie|praia de botafogo, 190|entrada livre", pt, flags=re.I):
+                sinopse = pt
+                break
+        if not sinopse:
+            og_desc = sub_soup.find("meta", property="og:description")
+            if og_desc and og_desc.get("content"):
+                sinopse = re.sub(r"\s+", " ", og_desc["content"]).strip()
+
+        evs.append({
+            "titulo": tit[:120],
+            "inicio": dt_ini,
+            "fim": dt_fim or dt_ini,
+            "hora": hora or "10h",
+            "ate": "20h",
+            "local": "Centro Cultural FGV Arte",
+            "bairro": "Botafogo",
+            "regiao": "zona-sul",
+            "tipo": "artes",
+            "link": sub_url,
+            "sobre": (sinopse or f"Exposição em cartaz no Centro Cultural FGV Arte (Botafogo).")[:320],
+            "origem_data": "oficial",
+            "leitura_indireta": False,
+        })
+    return evs
+
+
 def _extrair_ccbb_detalhes(html, base_url, padrao):
     """No CCBB Rio, segue os links individuais de cada evento onde estão horários e datas."""
     soup = _limpar_soup_navegacao(BeautifulSoup(html, "html.parser"))
@@ -746,23 +990,39 @@ def _extrair_ccbb_detalhes(html, base_url, padrao):
                 continue
             vistas.add(href)
             links_eventos.append((href, fallback_tit))
-        if len(links_eventos) >= 12:
+        if len(links_eventos) >= 15:
             break
 
     hoje_iso = datetime.date.today().isoformat()
     for sub_url, fallback_tit in links_eventos:
-        st, sub_html = http_get_status(sub_url, timeout=8)
+        st, sub_html = http_get_status(sub_url, timeout=9)
         if st != 200:
             continue
+        raw_soup = BeautifulSoup(sub_html, "html.parser")
+        og_desc_el = raw_soup.find("meta", property="og:description")
+        og_desc = _html_lib.unescape(str(og_desc_el.get("content") or "")).strip() if og_desc_el else ""
+        og_tit_el = raw_soup.find("meta", property="og:title")
+        og_tit = _html_lib.unescape(str(og_tit_el.get("content") or "")).strip() if og_tit_el else ""
+        og_tit = re.sub(r"\s*[-|–—]\s*CCBB.*$", "", og_tit, flags=re.I).strip()
+
         sub_soup = _limpar_soup_navegacao(BeautifulSoup(sub_html, "html.parser"))
-        sub_json = _extrair_json_ld_eventos(sub_soup, sub_url, padrao)
+        sub_json = _extrair_json_ld_eventos(raw_soup, sub_url, padrao)
         if sub_json:
-            evs.extend(sub_json)
+            for item in sub_json:
+                item["sobre"] = _limpar_boilerplate_ccbb(item.get("sobre") or "")[:280]
+                if "exposi" in norm_texto(item.get("titulo", "") + " " + item.get("sobre", "")[:200]):
+                    item["tipo"] = "artes"
+                if not item.get("fim") or str(item["fim"])[:10] >= hoje_iso:
+                    evs.append(item)
             continue
+
         h1 = sub_soup.find("h1") or sub_soup.find("h2")
-        tit = re.sub(r"\s+", " ", h1.get_text()).strip() if h1 else fallback_tit
+        tit = re.sub(r"\s+", " ", h1.get_text()).strip() if h1 else ""
+        if not tit or norm_texto(tit) in ("programacao", "ccbb", "rio de janeiro", "menu"):
+            tit = og_tit or fallback_tit
         if not tit or _titulo_eh_lixo(tit, sub_url) or _eh_aviso_editorial(tit):
             continue
+
         main_el = sub_soup.find("article") or sub_soup.find("main") or sub_soup
         # Remove cards relacionados/sidebars/carrosséis dentro do container para não herdar datas de outros eventos
         for rel in main_el.find_all(["aside", "section", "div", "ul"]):
@@ -775,15 +1035,35 @@ def _extrair_ccbb_detalhes(html, base_url, padrao):
             if re.search(r"(relacionad|related|sidebar|outras|tambem|veja-mais|carrossel|carousel|slider|swiper|other-events|mais-eventos|proximos|newsletter|cookie)", ident):
                 rel.decompose()
         corpo_txt = re.sub(r"\s+", " ", main_el.get_text(" ")).strip()
-        # Corta seções editoriais finais ("Veja também", "Outras atrações", "Você também pode gostar")
         corpo_txt = re.split(
             r"\b(?:veja\s+tamb[eé]m|outras\s+atra[cç][oõ]es|voc[eê]\s+tamb[eé]m\s+pode\s+gostar|programa[cç][aã]o\s+relacionada|outros\s+eventos)\b",
             corpo_txt,
             maxsplit=1,
             flags=re.I,
         )[0].strip()
-        dt_ini, dt_fim, hora = _extrair_intervalo_datas_texto(corpo_txt, hoje_iso=hoje_iso)
-        eh_permanente = bool(re.search(r"\bpermanente\b", corpo_txt[:400], flags=re.I))
+
+        # Coletar também texto da faixa de cabeçalho próxima ao h1/h2
+        topo_strip = ""
+        if h1 and h1.parent:
+            topo_strip = re.sub(r"\s+", " ", h1.parent.get_text(" ")).strip()
+            if h1.parent.parent:
+                topo_strip += " " + re.sub(r"\s+", " ", h1.parent.parent.get_text(" ")).strip()[:600]
+        corpo_txt_full = re.sub(r"\s+", " ", (sub_soup.find("body") or sub_soup).get_text(" ")).strip()
+
+        # Ordem de busca de datas: og:description -> faixa do topo -> corpo principal -> fallback no body
+        dt_ini, dt_fim, hora = (None, None, None)
+        for fonte_dt in (og_desc, topo_strip, corpo_txt[:1800], corpo_txt_full[:2400]):
+            if not fonte_dt:
+                continue
+            dt_ini, dt_fim, hora = _extrair_intervalo_datas_texto(fonte_dt, hoje_iso=hoje_iso)
+            if dt_ini:
+                break
+        if not dt_ini:
+            m_ate = re.search(r"\b(?:at[eé]|in[ií]cio)\s*[:\-]?\s*(\d{1,2}/\d{1,2}(?:/\d{2,4})?)", (og_desc + " " + corpo_txt_full[:2000]), flags=re.I)
+            if m_ate:
+                dt_ini, dt_fim, hora = _extrair_intervalo_datas_texto(m_ate.group(0), hoje_iso=hoje_iso)
+
+        eh_permanente = bool(re.search(r"\bpermanente\b", (og_desc + " " + corpo_txt[:500] + " " + corpo_txt_full[:1200]), flags=re.I))
         if eh_permanente and not dt_ini:
             dt_ini = hoje_iso
             dt_fim = hoje_iso
@@ -791,23 +1071,24 @@ def _extrair_ccbb_detalhes(html, base_url, padrao):
             continue
         if dt_fim and dt_fim < hoje_iso:
             continue
-        sobre_limpo = re.sub(
-            r"^\s*(?:Ingressos\s*(?:[L?]|1[02468])?\s*)?(?:Classifica[cç][aã]o\s+(?:Livre|1[02468]\s*anos?|\?)\s*)?(?:Comprar\s+ingressos?\s*)?",
-            "",
-            corpo_txt,
-            flags=re.I,
-        ).strip()
-        sobre_limpo = re.sub(r"\bIngressos\s+[L?]\s+Classifica[cç][aã]o\s+(?:Livre|\?|\d+)\b", " ", sobre_limpo, flags=re.I)
-        sobre_limpo = _normalizar_espacos_camelcase(re.sub(r"\s+", " ", sobre_limpo).strip())
+
+        sobre_base = og_desc if len(og_desc) >= 40 else corpo_txt
+        sobre_limpo = _limpar_boilerplate_ccbb(sobre_base)
+        # Se ainda começar com o título literal, preserva conteúdo útil
+        sobre_limpo = _normalizar_espacos_camelcase(sobre_limpo).strip()
+        if not sobre_limpo:
+            sobre_limpo = _limpar_boilerplate_ccbb(corpo_txt) or f"Programação em cartaz no CCBB Rio."
+
         ctx_class = norm_texto(tit + " " + sobre_limpo[:400])
-        if any(w in ctx_class for w in ("orquestra", "recital", "camara", "sinfon", "pian", "violino", "concert")):
-            tipo_ev = "erudita"
-        elif any(w in norm_texto(tit) for w in ("exposicao", "exposi", "mostra de arte")) or re.search(r"\bexposi[cç][aã]o\b", sobre_limpo[:250], flags=re.I):
+        if any(w in norm_texto(tit) for w in ("exposicao", "exposi", "mostra de arte")) or re.search(r"\bexposi[cç][aã]o\b", (og_desc + " " + sobre_limpo[:260]), flags=re.I):
             tipo_ev = "artes"
+        elif any(w in ctx_class for w in ("orquestra", "recital", "camara", "sinfon", "pian", "violino", "concert")):
+            tipo_ev = "erudita"
         elif "cinema" in ctx_class or "mostra" in norm_texto(tit):
             tipo_ev = "cinema"
         else:
             tipo_ev = "artes"
+
         evs.append({
             "titulo": _deduplicar_titulo_repetido(_normalizar_espacos_camelcase(tit))[:120],
             "inicio": dt_ini,
@@ -819,7 +1100,7 @@ def _extrair_ccbb_detalhes(html, base_url, padrao):
             "regiao": "centro",
             "tipo": tipo_ev,
             "link": sub_url,
-            "sobre": (sobre_limpo or corpo_txt)[:280],
+            "sobre": sobre_limpo[:280],
             "origem_data": "oficial",
             "leitura_indireta": False,
         })
@@ -827,7 +1108,7 @@ def _extrair_ccbb_detalhes(html, base_url, padrao):
 
 
 def _extrair_artequeacontece_wp(payload, base_url, padrao, hoje_iso=None):
-    """Extrai eventos do endpoint WP REST API (tribe_events) do ArteQueAcontece."""
+    """Extrai eventos do endpoint WP REST API (tribe_events) do ArteQueAcontece com JSON-LD das páginas individuais."""
     hoje = hoje_iso or datetime.date.today().isoformat()
     try:
         items = json.loads(payload)
@@ -836,29 +1117,55 @@ def _extrair_artequeacontece_wp(payload, base_url, padrao, hoje_iso=None):
     if not isinstance(items, list):
         return []
     evs = []
-    for item in items:
+    detalhes_buscados = 0
+    for item in items[:20]:
         if not isinstance(item, dict):
             continue
         tit_raw = _html_lib.unescape(str((item.get("title") or {}).get("rendered") or ""))
         tit = re.sub(r"<[^>]+>", "", tit_raw).strip()
+        tit = _html_lib.unescape(tit)
         if not tit or _titulo_eh_lixo(tit, item.get("link", "")) or _eh_aviso_editorial(tit):
             continue
         link = str(item.get("link") or base_url).strip()
         excerpt_html = str((item.get("excerpt") or {}).get("rendered") or "")
         content_html = str((item.get("content") or {}).get("rendered") or "")
-        texto_limpo = _combinar_excerpt_content(excerpt_html, content_html)
-        dt_ini, dt_fim, hora = _extrair_intervalo_datas_texto(texto_limpo, hoje_iso=hoje)
+        texto_limpo = _html_lib.unescape(_combinar_excerpt_content(excerpt_html, content_html))
+
+        dt_ini, dt_fim, hora = None, None, None
+        local = ""
+        desc_ld = ""
+
+        # Buscar schema.org/Event JSON-LD na página do evento (até 15)
+        if detalhes_buscados < 15 and link.startswith("http"):
+            detalhes_buscados += 1
+            st_d, html_d = http_get_status(link, timeout=8)
+            if st_d == 200:
+                soup_d = BeautifulSoup(html_d, "html.parser")
+                ld_evs = _extrair_json_ld_eventos(soup_d, link, padrao)
+                if ld_evs:
+                    ld0 = ld_evs[0]
+                    dt_ini = ld0.get("inicio")
+                    dt_fim = ld0.get("fim") or dt_ini
+                    hora = ld0.get("hora")
+                    if ld0.get("local") and norm_texto(ld0["local"]) != norm_texto(padrao["nome"]):
+                        local = ld0["local"]
+                    desc_ld = _html_lib.unescape(BeautifulSoup(ld0.get("sobre") or "", "html.parser").get_text(" ")).strip()
+
+        if not dt_ini:
+            dt_ini, dt_fim, hora = _extrair_intervalo_datas_texto(texto_limpo, hoje_iso=hoje)
         if not dt_ini:
             continue
         if dt_fim and dt_fim < hoje:
             continue
-        if _evento_fora_do_rio(f"{tit} {texto_limpo[:400]}", padrao["nome"]):
+
+        sobre_final = desc_ld if len(desc_ld) >= 40 else texto_limpo
+        if _evento_fora_do_rio(f"{tit} {local} {sobre_final[:400]}", padrao["nome"]):
             continue
-        local = padrao["nome"]
-        m_loc = re.search(r",\s*n[oa]\s+([^,.|–—-]{4,50})$", tit, flags=re.I)
-        if m_loc:
-            local = m_loc.group(1).strip()
-        tipo_inf, reg_inf = _inferir_tipo_e_regiao_evento(tit, texto_limpo[:300], local, padrao)
+        if not local:
+            m_loc = re.search(r",\s*n[oa]\s+([^,.|–—-]{4,50})$", tit, flags=re.I)
+            local = m_loc.group(1).strip() if m_loc else padrao["nome"]
+
+        tipo_inf, reg_inf = _inferir_tipo_e_regiao_evento(tit, sobre_final[:300], local, padrao)
         evs.append({
             "titulo": tit[:120],
             "inicio": dt_ini,
@@ -870,7 +1177,7 @@ def _extrair_artequeacontece_wp(payload, base_url, padrao, hoje_iso=None):
             "regiao": reg_inf,
             "tipo": tipo_inf,
             "link": link,
-            "sobre": texto_limpo[:320] or f"Programação em {local}.",
+            "sobre": sobre_final[:320] or f"Programação em {local}.",
             "origem_data": padrao["origem_data"],
             "leitura_indireta": False,
         })
@@ -1217,7 +1524,73 @@ def _extrair_ssr_generico(soup, base_url, padrao, hoje_iso=None):
     return evs
 
 
-def _construir_evento_canonico(raw, padrao=None):
+def _calcular_afinidade_inteligente(ev, perfil=None):
+    """
+    Calcula afinidade (1–5) combinando sinais diretos de gosto e afinidade transferida
+    entre categorias culturais, sem descartar boa cultura geral por falta de sinal.
+    Retorna (afinidade, motivo_porque).
+    """
+    tipo = str(ev.get("tipo") or "outros").lower()
+    local_n = norm_texto(ev.get("local") or "")
+    tit_n = norm_texto(ev.get("titulo") or "")
+    sobre_n = norm_texto(ev.get("sobre") or "")
+    blob = f"{tit_n} {sobre_n} {local_n}"
+
+    # 1. Música: sinais diretos de rock alternativo/indie/pós-punk e casas independentes
+    casas_musica_alta = ("audio rebel", "estudio hanoi", "circo voador", "garage grindhouse", "teatro rival")
+    termos_musica_alta = (
+        "indie", "art rock", "post punk", "pos punk", "shoegaze", "darkwave",
+        "psych", "psicodelic", "prog", "progressivo", "alt rock", "alternativ",
+        "new wave", "synthpop", "experimental", "noise", "dream pop",
+    )
+    if tipo == "musica":
+        if any(t in blob for t in termos_musica_alta) or any(c in local_n for c in casas_musica_alta):
+            return 5 if (any(t in blob for t in termos_musica_alta) and any(c in local_n for c in casas_musica_alta)) else 4, (
+                f"Alta afinidade musical: cena independente/alternativa em {ev.get('local') or 'casa do circuito'}."
+            )
+
+    # 2. Cinema: sinais diretos de cinema autoral, sci-fi, cult, retrospectiva, mostra
+    salas_cinema_alta = ("estacao", "ccbb", "odeon", "ccjf", "ims")
+    termos_cinema_alta = (
+        "arthouse", "autoral", "sci fi", "ficcao cientifica", "cult", "retrospectiva",
+        "cineclube", "mostra", "ciclo", "restaurad", "classico", "diretor",
+    )
+    if tipo == "cinema":
+        if any(t in blob for t in termos_cinema_alta) or any(c in local_n for c in salas_cinema_alta):
+            return 5 if (any(t in blob for t in termos_cinema_alta) and any(c in local_n for c in salas_cinema_alta)) else 4, (
+                f"Alta afinidade de cinema: curadoria autoral/mostra em {ev.get('local') or 'sala de arte'}."
+            )
+
+    # 3. Artes visuais: museus/centros culturais principais do Rio -> 4; ciência/frequência/arquitetura/conceitual -> 5
+    museus_rio = (
+        "ccbb", "mam", "mar", "museu de arte do rio", "paco imperial", "caixa",
+        "sesc", "museu da justica", "casa roberto marinho", "fgv arte",
+        "laura alvim", "anita schwartz", "museu da republica", "galeria do lago",
+    )
+    termos_artes_topo = (
+        "ciencia", "cientific", "frequencia", "arquitetura", "conceitual",
+        "som e imagem", "paisagem sonora", "instalacao", "fotografia documental",
+        "geolog", "tempo e memoria", "tecnologia", "digital",
+    )
+    if tipo == "artes":
+        eh_museu_rio = any(m in local_n for m in museus_rio)
+        eh_conceitual = any(t in blob for t in termos_artes_topo)
+        if eh_conceitual and eh_museu_rio:
+            return 5, f"Afinidade transferida máxima: exposição conceitual/ciência/arquitetura em {ev.get('local')}."
+        if eh_conceitual:
+            return 5, f"Afinidade transferida máxima: recorte de ciência, frequência, arquitetura ou arte conceitual em {ev.get('local')}."
+        if eh_museu_rio:
+            return 4, f"Exposição em espaço cultural prioritário do Rio ({ev.get('local')})."
+
+    # 4. Erudita: padrão 3
+    if tipo == "erudita":
+        return 3, "Seção de música e arte erudita (afinidade padrão 3; programa oficial no Rio)."
+
+    # 5. Cultura geral sem sinal claro -> 3 (nunca descartar boa cultura por falta de sinal)
+    return 3, "Sugestão exploratória — marque 'Quero ir' ou 'Não é pra mim' para refinar seu radar."
+
+
+def _construir_evento_canonico(raw, padrao=None, perfil=None):
     hoje_iso = datetime.date.today().isoformat()
     tipo = raw.get("tipo") or (padrao["tipo"] if padrao else "outros")
     origem_data = raw.get("origem_data") or (padrao["origem_data"] if padrao else "oficial")
@@ -1236,16 +1609,18 @@ def _construir_evento_canonico(raw, padrao=None):
     bairro = str(raw.get("bairro") or (padrao["bairro"] if padrao else "")).strip()
     regiao = norm_regiao(raw.get("regiao") or (padrao["regiao"] if padrao else "rio"), bairro, local)
 
-    # Afinidade: erudita começa com 3 por padrão; eventos fora do eixo central entram com 1 ou 2
-    if tipo == "erudita":
-        afinidade = int(raw.get("afinidade") or 3)
-        porque = raw.get("porque") or "Seção de música e arte erudita (afinidade padrão 3; programa oficial no Rio)."
-    elif regiao in ("tijuca", "zona-sul", "centro") and tipo in ("musica", "cinema", "artes", "livros"):
-        afinidade = int(raw.get("afinidade") or 4)
-        porque = raw.get("porque") or f"Programação confirmada em {local} ({bairro}), no circuito prioritário."
-    else:
-        afinidade = int(raw.get("afinidade") or 2)
-        porque = raw.get("porque") or f"Incluído com afinidade {afinidade}: data e local confirmados em {local}; fora do circuito central ou de gênero secundário."
+    titulo_limpo = _deduplicar_titulo_repetido(_normalizar_espacos_camelcase(raw["titulo"]))
+    ev_ctx = {
+        "titulo": titulo_limpo,
+        "tipo": tipo,
+        "local": local,
+        "bairro": bairro,
+        "regiao": regiao,
+        "sobre": raw.get("sobre") or "",
+    }
+    af_calc, pq_calc = _calcular_afinidade_inteligente(ev_ctx, perfil=perfil)
+    afinidade = int(raw["afinidade"]) if raw.get("afinidade") is not None else af_calc
+    porque = raw.get("porque") or pq_calc
 
     quando_txt = raw.get("quando") or (f"{inicio}" + (f" às {hora}" if hora else ""))
     if not data_conf and "confirmar" not in str(quando_txt).lower():
@@ -1269,7 +1644,6 @@ def _construir_evento_canonico(raw, padrao=None):
             ses["ate"] = ate
         sessoes.append(ses)
 
-    titulo_limpo = _deduplicar_titulo_repetido(_normalizar_espacos_camelcase(raw["titulo"]))
     ev = {
         "id": slug_id("ev", f"{titulo_limpo}|{local}|{inicio}"),
         "titulo": titulo_limpo,
@@ -1651,6 +2025,10 @@ def coletar_fontes_rio_expandido(perfil=None, retorno=None, notas=None, max_por_
         achados = []
         if modo == "wp_tribe_events":
             achados = _extrair_artequeacontece_wp(payload, url, padrao, hoje_iso=hoje_iso)
+        elif modo == "artrio_agenda":
+            achados = _extrair_artrio_agenda(payload, url, padrao, hoje_iso=hoje_iso)
+        elif modo == "fgv_arte":
+            achados = _extrair_fgv_arte(payload, url, padrao, hoje_iso=hoje_iso)
         elif modo == "rss_eventos":
             achados = _extrair_rss_eventos(payload, url, padrao, hoje_iso=hoje_iso)
         else:
@@ -1673,8 +2051,9 @@ def coletar_fontes_rio_expandido(perfil=None, retorno=None, notas=None, max_por_
                     achados = _extrair_ssr_generico(soup, url, padrao, hoje_iso=hoje_iso)
 
         validos_fonte = 0
-        for raw in achados[:max_por_fonte]:
-            ev = _construir_evento_canonico(raw, padrao)
+        limite_fonte = max(max_por_fonte, 25) if modo in ("artrio_agenda", "wp_tribe_events", "fgv_arte", "ccbb_detalhe") else max_por_fonte
+        for raw in achados[:limite_fonte]:
+            ev = _construir_evento_canonico(raw, padrao, perfil=perfil)
             if ev.get("fim") and str(ev.get("fim"))[:10] < hoje_iso:
                 continue
             if _eh_evento_comercial_evitar(ev.get("titulo", ""), ev.get("sobre", ""), ev.get("local", ""), ev.get("fonte", "")):
@@ -1715,7 +2094,7 @@ def coletar_fontes_rio_expandido(perfil=None, retorno=None, notas=None, max_por_
                 loc_raw = str(raw.get("local") or "Rio").strip()
                 raw["fonte"] = ag_nome if norm_texto(loc_raw) == norm_texto(ag_nome) else f"{loc_raw} (via {ag_nome})"
                 raw["leitura_indireta"] = True
-                ev = _construir_evento_canonico(raw, padrao_ag)
+                ev = _construir_evento_canonico(raw, padrao_ag, perfil=perfil)
                 if ev.get("fim") and str(ev.get("fim"))[:10] < hoje_iso:
                     continue
                 if _eh_evento_comercial_evitar(ev.get("titulo", ""), ev.get("sobre", ""), ev.get("local", ""), ev.get("fonte", "")):
