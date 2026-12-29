@@ -8,8 +8,11 @@ Uso:
     python3 tools/gerar_audio_boletim.py [--dia YYYY-MM-DD] [--voz pt-BR-AntonioNeural]
 """
 
-import argparse, glob, json, os, re, subprocess, sys, time
+import argparse, glob, json, os, re, shutil, subprocess, sys, tempfile, time
 from concurrent.futures import ThreadPoolExecutor
+
+KOKORO_PYTHON = os.environ.get("KOKORO_PYTHON") or os.path.expanduser("~/.venvs/kokoro/bin/python")
+KOKORO_VOICE_DEFAULT = os.environ.get("KOKORO_VOICE", "pm_alex")
 
 MESES = {
     "01": "janeiro", "02": "fevereiro", "03": "março", "04": "abril",
@@ -153,8 +156,81 @@ def _sintetizar_bloco(idx_b, b_str, saida_mp3, edge_tts_bin, voz):
                 os.remove(tmp_p)
 
 
-def gerar_audio(roteiro_txt, saida_mp3, voz="pt-BR-AntonioNeural"):
+def gerar_audio_kokoro(roteiro_txt, saida_mp3, voz=KOKORO_VOICE_DEFAULT, speed=1.05):
+    """Sintetiza o roteiro localmente usando Kokoro-82M (venv ~/.venvs/kokoro) + ffmpeg."""
+    if not os.path.exists(KOKORO_PYTHON):
+        return False
+    tmp_dir = tempfile.mkdtemp(prefix="fo_kokoro_")
+    txt_path = os.path.join(tmp_dir, "roteiro.txt")
+    wav_path = os.path.join(tmp_dir, "boletim.wav")
+    mp3_tmp = os.path.join(tmp_dir, "boletim.mp3")
+    with open(txt_path, "w", encoding="utf-8") as f:
+        f.write(roteiro_txt)
+
+    worker_code = f"""
+import re, sys, numpy as np, soundfile as sf
+from kokoro import KPipeline
+
+with open(sys.argv[1], "r", encoding="utf-8") as f:
+    texto = f.read()
+
+pipe = KPipeline(lang_code="p", repo_id="hexgrad/Kokoro-82M")
+voz = {json.dumps(voz)}
+speed = {float(speed)}
+
+paragrafos = [p.strip() for p in texto.split("\\n\\n") if p.strip()]
+partes = []
+silencio_par = np.zeros(int(24000 * 0.35), dtype=np.float32)
+
+for idx, par in enumerate(paragrafos):
+    # Limpa marcações Markdown/símbolos que atrapalham a pronúncia
+    par_limpo = re.sub(r"[*_`#]+", "", par).strip()
+    if not par_limpo:
+        continue
+    gerados = []
+    for _, _, audio in pipe(par_limpo, voice=voz, speed=speed, split_pattern=r"(?<=[.!?])\\s+"):
+        if audio is not None and len(audio) > 0:
+            gerados.append(audio)
+    if gerados:
+        partes.extend(gerados)
+        partes.append(silencio_par)
+    if (idx + 1) % 10 == 0 or idx + 1 == len(paragrafos):
+        print(f"  [Kokoro] {{idx + 1}}/{{len(paragrafos)}} parágrafos sintetizados", flush=True)
+
+if not partes:
+    sys.exit(2)
+completo = np.concatenate(partes)
+sf.write(sys.argv[2], completo, 24000)
+"""
+    try:
+        print(f"Gerando áudio localmente com Kokoro-82M (voz: {voz}, speed: {speed})...")
+        r = subprocess.run([KOKORO_PYTHON, "-c", worker_code, txt_path, wav_path], timeout=900)
+        if r.returncode != 0 or not os.path.exists(wav_path) or os.path.getsize(wav_path) < 10000:
+            return False
+        r_ff = subprocess.run(
+            ["ffmpeg", "-y", "-i", wav_path, "-ar", "24000", "-ac", "1", "-codec:a", "libmp3lame", "-b:a", "64k", mp3_tmp],
+            capture_output=True,
+            timeout=180,
+        )
+        if r_ff.returncode != 0 or not os.path.exists(mp3_tmp) or os.path.getsize(mp3_tmp) < 5000:
+            return False
+        os.makedirs(os.path.dirname(os.path.abspath(saida_mp3)), exist_ok=True)
+        shutil.copy2(mp3_tmp, saida_mp3)
+        return os.path.exists(saida_mp3) and os.path.getsize(saida_mp3) > 5000
+    except Exception as e:
+        print(f"Aviso: falha no Kokoro-82M ({e}); tentando fallback...")
+        return False
+    finally:
+        shutil.rmtree(tmp_dir, ignore_errors=True)
+
+
+def gerar_audio(roteiro_txt, saida_mp3, voz="pt-BR-AntonioNeural", motor="auto", voz_kokoro=KOKORO_VOICE_DEFAULT):
     os.makedirs(os.path.dirname(os.path.abspath(saida_mp3)), exist_ok=True)
+    if motor in ("auto", "kokoro") and os.path.exists(KOKORO_PYTHON):
+        if gerar_audio_kokoro(roteiro_txt, saida_mp3, voz=voz_kokoro):
+            return True
+        if motor == "kokoro":
+            return False
     tmp_txt = saida_mp3 + ".txt"
     tmp_aiff = saida_mp3 + ".aiff"
     with open(tmp_txt, "w", encoding="utf-8") as f:
@@ -219,6 +295,8 @@ def main():
     parser = argparse.ArgumentParser(description="Gera áudio do boletim diário")
     parser.add_argument("--dia", default=None, help="ID da data (ex: 2026-11-02)")
     parser.add_argument("--voz", default="pt-BR-AntonioNeural", help="Voz do edge-tts")
+    parser.add_argument("--voz-kokoro", default=KOKORO_VOICE_DEFAULT, help="Voz PT-BR do Kokoro-82M (pm_alex, pf_dora, pm_santa)")
+    parser.add_argument("--motor", default="auto", choices=["auto", "kokoro", "edge", "say"], help="Motor de síntese de voz")
     parser.add_argument("--forcar", action="store_true", help="Força regeneração do áudio")
     args, _ = parser.parse_known_args()
 
@@ -249,7 +327,7 @@ def main():
     print(f"=== GERANDO ÁUDIO DO BOLETIM: {dia_id} ===")
     print(f"Roteiro: {len(roteiro.split())} palavras")
     
-    sucesso = gerar_audio(roteiro, saida, voz=args.voz)
+    sucesso = gerar_audio(roteiro, saida, voz=args.voz, motor=args.motor, voz_kokoro=args.voz_kokoro)
     if not sucesso:
         print(f"Falha ao gerar áudio para {dia_id}")
         sys.exit(1)
