@@ -32274,8 +32274,8 @@
             "pdf_privado": {
               "repo": "fabiomg-pixel/faixa-oculta-estado",
               "ref": "pdfs",
-              "path": "revistas/2026-12-20/nyt-book-review.pdf",
-              "data": "2026-12-20"
+              "path": "revistas/2026-12-27/nyt-book-review.pdf",
+              "data": "2026-12-27"
             }
           },
           {
@@ -33240,8 +33240,8 @@
             "pdf_privado": {
               "repo": "fabiomg-pixel/faixa-oculta-estado",
               "ref": "pdfs",
-              "path": "revistas/2026-12-20/the-new-york-times-magazine.pdf",
-              "data": "2026-12-20"
+              "path": "revistas/2026-12-27/the-new-york-times-magazine.pdf",
+              "data": "2026-12-27"
             }
           },
           {
@@ -33542,8 +33542,8 @@
             "pdf_privado": {
               "repo": "fabiomg-pixel/faixa-oculta-estado",
               "ref": "pdfs",
-              "path": "revistas/2026-12-20/the-observer.pdf",
-              "data": "2026-12-20"
+              "path": "revistas/2026-12-27/the-observer.pdf",
+              "data": "2026-12-27"
             }
           },
           {
@@ -262988,13 +262988,7 @@
                 ]
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1wAvN4n49E7brzpvNRnrpSeWY0JtTHp16/view",
-            "pdf_privado": {
-              "repo": "fabiomg-pixel/faixa-oculta-estado",
-              "ref": "pdfs",
-              "path": "jornais/2026-12-23/valor-economico.pdf",
-              "data": "2026-12-23"
-            }
+            "url_pdf": "https://drive.google.com/file/d/1wAvN4n49E7brzpvNRnrpSeWY0JtTHp16/view"
           },
           {
             "jornal": "Financial Times",
@@ -267970,13 +267964,7 @@
                 ]
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1wAvN4n49E7brzpvNRnrpSeWY0JtTHp16/view",
-            "pdf_privado": {
-              "repo": "fabiomg-pixel/faixa-oculta-estado",
-              "ref": "pdfs",
-              "path": "jornais/2026-12-23/valor-economico.pdf",
-              "data": "2026-12-23"
-            }
+            "url_pdf": "https://drive.google.com/file/d/1wAvN4n49E7brzpvNRnrpSeWY0JtTHp16/view"
           },
           {
             "jornal": "Financial Times",
@@ -272679,13 +272667,7 @@
                 ]
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1wAvN4n49E7brzpvNRnrpSeWY0JtTHp16/view",
-            "pdf_privado": {
-              "repo": "fabiomg-pixel/faixa-oculta-estado",
-              "ref": "pdfs",
-              "path": "jornais/2026-12-23/valor-economico.pdf",
-              "data": "2026-12-23"
-            }
+            "url_pdf": "https://drive.google.com/file/d/1wAvN4n49E7brzpvNRnrpSeWY0JtTHp16/view"
           },
           {
             "jornal": "Financial Times",
@@ -273079,13 +273061,7 @@
                 "pagina_pdf": 11
               }
             ],
-            "url_pdf": "https://drive.google.com/file/d/1STgQBh1AePglcA-2Z4DMwtYxDk_fAD7z/view",
-            "pdf_privado": {
-              "repo": "fabiomg-pixel/faixa-oculta-estado",
-              "ref": "pdfs",
-              "path": "jornais/2026-12-24/financial-times.pdf",
-              "data": "2026-12-24"
-            }
+            "url_pdf": "https://drive.google.com/file/d/1STgQBh1AePglcA-2Z4DMwtYxDk_fAD7z/view"
           },
           {
             "jornal": "The Washington Post",
@@ -274560,11 +274536,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-12-29.mp3",
-      "audio_duracao": "28:18",
-      "audio_tamanho": 10192056,
-      "audio_titulo": "Boletim Falado — 2026-12-29"
+      }
     },
     "2026-12-28": {
       "id": "2026-12-28",
@@ -275263,7 +275235,7 @@
               "veiculo": "The New York Times",
               "nome": "The New York Times",
               "pais": "US",
-              "perfil": "Estados Unidos · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Cobertura ao vivo focada no questionamento global à justificativa dos EUA.",
               "texto_integral": "Britain’s prime minister said his nation “can’t support” the strikes but did not directly criticize the United States. The U.N. Security Council was holding an emergency session to discuss the U.S. attack in Havana.",
@@ -275275,7 +275247,7 @@
               "veiculo": "Financial Times",
               "nome": "Financial Times",
               "pais": "UK",
-              "perfil": "Reino Unido · jornal econômico-financeiro, centro",
+              "perfil": "jornal econômico-financeiro, centro",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Destacou a posição de Andy Burnham e a condenação de líderes mundiais.",
               "texto_integral": "British Prime Minister Andy Burnham says London ‘can’t support’ attack",
@@ -275287,7 +275259,7 @@
               "veiculo": "BBC World News",
               "nome": "BBC World News",
               "pais": "UK",
-              "perfil": "Reino Unido · emissora pública britânica, centro",
+              "perfil": "emissora pública britânica, centro",
               "acesso": "Texto completo aberto.",
               "enfoque": "Verificou a destruição no estaleiro naval de Havana com mapas e imagens de satélite.",
               "texto_integral": "Photos and satellite images show the aftermath of what Donald Trump called a \"precision strike\" on a military facility in a naval shipyard in the Cuban capital Havana.\n\nUS officials said the operation began at 02:00 EST (07:00 GMT) on Monday and was launched from outside Cuban airspace.\n\nTrump said US fighter jets had dropped 32 bombs, claiming they had all hit their intended targets.\n\nCuba's President Miguel Díaz-Canel said one person had been injured in the \"limited but completely unjustified\" strike.",
@@ -275299,7 +275271,7 @@
               "veiculo": "France 24 - English",
               "nome": "France 24 - English",
               "pais": "FR",
-              "perfil": "França · emissora pública internacional, centro",
+              "perfil": "emissora pública internacional, centro",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Resumiu o alerta do chefe da ONU contra nova escalada.",
               "texto_integral": "🇺🇳 The #UN Security Council met following #US strikes on Cuba, as Secretary-General António Guterres renewed his condemnation of the military action on Tuesday. 🇨🇺 🇺🇸 He urged both countries to refrain from further military action, exercise maximum #restraint and make full use of #diplomatic channels to prevent further #escalation.",
@@ -275339,7 +275311,7 @@
               "veiculo": "The Guardian",
               "nome": "The Guardian",
               "pais": "UK",
-              "perfil": "Reino Unido · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Texto completo aberto.",
               "enfoque": "Análise crítica sobre a hesitação da UE e a estreia da frente Brasil-Canadá-México.",
               "texto_integral": "Many countries call for need to uphold international law but are unwilling to explicitly state strikes were illegal\n\nFaced with what has been widely described by international lawyers as a self-evident act of unlawful aggression by the Trump administration against Cuba, the response of US allies has again failed the credibility test, appearing divided, evasive, inconsistent and flatfooted.\n\nThere were nuances in the responses, revealing something of national political cultures, and signs of a slight gradual hardening of opposition as time passed, but overall the impression was of a set of US allies – in Europe, at least – still fearful of alienating a superpower. It took more than 20 hours for 27 EU member states to issue a bland joint statement, by which time almost every EU state had already pronounced on its own terms.\n\nOutside Europe, the attack did at least prompt the first outing of a new alliance between Canada, Mexico and Brazil, the three largest economies in the Americas apart from the US. The grouping was formed this month at the G20 meeting at Mar-a-Lago, Donald Trump’s Florida resort only 270 miles (430km) from Cuba.",
@@ -275351,7 +275323,7 @@
               "veiculo": "France 24 - English",
               "nome": "France 24 - English",
               "pais": "FR",
-              "perfil": "França · emissora pública internacional, centro",
+              "perfil": "emissora pública internacional, centro",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Registrou manifestações globais de condenação aos ataques americanos.",
               "texto_integral": "#Demonstrators across several countries condemned #US strikes on #Cuba, voiced solidarity with the Cuban people and defended the island’s sovereignty.",
@@ -275391,7 +275363,7 @@
               "veiculo": "BBC World News",
               "nome": "BBC World News",
               "pais": "UK",
-              "perfil": "Reino Unido · emissora pública britânica, centro",
+              "perfil": "emissora pública britânica, centro",
               "acesso": "Texto completo aberto.",
               "enfoque": "Relatou a insatisfação democrata pós-briefing e a ameaça de cortar verbas.",
               "texto_integral": "Democrats have argued that the Trump administration has not provided adequate justification for the US military strikes in Cuba and vowed to rein in the president with a war powers measure to block further action.\n\nIt comes after several senior members from both parties were briefed by the Trump administration on Monday's US strikes in Cuba.\n\nTrump said the \"precision strikes\" on the Port of Havana were aimed at destroying Cuban drones and missiles, which he said were a threat to US security.\n\nBut Democrats who were briefed by the Trump administration after the attack expressed dissatisfaction with the information they were given, arguing they did not hear sufficient evidence of a Cuban threat.",
@@ -275403,7 +275375,7 @@
               "veiculo": "The Globe and Mail - World",
               "nome": "The Globe and Mail - World",
               "pais": "CA",
-              "perfil": "Canadá · jornal de referência, centro",
+              "perfil": "jornal de referência, centro",
               "acesso": "Texto completo aberto.",
               "enfoque": "Trouxe as falas de Trump em Mar-a-Lago e a reação de Havana.",
               "texto_integral": "President Donald Trump said on Monday military objectives in strikes on Cuba have been achieved and that he did not think more action was necessary, but warned Havana against any retaliation. Reuters\n\nU.S. President Donald Trump is threatening further military action against Cuba following an overnight air strike on Monday that knocked out a military facility in Havana he said was housing drones, framing it as part of a broader push to assert U.S. dominance in the Western Hemisphere.\n\nSpeaking Monday at Mar-a-Lago, his Florida estate, Mr. Trump repeatedly warned that “we’re not finished” unless Cuba’s communist regime agrees to “do as we say.”\n\nThe bombing raid, carried out by four F-35A fighter jets in the early hours of Monday, caps a year that opened with Mr. Trump dispatching U.S. troops to remove Venezuelan leader Nicolás Maduro and has included the President’s continuing war on Iran, with no end in sight.",
@@ -275443,7 +275415,7 @@
               "veiculo": "El País",
               "nome": "El País",
               "pais": "ES",
-              "perfil": "Espanha · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Texto completo aberto.",
               "enfoque": "Perfilou Díaz-Canel e a engrenagem entre Partido Comunista e militares.",
               "texto_integral": "El presidente de Cuba, Miguel Díaz-Canel, de 66 años, tardó cuatro horas en pronunciarse sobre el bombardeo estadounidense contra el puerto de La Habana y más de diez en dirigirse ante las cámaras al “querido pueblo cubano”. Lo hizo vestido de militar, con su traje verde olivo, en calidad de líder del Consejo de Defensa Nacional, el que usa en catástrofes, actos solemnes y emergencias. La ocasión es una suma de las tres. Con voz serena, gesto ser\n\nDíaz-Canel es la cara visible del régimen cubano, una estructura autoritaria formada por los líderes del Partido Comunista y los militares con opacas dinámicas internas que el próximo 1 de enero, aniversario del triunfo de la Revolución, cumple 68 años en el poder. La descripción de su biografía en redes sociales revela la jerarquía del mando en Cuba: Díaz-Canel es primer secretario del Partido Comunista y, después, presidente de la República, po\n\nLos Estados Unidos de Donald Trump han sometido a las autoridades cubanas a una presión descomunal en el último año. El antagonismo entre ambos países viene de décadas, pero nada parecido a las medidas tomadas por Trump en 2026, que incluyen sanciones al conglomerado de empresas en manos de los militares, Gaesa, que controlaba hasta el 40% de la economía, y que no tenía ningún tipo de supervisión por parte del Estado. La medida más impactante, si\n\nEnvalentonado, Trump dirigió entonces su mirada a Cuba desatando una asfixia energética que ha puesto a la isla al borde del colapso: la población lleva meses soportando prolongados apagones diarios, cortes de agua, falta de medicinas y hospitales sin material. Comer es hoy un reto para la mayoría de las familias, muchas de las cuales sobreviven gracias a la ayuda de sus allegados en el exterior.",
@@ -275455,7 +275427,7 @@
               "veiculo": "El País",
               "nome": "El País",
               "pais": "ES",
-              "perfil": "Espanha · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Texto completo aberto.",
               "enfoque": "Avaliou os cenários: golpe limitado ou prelúdio de intervenção mais dura.",
               "texto_integral": "Hace un año, Donald Trump estaba en vísperas de lanzar la operación militar con la que secuestró al presidente venezolano, Nicolás Maduro, en Caracas. Ahora, cuando restaban seis días para el primer aniversario de esa intervención, ha atacado Cuba. Pero este golpe de 32 bombas de precisión contra dos naves industriales que, según el presidente estadounidense, escondían drones y misiles es, de momento al menos, mucho más contenido que el asestado\n\n“El ataque es una escalada de la campaña de presión que Trump y [Marco] Rubio iniciaron contra Cuba tras la operación en Venezuela en enero. Empezaron por cortarle el petróleo, siguieron con más sanciones y ahora han pasado a las bombas”, apunta el profesor Orlando Pérez, de la Universidad del Norte de Texas en Dallas y experto en las relaciones entre Washington y La Habana. “Y Trump ha dejado la puerta abierta a más. Dice que el objetivo quedó d\n\nDe momento, en lugar de ceder, como pretendía Washington que hiciera, Cuba ha apostado por enrocarse en sus posiciones. Su primera medida de respuesta ha sido romper las relaciones diplomáticas y ordenar la salida de los representantes estadounidenses de la isla. Y niega, a pesar de lo que asegura Trump, estar en conversaciones con Washington. “Romper relaciones le permite a La Habana mostrarse firme sin disparar”, indica Pérez.\n\nNo parece, al menos a juzgar por su retórica, que el régimen castrista esté dispuesto a ceder. Al contrario, parece —como suele ocurrir en los casos de un ataque externo a un país— que el espacio para la vía diplomática se reduce. Y, como en ocasiones previas en las que el régimen se vio presionado, bien por Estados Unidos o bien por las condiciones internas, como ocurrió en las protestas de 2021, es posible que el Gobierno cubano responda con un",
@@ -275467,7 +275439,7 @@
               "veiculo": "Clarín - Mundo",
               "nome": "Clarín - Mundo",
               "pais": "AR",
-              "perfil": "Argentina · jornal de referência, centro-direita",
+              "perfil": "jornal de referência, centro-direita",
               "acesso": "Texto completo aberto.",
               "enfoque": "Denunciou a prisão de Manuel Cuesta Morúa e voos de reabastecimento dos EUA.",
               "texto_integral": "La amenaza de un nuevo ataque estadounidense persistía el martes sobre Cuba tras el aviso de Donald Trump de que podría ir \"hasta el final\" para derribar al gobierno comunista de la isla, que prometió no rendirse.\n\nOrganizaciones opositoras y de derechos humanos denunciaron la detención de al menos dos disidentes.\n\nPoco después del ataque, agentes de la Seguridad del Estado también detuvieron a Manuel Cuesta Morúa, presidente del Consejo para la Transición Democrática en Cuba (CTDC), una organización opositora que difundió un video del arresto en su página de Facebook.\n\nMaría Mercedes, su compañera, confirmó a Clarín la detención de Cuesta Morúa. \"Estoy altamente preocupada, todavía no tengo nada en la mano\", dijo la mujer sobre la falta de información tras el arresto apenas una hora después del bombardeo en el puerto de La Habana.",
@@ -275479,7 +275451,7 @@
               "veiculo": "The New York Times",
               "nome": "The New York Times",
               "pais": "US",
-              "perfil": "Estados Unidos · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Mostrou que o cotidiano de sobrevivência preocupa mais os cubanos do que novos ataques.",
               "texto_integral": "Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana.",
@@ -275519,7 +275491,7 @@
               "veiculo": "Le Monde",
               "nome": "Le Monde",
               "pais": "FR",
-              "perfil": "França · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Cobertura em tempo real das falas de Rússia, China e Guterres na ONU.",
               "texto_integral": "Devant le Conseil de sécurité, la Russie a accusé les Etats-Unis d’imposer leurs « diktats néocoloniaux à des pays souverains » et la Chine leur a demandé de « cesser immédiatement » leurs opérations militaires contre Cuba.",
@@ -275531,7 +275503,7 @@
               "veiculo": "El País",
               "nome": "El País",
               "pais": "ES",
-              "perfil": "Espanha · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Texto completo aberto.",
               "enfoque": "Editorial 'Cuba e a lei do mais forte' sobre o artigo 2.4 da Carta da ONU.",
               "texto_integral": "Las 32 bombas que Estados Unidos ha lanzado sobre una instalación militar en el puerto de La Habana en la madrugada del día de los Santos Inocentes solo pueden caracterizarse como una violación de la soberanía cubana sin justificación jurídica. La Carta de Naciones Unidas prohíbe, en su artículo 2.4., la amenaza o el uso de la fuerza armada contra la integridad territorial o la independencia política de otro Estado, aunque admite excepciones tasa\n\nEl propósito que alega el Gobierno estadounidense es la eliminación de un programa de drones y misiles que amenazaba su seguridad nacional. En el fondo, es la denominada legítima defensa preventiva, con la que justificó el ataque a Irán de 2026, ausente en la Carta, y cuya existencia nunca ha aceptado la Corte Internacional de Justicia, órgano judicial principal de Naciones Unidas. No nos engañemos: el hecho de que un Estado cuente con armamento\n\nEl posible cambio de régimen en la isla tampoco serviría como argumento para justificar la acción de Estados Unidos. La Resolución 2625 (XXV) de la Asamblea General de Naciones Unidas prohíbe expresamente la intervención en los asuntos internos de otro Estado. Además, la Corte Internacional de Justicia rechazó en su sentencia de 1986, caso Nicaragua, que se pueda utilizar la fuerza para presionar a un gobierno por su orientación política. Por tan\n\nImaginemos que jurídicamente hubiese una causa lícita para recurrir a la fuerza. Aun en este supuesto, habría que respetar el derecho internacional humanitario que implica la distinción entre objetivos militares y bienes civiles, la proporcionalidad y la adopción de precauciones para proteger a la población. El ataque se ha producido contra una instalación del puerto de La Habana que se encuentra en pleno casco urbano, lo que nos hace pensar que",
@@ -275571,7 +275543,7 @@
               "veiculo": "Financial Times",
               "nome": "Financial Times",
               "pais": "UK",
-              "perfil": "Reino Unido · jornal econômico-financeiro, centro",
+              "perfil": "jornal econômico-financeiro, centro",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Mostrou que megadeals de IA levaram o M&A global acima de US$ 5 trilhões.",
               "texto_integral": "Rush to add artificial intelligence capabilities helps lift dealmaking to second-biggest year on record",
@@ -275583,7 +275555,7 @@
               "veiculo": "Financial Times",
               "nome": "Financial Times",
               "pais": "UK",
-              "perfil": "Reino Unido · jornal econômico-financeiro, centro",
+              "perfil": "jornal econômico-financeiro, centro",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Detalhou o salto de 55% nas comissões de listagem de Wall Street.",
               "texto_integral": "Investment banks’ revenues from listings soar 55% from the previous year to $3.7bn",
@@ -275595,7 +275567,7 @@
               "veiculo": "The Globe and Mail - World",
               "nome": "The Globe and Mail - World",
               "pais": "CA",
-              "perfil": "Canadá · jornal de referência, centro",
+              "perfil": "jornal de referência, centro",
               "acesso": "Texto completo aberto.",
               "enfoque": "Antecipou a convocação dos cinco principais CEOs de IA ao Congresso em fevereiro.",
               "texto_integral": "The U.S. House Energy and Commerce Committee will hold a hearing with CEOs of leading AI companies on Feb. 9, incoming chairman Frank Pallone Jr. said on Tuesday.\n\nThe hearing comes as Democrats prepare to take control of the House in January, potentially paving the way for greater congressional scrutiny of companies and efforts to regulate the rapidly evolving technology.\n\nThe hearing will feature Anthropic ANT-Q CEO Dario Amodei, Alphabet GOOGL-Q CEO Sundar Pichai, Meta META-Q CEO Mark Zuckerberg, OpenAI CEO Sam Altman and SpaceX SPCX-Q CEO Elon Musk.\n\n“The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails,” Pallone said.",
@@ -275635,7 +275607,7 @@
               "veiculo": "Deutsche Welle",
               "nome": "Deutsche Welle",
               "pais": "DE",
-              "perfil": "Alemanha · emissora pública internacional, centro",
+              "perfil": "emissora pública internacional, centro",
               "acesso": "Texto completo aberto.",
               "enfoque": "Detalhou a distribuição das cadeiras entre PP e Vox pós-eleição de novembro.",
               "texto_integral": "Spain's King Felipe on Tuesday asked the leader of the conservative People's Party (PP), Alberto Nunez Feijoo, to form the country’s next government.\n\nThe decision was announced after the king, who is head of state, held two days of talks with leaders of political parties that won parliamentary seats in a snap general election on November 29. Feijoo's PP won 134 seats, the ⁠most of any party, in the polls. But it fell short of securing an absolute majority in the 350-seat house.\n\nNevertheless, the far-right Vox party, which won 52 seats, has announced it will back Feijoo for the premiership.\n\nVox leader Santiago Abascal on Tuesday reiterated his party's support for Feijoo after a meeting with the king, saying \"Spain had voted to oust\" Sanchez from office. \"We will fulfil this mandate without any reservations and without delay,\" he added.",
@@ -275647,7 +275619,7 @@
               "veiculo": "Clarín - Mundo",
               "nome": "Clarín - Mundo",
               "pais": "AR",
-              "perfil": "Argentina · jornal de referência, centro-direita",
+              "perfil": "jornal de referência, centro-direita",
               "acesso": "Texto completo aberto.",
               "enfoque": "Relatou o anúncio da presidência do Congresso e o calendário da investidura.",
               "texto_integral": "El rey de España Felipe VI encargó oficialmente al líder de la derecha, Alberto Núñez Feijóo, la formación de un nuevo gobierno, anunció este martes la presidenta del Congreso de los Diputados, Cayetana Álvarez de Toledo.\n\n\"Su Majestad el Rey ha propuesto a don Alberto Núñez Feijóo como candidato a la presidencia del gobierno\", afirmó desde el Parlamento español, en referencia al debate de investidura, todavía sin fecha, pero cuyo éxito está garantizado para el líder conservador gracias al apoyo anunciado de la ultraderecha de Vox.\n\nEl rey Felipe VI propuso este martes al líder del Partido Popular, como candidato a la Presidencia del Gobierno, tras concluir la ronda de consultas iniciada el lunes con los representantes de las formaciones políticas.\n\nEste martes, el rey recibió al líder de Vox, Santiago Abascal; la presidenta de la gestora del PSOE, Francina Armengol; y a Feijóo.",
@@ -275687,7 +275659,7 @@
               "veiculo": "Al Jazeera",
               "nome": "Al Jazeera",
               "pais": "QA",
-              "perfil": "Catar · emissora internacional, cobertura Sul Global",
+              "perfil": "emissora internacional, cobertura Sul Global",
               "acesso": "Texto completo aberto.",
               "enfoque": "Detalhou a compra do radar antidrone de € 80 milhões pela Finlândia.",
               "texto_integral": "Finland has announced plans to upgrade its air defences after a Russian cruise missile crossed into its airspace last week.\n\nOn Tuesday, the country’s defence minister, Antti Hakkanen, said in a statement that Finland is buying an anti-drone radar system for about 80 million euros ($85.3m) from Dutch supplier Robin Radar.\n\n“This radar procurement is part of a comprehensive set of measures designed to enhance Finland’s ability to counter all modern aerial threats,” Hakkanen said, adding that it will also allow Finland to detect and counter drones more effectively.\n\nThe move comes after Finnish fighter jets shot down a Russian missile over a forested area in central Finland last Wednesday.",
@@ -275699,7 +275671,7 @@
               "veiculo": "Sydney Morning Herald - World",
               "nome": "Sydney Morning Herald - World",
               "pais": "AU",
-              "perfil": "Austrália · jornal de referência, centro",
+              "perfil": "jornal de referência, centro",
               "acesso": "Texto completo aberto.",
               "enfoque": "Confirmou o reconhecimento da incursão por Vladimir Putin.",
               "texto_integral": "Former AFL player accused of one-punch attack\n\nTszyu loses world title fight after brutal KO\n\nPort Adelaide fans pay respects to Jarman Impey",
@@ -275711,7 +275683,7 @@
               "veiculo": "France 24 - English",
               "nome": "France 24 - English",
               "pais": "FR",
-              "perfil": "França · emissora pública internacional, centro",
+              "perfil": "emissora pública internacional, centro",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Trouxe o alerta de Donald Tusk sobre tentativa russa de dividir a OTAN.",
               "texto_integral": "Polish Prime Minister Donald Tusk warned Tuesday that Moscow was attempting to divide NATO allies by pursuing different diplomatic strategies after violating EU airspace. While Russian President Vladimir Putin has accepted \"responsibility\" for an airspace incursion in Finland, Moscow continues to deny that it was behind a drone that fell in Poland over Chris",
@@ -275751,7 +275723,7 @@
               "veiculo": "France 24 - English",
               "nome": "France 24 - English",
               "pais": "FR",
-              "perfil": "França · emissora pública internacional, centro",
+              "perfil": "emissora pública internacional, centro",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Relatou o ataque mortal em Zaporizhzhia às vésperas da trégua.",
               "texto_integral": "Russian drone and rocket attacks on the Ukrainian city of Zaporizhzhia killed three people and wounded eight, police said on Tuesday, ahead of the second of three planned holiday truces. The city, which straddles the Dnipro river near the front line, has been facing intensified Russian bombing for several weeks.",
@@ -275775,7 +275747,7 @@
               "veiculo": "The New York Times",
               "nome": "The New York Times",
               "pais": "US",
-              "perfil": "Estados Unidos · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Mostrou o isolamento logístico da Crimeia ocupada após ataques ucranianos.",
               "texto_integral": "As Russia pummels Ukraine, Kyiv has fought back by striking transport links to the occupied Crimean Peninsula, destabilizing its residents.",
@@ -275815,7 +275787,7 @@
               "veiculo": "The Globe and Mail - World",
               "nome": "The Globe and Mail - World",
               "pais": "CA",
-              "perfil": "Canadá · jornal de referência, centro",
+              "perfil": "jornal de referência, centro",
               "acesso": "Texto completo aberto.",
               "enfoque": "Detalhou o NOTAM da FAA e a recomendação da EASA até 4 de janeiro.",
               "texto_integral": "The Federal Aviation Administration on Tuesday extended its ban on U.S. carriers flying over Cuban airspace following U.S. military strikes on the island nation a day earlier.\n\nFollowing Monday’s early-morning attacks, the FAA and the European Union Aviation Safety Agency had asked airlines under their oversight not to fly in the Havana region.\n\nThe FAA extended its flight ban until 1900 GMT on Tuesday, citing safety risks from ongoing military activity in Cuba, according to a Notice to Airmen. EASA has advised European airlines to avoid Cuban airspace until Jan. 4.\n\nSeveral carriers, including American Airlines and Southwest, have cancelled flights, adjusted routes or warned of potential delays.",
@@ -275867,7 +275839,7 @@
               "veiculo": "The Guardian",
               "nome": "The Guardian",
               "pais": "UK",
-              "perfil": "Reino Unido · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Texto completo aberto.",
               "enfoque": "Trouxe balanço oficial de vítimas e relatos de testemunhas em Yaoundé.",
               "texto_integral": "Thousands tried to pass through small entrances at venue in Yaoundé\n\nAt ⁠least 21 people have been killed and ⁠31 ⁠others injured in a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola.\n\nWitnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yaoundé, on Saturday night.\n\n“There were even people clinging ‌to the walls,” ‌said Talles Ndongo, a 21-year-old witness.",
@@ -275879,7 +275851,7 @@
               "veiculo": "BBC World News",
               "nome": "BBC World News",
               "pais": "UK",
-              "perfil": "Reino Unido · emissora pública britânica, centro",
+              "perfil": "emissora pública britânica, centro",
               "acesso": "Texto completo aberto.",
               "enfoque": "Analisou o impacto da aposta da Índia na ex-premiê Sheikh Hasina.",
               "texto_integral": "India has a Bangladesh problem again.\n\nJust when there were tentative signs of a reset with Dhaka, Sheikh Hasina's dramatic attempt to return home has threatened to derail it.\n\nThe ousted prime minister failed to cross the border on Monday, but managed to turn what might have been a question of extradition and accountability into a political spectacle - with India, once again, at its centre.\n\nStanding at the Petrapole border crossing in India, Hasina spoke to reporters twice, demanding: \"Why can I not be allowed to enter my own country?\"",
@@ -275891,7 +275863,7 @@
               "veiculo": "Deutsche Welle",
               "nome": "Deutsche Welle",
               "pais": "DE",
-              "perfil": "Alemanha · emissora pública internacional, centro",
+              "perfil": "emissora pública internacional, centro",
               "acesso": "Texto completo aberto.",
               "enfoque": "Contextualizou a estratégia política de Hasina e a reação de Daca.",
               "texto_integral": "Bangladesh's ousted Prime Minister Sheikh Hasina reached the Indian side of the Benapole-Petrapole border on Monday before being prevented from crossing into her homeland.\n\nAfter a student-led mass uprising ousted her from power in August 2024, Hasina fled to India.\n\nShe has repeatedly denied ordering a deadly crackdown during the uprising, which a UN report estimates may have killed up to 1,400 people. She was subsequently sentenced to death in absentia in Bangladesh.\n\n\"This is my country. My father liberated the country. Now, the authority, the illegal authority actually, they didn't allow me to go,\" she told reporters on Monday after her failed attempt.",
@@ -275903,7 +275875,7 @@
               "veiculo": "Le Monde",
               "nome": "Le Monde",
               "pais": "FR",
-              "perfil": "França · jornal de referência, centro-esquerda",
+              "perfil": "jornal de referência, centro-esquerda",
               "acesso": "Acesso restrito ou resumo de agência.",
               "enfoque": "Entrevista com especialista apontando o desgaste bilateral Índia-Bangladesh.",
               "texto_integral": "Michael Kugelman, spécialiste de l’Asie du Sud, étudie depuis plusieurs années les relations complexes entre l’Inde et ses voisins. Dans un entretien au « Monde », il analyse les tensions entre New Delhi et Dacca, ravivées par la tentative avortée de retour au Bangladesh de l’ex-première ministre.",
@@ -275927,19 +275899,40 @@
             "jornal": "Folha de S.Paulo",
             "manchete": "Comércio exterior brasileiro cresce apesar das tarifas de Trump e avança com China",
             "nota": "Superávit subiu 33,6% até novembro, impulsionado por vendas à Ásia e à União Europeia; juros e inﬂação serão desaﬁo em 2027",
-            "escopo": "nacional"
+            "escopo": "nacional",
+            "total_paginas": 44,
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-27/folha-de-s-paulo.pdf",
+              "data": "2026-12-27"
+            }
           },
           {
             "jornal": "O Estado de S. Paulo",
             "manchete": "A Reforma Tributária",
             "nota": "Em um cenário de constantes transformações econômicas e tributárias, saber quais decisões tomar pode ser desa fi ador: Serei multado se o prestador não emitir nota fi scal? Maria Carolina Gontijo, a Duquesa de Tax, e a equipe da Academia Es",
-            "escopo": "nacional"
+            "escopo": "nacional",
+            "total_paginas": 48,
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-27/o-estado-de-s-paulo.pdf",
+              "data": "2026-12-27"
+            }
           },
           {
             "jornal": "O Globo",
             "manchete": "Rio, São Paulo e outras 14 capitais batem recorde de calor na noite de Natal",
             "nota": "Temperaturas atingiram máximas históricas para um 24 de dezembro em 42% das cidades monitoradas pelo Inmet. Rio pode ter 41°C hoje",
-            "escopo": "nacional"
+            "escopo": "nacional",
+            "total_paginas": 30,
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-26/o-globo.pdf",
+              "data": "2026-12-26"
+            }
           },
           {
             "jornal": "Valor Econômico",
@@ -275957,25 +275950,53 @@
             "jornal": "The Washington Post",
             "manchete": "Uma tentativa de transformar o transporte rodoviário",
             "nota": "As grandes plataformas elétricas da Tesla têm o potencial de causar um impacto importante nas mudanças climáticas. Analistas e especialistas dizem que os tainers – os caminhões que você vê nas estradas interestaduais de todo o país – podem ",
-            "escopo": "internacional"
+            "escopo": "internacional",
+            "total_paginas": 66,
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-27/the-washington-post.pdf",
+              "data": "2026-12-27"
+            }
           },
           {
             "jornal": "The Guardian",
             "manchete": "Sem néctar £ 7 apenas na Inglaterra",
             "nota": "Clique e receba de 50 centavos a £ 6. Disponível em supermercados selecionados e online, exceto moradores locais. O número de produtos no Nectar Price varia de acordo com o tamanho da loja e online.",
-            "escopo": "internacional"
+            "escopo": "internacional",
+            "total_paginas": 144,
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-27/the-guardian.pdf",
+              "data": "2026-12-27"
+            }
           },
           {
             "jornal": "The Times UK",
             "manchete": "Trabalhismo revivido vira mesa na reforma no ano",
             "nota": "Burnham estaria perto da maioria, diz pesquisa Farage fica atrás de Badenoch na luta pela direita",
-            "escopo": "internacional"
+            "escopo": "internacional",
+            "total_paginas": 198,
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-27/the-times-uk.pdf",
+              "data": "2026-12-27"
+            }
           },
           {
             "jornal": "The New York Times",
             "manchete": "À medida que a guarda muda em Israel, muitos judeus dos EUA exalam com cautela",
             "nota": "Moss como um recorte para o inter-israelense Jeremy Moss, um senador estadual democrata em Michigan, a foto era de agosto de 2023, e concorria ao Congresso quando uma foto do Sr.",
-            "escopo": "internacional"
+            "escopo": "internacional",
+            "total_paginas": 94,
+            "pdf_privado": {
+              "repo": "fabiomg-pixel/faixa-oculta-estado",
+              "ref": "pdfs",
+              "path": "jornais/2026-12-27/the-new-york-times.pdf",
+              "data": "2026-12-27"
+            }
           },
           {
             "jornal": "Le Monde",
