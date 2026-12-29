@@ -38065,11 +38065,7 @@
           "quando": "14h00",
           "o_que": "Reunião de lideranças partidárias na Câmara para calibrar o calendário da reforma das regras eleitorais"
         }
-      ],
-      "audio": "audios/boletim_2026-11-02.mp3",
-      "audio_duracao": "3:28",
-      "audio_tamanho": 1253808,
-      "audio_titulo": "Boletim em Áudio · 2 de novembro de 2026"
+      ]
     },
     "2026-11-02-noite": {
       "data": "2026-11-02",
@@ -38571,11 +38567,7 @@
           "quando": "14h00",
           "o_que": "Reabertura dos trabalhos legislativos no Congresso Nacional com discussões de prioridades orçamentárias."
         }
-      ],
-      "audio": "audios/boletim_2026-11-02-noite.mp3",
-      "audio_duracao": "4:58",
-      "audio_tamanho": 1791792,
-      "audio_titulo": "Boletim em Áudio · 2 de novembro de 2026, edição da noite"
+      ]
     },
     "2026-11-03": {
       "data": "2026-11-03",
@@ -39381,11 +39373,7 @@
             }
           ]
         }
-      ],
-      "audio": "audios/boletim_2026-11-03.mp3",
-      "audio_duracao": "11:54",
-      "audio_tamanho": 5715843,
-      "audio_titulo": "Boletim em Áudio · 3 de novembro de 2026"
+      ]
     },
     "2026-11-04": {
       "data": "2026-11-04",
@@ -39836,11 +39824,7 @@
           "quando": "18h00",
           "o_que": "Balanço das apurações do dia e edição da noite da Faixa Oculta."
         }
-      ],
-      "audio": "audios/boletim_2026-11-04.mp3",
-      "audio_duracao": "7:29",
-      "audio_tamanho": 3596790,
-      "audio_titulo": "Boletim em Áudio · 4 de novembro de 2026"
+      ]
     },
     "2026-11-04-noite": {
       "_id": "2026-11-04-noite",
@@ -39848,8 +39832,6 @@
       "edicao": "noite",
       "titulo": "Equivalência Editorial: O Pacote Fiscal e as Reformas Nacionais em Paralelo à Virada nas Midterms dos EUA e as Crises Globais",
       "resumo_dia": "Edição completa da noite com 22 reportagens densas: 11 análises de Mídia Nacional (economia fiscal, taxa Selic, reforma tributária, PEC da segurança, fundos de C&T e saúde pública) e 11 apurações de Mídia Internacional traduzidas na íntegra (ciência espacial, eleições nos EUA, crise na RDC, tecnologia de IA e clima oceânico).",
-      "audio": "audios/boletim_2026-11-04-noite.mp3",
-      "audio_duracao": "16:11",
       "agenda": [
         {
           "quando": "Quarta, 18h30",
@@ -41098,9 +41080,7 @@
             }
           ]
         }
-      ],
-      "audio_tamanho": 7768859,
-      "audio_titulo": "Boletim em Áudio · 4 de novembro de 2026, edição da noite"
+      ]
     },
     "2026-11-05": {
       "data": "2026-11-05",
@@ -42076,10 +42056,6 @@
           "o_que": "Balanço das apurações do dia e edição da noite da Faixa Oculta."
         }
       ],
-      "audio": "audios/boletim_2026-11-05.mp3",
-      "audio_duracao": "12:06",
-      "audio_tamanho": 4359456,
-      "audio_titulo": "Boletim em Áudio · 5 de novembro de 2026",
       "total_nacionais": 11,
       "total_internacionais": 11
     },
@@ -42103,7 +42079,6 @@
           "o_que": "Conferência de imprensa da Fiocruz e Ministério da Saúde sobre os testes de imunizantes contra dengue e Oropouche."
         }
       ],
-      "audio": "audios/boletim_2026-11-06.mp3",
       "total_nacionais": 11,
       "total_internacionais": 11,
       "notas": [
@@ -43087,10 +43062,7 @@
             }
           ]
         }
-      ],
-      "audio_duracao": "4:21",
-      "audio_tamanho": 2095063,
-      "audio_titulo": "Boletim em Áudio · 6 de novembro de 2026"
+      ]
     },
     "2026-11-06-noite": {
       "_id": "2026-11-06-noite",
@@ -43112,7 +43084,6 @@
           "o_que": "Balanço das deliberações internacionais sobre clima e ajuda humanitária em Genebra e Paris."
         }
       ],
-      "audio": "audios/boletim_2026-11-06-noite.mp3",
       "total_nacionais": 11,
       "total_internacionais": 11,
       "notas": [
@@ -44164,10 +44135,7 @@
             }
           ]
         }
-      ],
-      "audio_duracao": "4:38",
-      "audio_tamanho": 2231527,
-      "audio_titulo": "Boletim em Áudio · 6 de novembro de 2026, edição da noite"
+      ]
     },
     "2026-11-07": {
       "data": "2026-11-07",
@@ -45114,11 +45082,7 @@
           "quando": "18h00",
           "o_que": "Balanço das apurações do dia e edição da noite da Faixa Oculta."
         }
-      ],
-      "audio": "audios/boletim_2026-11-07.mp3",
-      "audio_duracao": "5:00",
-      "audio_tamanho": 5002992,
-      "audio_titulo": "Boletim em Áudio · 7 de novembro de 2026"
+      ]
     },
     "2026-11-07-noite": {
       "data": "2026-11-07",
@@ -46066,11 +46030,7 @@
           "quando": "18h00",
           "o_que": "Balanço das apurações do dia e edição da noite da Faixa Oculta."
         }
-      ],
-      "audio": "audios/boletim_2026-11-07-noite.mp3",
-      "audio_duracao": "12:39",
-      "audio_tamanho": 6078423,
-      "audio_titulo": "Boletim em Áudio · 7 de novembro de 2026, edição da noite"
+      ]
     },
     "2026-11-08": {
       "data": "2026-11-08",
@@ -48047,11 +48007,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-08.mp3",
-      "audio_duracao": "31:41",
-      "audio_tamanho": 15215011,
-      "audio_titulo": "Boletim em Áudio · 8 de novembro de 2026"
+      }
     },
     "2026-11-08-noite": {
       "data": "2026-11-08",
@@ -50016,11 +49972,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-08-noite.mp3",
-      "audio_duracao": "27:02",
-      "audio_tamanho": 12983736,
-      "audio_titulo": "Boletim em Áudio · 8 de novembro de 2026, edição da noite"
+      }
     },
     "2026-11-09": {
       "data": "2026-11-09",
@@ -52239,11 +52191,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-09.mp3",
-      "audio_duracao": "31:13",
-      "audio_tamanho": "7.1 MB",
-      "audio_titulo": "Boletim em Áudio · 9 de novembro de 2026"
+      }
     },
     "2026-11-09-noite": {
       "data": "2026-11-09",
@@ -54463,11 +54411,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-09-noite.mp3",
-      "audio_duracao": "26:52",
-      "audio_tamanho": 6451217,
-      "audio_titulo": "Boletim em Áudio · 9 de novembro de 2026, edição da noite"
+      }
     },
     "2026-11-10": {
       "data": "2026-11-10",
@@ -55426,10 +55370,6 @@
           "o_que": "Balanço das apurações do dia e edição da noite da Faixa Oculta."
         }
       ],
-      "audio": "audios/boletim_2026-11-10.mp3",
-      "audio_duracao": "5:00",
-      "audio_tamanho": 8576208,
-      "audio_titulo": "Boletim em Áudio · 10 de novembro de 2026",
       "jornais": {
         "data_edicao": "2026-11-11",
         "resumo": "Síntese das primeiras páginas, editoriais e principais reportagens dos 9 grandes diários nacionais e internacionais processados em 2026-11-11. Clique em qualquer jornal para ler seus cadernos e reportagens no Modo Leitor.",
@@ -59023,11 +58963,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-10-noite.mp3",
-      "audio_duracao": "28:20",
-      "audio_tamanho": 6802512,
-      "audio_titulo": "Boletim em Áudio · 10 de novembro de 2026, edição da noite"
+      }
     },
     "2026-11-11": {
       "data": "2026-11-11",
@@ -61303,11 +61239,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-11.mp3",
-      "audio_duracao": "25:35",
-      "audio_tamanho": 9214848,
-      "audio_titulo": "Boletim em Áudio · 11 de novembro de 2026"
+      }
     },
     "2026-11-11-noite": {
       "data": "2026-11-11",
@@ -68219,11 +68151,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-12-noite.mp3",
-      "audio_duracao": "41:41",
-      "audio_tamanho": 10007423,
-      "audio_titulo": "Boletim em Áudio · 12 de novembro de 2026, edição da noite"
+      }
     },
     "2026-11-13": {
       "data": "2026-11-13",
@@ -69178,11 +69106,7 @@
           "quando": "18h00",
           "o_que": "Balanço das apurações do dia e edição da noite da Faixa Oculta."
         }
-      ],
-      "audio": "audios/boletim_2026-11-13.mp3",
-      "audio_duracao": "5:00",
-      "audio_tamanho": 8707536,
-      "audio_titulo": "Boletim em Áudio · 13 de novembro de 2026"
+      ]
     },
     "2026-11-13-noite": {
       "data": "2026-11-13",
@@ -73036,10 +72960,6 @@
           "o_que": "Balanço das apurações do dia e edição da noite da Faixa Oculta."
         }
       ],
-      "audio": "audios/boletim_2026-11-15.mp3",
-      "audio_duracao": "5:00",
-      "audio_tamanho": 10147968,
-      "audio_titulo": "Boletim em Áudio · 15 de novembro de 2026",
       "jornais": {
         "data_edicao": "2026-11-15",
         "resumo": "Dez grandes jornais brasileiros e internacionais em circulação neste fim de semana (13 a 15/11/2026): no Brasil, o xadrez fiscal do 'plano Moretti' no Senado e a reação do dólar a R$ 5,65, a concentração de inquéritos em Moraes após o fim do caso fake news, a pressão sobre Andrei Rodrigues na PF e a resistência do povo Panará; no exterior, a saída de Jensen Huang sacode a Nvidia e Washington, a França e o Reino Unido enfrentam apagão digital, rebelião trabalhista e escalada híbrida de Moscou e Teerã.",
@@ -78959,11 +78879,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-15-noite.mp3",
-      "audio_duracao": "29:35",
-      "audio_tamanho": 7104174,
-      "audio_titulo": "Boletim em Áudio · 15 de novembro de 2026, edição da noite"
+      }
     },
     "2026-11-16": {
       "data": "2026-11-16",
@@ -81951,11 +81867,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-16.mp3",
-      "audio_duracao": "29:48",
-      "audio_tamanho": 7155269,
-      "audio_titulo": "Boletim em Áudio · 16 de novembro de 2026"
+      }
     },
     "2026-11-16-noite": {
       "data": "2026-11-16",
@@ -84946,11 +84858,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-16-noite.mp3",
-      "audio_duracao": "30:49",
-      "audio_tamanho": 7400089,
-      "audio_titulo": "Boletim em Áudio · 16 de novembro de 2026, edição da noite"
+      }
     },
     "2026-11-17": {
       "data": "2026-11-17",
@@ -87963,11 +87871,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-17.mp3",
-      "audio_duracao": "25:30",
-      "audio_tamanho": 9182736,
-      "audio_titulo": "Boletim em Áudio · 17 de novembro de 2026"
+      }
     },
     "2026-11-17-noite": {
       "data": "2026-11-17",
@@ -91025,11 +90929,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-17-noite.mp3",
-      "audio_duracao": "26:46",
-      "audio_tamanho": 6427393,
-      "audio_titulo": "Boletim em Áudio · 17 de novembro de 2026, edição da noite"
+      }
     },
     "2026-11-18": {
       "data": "2026-11-18",
@@ -94111,11 +94011,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-18.mp3",
-      "audio_duracao": "24:15",
-      "audio_tamanho": 8730576,
-      "audio_titulo": "Boletim em Áudio · 18 de novembro de 2026"
+      }
     },
     "2026-11-19": {
       "data": "2026-11-19",
@@ -97186,11 +97082,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-19.mp3",
-      "audio_duracao": "25:10",
-      "audio_tamanho": 6042139,
-      "audio_titulo": "Boletim em Áudio · 19 de novembro de 2026"
+      }
     },
     "2026-11-19-noite": {
       "data": "2026-11-19",
@@ -100267,11 +100159,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-19-noite.mp3",
-      "audio_duracao": "28:36",
-      "audio_tamanho": 6867922,
-      "audio_titulo": "Boletim em Áudio · 19 de novembro de 2026, edição da noite"
+      }
     },
     "2026-11-20": {
       "data": "2026-11-20",
@@ -101469,10 +101357,6 @@
           "o_que": "Balanço das apurações do dia e edição da noite da Faixa Oculta."
         }
       ],
-      "audio": "audios/boletim_2026-11-20.mp3",
-      "audio_duracao": "25:06",
-      "audio_tamanho": 9040896,
-      "audio_titulo": "Boletim em Áudio · 20 de novembro de 2026",
       "jornais": {
         "data_edicao": "2026-11-20",
         "gerado_em": "2026-11-20 18:25:00",
@@ -105971,11 +105855,7 @@
           }
         ],
         "leitura": []
-      },
-      "audio": "audios/boletim_2026-11-20-noite.mp3",
-      "audio_duracao": "30:16",
-      "audio_tamanho": 10899072,
-      "audio_titulo": "Boletim em Áudio · 20 de novembro de 2026, edição da noite"
+      }
     },
     "2026-11-21": {
       "id": "2026-11-21",
@@ -109391,11 +109271,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-21.mp3",
-      "audio_duracao": "34:20",
-      "audio_tamanho": 8243322,
-      "audio_titulo": "Boletim em Áudio · 21 de novembro de 2026"
+      }
     },
     "2026-11-22": {
       "data": "2026-11-22",
@@ -111940,11 +111816,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-22.mp3",
-      "audio_duracao": "30:22",
-      "audio_tamanho": 7290061,
-      "audio_titulo": "Boletim em Áudio · 22 de novembro de 2026"
+      }
     },
     "2026-11-22-noite": {
       "data": "2026-11-22",
@@ -114399,11 +114271,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-22-noite.mp3",
-      "audio_duracao": "31:52",
-      "audio_tamanho": 7651387,
-      "audio_titulo": "Boletim em Áudio · 22 de novembro de 2026, edição da noite"
+      }
     },
     "2026-11-23": {
       "data": "2026-11-23",
@@ -116878,11 +116746,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-23.mp3",
-      "audio_duracao": "29:04",
-      "audio_tamanho": 10465056,
-      "audio_titulo": "Boletim em Áudio · 23 de novembro de 2026"
+      }
     },
     "2026-11-24": {
       "data": "2026-11-24",
@@ -119490,11 +119354,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-24.mp3",
-      "audio_duracao": "36:21",
-      "audio_tamanho": 8726273,
-      "audio_titulo": "Boletim em Áudio · 24 de novembro de 2026"
+      }
     },
     "2026-11-24-noite": {
       "data": "2026-11-24",
@@ -122099,11 +121959,7 @@
           }
         ]
       },
-      "id": "2026-11-24-noite",
-      "audio": "audios/boletim_2026-11-24-noite.mp3",
-      "audio_duracao": "39:13",
-      "audio_tamanho": 9412249,
-      "audio_titulo": "Boletim em Áudio · 24 de novembro de 2026, edição da noite"
+      "id": "2026-11-24-noite"
     },
     "2026-11-25": {
       "data": "2026-11-25",
@@ -124849,11 +124705,7 @@
             "url_pdf": "https://drive.google.com/file/d/10vK-5BbE7HOtXdxXv35I7UlH2HC2mIfZ/view"
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-25.mp3",
-      "audio_duracao": "32:02",
-      "audio_tamanho": 7691093,
-      "audio_titulo": "Boletim em Áudio · 25 de novembro de 2026"
+      }
     },
     "2026-11-25-noite": {
       "data": "2026-11-25",
@@ -127736,11 +127588,7 @@
             "url_pdf": "https://drive.google.com/file/d/10vK-5BbE7HOtXdxXv35I7UlH2HC2mIfZ/view"
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-25-noite.mp3",
-      "audio_duracao": "33:40",
-      "audio_tamanho": 8081258,
-      "audio_titulo": "Boletim em Áudio · 25 de novembro de 2026, edição da noite"
+      }
     },
     "2026-11-26": {
       "data": "2026-11-26",
@@ -130120,11 +129968,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-26.mp3",
-      "audio_duracao": "42:26",
-      "audio_tamanho": 10187981,
-      "audio_titulo": "Boletim em Áudio · 26 de novembro de 2026"
+      }
     },
     "2026-11-26-noite": {
       "id": "2026-11-26-noite",
@@ -132191,11 +132035,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-26-noite.mp3",
-      "audio_duracao": "42:52",
-      "audio_tamanho": 10288709,
-      "audio_titulo": "Boletim em Áudio · 26 de novembro de 2026, edição da noite"
+      }
     },
     "2026-11-27": {
       "id": "2026-11-27",
@@ -135405,11 +135245,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-27.mp3",
-      "audio_duracao": "31:34",
-      "audio_tamanho": 11367648,
-      "audio_titulo": "Boletim em Áudio · 27 de novembro de 2026"
+      }
     },
     "2026-11-29": {
       "id": "2026-11-29",
@@ -137938,11 +137774,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-29.mp3",
-      "audio_duracao": "31:59",
-      "audio_tamanho": 11516112,
-      "audio_titulo": "Boletim em Áudio · 29 de novembro de 2026"
+      }
     },
     "2026-11-29-noite": {
       "id": "2026-11-29-noite",
@@ -140488,11 +140320,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-11-29-noite.mp3",
-      "audio_duracao": "38:17",
-      "audio_tamanho": 13786992,
-      "audio_titulo": "Boletim em Áudio · 29 de novembro de 2026, edição da noite"
+      }
     },
     "2026-12-01": {
       "id": "2026-12-01",
@@ -143134,11 +142962,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-12-01.mp3",
-      "audio_duracao": "31:56",
-      "audio_tamanho": 11498688,
-      "audio_titulo": "Boletim em Áudio · 1 de dezembro de 2026"
+      }
     },
     "2026-12-01-noite": {
       "id": "2026-12-01-noite",
@@ -146396,11 +146220,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-12-01-noite.mp3",
-      "audio_duracao": "45:57",
-      "audio_tamanho": 16542720,
-      "audio_titulo": "Boletim em Áudio · 1 de dezembro de 2026, edição da noite"
+      }
     },
     "2026-12-02": {
       "id": "2026-12-02",
@@ -150469,11 +150289,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-12-02.mp3",
-      "audio_duracao": "26:05",
-      "audio_tamanho": 9390384,
-      "audio_titulo": "Boletim em Áudio · 2 de dezembro de 2026"
+      }
     },
     "2026-12-05-noite": {
       "data": "2026-12-05",
@@ -154377,11 +154193,7 @@
           }
         ],
         "aviso": "A API local do Beeper Desktop retornou HTTP 403 no download dos PDFs de 05/12; esta banca exibe os 9 jornais impressos completos mais recentes arquivados no Google Drive, já equipados com abertura em 1 clique na capa (PDF completo) e por página exata em cada reportagem."
-      },
-      "audio": "audios/boletim_2026-12-05-noite.mp3",
-      "audio_duracao": "26:12",
-      "audio_tamanho": 9433008,
-      "audio_titulo": "Boletim em Áudio · 5 de dezembro de 2026, edição da noite"
+      }
     },
     "2026-12-06": {
       "id": "2026-12-06",
@@ -158468,11 +158280,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-12-06.mp3",
-      "audio_duracao": "38:58",
-      "audio_tamanho": 14033808,
-      "audio_titulo": "Boletim em Áudio · 6 de dezembro de 2026"
+      }
     },
     "2026-12-06-noite": {
       "id": "2026-12-06-noite",
@@ -162961,11 +162769,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-12-06-noite.mp3",
-      "audio_duracao": "48:30",
-      "audio_tamanho": 17465472,
-      "audio_titulo": "Boletim em Áudio · 6 de dezembro de 2026, edição da noite"
+      }
     },
     "2026-12-07": {
       "id": "2026-12-07",
@@ -167386,11 +167190,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-12-07.mp3",
-      "audio_duracao": "48:47",
-      "audio_tamanho": 17563824,
-      "audio_titulo": "Boletim em Áudio · 7 de dezembro de 2026"
+      }
     },
     "2026-12-12": {
       "id": "2026-12-12",
@@ -171346,11 +171146,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-12-12.mp3",
-      "audio_duracao": "42:01",
-      "audio_tamanho": 15127488,
-      "audio_titulo": "Boletim em Áudio · 12 de dezembro de 2026"
+      }
     },
     "2026-12-12-noite": {
       "id": "2026-12-12-noite",
@@ -175852,11 +175648,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-12-12-noite.mp3",
-      "audio_duracao": "50:48",
-      "audio_tamanho": 18289008,
-      "audio_titulo": "Boletim em Áudio · 12 de dezembro de 2026, edição da noite"
+      }
     },
     "2026-12-13-noite": {
       "id": "2026-12-13-noite",
@@ -179731,11 +179523,7 @@
             "divergencias": "Observer aprofunda crise universitária e mídia no Reino Unido; Estadão e Folha contrastam cheia em São Paulo com seca amazônica."
           }
         ]
-      },
-      "audio": "audios/boletim_2026-12-13-noite.mp3",
-      "audio_duracao": "43:06",
-      "audio_tamanho": 15521328,
-      "audio_titulo": "Boletim em Áudio · 13 de dezembro de 2026, edição da noite"
+      }
     },
     "2026-12-14": {
       "id": "2026-12-14",
@@ -183867,11 +183655,7 @@
           "The Guardian detalha a atribuição britânica do ciberataque energético ao Centro 16 do FSB e o rastreamento de kit Paveway IV fabricado no Reino Unido em Saada, no Iêmen.",
           "O Estado de S. Paulo e O Globo destacam os bastidores da última semana legislativa no Congresso, entre a projeção de superávit acima de R$ 30 bi no PLOA e a disputa sobre maioridade penal e doações."
         ]
-      },
-      "audio": "audios/boletim_2026-12-14.mp3",
-      "audio_duracao": "52:33",
-      "audio_tamanho": 18919152,
-      "audio_titulo": "Boletim em Áudio · 14 de dezembro de 2026"
+      }
     },
     "2026-12-14-noite": {
       "id": "2026-12-14-noite",
@@ -187812,11 +187596,7 @@
           "The Guardian detalha a atribuição britânica do ciberataque energético ao Centro 16 do FSB e o rastreamento de kit Paveway IV fabricado no Reino Unido em Saada, no Iêmen.",
           "O Estado de S. Paulo e O Globo destacam os bastidores da última semana legislativa no Congresso, entre a projeção de superávit acima de R$ 30 bi no PLOA e a disputa sobre maioridade penal e doações."
         ]
-      },
-      "audio": "audios/boletim_2026-12-14-noite.mp3",
-      "audio_duracao": "44:03",
-      "audio_tamanho": 15859296,
-      "audio_titulo": "Boletim em Áudio · 14 de dezembro de 2026, edição da noite"
+      }
     },
     "2026-12-15": {
       "id": "2026-12-15",
@@ -190852,11 +190632,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-12-15.mp3",
-      "audio_duracao": "32:27",
-      "audio_tamanho": 11687184,
-      "audio_titulo": "Boletim em Áudio · 15 de dezembro de 2026"
+      }
     },
     "2026-12-15-noite": {
       "id": "2026-12-15-noite",
@@ -193980,11 +193756,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-12-15-noite.mp3",
-      "audio_duracao": "36:33",
-      "audio_tamanho": 13163760,
-      "audio_titulo": "Boletim em Áudio · 15 de dezembro de 2026, edição da noite"
+      }
     },
     "2026-12-16": {
       "id": "2026-12-16",
@@ -197874,11 +197646,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-12-16.mp3",
-      "audio_duracao": "38:02",
-      "audio_tamanho": 13692672,
-      "audio_titulo": "Boletim em Áudio · 16 de dezembro de 2026"
+      }
     },
     "2026-12-16-noite": {
       "id": "2026-12-16-noite",
@@ -201828,11 +201596,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-12-16-noite.mp3",
-      "audio_duracao": "45:59",
-      "audio_tamanho": 16559847,
-      "audio_titulo": "Boletim em Áudio · 16 de dezembro de 2026, edição da noite"
+      }
     },
     "2026-12-20": {
       "id": "2026-12-20",
@@ -205675,11 +205439,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-12-20.mp3",
-      "audio_duracao": "31:14",
-      "audio_tamanho": 11244384,
-      "audio_titulo": "Boletim em Áudio · 20 de dezembro de 2026"
+      }
     },
     "2026-12-20-noite": {
       "id": "2026-12-20-noite",
@@ -209770,11 +209530,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-12-20-noite.mp3",
-      "audio_duracao": "38:54",
-      "audio_tamanho": 14007312,
-      "audio_titulo": "Boletim em Áudio · 20 de dezembro de 2026, edição da noite"
+      }
     },
     "2026-12-21": {
       "id": "2026-12-21",
@@ -219301,11 +219057,7 @@
             ]
           }
         ]
-      },
-      "audio": "audios/boletim_2026-12-21-noite.mp3",
-      "audio_duracao": "31:00",
-      "audio_tamanho": 11164320,
-      "audio_titulo": "Boletim em Áudio · 21 de dezembro de 2026, edição da noite"
+      }
     },
     "2026-12-22": {
       "id": "2026-12-22",
@@ -229112,11 +228864,7 @@
             "analise": "Fato: Os três diários europeus registram simultaneamente pressão sobre cadeias logísticas internas e agravamento de crises de segurança no entorno europeu e no Oriente Médio. Bastidor: A presença dos chips Nvidia em drones reforça o endurecimento legislativo em Washington."
           }
         ]
-      },
-      "audio": "audios/boletim_2026-12-22-noite.mp3",
-      "audio_duracao": "3:13",
-      "audio_tamanho": 9273184,
-      "audio_titulo": "Boletim em Áudio · 22 de dezembro de 2026, edição da noite"
+      }
     },
     "2026-12-23": {
       "id": "2026-12-23",

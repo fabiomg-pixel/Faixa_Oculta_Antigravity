@@ -9,6 +9,7 @@
    na pasta privada do Google Drive (`~/Library/CloudStorage/.../Meu Drive/Faixa Oculta PDFs/`), preservando 100% do histórico fora do Git.
 """
 
+import datetime
 import glob
 import hashlib
 import io
@@ -249,16 +250,67 @@ def arquivar_orfaos(raw_revista):
     }
 
 
+def podar_audios_antigos(db, dias_retencao=None):
+    """Mantém referências de MP3 apenas dos últimos N dias; o arquivamento físico ocorre em arquivar_orfaos()."""
+    if dias_retencao is None:
+        try:
+            dias_retencao = int(os.environ.get("FAIXA_AUDIO_RETENCAO_DIAS", "7"))
+        except ValueError:
+            dias_retencao = 7
+    if dias_retencao <= 0:
+        return 0, None
+
+    dias = db.get("dias") or {}
+    if not isinstance(dias, dict):
+        return 0, None
+
+    datas = []
+    for k, d in dias.items():
+        s = str((d or {}).get("data") or k)[:10]
+        if re.match(r"^\d{4}-\d{2}-\d{2}$", s):
+            try:
+                datas.append(datetime.date.fromisoformat(s))
+            except ValueError:
+                pass
+    if not datas:
+        return 0, None
+
+    corte = max(datas) - datetime.timedelta(days=dias_retencao - 1)
+    podados = 0
+    for k, d in dias.items():
+        if not isinstance(d, dict):
+            continue
+        s = str(d.get("data") or k)[:10]
+        if not re.match(r"^\d{4}-\d{2}-\d{2}$", s):
+            continue
+        try:
+            dt = datetime.date.fromisoformat(s)
+        except ValueError:
+            continue
+        if dt < corte:
+            tinha = False
+            for campo in ("audio", "audio_duracao", "audio_tamanho", "audio_titulo"):
+                if campo in d:
+                    del d[campo]
+                    tinha = True
+            if tinha:
+                podados += 1
+    return podados, corte.isoformat()
+
+
 def main():
     print("=== OTIMIZAÇÃO DE MÍDIAS · FAIXA OCULTA ===", flush=True)
     with open(REVISTA_JSON, "r", encoding="utf-8") as f:
         db = json.load(f)
 
     db, subs = padronizar_capas_no_json(db)
-    if subs:
+    podados, corte_audio = podar_audios_antigos(db)
+    if subs or podados:
         with open(REVISTA_JSON, "w", encoding="utf-8") as f:
             json.dump(db, f, ensure_ascii=False, indent=2)
     print(f"  [OK] Capas fora do padrão convertidas para MD5 .jpg: {len(subs)}", flush=True)
+    if corte_audio:
+        print(f"  [OK] Retenção de áudio (desde {corte_audio}): {podados} edições antigas desvinculadas", flush=True)
 
     raw_novo = json.dumps(db, ensure_ascii=False)
     arq = arquivar_orfaos(raw_novo)
