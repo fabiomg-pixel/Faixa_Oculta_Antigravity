@@ -94,6 +94,15 @@ def checar_status():
             )
             ed_inspecionadas = stats_dia.get("edicoes_diarias_inspecionadas") or []
 
+            j_blk_cur = d.get("jornais") or {}
+            aud_j_ok = (j_blk_cur.get("auditoria_subagente") or {}).get("status") == "aprovado"
+            fallbacks_j = sum(
+                1 for m in jornais
+                if m.get("status_curadoria") == "rascunho_fallback"
+                or (not str(m.get("metodo_extracao") or "").startswith("rss_") and len(str(m.get("panorama_critico") or "").strip()) < 120)
+            )
+            jornais_precisam_sub = (not aud_j_ok) or fallbacks_j > 0
+
             if doc_id not in ed_inspecionadas:
                 precisa = True
                 motivo = f"Edição {doc_id} ainda não foi gravada em data/revista.json."
@@ -103,6 +112,9 @@ def checar_status():
             elif len(jornais) < 6:
                 precisa = True
                 motivo = f"Jornais de {doc_id} incompletos ({len(jornais)} < 6)."
+            elif jornais_precisam_sub:
+                precisa = True
+                motivo = f"Jornais de {doc_id} exigem conferência/reescrita por subagente ({fallbacks_j} em fallback bruto; auditoria={'aprovado' if aud_j_ok else 'ausente'})."
             elif not aprovado_dia:
                 precisa = True
                 motivo = f"Edição {doc_id} reprovou no Quality Gate: {erros_dia[0] if erros_dia else 'falha desconhecida'}"
@@ -110,6 +122,7 @@ def checar_status():
                 motivo = f"Edição {doc_id} já publicada e validada ({modelo or 'padrão denso'})."
         except Exception as e:
             precisa = True
+            jornais_precisam_sub = True
             motivo = f"Erro ao validar {dia_path}: {e}"
 
     precisa_cultura, motivo_cultura = _avaliar_cultura_mensal(mes_iso)
@@ -126,6 +139,7 @@ def checar_status():
         "mes_iso": mes_iso,
         "agora_brt": agora.strftime("%Y-%m-%d %H:%M:%S"),
         "precisa_rodar": precisa,
+        "jornais_precisam_subagente": locals().get("jornais_precisam_sub", True),
         "motivo": motivo,
         "precisa_cultura_mensal": precisa_cultura,
         "motivo_cultura_mensal": motivo_cultura,

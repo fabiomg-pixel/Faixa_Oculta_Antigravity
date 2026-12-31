@@ -180,6 +180,12 @@ def main():
         print("Erro crítico no particionamento de dados v2.1. Abortando.")
         sys.exit(1)
 
+    # 9b. AUDITORIA AUTOMÁTICA DOS JORNAIS PDF (Anti-OCR quebrado, anti-tradução literal, carimbo subagente)
+    print(f"\n[9b/10] Auditando textos extraídos dos jornais ({turno_id})...")
+    ok_aud = rodar_script("tools/auditar_jornais_pdf.py", ["--dia", turno_id, "--strict"])
+    if not ok_aud:
+        print("⚠️ Auditoria dos jornais apontou erros críticos (rode conferência por subagente antes de publicar).")
+
     # 10. QUALITY GATE PRÉ-PUBLICAÇÃO (Valida 100% dos critérios editoriais e estruturais; bloqueia push se reprovado)
     print("\n[10/10] Executando Quality Gate Pré-Publicação (tools/validar_edicao.py)...")
     ok_val = rodar_script("tools/validar_edicao.py")

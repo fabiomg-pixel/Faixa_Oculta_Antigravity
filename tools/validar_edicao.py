@@ -355,6 +355,27 @@ def validar_banco(caminho_json="data/revista.json", dia_alvo=None, validar_shard
         if problemas_j:
             erros.append(f"[{d_id}] Falhas em jornais no Modo Leitor ({len(problemas_j)}):\n    - " + "\n    - ".join(problemas_j[:8]))
 
+        # 7b. Auditoria anti-OCR quebrado, anti-tradução literal e carimbo de subagente
+        try:
+            import sys as _sys
+            _tools_dir = os.path.dirname(os.path.abspath(__file__))
+            if _tools_dir not in _sys.path:
+                _sys.path.insert(0, _tools_dir)
+            import auditar_jornais_pdf as _aud_j
+            strict_j = str(d_id)[:10] >= "2026-12-30"
+            errs_aud, avis_aud, res_aud = _aud_j.auditar_jornais(j_blk, d_id=d_id, strict_subagente=strict_j)
+            if errs_aud:
+                erros.append(
+                    f"[{d_id}] Auditoria de jornais PDF reprovou ({len(errs_aud)} falha(s)):\n    - "
+                    + "\n    - ".join(errs_aud[:10])
+                )
+            for av_a in avis_aud[:6]:
+                avisos.append(av_a)
+            if len(avis_aud) > 6:
+                avisos.append(f"[{d_id}] ... e mais {len(avis_aud) - 6} aviso(s) de auditoria de jornais.")
+        except Exception as _e_aud:
+            avisos.append(f"[{d_id}] Não foi possível executar auditar_jornais_pdf: {_e_aud}")
+
     # 8. Validação estrita das Revistas Semanais e Temas da Semana (Semana mais recente)
     semanas = db.get("semanas", {})
     if semanas:
