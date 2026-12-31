@@ -89,6 +89,9 @@ def resumir(est):
         "comentarios": est.get("comentarios") or {},
         "notas_de_gosto": est.get("notas_novas") or [],
         "pedidos_eventos": est.get("pedidos_eventos") or [],
+        "diario_mod": len(est.get("diario_mod") or {}),
+        "importacoes_diario": est.get("importacoes_diario") or [],
+        "importacoes_pendentes": sum(1 for p in (est.get("importacoes_diario") or []) if isinstance(p, dict) and str(p.get("estado") or "pendente") == "pendente"),
         "noticias_salvas": [
             {"chave": k, "titulo": (n.get("nota") or {}).get("titulo", ""), "boletim": n.get("data_boletim", "")}
             for k, n in (est.get("noticias_salvas") or {}).items() if isinstance(n, dict)
@@ -107,7 +110,7 @@ def main():
     print(f"Estado de {perfil['atualizado'] or 'sem data'}: {sum(perfil['totais'].values())} marcações {perfil['totais']}")
     for e, grupos in sorted(perfil["por_eixo"].items()):
         print(f"  {e:10s} " + " · ".join(f"{g} {len(v)}" for g, v in grupos.items()))
-    print(f"  comentários {len(perfil['comentarios'])} · notas de gosto {len(perfil['notas_de_gosto'])} · pedidos de eventos {len(perfil['pedidos_eventos'])} · notícias salvas {len(perfil['noticias_salvas'])}")
+    print(f"  comentários {len(perfil['comentarios'])} · notas de gosto {len(perfil['notas_de_gosto'])} · pedidos de eventos {len(perfil['pedidos_eventos'])} · memórias {perfil['diario_mod']} · importações {len(perfil['importacoes_diario'])} ({perfil['importacoes_pendentes']} pendentes) · notícias salvas {len(perfil['noticias_salvas'])}")
     print(f"Gravado: {os.path.relpath(SAIDA_ESTADO, ROOT)} e {os.path.relpath(SAIDA_PERFIL, ROOT)}")
 
 

@@ -136,6 +136,7 @@ def gerar_manifesto(dias_retencao=DIAS_RETENCAO):
         "data/boot.json",
         "data/arquivo_index.json",
         "data/agenda.json",
+        "data/diario.json",
         "data/melhores_2026.json",
     ]:
         _add_file(files_map, rel, "shell")

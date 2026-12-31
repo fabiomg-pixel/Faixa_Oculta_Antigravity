@@ -142,7 +142,8 @@ def main():
         print("\n[6/9] Executando Ponte do Radar Cultural (idas, fotos, locais, pedidos e coleta de eventos)...")
         rodar_script("tools/ponte_radar.py", ponte_args)
     else:
-        print("\n[6/9] Ponte do Radar: fora do boletim da noite e da rotina seg/qui.")
+        print("\n[6/9] Ponte do Radar: fora do boletim da noite e da rotina seg/qui; verificando fila de importações do Diário...")
+        rodar_script("tools/processar_importacoes_diario.py")
 
     # 7. PLAYLISTS DA AGENDA DO RIO (Início da semana [segunda-feira] e início do mês [dia 01])
     if dia_semana == 0 or dia_mes == 1 or forcar:

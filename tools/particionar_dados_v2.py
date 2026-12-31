@@ -648,6 +648,20 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
     _write_if_changed(boot_path, boot_json)
     tamanho_boot = os.path.getsize(boot_path)
 
+    # ---------------------------------------------------------
+    # 5. GERAR SHARD DEDICADO DO DIÁRIO (data/diario.json)
+    # ---------------------------------------------------------
+    diario_db = db.get("diario") if isinstance(db.get("diario"), dict) else {}
+    diario_shard = {
+        "versao_dados": versao_dados,
+        "atualizado_em": str(diario_db.get("atualizado_em") or agora_iso),
+        "catalogo": diario_db.get("catalogo") if isinstance(diario_db.get("catalogo"), dict) else {},
+        "importacoes_status": diario_db.get("importacoes_status") if isinstance(diario_db.get("importacoes_status"), dict) else {},
+    }
+    diario_path = os.path.join(base_dir, "diario.json")
+    _write_if_changed(diario_path, json.dumps(diario_shard, ensure_ascii=False, separators=(",", ":")))
+    diario_bytes = os.path.getsize(diario_path)
+
     # Atualizar manifesto incremental para o APK Android offline (+ Leitor)
     offline_manifest_bytes = 0
     try:
@@ -667,6 +681,8 @@ def particionar_dados(caminho_revista="data/revista.json", base_dir="data"):
         "boot_path": boot_path,
         "boot_bytes": tamanho_boot,
         "agenda_bytes": os.path.getsize(agenda_path),
+        "diario_bytes": diario_bytes,
+        "diario_total": len(diario_shard["catalogo"]),
         "arquivo_index_bytes": os.path.getsize(arquivo_index_path),
         "arquivo_total": len(arquivo_entradas),
         "dias_shards": len(dias_index),
@@ -682,6 +698,7 @@ def main():
     res = particionar_dados()
     print(f"  [OK] data/boot.json gerado          : {res['boot_bytes']:,} bytes ({res['boot_bytes']/1024:.1f} KB — meta < 150 KB)")
     print(f"  [OK] data/agenda.json gerado        : {res['agenda_bytes']:,} bytes ({res['agenda_bytes']/1024:.1f} KB)")
+    print(f"  [OK] data/diario.json gerado        : {res['diario_bytes']:,} bytes ({res['diario_bytes']/1024:.1f} KB · {res['diario_total']} itens)")
     print(f"  [OK] data/arquivo_index.json gerado : {res['arquivo_index_bytes']:,} bytes ({res['arquivo_index_bytes']/1024:.1f} KB · {res['arquivo_total']} títulos)")
     print(f"  [OK] Shards em data/dias/           : {res['dias_shards']} arquivos")
     print(f"  [OK] Shards em data/semanas/        : {res['semanas_shards']} arquivos")

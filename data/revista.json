@@ -298878,11 +298878,11 @@
       "autor": "Denis Villeneuve",
       "ano": 2026,
       "pais": "EUA, Canadá",
-      "tempo": "Previsão: Dezembro de 2026",
+      "tempo": "150 min",
       "genero": "ficção científica épica / tragédia política / hard sci-fi",
       "tipo": "filme",
       "onde": "Cinemas (IMAX e Salas Especiais)",
-      "imdb": "tt31828376",
+      "imdb": "tt31378509",
       "trailer_url": "https://www.youtube.com/results?search_query=Dune+Part+Three+Denis+Villeneuve+trailer",
       "olho": "Denis Villeneuve conclui sua trilogia colossal adaptando o livro mais sombrio de Frank Herbert sobre a tirania e a desilusão do messianismo.",
       "texto": "O filme acompanha Paul Atreides doze anos após a tomada do trono imperial, confrontando a guerra santa desencadeada em seu nome e as conspirações da Bene Gesserit.",
@@ -298962,7 +298962,8 @@
           "nota": "Ensaio Crítico",
           "citacao": "Com 'Duna: Parte 3 (Messias de Duna)', Denis Villeneuve entrega uma lição de cinema: inquietante, formalmente impecável e politicamente indispensável."
         }
-      ]
+      ],
+      "duracao": "150 min"
     },
     "2026-11--rosebush-pruning": {
       "id": "2026-11--rosebush-pruning",
@@ -358710,5 +358711,54 @@
       ]
     }
   },
-  "atualizado_em": "2026-12-30 10:35"
+  "atualizado_em": "2026-12-30 10:35",
+  "diario": {
+    "catalogo": {
+      "mem-duna-parte-3-messias-de-duna-essa85": {
+        "id": "mem-duna-parte-3-messias-de-duna-essa85",
+        "importacao_id": "imp-ida-05essa85",
+        "tipo": "cinema",
+        "subtipo": "",
+        "ref_key": "2026-11--duna-parte-3",
+        "titulo": "Duna: Parte 3 (Messias de Duna)",
+        "autor": "Denis Villeneuve",
+        "titulo_original": "Dune: Part Three",
+        "ano": "2026",
+        "genero": "ficção científica épica / tragédia política / hard sci-fi",
+        "editora_selo": "",
+        "pais": "Canadá, Hungria, Estados Unidos",
+        "paginas_duracao": "150 min",
+        "faixas": [],
+        "local": "",
+        "bairro": "",
+        "capa": "capas/f84f3aa3235c47e3a6dd6b4f0ba48e20.jpg",
+        "resumo": "Dune: Part Three (bra: Duna: Parte Três; prt: Dune – Duna: Parte Três) é um filme épico de ficção científica espacial coproduzido e dirigido por Denis Villeneuve, que coescreveu o roteiro com Brian K. Vaughan. É baseado no romance O Messias de Duna (1969) de Frank Herbert, sendo a sequência de Duna: Parte Dois (2024) e o terceiro e último filme da série Duna da Legendary Pictures.",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt31378509/",
+          "stremio": "https://web.stremio.com/#/detail/movie/tt31378509",
+          "justwatch": "https://www.justwatch.com/br/busca?q=Duna%3A+Parte+3",
+          "letterboxd": "https://letterboxd.com/search/Dune%3A+Part+Three/",
+          "trailer": "https://www.youtube.com/results?search_query=Dune+Part+Three+Denis+Villeneuve+trailer",
+          "wikipedia": "https://pt.wikipedia.org/wiki/Dune%3A_Part_Three"
+        },
+        "fonte_usada": "Acervo Faixa Oculta + Wikidata + Wikipedia (PT)",
+        "processado_em": "2026-12-31T00:39:41.399Z"
+      }
+    },
+    "importacoes_status": {
+      "imp-ida-05essa85": {
+        "id": "imp-ida-05essa85",
+        "estado": "concluido",
+        "tipo": "cinema",
+        "entrada_id": "mem-duna-parte-3-messias-de-duna-essa85",
+        "titulo": "Duna: Parte 3 (Messias de Duna)",
+        "autor": "Denis Villeneuve",
+        "capa": "capas/f84f3aa3235c47e3a6dd6b4f0ba48e20.jpg",
+        "fonte_usada": "Acervo Faixa Oculta + Wikidata + Wikipedia (PT)",
+        "motivo": "",
+        "processado_em": "2026-12-31T00:39:41.399Z"
+      }
+    },
+    "atualizado_em": "2026-12-31T00:39:41.399Z"
+  }
 }
