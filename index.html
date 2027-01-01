@@ -1339,7 +1339,7 @@ footer p { max-width: 80ch; margin: 0 0 var(--sp-1); }
 /* ========================================================
    MODO LEITOR DEFINITIVO (Tipografia, Tamanho, Temas e Contraste)
    ======================================================== */
-dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto), dialog.leitura {
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(.mem-dlg):not(#dlg-foto), dialog.leitura {
   --paper: var(--lt-bg, #F3EEE4);
   --card: var(--lt-card, #EAE3D2);
   --ink: var(--lt-fg, #1C1A17);
@@ -1350,7 +1350,7 @@ dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto), dialog.leitura {
   border-color: var(--lt-rule, #D4CBBA) !important;
   transition: background .2s ease, color .2s ease;
 }
-dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto)[data-lt-tema="escuro"],
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(.mem-dlg):not(#dlg-foto)[data-lt-tema="escuro"],
 dialog.leitura[data-lt-tema="escuro"] {
   --sec: #EDE6D8; --sec-f: #EDE6D8; --on-sec: #161513;
   --red: #E2573F; --red-t: #EA6550;
@@ -1358,7 +1358,7 @@ dialog.leitura[data-lt-tema="escuro"] {
   --ocre: #D9AE5B;
 }
 
-dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) .lt-box,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(.mem-dlg):not(#dlg-foto) .lt-box,
 dialog.leitura,
 dialog.leitura .l-bar,
 dialog.leitura .l-corpo,
@@ -1370,17 +1370,17 @@ dialog.leitura .l-criticas {
 }
 
 /* Forçar TODAS as cores de texto nos modais do leitor para respeitar o tema */
-dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) h1,
-dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) h2,
-dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) h3,
-dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) h4,
-dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) p,
-dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) span:not(.edt):not(.mono):not(.lt-meta):not(.lt-nota),
-dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) b,
-dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) strong,
-dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) li,
-dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) blockquote,
-dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) .fl-ler,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(.mem-dlg):not(#dlg-foto) h1,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(.mem-dlg):not(#dlg-foto) h2,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(.mem-dlg):not(#dlg-foto) h3,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(.mem-dlg):not(#dlg-foto) h4,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(.mem-dlg):not(#dlg-foto) p,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(.mem-dlg):not(#dlg-foto) span:not(.edt):not(.mono):not(.lt-meta):not(.lt-nota),
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(.mem-dlg):not(#dlg-foto) b,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(.mem-dlg):not(#dlg-foto) strong,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(.mem-dlg):not(#dlg-foto) li,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(.mem-dlg):not(#dlg-foto) blockquote,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(.mem-dlg):not(#dlg-foto) .fl-ler,
 dialog.leitura h1, dialog.leitura h2, dialog.leitura h3,
 dialog.leitura p, dialog.leitura span:not(.dot):not(.badge):not(.mono):not(.kicker):not(.l-ctx):not(.lt-nota),
 dialog.leitura b, dialog.leitura strong,
@@ -1388,13 +1388,13 @@ dialog.leitura li, dialog.leitura dd,
 dialog.leitura .l-alb, dialog.leitura .l-olho {
   color: var(--lt-fg, #1C1A17) !important;
 }
-dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto)[data-lt-tema="escuro"] .fl-ler:hover,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(.mem-dlg):not(#dlg-foto)[data-lt-tema="escuro"] .fl-ler:hover,
 dialog.leitura[data-lt-tema="escuro"] .fl-ler:hover {
   color: #EE6A50 !important;
 }
 
-dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) .mono,
-dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) .lt-meta,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(.mem-dlg):not(#dlg-foto) .mono,
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(.mem-dlg):not(#dlg-foto) .lt-meta,
 dialog.leitura .mono, dialog.leitura .kicker, dialog.leitura .l-ctx,
 dialog.leitura .ficha dt, dialog.leitura .lt-aviso {
   color: var(--lt-muted, #666055) !important;
@@ -1406,19 +1406,19 @@ dialog.leitura .l-corpo,
 dialog.leitura .ficha dt, dialog.leitura .ficha dd,
 dialog.leitura .l-criticas,
 dialog.leitura .l-criticas .lc,
-dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) .lt-link-rodape {
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(.mem-dlg):not(#dlg-foto) .lt-link-rodape {
   border-color: var(--lt-rule, #D4CBBA) !important;
 }
 
 /* Botões nos leitores */
 dialog.leitura .l-btn,
-dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) .l-btn {
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(.mem-dlg):not(#dlg-foto) .l-btn {
   border: var(--bw) solid var(--lt-fg, #1C1A17) !important;
   color: var(--lt-fg, #1C1A17) !important;
   background: transparent !important;
 }
 dialog.leitura .l-btn:hover:not([disabled]),
-dialog.texto:not(.ida-dlg):not(.convite-dlg):not(#dlg-foto) .l-btn:hover:not([disabled]) {
+dialog.texto:not(.ida-dlg):not(.convite-dlg):not(.mem-dlg):not(#dlg-foto) .l-btn:hover:not([disabled]) {
   background: var(--lt-fg, #1C1A17) !important;
   color: var(--lt-bg, #F3EEE4) !important;
 }
@@ -1887,6 +1887,1054 @@ dialog.texto.convite-dlg {
   .capa-fr-item:nth-child(2n) { border-right: 0; }
   .capa-fr-item:nth-child(-n+4) { border-bottom: var(--bw) solid var(--rule); }
 }
+/* ========================================================
+   DIÁRIO · CADERNO DE MEMÓRIAS CULTURAIS & IMPORTAÇÃO
+   Identidade "Elenco Refinado": papel creme, tintas de
+   impressão por mídia (ocre/anil/vinho/verde) e tipografia
+   editorial limpa em modo claro e escuro.
+   ======================================================== */
+dialog:modal { overscroll-behavior: contain; }
+dialog::backdrop { overflow: hidden; overscroll-behavior: contain; }
+
+.dia-page { padding-block: var(--sp-3) var(--sp-4); display: grid; gap: var(--sp-3); }
+[data-m="musica"] { --mc: var(--ocre-t); --mcf: var(--ocre-f); --mcon: var(--on-ocre); }
+[data-m="cinema"] { --mc: var(--anil); --mcf: var(--anil-f); --mcon: var(--on-anil); }
+[data-m="livros"] { --mc: var(--vinho); --mcf: var(--vinho-f); --mcon: var(--on-vinho); }
+[data-m="evento"] { --mc: var(--verde); --mcf: var(--verde-f); --mcon: var(--on-verde); }
+
+/* Hero Editorial + Mosaico Visual */
+.dia-hero-v2 {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: clamp(20px, 4vw, 48px);
+  align-items: end;
+  border-bottom: var(--bw-rule) solid var(--ink);
+  padding-bottom: var(--sp-3);
+}
+.dia-hero-v2 h2 {
+  margin: var(--sp-1) 0 var(--sp-2);
+  font: 900 var(--fs-d3)/.88 var(--f-display);
+  font-stretch: 62%;
+  text-transform: lowercase;
+  letter-spacing: -.015em;
+}
+.dia-hero-v2 .lede {
+  margin: 0 0 var(--sp-2);
+  font-size: var(--fs-lede);
+  line-height: 1.48;
+  color: var(--muted);
+  max-width: 44ch;
+}
+.dia-hero-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  align-items: center;
+}
+.dia-hero-acoes .btn.imp {
+  border-color: var(--ink);
+  background: var(--card);
+}
+.dia-hero-acoes .btn.imp:hover { background: var(--ink); color: var(--paper); }
+
+.dia-hero-right { display: grid; gap: 14px; justify-items: stretch; min-width: 0; }
+.dia-mosaico {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  align-items: end;
+}
+.dia-mos-item {
+  all: unset;
+  cursor: pointer;
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border: var(--bw) solid var(--ink);
+  background: var(--card);
+  aspect-ratio: 1;
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+.dia-mos-item.sq { aspect-ratio: 1; }
+.dia-mos-item img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.dia-mos-item:hover { transform: translateY(-4px); box-shadow: 4px 5px 0 var(--mc, var(--ink)); z-index: 2; }
+.dia-mos-item:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+.dia-mos-cap {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 18px 6px 5px;
+  background: linear-gradient(transparent, rgba(22, 20, 18, .86));
+  color: #FBF8F2;
+  font: 500 10px/1.2 var(--f-mono);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.dia-stats-v2 {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  border-top: var(--bw) solid var(--ink);
+  border-bottom: 1px solid var(--rule);
+  background: var(--card);
+}
+.dia-stat-v2 {
+  padding: 10px 10px 9px;
+  border-right: 1px solid var(--rule);
+  min-width: 0;
+}
+.dia-stat-v2:last-child { border-right: 0; }
+.dia-stat-v2 b {
+  display: block;
+  font: 900 28px/.9 var(--f-display);
+  font-stretch: 62%;
+  color: var(--mc, var(--ink));
+}
+.dia-stat-v2 span {
+  display: block;
+  margin-top: 3px;
+  font: 500 10px/1.2 var(--f-mono);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--muted);
+}
+
+/* Barra de vistas (scrollable single row) */
+.dia-nav-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--rule);
+}
+.dia-vistas-tabs {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  max-width: 100%;
+  padding-bottom: 2px;
+}
+.dia-vistas-tabs::-webkit-scrollbar { display: none; }
+.dia-vtab {
+  position: relative;
+  flex: none;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  padding: 8px 12px 9px;
+  font: 500 var(--fs-xs)/1 var(--f-mono);
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color .15s ease;
+}
+.dia-vtab:hover { color: var(--ink); }
+.dia-vtab[aria-selected="true"] {
+  color: var(--ink);
+  font-weight: 600;
+}
+.dia-vtab[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 8px 0;
+  border-block-end: 3px solid var(--ink);
+}
+.dia-vtab .dia-badge-n {
+  background: var(--red);
+  color: var(--on-red);
+  border-radius: var(--pill);
+  padding: 1px 6px;
+  font-size: 10px;
+  line-height: 1.4;
+}
+.dia-vtab .dia-cnt { opacity: .6; }
+
+/* Filtros e busca compactos */
+.dia-controles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+.dia-busca-v2 {
+  flex: 1 1 280px;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.dia-busca-v2 input {
+  flex: 1;
+  min-width: 0;
+  border: var(--bw) solid var(--ink);
+  background: var(--card);
+  color: var(--ink);
+  padding: 7px 11px;
+  font: 400 15.5px var(--f-body);
+  border-radius: 0;
+}
+.dia-filtros-grupo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.dia-filtros-grupo select {
+  font: 500 var(--fs-xs) var(--f-mono);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  background: var(--card);
+  color: var(--ink);
+  border: var(--bw) solid var(--ink);
+  border-radius: 0;
+  padding: 6px 24px 6px 9px;
+}
+.dia-chip-m {
+  border: var(--bw) solid var(--rule);
+  background: transparent;
+  color: var(--ink);
+  padding: 5px 11px;
+  border-radius: var(--pill);
+  font: 500 var(--fs-xs)/1.1 var(--f-mono);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: border-color .15s, background .15s, color .15s;
+}
+.dia-chip-m i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--mc, var(--ink));
+  flex: none;
+}
+.dia-chip-m:hover { border-color: var(--ink); }
+.dia-chip-m[aria-pressed="true"] {
+  background: var(--mcf, var(--ink));
+  border-color: var(--mcf, var(--ink));
+  color: var(--mcon, var(--paper));
+}
+.dia-chip-m[aria-pressed="true"] i { background: currentColor; }
+
+/* Bandeja "Para completar no diário" */
+.dia-pend-tray {
+  border: var(--bw) solid var(--ink);
+  background: var(--card);
+  padding: 12px var(--sp-2);
+  display: grid;
+  gap: 10px;
+}
+.dia-pend-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.dia-pend-head h3 {
+  margin: 0;
+  font: 900 20px/1 var(--f-display);
+  font-stretch: 62%;
+  text-transform: lowercase;
+}
+.dia-pend-head span {
+  font: 500 11px var(--f-mono);
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+.dia-pend-strip {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  scrollbar-gutter: stable;
+}
+.dia-pend-chip {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  padding: 6px 10px 6px 6px;
+  max-width: 280px;
+  min-width: 0;
+}
+.dia-pend-chip img {
+  width: 38px;
+  height: 38px;
+  object-fit: cover;
+  flex: none;
+  border: 1px solid var(--rule);
+}
+.dia-pend-chip .txt { min-width: 0; flex: 1; }
+.dia-pend-chip b {
+  display: block;
+  font: 700 13.5px/1.15 var(--f-display);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.dia-pend-chip small {
+  display: block;
+  font: 500 10px/1.2 var(--f-mono);
+  color: var(--muted);
+  text-transform: uppercase;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.dia-pend-chip .btn { padding: 3px 8px; font-size: 10.5px; flex: none; }
+
+/* Cabeçalho de mês editorial (capítulo do caderno) */
+.dia-mes-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: var(--sp-3) 0 14px;
+  padding-bottom: 6px;
+  border-bottom: var(--bw) solid var(--ink);
+}
+.dia-mes-head h4 {
+  margin: 0;
+  font: 900 clamp(24px, 3vw, 32px)/.95 var(--f-display);
+  font-stretch: 62%;
+  text-transform: lowercase;
+}
+.dia-mes-head .dia-mes-meta {
+  font: 500 11px var(--f-mono);
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--muted);
+}
+
+/* Grade de Memórias */
+.mem-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr));
+  gap: var(--sp-2) var(--sp-3);
+  align-items: start;
+}
+.mem-card {
+  container: mem / inline-size;
+  border: var(--bw) solid var(--ink);
+  background: var(--card);
+  border-top: 4px solid var(--mc, var(--ink));
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 0;
+  min-width: 0;
+  position: relative;
+  transition: transform .16s ease, box-shadow .16s ease;
+}
+.mem-card:hover { transform: translateY(-2px); box-shadow: 4px 4px 0 var(--mc, var(--ink)); }
+.mem-card.sem-capa { grid-template-columns: 58px minmax(0, 1fr); }
+.mem-card.rapido { border-style: solid; border-top-style: solid; background: color-mix(in srgb, var(--card) 92%, var(--paper)); }
+.mem-media {
+  position: relative;
+  background: var(--paper);
+  border-right: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  cursor: pointer;
+  overflow: hidden;
+  padding: 0;
+  border-top: 0;
+  border-left: 0;
+  display: block;
+  align-self: start;
+}
+.mem-media img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  display: block;
+}
+.mem-card[data-m="musica"] .mem-media img { aspect-ratio: 1; }
+.mem-card[data-m="evento"] .mem-media img { aspect-ratio: 4 / 3; }
+.mem-media .mem-ph {
+  width: 100%;
+  min-height: 118px;
+  background: var(--mcf, var(--ink));
+  color: var(--mcon, #fff);
+  display: grid;
+  place-items: center;
+  padding: 10px;
+  text-align: center;
+  font: 900 13px/1.05 var(--f-display);
+  font-stretch: 68%;
+  text-transform: lowercase;
+}
+.mem-data-stub {
+  background: var(--mcf, var(--ink));
+  color: var(--mcon, #fff);
+  padding: 12px 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: center;
+  border-right: 1px dashed rgba(255, 255, 255, .42);
+}
+.mem-data-stub b { font: 900 30px/.85 var(--f-display); font-stretch: 62%; }
+.mem-data-stub span { font: 500 10.5px var(--f-mono); text-transform: uppercase; margin-top: 3px; }
+.mem-data-stub em { font: 500 10px var(--f-mono); font-style: normal; text-transform: uppercase; opacity: .88; margin-top: 2px; }
+
+.mem-body {
+  padding: 12px 14px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+.mem-kicker {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font: 500 10.5px/1.2 var(--f-mono);
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--mc, var(--muted));
+}
+.mem-kicker-l { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.mem-kicker-l b { font-weight: 600; }
+.mem-kicker .sep { opacity: .45; color: var(--muted); }
+.mem-kicker .dt { color: var(--muted); }
+.mem-fav-ico { color: var(--red-t); font-size: 13px; line-height: 1; }
+.mem-title-btn {
+  all: unset;
+  cursor: pointer;
+  display: block;
+}
+.mem-title-btn:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+.mem-title-btn h4 {
+  margin: 0;
+  font: 800 20px/1.12 var(--f-display);
+  font-stretch: 72%;
+  overflow-wrap: anywhere;
+}
+.mem-title-btn:hover h4 { color: var(--mc, var(--ink)); }
+.mem-sub {
+  margin: -2px 0 0;
+  font-style: italic;
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.3;
+}
+.mem-rate-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+}
+.mem-quote {
+  margin: 2px 0 0;
+  padding: 2px 0 2px 10px;
+  border-left: var(--bw-rule) solid var(--mc, var(--ink));
+  font: italic 15px/1.44 var(--f-body);
+  color: var(--ink);
+}
+.mem-com {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.48;
+  color: var(--ink);
+  opacity: .9;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  line-clamp: 3;
+  overflow: clip;
+}
+.mem-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: center;
+}
+.mem-tag {
+  font: 500 10.5px/1.25 var(--f-mono);
+  text-transform: uppercase;
+  letter-spacing: .03em;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--muted);
+  padding: 1px 7px;
+  border-radius: var(--pill);
+}
+.mem-tag.orig { border-style: dashed; }
+.mem-acts {
+  margin-top: auto;
+  padding-top: 6px;
+  border-top: 1px solid var(--rule);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 10px;
+  align-items: center;
+}
+.mem-acts .btn { padding: 3px 9px; font-size: 11px; }
+.mem-acts a {
+  font: 500 10.5px var(--f-mono);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  text-decoration: underline var(--mc, var(--ink));
+  text-underline-offset: 2px;
+}
+@container mem (max-width: 360px) {
+  .mem-card { grid-template-columns: 84px minmax(0, 1fr); }
+  .mem-body { padding: 10px 11px; }
+  .mem-title-btn h4 { font-size: 17px; }
+}
+
+/* Estante Visual (Cover Wall) */
+.estante-ano { margin-bottom: var(--sp-4); }
+.estante-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(156px, 1fr));
+  gap: 20px 16px;
+  align-items: start;
+}
+.est-item {
+  all: unset;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+.est-item:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+.est-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  background: var(--card);
+  border: var(--bw) solid var(--ink);
+  overflow: hidden;
+  box-shadow: 0 2px 0 rgba(0,0,0,.06);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.est-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.est-frame .est-ph {
+  width: 100%;
+  height: 100%;
+  background: var(--mcf, var(--ink));
+  color: var(--mcon, #fff);
+  display: grid;
+  place-items: center;
+  padding: 12px;
+  text-align: center;
+  font: 900 18px/1 var(--f-display);
+  font-stretch: 62%;
+  text-transform: lowercase;
+}
+.est-item:hover .est-frame {
+  transform: translateY(-4px);
+  box-shadow: 4px 6px 0 var(--mc, var(--ink));
+}
+.est-top-badge {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  background: var(--mcf, var(--ink));
+  color: var(--mcon, #fff);
+  padding: 2px 6px;
+  font: 600 9.5px/1.2 var(--f-mono);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+.est-fav-badge {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background: var(--paper);
+  color: var(--red-t);
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+  border: 1px solid var(--ink);
+}
+.est-info b {
+  display: block;
+  font: 800 14.5px/1.15 var(--f-display);
+  font-stretch: 75%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.est-info span {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  font: 500 10.5px/1.3 var(--f-mono);
+  color: var(--muted);
+}
+.est-info .estrelas { font-size: 11px; color: var(--mc, var(--ink)); letter-spacing: .5px; }
+
+/* Retrospectiva / Almanaque */
+.alm-band {
+  background: var(--band);
+  color: var(--band-fg);
+  padding: clamp(22px, 3.5vw, 34px);
+  border-top: 4px solid var(--band-red);
+  display: grid;
+  gap: 10px;
+}
+.alm-band .mono { color: var(--band-muted); }
+.alm-band h3 {
+  margin: 0;
+  font: 900 clamp(30px, 5vw, 52px)/.9 var(--f-display);
+  font-stretch: 62%;
+  text-transform: lowercase;
+}
+.alm-band p {
+  margin: 0;
+  font: italic 19px/1.45 var(--f-body);
+  color: var(--band-fg);
+  opacity: .92;
+  max-width: 60ch;
+}
+.alm-band-acts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+.alm-band .btn { border-color: var(--band-fg); color: var(--band-fg); }
+.alm-band .btn:hover { background: var(--band-fg); color: var(--band); }
+
+.alm-spotlight {
+  border: var(--bw) solid var(--ink);
+  background: var(--card);
+  border-left: 5px solid var(--mc, var(--ink));
+  padding: var(--sp-2) var(--sp-3);
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: var(--sp-3);
+  align-items: center;
+}
+.alm-spotlight img {
+  width: 120px;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border: var(--bw) solid var(--ink);
+}
+.alm-spotlight[data-m="musica"] img { aspect-ratio: 1; }
+.alm-spotlight h4 { margin: 4px 0; font: 900 24px/1.05 var(--f-display); font-stretch: 68%; }
+.alm-spotlight blockquote {
+  margin: 8px 0;
+  padding-left: 12px;
+  border-left: 3px solid var(--mc, var(--ink));
+  font: italic 18px/1.42 var(--f-body);
+}
+
+.alm-ritmo {
+  border: var(--bw) solid var(--ink);
+  background: var(--card);
+  padding: var(--sp-2) var(--sp-3);
+  display: grid;
+  gap: 12px;
+}
+.alm-ritmo-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; }
+.alm-ritmo-head h4 { margin: 0; font: 600 var(--fs-xs) var(--f-mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.alm-ritmo-leg { display: flex; flex-wrap: wrap; gap: 10px; font: 500 10.5px var(--f-mono); text-transform: uppercase; color: var(--muted); }
+.alm-ritmo-leg span { display: inline-flex; align-items: center; gap: 5px; }
+.alm-ritmo-leg i { width: 9px; height: 9px; display: inline-block; background: var(--mcf); }
+.alm-bars {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 6px;
+  align-items: end;
+  height: 126px;
+  padding-top: 12px;
+  border-bottom: var(--bw) solid var(--ink);
+}
+.alm-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+  gap: 4px;
+}
+.alm-stack {
+  width: 100%;
+  max-width: 34px;
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 1px;
+}
+.alm-seg { display: block; width: 100%; background: var(--mcf); min-height: 4px; }
+.alm-col-lbl { font: 500 10px var(--f-mono); text-transform: uppercase; color: var(--muted); }
+.alm-col-n { font: 700 10px var(--f-mono); color: var(--ink); }
+
+.alm-quotes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: var(--sp-2);
+}
+.alm-quote-card {
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--mc, var(--ink));
+  background: var(--card);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.alm-quote-card blockquote {
+  margin: 0;
+  font: italic 17px/1.45 var(--f-body);
+}
+.alm-quote-card cite {
+  margin-top: auto;
+  font: 500 11px/1.3 var(--f-mono);
+  font-style: normal;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Mesa de Importação */
+.imp-desk {
+  border: var(--bw) solid var(--ink);
+  background: var(--card);
+  padding: clamp(16px, 2.5vw, 24px);
+  display: grid;
+  gap: 14px;
+}
+.imp-desk-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.imp-desk-head h3 {
+  margin: 0;
+  font: 900 clamp(24px, 3.2vw, 32px)/.95 var(--f-display);
+  font-stretch: 62%;
+  text-transform: lowercase;
+}
+.imp-desk > p {
+  margin: -6px 0 0;
+  font-size: var(--fs-s);
+  color: var(--muted);
+  font-style: italic;
+  max-width: 72ch;
+}
+.imp-det-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--mc, var(--ink));
+  color: var(--mc, var(--ink));
+  padding: 2px 9px;
+  border-radius: var(--pill);
+  font: 600 10.5px/1.3 var(--f-mono);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+.imp-row-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: stretch;
+}
+.imp-row-main input, .imp-textarea {
+  width: 100%;
+  min-width: 0;
+  border: var(--bw) solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+  padding: 10px 12px;
+  font: 400 16px var(--f-body);
+  border-radius: 0;
+}
+.imp-textarea { min-height: 112px; resize: vertical; line-height: 1.5; }
+.imp-extras {
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  padding: 8px 12px;
+}
+.imp-extras summary {
+  cursor: pointer;
+  font: 500 11px var(--f-mono);
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--muted);
+}
+.imp-extras-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr));
+  gap: 10px 12px;
+  margin-top: 10px;
+}
+.imp-drop {
+  border: 1.5px dashed var(--ink);
+  background: var(--paper);
+  padding: 20px;
+  text-align: center;
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+}
+.imp-drop.over { background: color-mix(in srgb, var(--verde-f) 12%, var(--paper)); }
+.imp-prev-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 240px;
+  overflow-y: auto;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+}
+.imp-prev-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 7px 10px;
+  border-top: 1px solid var(--rule);
+  font-size: 13.5px;
+}
+.imp-prev-list li:first-child { border-top: 0; }
+.imp-queue { display: grid; gap: 10px; }
+.imp-card {
+  border: var(--bw) solid var(--rule);
+  border-left: 4px solid var(--mc, var(--ink));
+  background: var(--card);
+  padding: 12px 14px;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+}
+.imp-card.sem-img { grid-template-columns: minmax(0, 1fr); }
+.imp-card img { width: 58px; height: 78px; object-fit: cover; border: 1px solid var(--rule); }
+.imp-card[data-m="musica"] img { height: 58px; }
+.imp-st {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: var(--pill);
+  font: 600 10px/1.3 var(--f-mono);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  border: 1px solid var(--muted);
+  color: var(--muted);
+}
+.imp-st.pendente { border-color: var(--ocre-t); color: var(--ocre-t); }
+.imp-st.concluido { background: var(--verde-f); border-color: var(--verde-f); color: var(--on-verde); }
+.imp-st.precisa-revisao { border-color: var(--ocre-t); background: color-mix(in srgb, var(--ocre-f) 18%, transparent); color: var(--ocre-t); }
+.imp-st.nao-deu { border-color: var(--red-t); color: var(--red-t); }
+.imp-sync-info {
+  border-left: 3px solid var(--rule);
+  padding: 8px 12px;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.45;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.imp-sync-info code {
+  font: 500 11.5px var(--f-mono);
+  background: var(--paper);
+  padding: 2px 6px;
+  border: 1px solid var(--rule);
+  color: var(--ink);
+}
+
+/* Modal de Detalhe da Memória (#dlg-mem-view) */
+dialog.texto.mem-view-dlg {
+  width: min(860px, calc(100% - 24px));
+  max-height: min(92vh, 880px);
+  padding: 0;
+  border: var(--bw) solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, .28);
+  overflow-y: auto;
+}
+.mv-wrap {
+  padding: 0 clamp(18px, 4vw, 34px) var(--sp-4);
+  display: grid;
+  gap: var(--sp-3);
+}
+.mv-top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 0 10px;
+  border-bottom: 1px solid var(--rule);
+}
+.mv-grid {
+  display: grid;
+  grid-template-columns: minmax(180px, 270px) minmax(0, 1fr);
+  gap: clamp(18px, 4vw, 36px);
+  align-items: start;
+}
+.mv-art {
+  width: 100%;
+  border: var(--bw) solid var(--ink);
+  background: var(--card);
+  overflow: hidden;
+  box-shadow: 6px 6px 0 var(--mc, var(--ink));
+}
+.mv-art img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; display: block; }
+.mv-art.sq img { aspect-ratio: 1; }
+.mv-art.land img { aspect-ratio: 4 / 3; }
+.mv-art .mv-ph {
+  aspect-ratio: 2 / 3;
+  background: var(--mcf, var(--ink));
+  color: var(--mcon, #fff);
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  text-align: center;
+  font: 900 28px/.95 var(--f-display);
+  font-stretch: 62%;
+  text-transform: lowercase;
+}
+.mv-meta-col { display: grid; gap: 12px; min-width: 0; }
+.mv-meta-col h2 {
+  margin: 0;
+  font: 900 clamp(28px, 4.2vw, 44px)/.95 var(--f-display);
+  font-stretch: 62%;
+  letter-spacing: -.015em;
+}
+.mv-autor { margin: -4px 0 0; font: italic 20px/1.3 var(--f-body); color: var(--muted); }
+.mv-quote {
+  margin: 4px 0;
+  padding: 10px 0 10px 16px;
+  border-left: 4px solid var(--mc, var(--ink));
+  font: italic 21px/1.45 var(--f-body);
+  color: var(--ink);
+}
+.mv-refl p { margin: 0 0 10px; font-size: 17.5px; line-height: 1.6; }
+.mv-ficha {
+  margin: 4px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--rule);
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 5px 14px;
+  font-size: 14px;
+}
+.mv-ficha dt { font: 500 11px/1.6 var(--f-mono); text-transform: uppercase; color: var(--muted); }
+.mv-ficha dd { margin: 0; }
+.mv-rel {
+  border-top: var(--bw) solid var(--ink);
+  padding-top: 14px;
+  display: grid;
+  gap: 10px;
+}
+.mv-rel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+}
+.mv-rel-btn {
+  all: unset;
+  cursor: pointer;
+  border: 1px solid var(--rule);
+  background: var(--card);
+  padding: 8px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  min-width: 0;
+}
+.mv-rel-btn:hover { border-color: var(--ink); }
+.mv-rel-btn img { width: 34px; height: 46px; object-fit: cover; flex: none; }
+.mv-rel-btn span { min-width: 0; }
+.mv-rel-btn b { display: block; font: 700 12.5px/1.15 var(--f-display); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mv-rel-btn small { font: 500 10px var(--f-mono); color: var(--muted); text-transform: uppercase; }
+
+/* Toast com botão de ação */
+.fo-toast {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  max-width: min(440px, calc(100vw - 32px));
+}
+.fo-toast-btn {
+  border: 1px solid var(--paper);
+  background: transparent;
+  color: var(--paper);
+  padding: 3px 10px;
+  border-radius: var(--pill);
+  font: 600 11px var(--f-mono);
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.fo-toast-btn:hover { background: var(--paper); color: var(--ink); }
+
+/* Toggle favorito no editor */
+.ed-fav-btn {
+  border: var(--bw) solid var(--rule);
+  background: transparent;
+  color: var(--muted);
+  padding: 5px 12px;
+  border-radius: var(--pill);
+  font: 600 var(--fs-xs) var(--f-mono);
+  text-transform: uppercase;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.ed-fav-btn[aria-pressed="true"] {
+  border-color: var(--red-t);
+  color: var(--red-t);
+  background: color-mix(in srgb, var(--red) 10%, transparent);
+}
+.ed-cover-prev {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.ed-cover-prev img {
+  width: 64px;
+  height: 80px;
+  object-fit: cover;
+  border: 1px solid var(--ink);
+  flex: none;
+}
+
+@media (max-width: 880px) {
+  .dia-hero-v2 { grid-template-columns: minmax(0, 1fr); }
+  .dia-stats-v2 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .dia-stat-v2:nth-child(3) { border-right: 0; }
+  .dia-stat-v2:nth-child(-n+3) { border-bottom: 1px solid var(--rule); }
+  .mv-grid { grid-template-columns: minmax(0, 1fr); }
+  .mv-art { max-width: 240px; }
+  .alm-spotlight { grid-template-columns: minmax(0, 1fr); }
+  .imp-row-main { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 540px) {
+  .mem-card { grid-template-columns: 84px minmax(0, 1fr); }
+  .dia-stats-v2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dia-stat-v2:nth-child(2n) { border-right: 0; }
+  .dia-stat-v2:nth-child(3) { border-right: 1px solid var(--rule); }
+  .estante-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .alm-bars { gap: 3px; }
+  .alm-col-lbl { font-size: 9px; }
+}
 </style>
 </head>
 <body>
@@ -1919,6 +2967,8 @@ dialog.texto.convite-dlg {
 <dialog class="leitura" id="leitura" aria-label="Página do disco"></dialog>
 <dialog class="texto" id="texto" aria-label="Leitura"></dialog>
 <dialog class="texto ida-dlg" id="dlg-ida" aria-labelledby="dlg-ida-tit"></dialog>
+<dialog class="texto mem-dlg mem-view-dlg" id="dlg-mem-view" aria-labelledby="dlg-mem-view-tit"></dialog>
+<dialog class="texto mem-dlg ida-dlg" id="dlg-memoria" aria-labelledby="dlg-mem-tit"></dialog>
 <dialog class="texto convite-dlg" id="dlg-convite" aria-labelledby="dlg-convite-tit"></dialog>
 <dialog class="texto" id="dlg-foto" lang="pt-BR" aria-label="Foto do diário"></dialog>
 <dialog class="texto sync-dlg" id="dlg-sync" aria-labelledby="dlg-sync-tit"></dialog>
@@ -1993,7 +3043,7 @@ dialog.texto.convite-dlg {
     },
   };
   const COLS_REV = ["cine_edicoes", "cine_itens", "cine_guias", "livro_edicoes", "livro_itens", "livro_guias", "leituras"];
-  const S = { db: null, uid: null, versao: "", edicoes: [], itens: [], guias: [], semanas: [], cultura: [], dias: [], cine_edicoes: [], cine_itens: [], cine_guias: [], livro_edicoes: [], livro_itens: [], livro_guias: [], leituras: [], arquivoIndex: null, melhores: null, melTipo: "todos", melGenero: "todos", melFonte: "todas", selRev: {}, agenda: null, agQuando: "mes", agOnde: "todos", agTipo: "todos", agQ: "", agAbertos: {}, agRasc: {}, agNota: null, agDispOpen: false, agInfo: {}, agPlInfo: false, agArtistas: {}, agArtistasYT: {}, agPedidos: [], pedForm: { url: "", data: "", comentario: "" }, pedMsg: "", pedBusy: false, diaLink: "", diaLinkMsg: "", diaModoLink: "fui", diaQ: "", diaVista: "lista", diaMes: null, diaSel: null, locais: {}, fotoMsg: {}, comentarios: {}, marcasEm: {}, idasMod: {}, idasDel: {}, notasNovas: [], fIda: { ano: String(new Date().getFullYear()), tipo: "todos" }, notaMsg: "", loaded: {}, marcas: {}, sel: null, selSem: null, selDia: null, aba: "capa", capaSlide: 0, filtro: "tudo", podeMarcar: false, falhou: false, noticiasSalvas: {}, filtroSalvas: false };
+  const S = { db: null, uid: null, versao: "", edicoes: [], itens: [], guias: [], semanas: [], cultura: [], dias: [], cine_edicoes: [], cine_itens: [], cine_guias: [], livro_edicoes: [], livro_itens: [], livro_guias: [], leituras: [], arquivoIndex: null, melhores: null, melTipo: "todos", melGenero: "todos", melFonte: "todas", selRev: {}, agenda: null, agQuando: "mes", agOnde: "todos", agTipo: "todos", agQ: "", agAbertos: {}, agRasc: {}, agNota: null, agDispOpen: false, agInfo: {}, agPlInfo: false, agArtistas: {}, agArtistasYT: {}, agPedidos: [], pedForm: { url: "", data: "", comentario: "" }, pedMsg: "", pedBusy: false, diaLink: "", diaLinkMsg: "", diaModoLink: "fui", diaQ: "", diaVista: "lista", diaMes: null, diaSel: null, diaFav: false, diaNotaMin: 0, diaOrd: "recente", diaSpotlightId: null, diarioDados: null, diarioMod: {}, diarioDel: {}, importacoesDiario: [], importacoesDel: {}, diaImpModo: "um", diaImpTipo: "auto", diaImpForm: { entrada: "", data: "", nota: 0, favorito: false, com: "", local: "", citacao: "", comentario: "" }, diaImpLote: "", diaImpPreview: [], diaImpMsg: "", diaImpFiltro: "todas", locais: {}, fotoMsg: {}, comentarios: {}, marcasEm: {}, idasMod: {}, idasDel: {}, notasNovas: [], fIda: { ano: String(new Date().getFullYear()), tipo: "todos" }, notaMsg: "", loaded: {}, marcas: {}, sel: null, selSem: null, selDia: null, aba: "capa", capaSlide: 0, filtro: "tudo", podeMarcar: false, falhou: false, noticiasSalvas: {}, filtroSalvas: false };
   const ABAS = [["capa", "capa"], ["hoje", "hoje"], ["noticias", "semana"], ["musica", "música"], ["filmes", "filmes"], ["livros", "livros"], ["melhores", "melhores 2026"], ["agenda", "agenda"], ["diario", "diário"], ["arquivo", "arquivo"]];
   const DSEM = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
 
@@ -5236,6 +6286,10 @@ dialog.texto.convite-dlg {
         localStorage.setItem("fo-idas-mod", JSON.stringify(S.idasMod)); localStorage.setItem("fo-idas-del", JSON.stringify(S.idasDel));
         localStorage.setItem("fo-notas-novas", JSON.stringify(S.notasNovas));
         localStorage.setItem("fo-ag-pedidos", JSON.stringify(S.agPedidos));
+        localStorage.setItem("fo-diario-mod", JSON.stringify(S.diarioMod));
+        localStorage.setItem("fo-diario-del", JSON.stringify(S.diarioDel));
+        localStorage.setItem("fo-importacoes-diario", JSON.stringify(S.importacoesDiario));
+        localStorage.setItem("fo-importacoes-del", JSON.stringify(S.importacoesDel));
       } catch (e) { ok = false; }
       agendarSync();
       return ok;
@@ -5331,13 +6385,16 @@ dialog.texto.convite-dlg {
   const ROT_NOTA = ["Sem nota", "Decepcionante", "Ok, irregular", "Bom programa", "Muito bom", "Inesquecível"];
   const TAGS_CLIMA = ["casa cheia", "som ótimo", "valeu a fila", "descoberta", "clássico", "intimista", "atrasou", "inesquecível"];
   let toastTimer = null;
-  function mostrarToast(msg) {
+  function mostrarToast(msg, acaoRot, acaoFn, durMs) {
     const el = document.getElementById("fo-toast");
     if (!el || !msg) return;
-    el.textContent = msg;
+    el.replaceChildren(h("span", null, msg));
+    if (acaoRot && typeof acaoFn === "function") {
+      el.append(h("button", { type: "button", class: "fo-toast-btn", onclick: () => { el.hidden = true; clearTimeout(toastTimer); acaoFn(); } }, acaoRot));
+    }
     el.hidden = false;
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => { el.hidden = true; }, 3200);
+    toastTimer = setTimeout(() => { el.hidden = true; }, durMs || (acaoRot ? 5600 : 3200));
   }
   function estrelasEd(val, onSet, rot, fk, cls) {
     const g = h("span", { class: "ed-stars" + (cls ? " " + cls : ""), role: "group", "aria-label": rot });
@@ -6007,134 +7064,1237 @@ dialog.texto.convite-dlg {
     render();
   }
 
-  const VISTAS_DIA = [["lista", "Lista"], ["calendario", "Calendário"], ["mapa", "Mapa"], ["fotos", "Fotos"], ["numeros", "Números"]];
-  // The diary tab: styled journal with link-based intake (past or upcoming), map pinning, photos, calendar & stats.
+  // ---------- Diário · Caderno de Memórias Culturais (Eventos, Música, Cinema, Livros) ----------
+  const MIDIAS_MEM = {
+    musica: { rot: "Música", sing: "disco", pl: "discos", acao: "Ouvi", qRot: "Faixa ou momento favorito", tags: ["no fone", "em vinil", "no carro", "madrugada", "descoberta", "clássico", "no repeat", "inesquecível"] },
+    cinema: { rot: "Cinema", sing: "filme", pl: "filmes", acao: "Vi", qRot: "Cena, plano ou fala que ficou", tags: ["no cinema", "em casa", "revisitado", "madrugada", "em festival", "descoberta", "com debate", "inesquecível"] },
+    livros: { rot: "Livros", sing: "livro", pl: "livros", acao: "Li", qRot: "Trecho ou frase favorita", tags: ["físico", "e-book", "audiolivro", "em viagem", "anotado", "favorito do ano", "descoberta", "releitura"] },
+    evento: { rot: "Eventos", sing: "evento", pl: "eventos", acao: "Fui", qRot: "Momento marcante da noite", tags: TAGS_CLIMA },
+  };
+  const VISTAS_DIA = [
+    ["lista", "Memórias"],
+    ["estante", "Estante"],
+    ["calendario", "Calendário"],
+    ["mapa", "Mapa"],
+    ["fotos", "Fotos"],
+    ["numeros", "Retrospectiva"],
+    ["importar", "Importar"],
+  ];
+
+  const _rotMidia = (m) => (MIDIAS_MEM[m] ? MIDIAS_MEM[m].rot : "Memória");
+  const _midiaDeTipo = (t) => (t === "musica" || t === "cinema" || t === "livros" || t === "evento" ? t : "evento");
+  const _tipoItemRevista = (key, eixo) => (eixo === "musica" || eixo === "disco" ? "musica" : eixo === "cinema" || eixo === "filme" ? "cinema" : eixo === "livros" || eixo === "livro" ? "livros" : str(key).startsWith("radar:") ? "evento" : "musica");
+
+  function _isoDeTimestamp(ts) {
+    const s = str(ts).trim();
+    if (/^\d{4}-\d{2}-\d{2}/.test(s)) return s.slice(0, 10);
+    return isoHoje();
+  }
+
+  function _buscarObraPorKey(key) {
+    if (!key) return null;
+    // 1. Itens carregados em memória (música, cinema, livros)
+    const itM = S.itens.find((x) => x && (x._id === key || x.id === key));
+    if (itM) return { key, tipo: "musica", titulo: str(itM.album || itM.titulo), autor: str(itM.exibir_artista || itM.artista), ano: str(itM.ano || itM.data).slice(0, 4), genero: str(itM.genero), editora_selo: str(itM.selo), pais: str(itM.pais), capa: str(itM.capa), resumo: str(itM.texto || itM.olho), links: { spotify: safeUrl(itM.spotify_url), ytmusic: ytLista(itM) ? `https://music.youtube.com/playlist?list=${ytLista(itM)}` : null } };
+    const itC = S.cine_itens.find((x) => x && (x._id === key || x.id === key));
+    if (itC) return { key, tipo: "cinema", titulo: str(itC.titulo), autor: str(itC.autor || itC.direcao), ano: str(itC.ano).slice(0, 4), genero: str(itC.genero || itC.tipo), paginas_duracao: str(itC.tempo), pais: str(itC.pais), capa: str(itC.capa), resumo: str(itC.texto || itC.olho), links: { justwatch: `https://www.justwatch.com/br/busca?q=${encodeURIComponent(str(itC.titulo_original || itC.titulo))}`, letterboxd: `https://letterboxd.com/search/${encodeURIComponent(str(itC.titulo_original || itC.titulo))}/` } };
+    const itL = S.livro_itens.find((x) => x && (x._id === key || x.id === key));
+    if (itL) return { key, tipo: "livros", titulo: str(itL.titulo), autor: str(itL.autor), ano: str(itL.ano).slice(0, 4), genero: str(itL.genero || itL.tipo), editora_selo: str(itL.editora), paginas_duracao: str(itL.tempo || itL.paginas), pais: str(itL.pais), capa: str(itL.capa), resumo: str(itL.texto || itL.olho), links: { estante_virtual: `https://www.estantevirtual.com.br/busca?q=${encodeURIComponent(str(itL.titulo) + " " + str(itL.autor))}`, goodreads: `https://www.goodreads.com/search?q=${encodeURIComponent(str(itL.titulo) + " " + str(itL.autor))}` } };
+    // 2. Melhores 2026
+    const mel = S.melhores && arr(S.melhores.itens).find((x) => x && x.id === key);
+    if (mel) {
+      const tp = _tipoItemRevista(key, mel.tipo);
+      const links = {};
+      for (const [lk, lv] of [["spotify", mel.spotify_url], ["ytmusic", mel.ytmusic_url], ["justwatch", mel.justwatch_url], ["letterboxd", mel.letterboxd_url], ["stremio", mel.stremio_url], ["estante_virtual", mel.estante_url], ["google_books", mel.google_books_url]]) {
+        if (safeUrl(lv)) links[lk] = safeUrl(lv);
+      }
+      return { key, tipo: tp, titulo: str(mel.titulo), autor: str(mel.autor), ano: str(mel.ano || "2026").slice(0, 4), genero: str(mel.genero), editora_selo: str(mel.editora || mel.selo), pais: str(mel.pais), capa: str(mel.capa), resumo: str(mel.chamada), links, _melhor: mel };
+    }
+    // 3. Índice do Arquivo
+    const arq = arr(S.arquivoIndex).find((x) => x && x.key === key);
+    if (arq) {
+      const tp = _tipoItemRevista(key, arq.eixo);
+      return { key, tipo: tp, titulo: str(arq.t1), autor: str(arq.artista || arq.t2), ano: "", genero: str(arq.ctx), capa: str(arq.capa), resumo: "", links: {} };
+    }
+    // 4. Guias carregados
+    if (key.includes("~")) {
+      const [gid, ixS] = key.split("~");
+      const ix = Number(ixS);
+      for (const [col, listK, tp] of [["guias", "albuns", "musica"], ["cine_guias", "filmes", "cinema"], ["livro_guias", "livros", "livros"]]) {
+        const g = arr(S[col]).find((x) => x && x._id === gid);
+        const it = g && arr(g[listK])[ix];
+        if (it) return { key, tipo: tp, titulo: str(it.album || it.titulo), autor: str(it.exibir_artista || it.artista || it.autor), ano: str(it.ano || "").slice(0, 4), genero: str(it.genero || g.titulo), capa: str(it.capa || it.imagem), resumo: str(it.nota || it.texto || ""), links: {} };
+      }
+    }
+    return null;
+  }
+
+  function importacoesTodas() {
+    const del = S.importacoesDel || {};
+    const statusPub = (S.diarioDados && S.diarioDados.importacoes_status) || {};
+    const porId = new Map();
+    for (const p of arr(S.importacoesDiario)) {
+      if (!p || !p.id || del[p.id]) continue;
+      const st = statusPub[p.id];
+      const merged = { ...p };
+      if (st && typeof st === "object") {
+        // Status processado pelo servidor prevalece quando local ainda está pendente
+        if (merged.estado === "pendente" || !merged.estado || str(st.processado_em) >= str(merged.atualizado_em || merged.criado_em || "")) {
+          merged.estado = st.estado || merged.estado;
+          if (st.entrada_id) merged.entrada_id = st.entrada_id;
+          if (st.capa) merged.capa = st.capa;
+          if (st.titulo) merged.titulo_resolvido = st.titulo;
+          if (st.autor) merged.autor_resolvido = st.autor;
+          if (st.tipo) merged.tipo = st.tipo;
+          if (st.fonte_usada) merged.fonte_usada = st.fonte_usada;
+          if (st.motivo) merged.motivo = st.motivo;
+          if (st.processado_em) merged.processado_em = st.processado_em;
+        }
+      }
+      porId.set(p.id, merged);
+    }
+    // Se um item foi processado no shard público mas este aparelho ainda não baixou o estado privado
+    for (const [iid, st] of Object.entries(statusPub)) {
+      if (del[iid] || porId.has(iid) || !st || typeof st !== "object") continue;
+      porId.set(iid, { ...st, id: iid, _remoto: true, entrada: st.titulo || iid, criado_em: st.processado_em || "" });
+    }
+    return [...porId.values()].sort((a, b) => str(b.processado_em || b.criado_em).localeCompare(str(a.processado_em || a.criado_em)));
+  }
+
+  function memoriasTodas() {
+    const del = S.diarioDel || {};
+    const dMod = S.diarioMod || {};
+    const catPub = (S.diarioDados && S.diarioDados.catalogo) || {};
+    const impPorId = new Map(arr(S.importacoesDiario).filter((p) => p && p.id).map((p) => [p.id, p]));
+    const porId = new Map();
+    const chavesCobertas = new Set();
+
+    // 1. Eventos / Idas do Radar & Diário das Idas (100% compatível!)
+    for (const ida of idasTodas()) {
+      const mId = `ida:${ida.id}`;
+      if (del[mId]) continue;
+      const fs = fotosDe(ida);
+      const item = {
+        ...ida,
+        id: ida.id,
+        _memId: mId,
+        _midia: "evento",
+        _subtipo: TIPOS_AG[ida.tipo] ? ida.tipo : "outros",
+        _ehIda: true,
+        _idaRef: ida,
+        capa: fs.length ? fotoUrl(fs[0]) : "",
+        titulo: str(ida.titulo || ida.evento),
+        autor: [str(ida.local).split(",")[0].trim(), str(ida.bairro).trim()].filter(Boolean).join(" · "),
+        data: str(ida.data),
+        nota: Number(ida.nota) || 0,
+        favorito: Boolean(ida.favorito),
+        citacao: str(ida.citacao || ""),
+        comentario: str(ida.comentario || ""),
+        tags: arr(ida.tags).map(str).filter(Boolean),
+        com: str(ida.com || ""),
+        origem: str(ida.origem || "agenda"),
+      };
+      porId.set(mId, item);
+      if (ida.key) chavesCobertas.add(`radar:${ida.key}`);
+    }
+
+    // 2. Entradas enriquecidas pelo sync (`data/diario.json` -> catalogo)
+    for (const [eid, cat] of Object.entries(catPub)) {
+      if (!cat || typeof cat !== "object" || del[eid]) continue;
+      const origImp = cat.importacao_id ? impPorId.get(cat.importacao_id) : null;
+      const midia = _midiaDeTipo(cat.tipo);
+      const m = {
+        id: eid,
+        _memId: eid,
+        _midia: midia,
+        _subtipo: str(cat.subtipo || ""),
+        key: str(cat.ref_key || ""),
+        importacao_id: str(cat.importacao_id || ""),
+        titulo: str(cat.titulo),
+        autor: str(cat.autor),
+        titulo_original: str(cat.titulo_original || ""),
+        ano: str(cat.ano || ""),
+        genero: str(cat.genero || ""),
+        editora_selo: str(cat.editora_selo || ""),
+        pais: str(cat.pais || ""),
+        paginas_duracao: str(cat.paginas_duracao || ""),
+        faixas: arr(cat.faixas),
+        local: str((origImp && origImp.local) || cat.local || ""),
+        bairro: str(cat.bairro || ""),
+        capa: str(cat.capa || ""),
+        resumo: str(cat.resumo || ""),
+        links: cat.links && typeof cat.links === "object" ? cat.links : {},
+        data: str((origImp && origImp.data) || _isoDeTimestamp(cat.processado_em)),
+        nota: Number((origImp && origImp.nota) || 0),
+        favorito: Boolean(origImp && origImp.favorito),
+        com: str((origImp && origImp.com) || ""),
+        tags: arr(origImp && origImp.tags).map(str).filter(Boolean),
+        citacao: str((origImp && origImp.citacao) || ""),
+        comentario: str((origImp && origImp.comentario) || ""),
+        origem: "importado",
+        fonte_usada: str(cat.fonte_usada || ""),
+        criadoEm: str((origImp && origImp.criado_em) || cat.processado_em || ""),
+        atualizadoEm: str(cat.processado_em || ""),
+      };
+      porId.set(eid, m);
+      if (m.key) chavesCobertas.add(m.key);
+    }
+
+    // 3. Memórias criadas/editadas diretamente pelo leitor (`diarioMod`, vencem se mais recentes)
+    for (const [eid, mod] of Object.entries(dMod)) {
+      if (!mod || typeof mod !== "object" || del[eid]) continue;
+      const base = porId.get(eid);
+      if (base && str(base.atualizadoEm) > str(mod.atualizadoEm) && base.origem === "importado") {
+        // Mescla metadados novos preservando campos pessoais
+        porId.set(eid, { ...base, ...mod, _memId: eid, _midia: _midiaDeTipo(mod.tipo || base._midia), capa: mod.capa || base.capa, links: { ...(base.links || {}), ...(mod.links || {}) }, _pend: true });
+      } else {
+        porId.set(eid, {
+          ...mod,
+          id: eid,
+          _memId: eid,
+          _midia: _midiaDeTipo(mod.tipo),
+          titulo: str(mod.titulo),
+          autor: str(mod.autor),
+          data: str(mod.data || _isoDeTimestamp(mod.criadoEm)),
+          nota: Number(mod.nota) || 0,
+          favorito: Boolean(mod.favorito),
+          tags: arr(mod.tags).map(str).filter(Boolean),
+          links: mod.links && typeof mod.links === "object" ? mod.links : {},
+          origem: str(mod.origem || "diario"),
+          _pend: true,
+        });
+      }
+      if (mod.key) chavesCobertas.add(mod.key);
+    }
+
+    // 4. Síntese automática das recomendações marcadas como consumidas ("ouvi" / "Vi" / "Li")
+    for (const [key, val] of Object.entries(S.marcas || {})) {
+      if (val !== "ouvi" || key.startsWith("radar:") || chavesCobertas.has(key)) continue;
+      const autoId = `marca:${key}`;
+      if (del[autoId]) continue;
+      const obra = _buscarObraPorKey(key);
+      if (!obra || !obra.titulo) continue;
+      const emTs = S.marcasEm && S.marcasEm[key];
+      porId.set(autoId, {
+        id: autoId,
+        _memId: autoId,
+        _midia: obra.tipo,
+        _rapido: true,
+        key,
+        titulo: obra.titulo,
+        autor: obra.autor,
+        ano: obra.ano,
+        genero: obra.genero,
+        editora_selo: obra.editora_selo || "",
+        pais: obra.pais || "",
+        paginas_duracao: obra.paginas_duracao || "",
+        capa: obra.capa || "",
+        resumo: obra.resumo || "",
+        links: obra.links || {},
+        data: _isoDeTimestamp(emTs),
+        nota: 0,
+        favorito: false,
+        com: "",
+        tags: [],
+        citacao: "",
+        comentario: "",
+        origem: "faixa-oculta",
+        _melhor: obra._melhor || null,
+      });
+    }
+
+    const out = [...porId.values()];
+    out.sort((a, b) => str(b.data).localeCompare(str(a.data)) || str(b.atualizadoEm || b.criadoEm).localeCompare(str(a.atualizadoEm || a.criadoEm)));
+    return out;
+  }
+
+  function memoriaParaKey(key) {
+    if (!key) return null;
+    if (key.startsWith("radar:")) {
+      const i = idaDeKey(key.slice(6));
+      return i ? `ida:${i.id}` : null;
+    }
+    const found = memoriasTodas().find((m) => m.key === key && !m._rapido);
+    return found || null;
+  }
+
+  function abrirNaRevistaPorKey(key, melhorObj) {
+    if (melhorObj) { abrirPainelMelhor(melhorObj); return; }
+    if (!key) return;
+    const mel = S.melhores && arr(S.melhores.itens).find((x) => x && x.id === key);
+    if (mel) { abrirPainelMelhor(mel); return; }
+    abrirLeitura(key);
+  }
+
+  // ---------- Detalhe da Memória (#dlg-mem-view) ----------
+  let memViewLista = [], memViewId = null, memViewOpener = null;
+  function fecharDetalheMemoria() {
+    const d = document.getElementById("dlg-mem-view");
+    if (d && d.open) d.close();
+  }
+  function aposFecharDetalheMemoria() {
+    memViewId = null;
+    const d = document.getElementById("dlg-mem-view");
+    if (d) d.replaceChildren();
+    if (memViewOpener && document.contains(memViewOpener)) { memViewOpener.focus({ preventScroll: true }); }
+    memViewOpener = null;
+  }
+  function abrirDetalheMemoria(mem, listaCtx, opener) {
+    if (!mem) return;
+    if (Array.isArray(listaCtx) && listaCtx.length) memViewLista = listaCtx;
+    memViewId = mem._memId || mem.id;
+    if (opener) memViewOpener = opener;
+    desenharDetalheMemoria(mem);
+    const d = document.getElementById("dlg-mem-view");
+    if (d && !d.open) d.showModal();
+    if (d) d.scrollTop = 0;
+  }
+  function desenharDetalheMemoria(mem) {
+    const d = document.getElementById("dlg-mem-view");
+    if (!d) return;
+    const m = mem._midia || "evento";
+    const infoM = MIDIAS_MEM[m] || MIDIAS_MEM.evento;
+    const idx = memViewLista.findIndex((x) => (x._memId || x.id) === (mem._memId || mem.id));
+    const prev = idx > 0 ? memViewLista[idx - 1] : null;
+    const next = idx >= 0 && idx < memViewLista.length - 1 ? memViewLista[idx + 1] : null;
+    const capaSrc = safeUrl(mem.capa) || (m === "evento" && mem._idaRef && fotosDe(mem._idaRef).length ? fotoUrl(fotosDe(mem._idaRef)[0]) : null);
+    const mesAno = /^\d{4}-\d{2}/.test(str(mem.data)) ? str(mem.data).slice(0, 7) : "";
+    const relacionadas = mesAno ? memoriasTodas().filter((x) => (x._memId || x.id) !== (mem._memId || mem.id) && str(x.data).startsWith(mesAno)).slice(0, 4) : [];
+
+    const ficha = [];
+    if (mem.ano) ficha.push(["Ano", str(mem.ano)]);
+    if (mem.genero) ficha.push(["Gênero", str(mem.genero)]);
+    if (mem.editora_selo) ficha.push([m === "musica" ? "Selo" : "Editora", str(mem.editora_selo)]);
+    if (mem.pais) ficha.push(["País", str(mem.pais)]);
+    if (mem.paginas_duracao) ficha.push([m === "livros" ? "Extensão" : "Duração", str(mem.paginas_duracao)]);
+    if (mem.local) ficha.push(["Local", [mem.local, mem.bairro].filter(Boolean).join(" · ")]);
+    if (mem.com) ficha.push(["Com quem", str(mem.com).replace(/^com\s+/i, "")]);
+    ficha.push(["Origem", mem.origem === "importado" ? `Importado${mem.fonte_usada ? " · " + mem.fonte_usada : ""}` : mem.origem === "faixa-oculta" ? "Recomendação Faixa Oculta" : mem.origem === "radar" ? "Radar Cultural" : "Diário pessoal"]);
+
+    const linksConsumo = [];
+    const rotLink = { spotify: "Spotify ↗", ytmusic: "YT Music ↗", deezer: "Deezer ↗", apple: "Apple Music ↗", justwatch: "JustWatch ↗", letterboxd: "Letterboxd ↗", stremio: "Stremio ↗", imdb: "IMDb ↗", wikipedia: "Wikipedia ↗", trailer: "Trailer ↗", estante_virtual: "Estante Virtual ↗", google_books: "Google Books ↗", goodreads: "Goodreads ↗", origem: "Página original ↗" };
+    const urlsLinks = new Set();
+    for (const [k, u] of Object.entries(mem.links || {})) {
+      const su = safeUrl(u);
+      if (su) {
+        urlsLinks.add(su.replace(/\/+$/, "").toLowerCase());
+        linksConsumo.push(h("a", { href: su, target: "_blank", rel: "noopener", class: "btn" }, rotLink[k] || `${k} ↗`));
+      }
+    }
+    const sLink = safeUrl(mem.link);
+    if (sLink && !urlsLinks.has(sLink.replace(/\/+$/, "").toLowerCase())) linksConsumo.push(h("a", { href: sLink, target: "_blank", rel: "noopener", class: "btn" }, "Link salvo ↗"));
+
+    const toggleFav = () => {
+      if (!S.podeMarcar) return;
+      if (mem._ehIda) {
+        const { id, _pend, ...base } = mem._idaRef;
+        const agora = new Date().toISOString();
+        S.idasMod = { ...S.idasMod, [id]: { ...base, favorito: !mem.favorito, atualizadoEm: agora } };
+        persistirEstado();
+        const atualizada = memoriasTodas().find((x) => x._memId === mem._memId);
+        render();
+        if (atualizada) desenharDetalheMemoria(atualizada);
+      } else {
+        const eid = mem._rapido ? `mem-${slugifyMem(mem.titulo)}-${hashLink(mem.key).slice(0, 6)}` : mem.id;
+        const agora = new Date().toISOString();
+        const novoObj = {
+          id: eid, key: mem.key || "", tipo: m, titulo: mem.titulo, autor: mem.autor || "", ano: mem.ano || "",
+          genero: mem.genero || "", editora_selo: mem.editora_selo || "", pais: mem.pais || "", paginas_duracao: mem.paginas_duracao || "",
+          local: mem.local || "", bairro: mem.bairro || "", capa: mem.capa || "", resumo: mem.resumo || "", links: mem.links || {},
+          data: mem.data || isoHoje(), nota: mem.nota || 0, favorito: !mem.favorito, com: mem.com || "", tags: mem.tags || [],
+          citacao: mem.citacao || "", comentario: mem.comentario || "", origem: mem.origem || "diario", criadoEm: mem.criadoEm || agora, atualizadoEm: agora,
+        };
+        S.diarioMod = { ...S.diarioMod, [eid]: novoObj };
+        persistirEstado();
+        const atualizada = memoriasTodas().find((x) => x._memId === eid);
+        render();
+        if (atualizada) desenharDetalheMemoria(atualizada);
+      }
+    };
+
+    const artCls = "mv-art" + (m === "musica" ? " sq" : m === "evento" ? " land" : "");
+    d.dataset.m = m;
+    d.replaceChildren(h("div", { class: "mv-wrap", "data-m": m },
+      h("div", { class: "mv-top-bar" },
+        h("div", { class: "ag-bt" },
+          h("span", { class: "mono", style: "color:var(--mc)" }, `● ${infoM.rot} · ${fmtData(mem.data)}`),
+          mem._pend ? tagSinc() : null,
+          mem._rapido ? h("span", { class: "mem-tag orig" }, "registro rápido") : null),
+        h("div", { class: "ag-bt" },
+          prev ? h("button", { type: "button", class: "btn", "aria-label": "Memória anterior", onclick: () => abrirDetalheMemoria(prev) }, "← Anterior") : null,
+          next ? h("button", { type: "button", class: "btn", "aria-label": "Próxima memória", onclick: () => abrirDetalheMemoria(next) }, "Próxima →") : null,
+          h("button", { type: "button", class: "l-btn", onclick: fecharDetalheMemoria, "aria-label": "Fechar memória" }, "Fechar ×"))),
+      h("div", { class: "mv-grid" },
+        h("div", { class: artCls },
+          capaSrc ? h("img", { src: capaSrc, alt: `Capa de ${str(mem.titulo)}` })
+            : h("div", { class: "mv-ph" }, str(mem.titulo))),
+        h("div", { class: "mv-meta-col" },
+          h("h2", { id: "dlg-mem-view-tit" }, str(mem.titulo)),
+          mem.autor ? h("p", { class: "mv-autor" }, str(mem.autor)) : null,
+          h("div", { class: "mem-rate-row" },
+            mem.nota ? estrelasTxt(mem.nota) : h("span", { class: "mono", style: "color:var(--muted)" }, "sem nota ainda"),
+            mem.nota ? h("span", { class: "mono", style: "color:var(--mc)" }, ROT_NOTA[mem.nota] || "") : null,
+            h("button", { type: "button", class: "ed-fav-btn", "aria-pressed": String(Boolean(mem.favorito)), disabled: !S.podeMarcar, onclick: toggleFav }, mem.favorito ? "♥ Favorito" : "♡ Favoritar")),
+          mem.citacao ? h("blockquote", { class: "mv-quote" }, `“${str(mem.citacao)}”`) : null,
+          mem.comentario ? h("div", { class: "mv-refl" }, str(mem.comentario).split(/\n+/).filter(Boolean).map((p) => h("p", null, p))) : null,
+          !mem.comentario && mem.resumo ? h("p", { class: "mem-sub", style: "font-style:normal;color:var(--muted);line-height:1.5" }, str(mem.resumo)) : null,
+          arr(mem.tags).length ? h("div", { class: "mem-badges" }, arr(mem.tags).map((tg) => h("span", { class: "mem-tag" }, tg))) : null,
+          m === "evento" && mem._idaRef && arr(mem._idaRef.itens).length ? h("ul", { class: "ida", style: "display:grid;border:0;background:transparent;padding:0;margin:4px 0" },
+            arr(mem._idaRef.itens).map((x) => h("li", { style: "border-left:3px solid var(--mc);padding-left:8px" }, h("b", null, str(x.nome)), x.viu === false ? h("span", { class: "tag" }, "perdemos") : estrelasTxt(Number(x.nota) || 0), x.obs ? h("span", { class: "ob" }, str(x.obs)) : null))) : null,
+          m === "evento" && mem._idaRef && fotosDe(mem._idaRef).length > 1 ? gradeFotos(mem._idaRef) : null,
+          arr(mem.faixas).length ? h("p", { class: "mono", style: "color:var(--muted);font-size:11px" }, `Faixas: ${arr(mem.faixas).slice(0, 5).join(" · ")}`) : null,
+          ficha.length ? h("dl", { class: "mv-ficha" }, ficha.flatMap(([k, v]) => [h("dt", null, k), h("dd", null, v)])) : null,
+          h("div", { class: "acts", style: "margin-top:8px" },
+            S.podeMarcar ? h("button", { type: "button", class: "btn pri", onclick: () => { fecharDetalheMemoria(); if (mem._ehIda) abrirEditor(mem._idaRef, `ida:${mem.id}`); else abrirEditorMemoria(mem); } }, mem._rapido ? "Completar memória" : "Editar memória") : null,
+            (mem.key && !mem.key.startsWith("radar:")) ? h("button", { type: "button", class: "btn", onclick: () => { fecharDetalheMemoria(); abrirNaRevistaPorKey(mem.key, mem._melhor); } }, "Abrir na revista ↗") : null,
+            m === "evento" && mem._idaRef && coordDe(mem._idaRef) ? h("button", { type: "button", class: "btn", onclick: () => { const c = coordDe(mem._idaRef); fecharDetalheMemoria(); focoMapaPendente = c.chave; S.diaVista = "mapa"; trocarAba("diario"); render(); } }, "📍 Ver no mapa") : null,
+            ...linksConsumo))),
+      relacionadas.length ? h("div", { class: "mv-rel" },
+        h("span", { class: "mono", style: "color:var(--muted)" }, `Também em ${MESES_L[Number(mesAno.slice(5, 7)) - 1]} ${mesAno.slice(0, 4)}`),
+        h("div", { class: "mv-rel-grid" }, relacionadas.map((r) => {
+          const rc = safeUrl(r.capa);
+          return h("button", { type: "button", class: "mv-rel-btn", onclick: () => abrirDetalheMemoria(r) },
+            rc ? h("img", { src: rc, alt: "", loading: "lazy" }) : null,
+            h("span", null, h("b", null, str(r.titulo)), h("small", null, _rotMidia(r._midia))));
+        }))) : null));
+  }
+
+  // ---------- Editor de Memória (Música, Cinema, Livros e atalho para Eventos) (#dlg-memoria) ----------
+  const slugifyMem = (t) => nrm(str(t)).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 32) || "memoria";
+  let memEdit = null, memEditOpener = null, memEditFoco = null;
+  function memoriaEmBranco(tipo) {
+    return {
+      tipo: tipo && MIDIAS_MEM[tipo] && tipo !== "evento" ? tipo : "musica",
+      titulo: "", autor: "", ano: "", genero: "", editora_selo: "", pais: "", paginas_duracao: "",
+      capa: "", resumo: "", local: "", com: "", data: isoHoje(), nota: 0, favorito: false,
+      tags: [], citacao: "", comentario: "", link: "", links: {}, origem: "diario", criadoEm: new Date().toISOString(),
+    };
+  }
+  function fecharEditorMemoria() {
+    const d = document.getElementById("dlg-memoria");
+    if (d && d.open) d.close();
+    aposFecharEditorMemoria();
+  }
+  function aposFecharEditorMemoria() {
+    if (!memEdit) return;
+    memEdit = null;
+    const d = document.getElementById("dlg-memoria");
+    if (d) d.replaceChildren();
+    render();
+    if (memEditOpener && document.contains(memEditOpener)) memEditOpener.focus({ preventScroll: false });
+    memEditOpener = null;
+  }
+  function abrirEditorMemoria(base, opener) {
+    if (base && base._ehIda && base._idaRef) { abrirEditor(base._idaRef, `ida:${base.id}`); return; }
+    memEdit = structuredClone(base || memoriaEmBranco("musica"));
+    if (memEdit._rapido) {
+      delete memEdit._rapido;
+      memEdit._origKey = memEdit.key;
+      memEdit.id = `mem-${slugifyMem(memEdit.titulo)}-${hashLink(memEdit.key || memEdit.titulo).slice(0, 6)}`;
+    }
+    delete memEdit._pend; delete memEdit._melhor; delete memEdit._memId;
+    memEdit.tipo = _midiaDeTipo(memEdit._midia || memEdit.tipo);
+    if (memEdit.tipo === "evento") memEdit.tipo = "musica";
+    memEdit.tags = arr(memEdit.tags).map(str).filter(Boolean);
+    memEdit._apagar = false;
+    memEditOpener = opener || document.activeElement;
+    desenharEditorMemoria();
+    const d = document.getElementById("dlg-memoria");
+    if (d && !d.open) d.showModal();
+    if (d) { d.scrollTop = 0; d.querySelector('[data-mf="titulo"]')?.focus({ preventScroll: true }); }
+  }
+  function desenharEditorMemoria() {
+    const d = document.getElementById("dlg-memoria");
+    if (!d || !memEdit) return;
+    const ae = document.activeElement, fk = memEditFoco || (ae && d.contains(ae) ? ae.getAttribute("data-mf") : null);
+    memEditFoco = null;
+    const infoM = MIDIAS_MEM[memEdit.tipo] || MIDIAS_MEM.musica;
+    const novo = !memEdit.id || !S.diarioMod[memEdit.id] && !((S.diarioDados && S.diarioDados.catalogo) || {})[memEdit.id];
+    const inp = (k, attrs) => {
+      const i = h("input", { type: "text", id: `mem-${k}`, "data-mf": k, ...(attrs || {}) });
+      i.value = str(memEdit[k]);
+      i.addEventListener("input", () => { memEdit[k] = i.value; });
+      return i;
+    };
+    const campo = (rot, el) => h("label", { class: "fld" }, h("span", null, rot), el);
+    const redesenhar = (foco) => { memEditFoco = foco; desenharEditorMemoria(); };
+    const taCom = h("textarea", { id: "mem-comentario", "data-mf": "comentario", rows: "4", placeholder: "Suas impressões, lembranças, o que mexeu com você, por que vale revisitar…" });
+    taCom.value = str(memEdit.comentario);
+    taCom.addEventListener("input", () => { memEdit.comentario = taCom.value; });
+    const taCit = h("textarea", { id: "mem-citacao", "data-mf": "citacao", rows: "2", placeholder: `${infoM.qRot}…` });
+    taCit.value = str(memEdit.citacao);
+    taCit.addEventListener("input", () => { memEdit.citacao = taCit.value; });
+    const notaLbl = h("span", { class: "ed-nota-lbl" }, ROT_NOTA[Number(memEdit.nota) || 0] || "Sem nota");
+    const err = h("p", { class: "ed-err", role: "alert" });
+    const capaSrc = safeUrl(memEdit.capa);
+
+    d.dataset.m = memEdit.tipo;
+    d.replaceChildren(h("form", { class: "ida-ed", "data-m": memEdit.tipo, novalidate: true, onsubmit: (e) => { e.preventDefault(); salvarMemoria(err); } },
+      h("div", { class: "lt-bar" },
+        h("span", { class: "mono", style: "color:var(--mc)" }, novo ? "Diário · nova memória" : `Diário · editar ${infoM.sing}`),
+        h("button", { class: "l-btn", type: "button", onclick: fecharEditorMemoria, "aria-label": "Fechar sem salvar" }, "Fechar ×")),
+      h("h2", { id: "dlg-mem-tit" }, novo ? "registrar memória" : "editar memória"),
+      h("section", { class: "ed-sec" },
+        h("h3", { class: "ed-sec-tit" }, "01 · A obra"),
+        h("div", { class: "ed-tipos", role: "group", "aria-label": "Tipo de memória" },
+          [["musica", "Música"], ["cinema", "Cinema"], ["livros", "Livros"]].map(([k, rot]) => h("button", {
+            type: "button", class: "ed-tipo", "data-mf": `tipo-${k}`, "data-m": k, "aria-pressed": String(memEdit.tipo === k),
+            style: "--tc:var(--mcf);--on-t:var(--mcon)",
+            onclick: () => { memEdit.tipo = k; redesenhar(`tipo-${k}`); }
+          }, h("i", { "aria-hidden": "true" }), rot)),
+          h("button", {
+            type: "button", class: "ed-tipo", style: "--tc:var(--verde-f);--on-t:var(--on-verde)",
+            onclick: () => { fecharEditorMemoria(); abrirEditor(idaEmBranco(), "nova"); }
+          }, h("i", { "aria-hidden": "true" }), "Evento / Ida →")),
+        capaSrc ? h("div", { class: "ed-cover-prev" },
+          h("img", { src: capaSrc, alt: "Prévia da capa" }),
+          h("div", { style: "min-width:0;flex:1" }, h("span", { class: "mono", style: "color:var(--muted)" }, "Capa vinculada"), h("p", { class: "dica", style: "margin:2px 0 0" }, "Obtida do acervo ou na sincronização."))) : null,
+        campo(memEdit.tipo === "musica" ? "Álbum ou faixa" : "Título", inp("titulo", { placeholder: memEdit.tipo === "musica" ? "Ex.: In Rainbows" : memEdit.tipo === "cinema" ? "Ex.: Ainda Estou Aqui" : "Ex.: A Hora da Estrela", required: true })),
+        h("div", { class: "g2" },
+          campo(memEdit.tipo === "musica" ? "Artista ou banda" : memEdit.tipo === "cinema" ? "Direção" : "Autor(a)", inp("autor")),
+          campo("Data em que consumiu", inp("data", { type: "date", required: true }))),
+        h("div", { class: "g2" },
+          campo("Ano de lançamento", inp("ano", { placeholder: "2026" })),
+          campo("Gênero", inp("genero", { placeholder: "Ex.: Indie rock, drama, ensaio" }))),
+        h("div", { class: "g2" },
+          campo(memEdit.tipo === "musica" ? "Selo (opcional)" : memEdit.tipo === "livros" ? "Editora (opcional)" : "País (opcional)", inp(memEdit.tipo === "cinema" ? "pais" : "editora_selo")),
+          campo(memEdit.tipo === "livros" ? "Páginas (opcional)" : "Duração (opcional)", inp("paginas_duracao"))),
+        campo("Capa oficial (URL https:// ou capas/… opcional)", inp("capa", { type: "text", placeholder: "Deixe em branco para manter ou buscar na sincronização", inputmode: "url" }))),
+      h("section", { class: "ed-sec" },
+        h("h3", { class: "ed-sec-tit" }, "02 · Sua memória"),
+        h("div", { class: "fld" }, h("span", null, "Avaliação & favorito"),
+          h("div", { class: "ed-stars-wrap" },
+            estrelasEd(Number(memEdit.nota) || 0, (n) => { memEdit.nota = n; notaLbl.textContent = ROT_NOTA[n] || "Sem nota"; }, "Nota", "mnota", "big"),
+            notaLbl,
+            h("button", { type: "button", class: "ed-fav-btn", "data-mf": "fav", "aria-pressed": String(Boolean(memEdit.favorito)), onclick: () => { memEdit.favorito = !memEdit.favorito; redesenhar("fav"); } }, memEdit.favorito ? "♥ Favorito" : "♡ Favoritar"))),
+        campo(infoM.qRot, taCit),
+        campo("Impressões & memória", taCom),
+        h("div", { class: "g2" },
+          campo("Com quem (opcional)", inp("com", { placeholder: "Ex.: sozinho, Taissa, amigos" })),
+          campo(memEdit.tipo === "cinema" ? "Onde viu (opcional)" : memEdit.tipo === "livros" ? "Formato / onde leu" : "Onde ouviu", inp("local", { placeholder: memEdit.tipo === "cinema" ? "Ex.: Estação Net, MUBI" : "Ex.: vinil, fone, viagem" }))),
+        h("div", { class: "fld" }, h("span", null, "Clima & contexto (opcional)"),
+          h("div", { class: "ed-chips" }, infoM.tags.map((tg, idx) => {
+            const tem = memEdit.tags.includes(tg);
+            return h("button", {
+              type: "button", class: "ed-chip", "data-mf": `mtag-${idx}`, "aria-pressed": String(tem),
+              onclick: () => { memEdit.tags = tem ? memEdit.tags.filter((x) => x !== tg) : [...memEdit.tags, tg]; redesenhar(`mtag-${idx}`); }
+            }, tg);
+          }))),
+        campo("Link de referência (opcional)", inp("link", { type: "url", placeholder: "https://…", inputmode: "url" }))),
+      err,
+      h("div", { class: "ed-pe" },
+        h("div", null,
+          h("button", { type: "submit", class: "btn pri", disabled: !S.podeMarcar }, "Salvar no diário"),
+          h("button", { type: "button", class: "btn", onclick: fecharEditorMemoria }, "Cancelar")),
+        novo && !memEdit._origKey ? null : h("button", {
+          type: "button", class: "btn del" + (memEdit._apagar ? " conf" : ""), disabled: !S.podeMarcar,
+          onclick: () => { if (!memEdit._apagar) { memEdit._apagar = true; redesenhar(null); return; } apagarMemoria(); }
+        }, memEdit._apagar ? "Confirmar: remover do diário" : "Remover"))));
+    const alvo = fk && d.querySelector(`[data-mf="${CSS.escape(fk)}"]`);
+    if (alvo) alvo.focus({ preventScroll: true });
+  }
+  function salvarMemoria(err) {
+    if (!memEdit || !S.podeMarcar) return;
+    const titulo = str(memEdit.titulo).trim(), data = str(memEdit.data).trim(), link = str(memEdit.link).trim(), capa = str(memEdit.capa).trim();
+    if (!titulo) { err.textContent = "Informe o título."; return; }
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(data)) { err.textContent = "Informe a data."; return; }
+    if (link && !safeUrl(link)) { err.textContent = "O link precisa começar com https://"; return; }
+    if (capa && !safeUrl(capa)) { err.textContent = "A capa precisa ser https:// ou do acervo local."; return; }
+    const agora = new Date().toISOString();
+    const id = memEdit.id || `mem-${slugifyMem(titulo)}-${Date.now().toString(36).slice(-5)}`;
+    const { id: _id, _apagar, _origKey, ...resto } = memEdit;
+    const dados = {
+      ...resto, id, titulo, data, link, capa,
+      autor: str(resto.autor).trim(), ano: str(resto.ano).trim(), genero: str(resto.genero).trim(),
+      editora_selo: str(resto.editora_selo).trim(), pais: str(resto.pais).trim(), paginas_duracao: str(resto.paginas_duracao).trim(),
+      local: str(resto.local).trim(), com: str(resto.com).trim(), citacao: str(resto.citacao).trim(), comentario: str(resto.comentario).trim(),
+      nota: Number(resto.nota) || 0, favorito: Boolean(resto.favorito), tags: arr(resto.tags).map(str).filter(Boolean),
+      criadoEm: resto.criadoEm || agora, atualizadoEm: agora, origem: resto.origem || "diario",
+    };
+    const del = { ...S.diarioDel }; delete del[id];
+    S.diarioMod = { ...S.diarioMod, [id]: dados };
+    S.diarioDel = del;
+    if (dados.key && S.marcas[dados.key] !== "ouvi" && !dados.key.startsWith("radar:")) setMarca(dados.key, "ouvi");
+    persistirEstado();
+    fecharEditorMemoria();
+    mostrarToast("Memória guardada no diário.");
+  }
+  function apagarMemoria() {
+    if (!memEdit || !S.podeMarcar) return;
+    const agora = new Date().toISOString();
+    const id = memEdit.id || (memEdit._origKey ? `marca:${memEdit._origKey}` : null);
+    if (!id) { fecharEditorMemoria(); return; }
+    const mod = { ...S.diarioMod }; delete mod[id];
+    const del = { ...S.diarioDel, [id]: agora };
+    if (memEdit.key) del[`marca:${memEdit.key}`] = agora;
+    if (memEdit._origKey) del[`marca:${memEdit._origKey}`] = agora;
+    S.diarioMod = mod;
+    S.diarioDel = del;
+    persistirEstado();
+    fecharEditorMemoria();
+    mostrarToast("Memória removida do diário.");
+  }
+
+  // ---------- Importação (Um item · Colar lista · CSV/JSON) ----------
+  function detectarTipoEntrada(texto, url) {
+    const u = str(url || (str(texto).trim().startsWith("http") ? str(texto).trim() : "")).toLowerCase();
+    if (u) {
+      if (/(open\.spotify\.com|music\.youtube\.com|music\.apple\.com|bandcamp\.com|deezer\.com|pitchfork\.com|rateyourmusic\.com)/.test(u)) return ["musica", "link de música"];
+      if (/(letterboxd\.com|imdb\.com|themoviedb\.org|mubi\.com|justwatch\.com|rottentomatoes\.com)/.test(u)) return ["cinema", "link de cinema"];
+      if (/(goodreads\.com|skoob\.com\.br|openlibrary\.org|books\.google\.|amazon\.com\.br|estantevirtual\.com\.br)/.test(u)) return ["livros", "link de livro"];
+      if (/(sympla\.com\.br|shotgun\.live|ingresse\.com|bilheteriadigital\.com|eventim\.com\.br|audiorebel\.com\.br|circovoador\.com\.br|ccbb\.com\.br)/.test(u)) return ["evento", "link de evento"];
+    }
+    const t = nrm(texto);
+    if (/\b(show|concerto|festival|exposicao|mostra|teatro|circo voador|audio rebel|estudio hanoi|saloon 79|garage grindhouse|sala cecilia|ccbb)\b/.test(t)) return ["evento", "pelo texto"];
+    if (/\b(livro|romance|contos|ensaio|editora|poesia|paginas)\b/.test(t)) return ["livros", "pelo texto"];
+    if (/\b(filme|documentario|serie|cinema|direcao)\b/.test(t)) return ["cinema", "pelo texto"];
+    if (/\b(album|disco|ep|lp|faixa|banda)\b/.test(t)) return ["musica", "pelo texto"];
+    if (/\(\d{4}\)\s*$/.test(str(texto).trim()) && !/(\s-\s|\s—\s|\s–\s)/.test(str(texto))) return ["cinema", "título com ano"];
+    return ["musica", "padrão"];
+  }
+  function enfileirarImportacoes(itensNovos) {
+    if (!itensNovos.length) return 0;
+    const agora = new Date().toISOString();
+    const existentes = arr(S.importacoesDiario);
+    const assinaturas = new Set(existentes.map((x) => nrm(str(x.url || x.entrada) + "|" + str(x.tipo_sugerido))));
+    const adicionados = [];
+    for (const raw of itensNovos) {
+      const entrada = str(raw.entrada || raw.url || raw.titulo_hint).trim();
+      if (!entrada) continue;
+      const url = str(raw.url || (entrada.startsWith("https://") || entrada.startsWith("http://") ? entrada : "")).trim();
+      const tipoSug = raw.tipo_sugerido && raw.tipo_sugerido !== "auto" ? raw.tipo_sugerido : detectarTipoEntrada(entrada, url)[0];
+      const sig = nrm((url || entrada) + "|" + tipoSug);
+      if (assinaturas.has(sig)) continue;
+      assinaturas.add(sig);
+      const id = `imp-${hashLink(sig + "|" + agora + "|" + adicionados.length).slice(0, 12)}`;
+      adicionados.push({
+        id, entrada, url,
+        tipo_sugerido: tipoSug,
+        titulo_hint: str(raw.titulo_hint || "").trim(),
+        autor_hint: str(raw.autor_hint || "").trim(),
+        ano: str(raw.ano || "").trim(),
+        data: str(raw.data || "").trim(),
+        nota: Number(raw.nota) || 0,
+        favorito: Boolean(raw.favorito),
+        com: str(raw.com || "").trim(),
+        local: str(raw.local || "").trim(),
+        citacao: str(raw.citacao || "").trim(),
+        comentario: str(raw.comentario || "").trim(),
+        tags: arr(raw.tags).map(str).filter(Boolean),
+        estado: "pendente",
+        criado_em: agora,
+        atualizado_em: agora,
+      });
+    }
+    if (adicionados.length) {
+      S.importacoesDiario = [...adicionados, ...existentes];
+      persistirEstado();
+    }
+    return adicionados.length;
+  }
+  function removerImportacao(id) {
+    const agora = new Date().toISOString();
+    S.importacoesDiario = arr(S.importacoesDiario).filter((x) => x && x.id !== id);
+    S.importacoesDel = { ...S.importacoesDel, [id]: agora };
+    persistirEstado();
+    render();
+  }
+  function reenviarImportacao(id) {
+    const agora = new Date().toISOString();
+    S.importacoesDiario = arr(S.importacoesDiario).map((x) => x && x.id === id ? { ...x, estado: "pendente", motivo: "", atualizado_em: agora } : x);
+    persistirEstado();
+    render();
+    mostrarToast("Item recolocado na fila para a próxima sincronização.");
+  }
+  function _parseCsvLinhas(texto) {
+    const linhas = [];
+    let row = [], cur = "", emAspas = false;
+    for (let i = 0; i < texto.length; i++) {
+      const ch = texto[i], nx = texto[i + 1];
+      if (emAspas) {
+        if (ch === '"' && nx === '"') { cur += '"'; i++; }
+        else if (ch === '"') emAspas = false;
+        else cur += ch;
+      } else {
+        if (ch === '"') emAspas = true;
+        else if (ch === ",") { row.push(cur); cur = ""; }
+        else if (ch === "\n" || ch === "\r") {
+          if (ch === "\r" && nx === "\n") i++;
+          row.push(cur); cur = "";
+          if (row.some((c) => c.trim())) linhas.push(row);
+          row = [];
+        } else cur += ch;
+      }
+    }
+    if (cur.trim() || row.length) { row.push(cur); if (row.some((c) => c.trim())) linhas.push(row); }
+    return linhas;
+  }
+  function interpretarArquivoImportacao(nome, texto) {
+    const low = str(nome).toLowerCase();
+    if (low.endsWith(".json")) {
+      const j = JSON.parse(texto);
+      const arrIn = Array.isArray(j) ? j : Array.isArray(j.memorias) ? j.memorias : Array.isArray(j.importacoes_diario) ? j.importacoes_diario : [];
+      return arrIn.slice(0, 200).map((x) => ({
+        entrada: str(x.titulo || x.entrada || x.url),
+        titulo_hint: str(x.titulo || ""),
+        autor_hint: str(x.autor || x.artista || ""),
+        url: str(x.url || x.link || ""),
+        tipo_sugerido: _midiaDeTipo(x._midia || x.tipo || x.tipo_sugerido || "musica"),
+        data: str(x.data || "").slice(0, 10),
+        nota: Math.min(5, Math.max(0, Math.round(Number(x.nota) || 0))),
+        favorito: Boolean(x.favorito),
+        comentario: str(x.comentario || ""),
+        citacao: str(x.citacao || ""),
+        tags: arr(x.tags),
+      })).filter((x) => x.entrada);
+    }
+    const rows = _parseCsvLinhas(texto);
+    if (rows.length < 2) return [];
+    const header = rows[0].map((c) => nrm(c));
+    const idx = (...nomes) => header.findIndex((h) => nomes.some((n) => h === n || h.includes(n)));
+    const iName = idx("name", "title", "titulo"), iAuthor = idx("author", "autor", "artist"), iYear = idx("year", "ano");
+    const iDate = idx("watched date", "date read", "data", "date"), iRating = idx("rating", "my rating", "nota"), iUri = idx("letterboxd uri", "url", "link");
+    const iShelf = idx("exclusive shelf", "shelf");
+    const ehGoodreads = header.some((h) => h.includes("book id") || h.includes("date read") || h.includes("exclusive shelf"));
+    const ehLetterboxd = header.some((h) => h.includes("letterboxd") || h.includes("watched date"));
+    const out = [];
+    for (const r of rows.slice(1)) {
+      if (ehGoodreads && iShelf >= 0 && str(r[iShelf]).toLowerCase() && str(r[iShelf]).toLowerCase() !== "read") continue;
+      const tit = iName >= 0 ? str(r[iName]).trim() : str(r[0]).trim();
+      if (!tit) continue;
+      const aut = iAuthor >= 0 ? str(r[iAuthor]).trim() : "";
+      const ano = iYear >= 0 ? str(r[iYear]).trim().slice(0, 4) : "";
+      const rawDt = iDate >= 0 ? str(r[iDate]).trim().replace(/\//g, "-") : "";
+      const data = /^\d{4}-\d{2}-\d{2}/.test(rawDt) ? rawDt.slice(0, 10) : "";
+      const nota = iRating >= 0 ? Math.min(5, Math.max(0, Math.round(Number(r[iRating]) || 0))) : 0;
+      const url = iUri >= 0 ? str(r[iUri]).trim() : "";
+      const tipo = ehGoodreads ? "livros" : ehLetterboxd ? "cinema" : detectarTipoEntrada(tit + " " + aut, url)[0];
+      out.push({ entrada: aut ? `${tit} - ${aut}` : (ano ? `${tit} (${ano})` : tit), titulo_hint: tit, autor_hint: aut, ano, data, nota, url, tipo_sugerido: tipo });
+      if (out.length >= 200) break;
+    }
+    return out;
+  }
+  function exportarBackupDiario() {
+    const payload = {
+      app: "Faixa Oculta · Diário de Memórias",
+      exportado_em: new Date().toISOString(),
+      memorias: memoriasTodas().map(({ _idaRef, _melhor, ...rest }) => rest),
+      importacoes: importacoesTodas(),
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `faixa-oculta-diario-${isoHoje()}.json`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+    mostrarToast("Backup JSON do Diário exportado.");
+  }
+
+  function vistaImportacao() {
+    const modo = S.diaImpModo || "um";
+    const f = S.diaImpForm;
+    const [detTipo, detMotivo] = S.diaImpTipo !== "auto" ? [S.diaImpTipo, "escolhido por você"] : detectarTipoEntrada(f.entrada, f.entrada);
+    const detPill = h("span", { class: "imp-det-pill", "data-m": detTipo }, `● ${_rotMidia(detTipo)} (${detMotivo})`);
+
+    const inpMain = h("input", {
+      id: "imp-entrada", type: "text", value: f.entrada, autocomplete: "off",
+      placeholder: "Cole um link (Spotify, Letterboxd, Goodreads, Sympla…) ou digite Artista - Álbum / Título (Ano)",
+      oninput: (e) => {
+        f.entrada = e.target.value;
+        const [t, mot] = S.diaImpTipo !== "auto" ? [S.diaImpTipo, "escolhido"] : detectarTipoEntrada(f.entrada, f.entrada);
+        detPill.dataset.m = t;
+        detPill.textContent = `● ${_rotMidia(t)} (${mot})`;
+      },
+    });
+    const taLote = h("textarea", {
+      id: "imp-lote", class: "imp-textarea",
+      placeholder: "Um item por linha. Exemplo:\nRadiohead - In Rainbows\nAinda Estou Aqui (2024)\nA Hora da Estrela - Clarice Lispector\nhttps://open.spotify.com/album/...",
+      oninput: (e) => { S.diaImpLote = e.target.value; },
+    });
+    taLote.value = S.diaImpLote || "";
+
+    const inpFile = h("input", { type: "file", accept: ".csv,.json,text/csv,application/json", hidden: true });
+    const lerArquivo = (file) => {
+      if (!file) return;
+      const fr = new FileReader();
+      fr.onload = () => {
+        try {
+          const prev = interpretarArquivoImportacao(file.name, String(fr.result || ""));
+          S.diaImpPreview = prev;
+          S.diaImpMsg = prev.length ? `${prev.length} item(ns) reconhecido(s) em ${file.name}. Revise e envie para a fila.` : "Nenhum item reconhecido neste arquivo. Aceitamos CSV do Letterboxd, Goodreads ou JSON da Faixa Oculta.";
+        } catch (err) {
+          S.diaImpPreview = [];
+          S.diaImpMsg = "Não consegui ler o arquivo selecionado.";
+        }
+        render();
+      };
+      fr.readAsText(file, "utf-8");
+    };
+    inpFile.addEventListener("change", () => { const fl = inpFile.files && inpFile.files[0]; inpFile.value = ""; lerArquivo(fl); });
+
+    const submitUm = (e) => {
+      e.preventDefault();
+      if (!str(f.entrada).trim()) { S.diaImpMsg = "Digite um título ou cole um link antes de enviar."; render(); document.getElementById("imp-entrada")?.focus(); return; }
+      const n = enfileirarImportacoes([{ ...f, tipo_sugerido: S.diaImpTipo }]);
+      if (n) {
+        S.diaImpForm = { entrada: "", data: "", nota: 0, favorito: false, com: "", local: "", citacao: "", comentario: "" };
+        S.diaImpMsg = "Item adicionado à fila! Na próxima sincronização ele será buscado, ganhará capa oficial, ficha e entrará no seu Diário.";
+        mostrarToast("Adicionado à fila de importação.");
+      } else {
+        S.diaImpMsg = "Este item já está na fila de importação.";
+      }
+      render();
+    };
+    const submitLote = (e) => {
+      e.preventDefault();
+      const linhas = str(S.diaImpLote).split(/\n+/).map((l) => l.trim()).filter(Boolean);
+      if (!linhas.length) { S.diaImpMsg = "Cole ao menos uma linha com título ou link."; render(); return; }
+      const n = enfileirarImportacoes(linhas.map((l) => ({ entrada: l, tipo_sugerido: S.diaImpTipo })));
+      S.diaImpLote = "";
+      S.diaImpMsg = n ? `${n} item(ns) enviado(s) para a fila de importação! Eles serão processados na próxima sincronização.` : "Todos esses itens já estavam na fila.";
+      render();
+    };
+    const confirmarPreview = () => {
+      const n = enfileirarImportacoes(S.diaImpPreview);
+      S.diaImpPreview = [];
+      S.diaImpMsg = n ? `${n} item(ns) do arquivo enviado(s) para processamento na próxima sincronização.` : "Todos esses itens já estavam na fila.";
+      render();
+    };
+
+    const fila = importacoesTodas();
+    const filt = S.diaImpFiltro || "todas";
+    const filaFiltrada = fila.filter((p) => filt === "todas" || (filt === "pendente" && (p.estado || "pendente") === "pendente") || (filt === "concluido" && p.estado === "concluido") || (filt === "revisao" && (p.estado === "precisa-revisao" || p.estado === "nao-deu")));
+    const cntPend = fila.filter((p) => (p.estado || "pendente") === "pendente").length;
+    const cntOk = fila.filter((p) => p.estado === "concluido").length;
+    const cntRev = fila.filter((p) => p.estado === "precisa-revisao" || p.estado === "nao-deu").length;
+    const rotSt = { pendente: "Aguardando sincronização", concluido: "No diário ✓", "precisa-revisao": "Revisar", "nao-deu": "Não encontrado" };
+
+    const desk = h("div", { class: "imp-desk", id: "dia-importar" },
+      h("div", { class: "imp-desk-head" },
+        h("h3", null, "mesa de importação"),
+        h("div", { class: "dia-seg", role: "group", "aria-label": "Modo de importação" },
+          [["um", "Um item"], ["lote", "Colar lista"], ["arquivo", "CSV / JSON"]].map(([k, r]) => h("button", { type: "button", "aria-pressed": String(modo === k), onclick: () => { S.diaImpModo = k; S.diaImpMsg = ""; render(); } }, r)))),
+      h("p", null, "Adicione discos, filmes, livros ou eventos que você já consumiu. Na próxima sincronização, buscamos a capa oficial, ficha técnica, sinopse e links de streaming/compra — preservando suas notas e lembranças."),
+      modo !== "arquivo" ? h("div", { class: "dia-filtros-grupo", role: "group", "aria-label": "Categoria sugerida" },
+        [["auto", "Detectar"], ["musica", "Música"], ["cinema", "Cinema"], ["livros", "Livros"], ["evento", "Evento"]].map(([k, r]) => h("button", {
+          type: "button", class: "dia-chip-m", "data-m": k === "auto" ? null : k, "aria-pressed": String(S.diaImpTipo === k),
+          onclick: () => { S.diaImpTipo = k; render(); }
+        }, k !== "auto" ? h("i", { "aria-hidden": "true" }) : null, r)),
+        modo === "um" ? detPill : null) : null,
+      modo === "um" ? h("form", { novalidate: true, onsubmit: submitUm, style: "display:grid;gap:10px" },
+        h("div", { class: "imp-row-main" }, inpMain, h("button", { type: "submit", class: "btn pri", disabled: !S.podeMarcar }, "Enviar para fila")),
+        h("details", { class: "imp-extras" },
+          h("summary", null, "+ Já acrescentar data, nota, favorito ou impressão (opcional)"),
+          h("div", { class: "imp-extras-grid" },
+            h("label", { class: "fld" }, h("span", null, "Data consumida"), h("input", { type: "date", value: f.data, oninput: (e) => { f.data = e.target.value; } })),
+            h("label", { class: "fld" }, h("span", null, "Com quem"), h("input", { type: "text", placeholder: "Ex.: Taissa, sozinho", value: f.com, oninput: (e) => { f.com = e.target.value; } })),
+            h("label", { class: "fld" }, h("span", null, "Local / formato"), h("input", { type: "text", placeholder: "Ex.: vinil, Estação Net", value: f.local, oninput: (e) => { f.local = e.target.value; } })),
+            h("div", { class: "fld" }, h("span", null, "Avaliação & favorito"), h("div", { class: "ag-bt" }, estrelasEd(Number(f.nota) || 0, (n) => { f.nota = n; }, "Nota", "impst"), h("button", { type: "button", class: "ed-fav-btn", "aria-pressed": String(Boolean(f.favorito)), onclick: () => { f.favorito = !f.favorito; render(); } }, f.favorito ? "♥" : "♡"))),
+            h("label", { class: "fld", style: "grid-column:1/-1" }, h("span", null, "Impressão rápida ou trecho"), h("input", { type: "text", placeholder: "Uma frase que você quer guardar desde já…", value: f.comentario, oninput: (e) => { f.comentario = e.target.value; } })))))
+        : modo === "lote" ? h("form", { novalidate: true, onsubmit: submitLote, style: "display:grid;gap:10px" },
+          taLote,
+          h("div", { class: "ag-bt" }, h("button", { type: "submit", class: "btn pri", disabled: !S.podeMarcar }, "Enfileirar lista inteira")))
+        : h("div", { style: "display:grid;gap:10px" },
+          h("div", {
+            class: "imp-drop",
+            ondragover: (e) => { e.preventDefault(); e.currentTarget.classList.add("over"); },
+            ondragleave: (e) => e.currentTarget.classList.remove("over"),
+            ondrop: (e) => { e.preventDefault(); e.currentTarget.classList.remove("over"); const fl = e.dataTransfer?.files?.[0]; lerArquivo(fl); },
+          },
+            inpFile,
+            h("span", { class: "mono" }, "Solte um CSV (Letterboxd, Goodreads) ou JSON de backup aqui"),
+            h("button", { type: "button", class: "btn", onclick: () => inpFile.click() }, "Escolher arquivo")),
+          S.diaImpPreview.length ? h("div", { style: "display:grid;gap:8px" },
+            h("ul", { class: "imp-prev-list" }, S.diaImpPreview.slice(0, 40).map((it) => h("li", null, h("span", null, h("b", null, it.entrada), it.data ? ` · ${fmtData(it.data)}` : ""), h("span", { class: "mono", style: "color:var(--muted)" }, _rotMidia(it.tipo_sugerido))))),
+            S.diaImpPreview.length > 40 ? h("p", { class: "ob-nota" }, `… e mais ${S.diaImpPreview.length - 40} item(ns).`) : null,
+            h("div", { class: "ag-bt" },
+              h("button", { type: "button", class: "btn pri", disabled: !S.podeMarcar, onclick: confirmarPreview }, `Enviar ${S.diaImpPreview.length} item(ns) para a fila`),
+              h("button", { type: "button", class: "btn", onclick: () => { S.diaImpPreview = []; S.diaImpMsg = ""; render(); } }, "Limpar prévia"))) : null),
+      S.diaImpMsg ? h("p", { class: "ob-nota", role: "status", style: "color:var(--ink)" }, S.diaImpMsg) : null,
+      h("div", { class: "imp-sync-info" },
+        h("span", null, "A fila é processada automaticamente na próxima sincronização diária (boletim da noite/manhã). Para rodar agora no computador: "),
+        h("code", null, "python3 tools/processar_importacoes_diario.py")));
+
+    const barraFila = fila.length ? h("div", { class: "dia-filtros-grupo", role: "group", "aria-label": "Filtrar fila de importação" },
+      [["todas", `Todas (${fila.length})`], ["pendente", `Aguardando (${cntPend})`], ["concluido", `No diário (${cntOk})`], ["revisao", `Revisar (${cntRev})`]].map(([k, r]) =>
+        h("button", { type: "button", class: "chip", "aria-pressed": String(filt === k), onclick: () => { S.diaImpFiltro = k; render(); } }, r))) : null;
+
+    const listaFila = filaFiltrada.length ? h("div", { class: "imp-queue" }, filaFiltrada.map((p) => {
+      const m = _midiaDeTipo(p.tipo || p.tipo_sugerido);
+      const est = rotSt[p.estado] ? p.estado : "pendente";
+      const capa = safeUrl(p.capa);
+      const memMatch = p.entrada_id ? memoriasTodas().find((x) => x.id === p.entrada_id) : null;
+      return h("article", { class: "imp-card" + (capa ? "" : " sem-img"), "data-m": m },
+        capa ? h("img", { src: capa, alt: "", loading: "lazy" }) : null,
+        h("div", { style: "display:grid;gap:5px;min-width:0" },
+          h("div", { style: "display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap" },
+            h("span", { class: "mono", style: "color:var(--mc)" }, `● ${_rotMidia(m)}${p.data ? ` · ${fmtData(p.data)}` : ""}`),
+            h("span", { class: "imp-st " + est }, rotSt[est])),
+          h("b", { style: "font:800 18px/1.15 var(--f-display);overflow-wrap:anywhere" }, str(p.titulo_resolvido || p.entrada)),
+          (p.autor_resolvido || p.fonte_usada) ? h("small", { class: "mono", style: "color:var(--muted)" }, [p.autor_resolvido, p.fonte_usada].filter(Boolean).join(" · ")) : null,
+          p.comentario ? h("p", { style: "margin:0;font-style:italic;font-size:14px;color:var(--muted)" }, `“${str(p.comentario)}”`) : null,
+          p.motivo ? h("p", { style: "margin:0;font-size:13px;color:var(--red-t)" }, str(p.motivo)) : null,
+          h("div", { class: "mem-acts", style: "border-top:0;padding-top:2px" },
+            memMatch ? h("button", { type: "button", class: "btn pri", onclick: (ev) => abrirDetalheMemoria(memMatch, null, ev.currentTarget) }, "Abrir memória →") : null,
+            (est === "nao-deu" || est === "precisa-revisao") ? h("button", { type: "button", class: "btn", onclick: () => reenviarImportacao(p.id) }, "Tentar de novo") : null,
+            (est !== "concluido") ? h("button", { type: "button", class: "btn", onclick: () => abrirEditorMemoria({ ...memoriaEmBranco(m), titulo: str(p.titulo_hint || p.entrada), autor: str(p.autor_hint || ""), data: p.data || isoHoje(), nota: Number(p.nota) || 0, favorito: Boolean(p.favorito), comentario: str(p.comentario || ""), link: safeUrl(p.url) || "" }) }, "Registrar manualmente") : null,
+            !p._remoto ? h("button", { type: "button", class: "btn del", onclick: () => removerImportacao(p.id) }, "Remover") : null)));
+    })) : h("p", { class: "vazio" }, fila.length ? "Nenhum item neste filtro." : "Sua fila de importação está vazia. Coloque acima um disco, filme, livro ou evento para processar na próxima sincronização.");
+
+    return [desk, barraFila, listaFila].filter(Boolean);
+  }
+
+  // ---------- Card de Memória & Estante Visual ----------
+  function cardMemoria(mem, listaCtx) {
+    const m = mem._midia || "evento";
+    const infoM = MIDIAS_MEM[m] || MIDIAS_MEM.evento;
+    if (m === "evento" && mem._idaRef && !safeUrl(mem.capa)) {
+      // Eventos sem foto usam o visual de bilhete/data clássico
+      return cardIda(mem._idaRef);
+    }
+    const capaSrc = safeUrl(mem.capa);
+    const dt = agD(mem.data);
+    const abrir = (ev) => abrirDetalheMemoria(mem, listaCtx, ev && ev.currentTarget);
+    const editar = (ev) => {
+      ev.stopPropagation();
+      if (mem._ehIda && mem._idaRef) abrirEditor(mem._idaRef, `ida:${mem.id}`);
+      else abrirEditorMemoria(mem, ev.currentTarget);
+    };
+    const subTxt = m === "evento"
+      ? [str(mem._idaRef && mem._idaRef.local).split(",")[0], str(mem._idaRef && mem._idaRef.bairro)].filter(Boolean).join(" · ")
+      : [mem.autor, mem.ano].filter(Boolean).join(" · ");
+
+    return h("article", { class: "mem-card" + (mem._rapido ? " rapido" : ""), "data-m": m },
+      capaSrc
+        ? h("button", { type: "button", class: "mem-media", "aria-label": `Abrir memória de ${str(mem.titulo)}`, onclick: abrir }, h("img", { src: capaSrc, alt: str(mem.titulo), loading: "lazy" }))
+        : h("button", { type: "button", class: "mem-media", "aria-label": `Abrir memória de ${str(mem.titulo)}`, onclick: abrir }, h("span", { class: "mem-ph" }, str(mem.titulo))),
+      h("div", { class: "mem-body" },
+        h("div", { class: "mem-kicker" },
+          h("span", { class: "mem-kicker-l" },
+            h("b", null, `● ${infoM.rot}`),
+            h("span", { class: "sep" }, "·"),
+            h("span", { class: "dt" }, dt ? fmtData(mem.data) : "sem data")),
+          h("span", { style: "display:inline-flex;gap:5px;align-items:center" },
+            mem.favorito ? h("span", { class: "mem-fav-ico", title: "Favorito", "aria-label": "Favorito" }, "♥") : null,
+            mem._pend ? tagSinc() : null)),
+        h("button", { type: "button", class: "mem-title-btn", onclick: abrir }, h("h4", null, str(mem.titulo))),
+        subTxt ? h("p", { class: "mem-sub" }, subTxt) : null,
+        (mem.nota || mem.com) ? h("div", { class: "mem-rate-row" },
+          mem.nota ? estrelasTxt(mem.nota) : null,
+          mem.com ? h("span", { class: "mono", style: "color:var(--muted);font-size:10.5px" }, `com ${str(mem.com).replace(/^com\s+/i, "")}`) : null) : null,
+        mem.citacao ? h("blockquote", { class: "mem-quote" }, `“${str(mem.citacao)}”`) : null,
+        mem.comentario ? h("p", { class: "mem-com" }, str(mem.comentario)) : null,
+        (arr(mem.tags).length || mem._rapido || mem.origem === "importado") ? h("div", { class: "mem-badges" },
+          mem._rapido ? h("span", { class: "mem-tag orig" }, "registro rápido") : null,
+          mem.origem === "importado" ? h("span", { class: "mem-tag orig" }, "importado") : null,
+          arr(mem.tags).slice(0, 4).map((tg) => h("span", { class: "mem-tag" }, tg))) : null,
+        h("div", { class: "mem-acts" },
+          h("button", { type: "button", class: "btn", onclick: abrir }, "Abrir"),
+          S.podeMarcar ? h("button", { type: "button", class: "btn", onclick: editar }, mem._rapido ? "Completar" : "Editar") : null,
+          (mem.key && !mem.key.startsWith("radar:")) ? h("a", { href: `#${encodeURIComponent(mem.key)}`, onclick: (e) => { e.preventDefault(); abrirNaRevistaPorKey(mem.key, mem._melhor); } }, "Na revista") : null)));
+  }
+
+  function vistaEstante(lista) {
+    if (!lista.length) return [h("p", { class: "vazio" }, "Nenhuma memória neste filtro ainda. Marque obras como consumidas ou importe na aba Importar.")];
+    const porAno = new Map();
+    for (const m of lista) {
+      const ano = /^\d{4}/.test(str(m.data)) ? str(m.data).slice(0, 4) : "Sem data";
+      (porAno.get(ano) || porAno.set(ano, []).get(ano)).push(m);
+    }
+    const out = [];
+    for (const [ano, items] of porAno.entries()) {
+      out.push(h("section", { class: "estante-ano" },
+        h("div", { class: "dia-mes-head" },
+          h("h4", null, ano),
+          h("span", { class: "dia-mes-meta" }, `${items.length} ${items.length === 1 ? "memória" : "memórias"}`)),
+        h("div", { class: "estante-grid" }, items.map((mem) => {
+          const m = mem._midia || "evento";
+          const capa = safeUrl(mem.capa);
+          return h("button", { type: "button", class: "est-item", "data-m": m, onclick: (ev) => abrirDetalheMemoria(mem, lista, ev.currentTarget) },
+            h("div", { class: "est-frame" },
+              capa ? h("img", { src: capa, alt: str(mem.titulo), loading: "lazy" })
+                : h("div", { class: "est-ph" }, str(mem.titulo)),
+              h("span", { class: "est-top-badge" }, _rotMidia(m)),
+              mem.favorito ? h("span", { class: "est-fav-badge", "aria-label": "Favorito" }, "♥") : null),
+            h("div", { class: "est-info" },
+              h("b", null, str(mem.titulo)),
+              h("span", null,
+                h("span", null, fmtData(mem.data).replace(/\s\d{4}$/, "")),
+                mem.nota ? h("span", { class: "estrelas" }, "★".repeat(mem.nota)) : h("span", null, ""))));
+        }))));
+    }
+    return out;
+  }
+
+  function vistaCalendarioMemorias(lista) {
+    const porDia = new Map();
+    for (const m of lista) { const d = str(m.data).slice(0, 10); if (d) (porDia.get(d) || porDia.set(d, []).get(d)).push(m); }
+    if (!/^\d{4}-\d{2}$/.test(str(S.diaMes))) {
+      S.diaMes = lista[0] && /^\d{4}-\d{2}/.test(str(lista[0].data)) ? str(lista[0].data).slice(0, 7) : isoHoje().slice(0, 7);
+    }
+    const [ano, mes] = S.diaMes.split("-").map(Number);
+    const doMes = lista.filter((i) => str(i.data).startsWith(S.diaMes));
+    if (S.diaSel == null) S.diaSel = doMes.length ? doMes.map((i) => str(i.data).slice(0, 10)).sort().pop() : "";
+    const mudar = (n) => { const d = new Date(ano, mes - 1 + n, 1); S.diaMes = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`; S.diaSel = null; render(); };
+    const primeiro = new Date(ano, mes - 1, 1), nDias = new Date(ano, mes, 0).getDate(), hj = isoHoje();
+    const corDot = (md) => md === "musica" ? "var(--ocre-f)" : md === "cinema" ? "var(--anil-f)" : md === "livros" ? "var(--vinho-f)" : "var(--verde-f)";
+    const cel = [];
+    for (let k = 0; k < primeiro.getDay(); k++) cel.push(h("span", { class: "cal-vazio", "aria-hidden": "true" }));
+    for (let d = 1; d <= nDias; d++) {
+      const iso = `${ano}-${String(mes).padStart(2, "0")}-${String(d).padStart(2, "0")}`, is = porDia.get(iso) || [];
+      const rot = `${d} de ${MESES_L[mes - 1]}${is.length ? `: ${is.length} ${is.length === 1 ? "memória" : "memórias"}` : ""}`;
+      if (!is.length) cel.push(h("span", { class: "cal-dia" + (iso === hj ? " hoje" : ""), "aria-label": rot }, String(d)));
+      else cel.push(h("button", { type: "button", class: "cal-dia tem" + (S.diaSel === iso ? " sel" : "") + (iso === hj ? " hoje" : ""), "aria-pressed": String(S.diaSel === iso), "aria-label": rot, onclick: () => { S.diaSel = S.diaSel === iso ? "" : iso; render(); } },
+        String(d), h("span", { class: "cal-pts" }, is.slice(0, 5).map((i) => h("i", { style: `background:${corDot(i._midia)}` })))));
+    }
+    const sel = S.diaSel ? porDia.get(S.diaSel) || [] : [];
+    return [h("div", { class: "cal-split" },
+      h("div", { class: "cal" },
+        h("div", { class: "cal-nav" },
+          h("button", { type: "button", class: "btn", "aria-label": "Mês anterior", onclick: () => mudar(-1) }, "←"),
+          h("h4", { class: "fo-mes", style: "border:0;margin:0", "aria-live": "polite" }, `${MESES_L[mes - 1]} ${ano}`),
+          h("button", { type: "button", class: "btn", "aria-label": "Próximo mês", onclick: () => mudar(1) }, "→"),
+          h("button", { type: "button", class: "btn", onclick: () => { S.diaMes = hj.slice(0, 7); S.diaSel = null; render(); } }, "Hoje")),
+        h("div", { class: "cal-grade", role: "group", "aria-label": `Calendário de ${MESES_L[mes - 1]} de ${ano}` }, DSEM.map((d) => h("span", { class: "cal-dow mono", "aria-hidden": "true" }, d)), cel),
+        h("div", { class: "alm-ritmo-leg", style: "margin-top:10px;justify-content:center" },
+          ["musica", "cinema", "livros", "evento"].map((k) => h("span", { "data-m": k }, h("i"), _rotMidia(k)))),
+        h("p", { class: "ob-nota", style: "text-align:center;margin:6px 0 0" }, `${doMes.length} ${doMes.length === 1 ? "memória" : "memórias"} neste mês.`)),
+      sel.length ? h("div", { style: "display:grid;gap:12px" }, sel.map((m) => cardMemoria(m, sel)))
+        : h("p", { class: "vazio" }, doMes.length ? "Toque em um dia marcado no calendário para abrir as memórias." : "Nenhuma memória registrada neste mês."))];
+  }
+
+  function vistaRetrospectiva(lista, anoRot) {
+    if (!lista.length) return [h("p", { class: "vazio" }, "Sem memórias neste filtro ainda.")];
+    const porM = { evento: 0, musica: 0, cinema: 0, livros: 0 };
+    const porMes = Array.from({ length: 12 }, () => ({ evento: 0, musica: 0, cinema: 0, livros: 0 }));
+    const histNotas = [0, 0, 0, 0, 0];
+    const pessoas = {}, casas = {}, autores = {};
+    for (const x of lista) {
+      const m = x._midia || "evento";
+      porM[m] = (porM[m] || 0) + 1;
+      const ms = Number(str(x.data).slice(5, 7));
+      if (ms >= 1 && ms <= 12) porMes[ms - 1][m]++;
+      if (x.nota >= 1 && x.nota <= 5) histNotas[x.nota - 1]++;
+      if (x.com) for (const p of str(x.com).replace(/^com\s+/i, "").split(/,| e /).map((s) => s.trim()).filter((s) => s.length > 1)) pessoas[p] = (pessoas[p] || 0) + 1;
+      if (m === "evento" && x._idaRef && x._idaRef.local) { const c = str(x._idaRef.local).split(",")[0].trim(); if (c) casas[c] = (casas[c] || 0) + 1; }
+      if (m !== "evento" && x.autor) { const a = str(x.autor).split(",")[0].trim(); if (a) autores[a] = (autores[a] || 0) + 1; }
+    }
+    const notasVal = lista.map((x) => Number(x.nota) || 0).filter(Boolean);
+    const media = notasVal.length ? (notasVal.reduce((s, v) => s + v, 0) / notasVal.length).toLocaleString("pt-BR", { maximumFractionDigits: 1 }) : "–";
+    const favs = lista.filter((x) => x.favorito).length;
+    const fotos = lista.reduce((s, x) => s + (x._idaRef ? fotosDe(x._idaRef).length : 0), 0);
+    const maxMes = Math.max(1, ...porMes.map((o) => o.evento + o.musica + o.cinema + o.livros));
+    const maxHist = Math.max(1, ...histNotas);
+    const comCitacao = lista.filter((x) => str(x.citacao).trim() || str(x.comentario).trim());
+    const poolSpot = lista.filter((x) => x.favorito || x.nota >= 4 || x.citacao || x.comentario);
+    const candSpot = poolSpot.length ? poolSpot : lista;
+    const spot = (S.diaSpotlightId && candSpot.find((x) => x._memId === S.diaSpotlightId)) || candSpot[0];
+    const sortearSpot = () => {
+      if (candSpot.length < 2) return;
+      let next = candSpot[Math.floor(Math.random() * candSpot.length)];
+      if (next._memId === spot._memId) next = candSpot[(candSpot.indexOf(spot) + 1) % candSpot.length];
+      S.diaSpotlightId = next._memId;
+      render();
+    };
+    const barraH = (rot, n, max, cor) => h("li", null, h("span", null, rot), h("span", { class: "fo-barra", "aria-hidden": "true" }, h("i", { style: `width:${Math.round((n / max) * 100)}%;background:${cor}` })), h("b", null, String(n)));
+    const topPessoas = Object.entries(pessoas).sort((a, b) => b[1] - a[1]).slice(0, 6);
+    const topCasas = Object.entries(casas).sort((a, b) => b[1] - a[1]).slice(0, 6);
+    const topAutores = Object.entries(autores).sort((a, b) => b[1] - a[1]).slice(0, 6);
+
+    return [
+      h("div", { class: "alm-band" },
+        h("span", { class: "mono" }, `Almanaque Faixa Oculta · ${anoRot}`),
+        h("h3", null, `${lista.length} ${lista.length === 1 ? "memória guardada" : "memórias guardadas"}`),
+        h("p", null, `${porM.musica} ${porM.musica === 1 ? "disco" : "discos"}, ${porM.cinema} ${porM.cinema === 1 ? "filme" : "filmes"}, ${porM.livros} ${porM.livros === 1 ? "livro" : "livros"} e ${porM.evento} ${porM.evento === 1 ? "evento" : "eventos"}` + (notasVal.length ? `, com nota média ${media}.` : ".")),
+        h("div", { class: "alm-band-acts" },
+          candSpot.length > 1 ? h("button", { type: "button", class: "btn", onclick: sortearSpot }, "↻ Relembrar outra obra") : null,
+          h("button", { type: "button", class: "btn", onclick: exportarBackupDiario }, "↓ Exportar backup JSON"))),
+      h("div", { class: "dia-stats-v2" },
+        h("div", { class: "dia-stat-v2", "data-m": "musica" }, h("b", null, String(porM.musica)), h("span", null, "discos")),
+        h("div", { class: "dia-stat-v2", "data-m": "cinema" }, h("b", null, String(porM.cinema)), h("span", null, "filmes")),
+        h("div", { class: "dia-stat-v2", "data-m": "livros" }, h("b", null, String(porM.livros)), h("span", null, "livros")),
+        h("div", { class: "dia-stat-v2", "data-m": "evento" }, h("b", null, String(porM.evento)), h("span", null, "eventos")),
+        h("div", { class: "dia-stat-v2" }, h("b", null, `${media}`), h("span", null, `${favs} fav · ${fotos} fotos`))),
+      spot ? h("div", { class: "alm-spotlight", "data-m": spot._midia },
+        safeUrl(spot.capa) ? h("img", { src: safeUrl(spot.capa), alt: str(spot.titulo) }) : h("div", { class: "est-ph", style: "width:120px;height:140px;background:var(--mcf);color:var(--mcon);display:grid;place-items:center;padding:10px;text-align:center;font:900 16px/1 var(--f-display)" }, str(spot.titulo)),
+        h("div", null,
+          h("span", { class: "mono", style: "color:var(--mc)" }, `★ Em memória · ${_rotMidia(spot._midia)} · ${fmtData(spot.data)}`),
+          h("h4", null, str(spot.titulo)),
+          spot.autor ? h("div", { class: "mono", style: "color:var(--muted)" }, str(spot.autor)) : null,
+          (spot.citacao || spot.comentario) ? h("blockquote", null, `“${str(spot.citacao || spot.comentario).slice(0, 220)}”`) : null,
+          h("div", { class: "ag-bt", style: "margin-top:8px" },
+            h("button", { type: "button", class: "btn pri", onclick: (ev) => abrirDetalheMemoria(spot, lista, ev.currentTarget) }, "Abrir memória"),
+            candSpot.length > 1 ? h("button", { type: "button", class: "btn", onclick: sortearSpot }, "↻ Outra") : null))) : null,
+      h("div", { class: "alm-ritmo" },
+        h("div", { class: "alm-ritmo-head" },
+          h("h4", null, "Ritmo ao longo dos meses"),
+          h("div", { class: "alm-ritmo-leg" }, ["musica", "cinema", "livros", "evento"].map((k) => h("span", { "data-m": k }, h("i"), _rotMidia(k))))),
+        h("div", { class: "alm-bars" }, porMes.map((o, k) => {
+          const tot = o.evento + o.musica + o.cinema + o.livros;
+          return h("div", { class: "alm-col", title: `${MESES_L[k]}: ${tot} memória(s)` },
+            tot ? h("span", { class: "alm-col-n" }, String(tot)) : null,
+            tot ? h("div", { class: "alm-stack" }, ["musica", "cinema", "livros", "evento"].filter((m) => o[m] > 0).map((m) =>
+              h("span", { class: "alm-seg", "data-m": m, style: `height:${Math.max(5, Math.round((o[m] / maxMes) * 86))}px` }))) : null,
+            h("span", { class: "alm-col-lbl" }, MESES[k].slice(0, 3)));
+        }))),
+      h("div", { class: "fo-num-cols" },
+        h("div", null, h("h4", { class: "mono" }, "Distribuição de notas"), h("ul", { class: "fo-barras" }, [5, 4, 3, 2, 1].map((st) => barraH("★".repeat(st), histNotas[st - 1], maxHist, "var(--ink)")))),
+        topCasas.length ? h("div", null, h("h4", { class: "mono" }, "Lugares mais visitados"), h("ul", { class: "fo-barras" }, topCasas.map(([k, n]) => barraH(k, n, topCasas[0][1], "var(--verde-f)")))) : null,
+        topAutores.length ? h("div", null, h("h4", { class: "mono" }, "Artistas e autores"), h("ul", { class: "fo-barras" }, topAutores.map(([k, n]) => barraH(k, n, topAutores[0][1], "var(--ocre-f)")))) : null,
+        topPessoas.length ? h("div", null, h("h4", { class: "mono" }, "Com quem você compartilhou"), h("ul", { class: "fo-barras" }, topPessoas.map(([k, n]) => barraH(k, n, topPessoas[0][1], "var(--vinho-f)")))) : null),
+      comCitacao.length ? h("div", null,
+        h("div", { class: "dia-mes-head" }, h("h4", null, "frases & impressões"), h("span", { class: "dia-mes-meta" }, `${comCitacao.length} registros com nota`)),
+        h("div", { class: "alm-quotes" }, comCitacao.slice(0, 6).map((x) => h("article", { class: "alm-quote-card", "data-m": x._midia, style: "cursor:pointer", onclick: (ev) => abrirDetalheMemoria(x, lista, ev.currentTarget) },
+          h("blockquote", null, `“${str(x.citacao || x.comentario).slice(0, 180)}”`),
+          h("cite", null, `${str(x.titulo)} · ${_rotMidia(x._midia)} · ${fmtData(x.data)}`))))) : null,
+    ].filter(Boolean);
+  }
+
   function blocoDiario() {
     if (!S.loaded.agenda) {
       garantirAgenda();
-      return [estado("abrindo o diário", "Carregando seus registros de idas, fotos e mapa de locais.")];
+      garantirDiario();
+      garantirArquivoIndex();
+      return [estado("abrindo o diário", "Carregando suas memórias de eventos, discos, filmes e livros.")];
     }
-    const todas = idasTodas();
-    const anos = [...new Set(todas.map((i) => str(i.data).slice(0, 4)).filter(Boolean))].sort().reverse();
+    if (!S.diarioDados) garantirDiario();
+    if (!Array.isArray(S.arquivoIndex)) garantirArquivoIndex();
+    if (!S.melhores) garantirMelhores();
+
+    const todas = memoriasTodas();
+    const anos = [...new Set(todas.map((i) => str(i.data).slice(0, 4)).filter((a) => /^\d{4}$/.test(a)))].sort().reverse();
     const f = S.fIda;
     if (f.ano !== "tudo" && !anos.includes(f.ano) && anos.length) f.ano = anos[0];
     const doAno = todas.filter((i) => f.ano === "tudo" || str(i.data).startsWith(f.ano));
-    if (f.tipo !== "todos" && !doAno.some((i) => i.tipo === f.tipo)) f.tipo = "todos";
-    const doTipo = doAno.filter((i) => f.tipo === "todos" || i.tipo === f.tipo);
+    const doTipo = doAno.filter((i) => f.tipo === "todos" || i._midia === f.tipo || (f.tipo === "evento" && i._midia === "evento"));
+    const doFav = S.diaFav ? doTipo.filter((i) => i.favorito) : doTipo;
+    const doNota = S.diaNotaMin > 0 ? doFav.filter((i) => (Number(i.nota) || 0) >= S.diaNotaMin) : doFav;
     const q = nrm(str(S.diaQ).trim());
-    const lista = q ? doTipo.filter((i) => nrm([
-      i.titulo, i.evento, i.local, i.bairro, i.com, i.comentario,
+    let lista = q ? doNota.filter((i) => nrm([
+      i.titulo, i.autor, i.evento, i.local, i.bairro, i.com, i.comentario, i.citacao, i.genero, i.editora_selo,
       ...arr(i.tags), ...arr(i.itens).map((x) => `${x.nome} ${x.obs}`)
-    ].map(str).join(" ")).includes(q)) : doTipo;
-    const chip = (on, txt, fn, tc) => h("button", { class: "chip" + (tc ? " ag-tc" : ""), type: "button", "aria-pressed": String(on), style: tc ? `--tc:var(--t-${tc});--tcl:var(--tl-${tc})` : null, onclick: () => { fn(); render(); } }, txt);
-    const tiposPres = [...new Set(doAno.map((i) => i.tipo))];
+    ].map(str).join(" ")).includes(q)) : [...doNota];
+    if (S.diaOrd === "nota") lista.sort((a, b) => (Number(b.nota) || 0) - (Number(a.nota) || 0) || str(b.data).localeCompare(str(a.data)));
+    else if (S.diaOrd === "titulo") lista.sort((a, b) => str(a.titulo).localeCompare(str(b.titulo), "pt-BR"));
+
     const vista = VISTAS_DIA.some((v) => v[0] === S.diaVista) ? S.diaVista : "lista";
-    const locaisN = new Set(lista.map((i) => coordDe(i)).filter(Boolean).map((c) => c.chave)).size;
-    const casasSet = new Set(lista.map((i) => str(i.local).split(",")[0].trim()).filter(Boolean));
-    const notasL = lista.map((i) => Number(i.nota) || 0).filter(Boolean);
-    const mediaN = notasL.length ? (notasL.reduce((a, b) => a + b, 0) / notasL.length).toLocaleString("pt-BR", { maximumFractionDigits: 1 }) : "–";
-    const fotosN = lista.reduce((s, i) => s + fotosDe(i).length, 0);
-    const tiraFotos = [];
-    for (const i of todas) {
-      const fs = fotosDe(i);
-      for (let ix = 0; ix < fs.length && tiraFotos.length < 4; ix++) tiraFotos.push({ ida: i, ix, f: fs[ix] });
-      if (tiraFotos.length >= 4) break;
-    }
+    const idasLista = lista.filter((x) => x._ehIda && x._idaRef).map((x) => x._idaRef);
+    const idasTodasFiltro = todas.filter((x) => x._ehIda && x._idaRef).map((x) => x._idaRef);
+    const pendImp = importacoesTodas().filter((p) => (p.estado || "pendente") === "pendente").length;
+
+    const cntM = todas.filter((x) => x._midia === "musica").length;
+    const cntC = todas.filter((x) => x._midia === "cinema").length;
+    const cntL = todas.filter((x) => x._midia === "livros").length;
+    const cntE = todas.filter((x) => x._midia === "evento").length;
+    const notasTodasM = todas.map((x) => Number(x.nota) || 0).filter(Boolean);
+    const mediaGeral = notasTodasM.length ? (notasTodasM.reduce((a, b) => a + b, 0) / notasTodasM.length).toLocaleString("pt-BR", { maximumFractionDigits: 1 }) : "–";
+
+    // Mosaico visual no topo (até 4 memórias com capa/foto real)
+    const mosaicoItens = todas.filter((x) => safeUrl(x.capa)).slice(0, 4);
+
+    // Bandeja de memórias rápidas (itens "ouvi" sem avaliação/nota)
+    const rapidos = todas.filter((x) => x._rapido).slice(0, 12);
 
     let corpo = [];
     if (vista === "lista") {
-      let mes = "", grupo = null;
-      for (const i of lista) {
-        const dt = agD(i.data), m = dt ? `${MESES_L[dt.getMonth()]} ${dt.getFullYear()}` : "sem data";
-        if (m !== mes) { mes = m; corpo.push(h("h4", { class: "fo-mes" }, m)); grupo = h("div", { class: "fomos" }); corpo.push(grupo); }
-        grupo.append(cardIda(i));
+      let mes = "", grupo = null, mesLista = [];
+      const flushMeta = (elMeta, arrM) => {
+        if (!elMeta || !arrM.length) return;
+        const c = {};
+        for (const x of arrM) c[x._midia] = (c[x._midia] || 0) + 1;
+        const parts = [["musica", "disco", "discos"], ["cinema", "filme", "filmes"], ["livros", "livro", "livros"], ["evento", "evento", "eventos"]]
+          .filter(([k]) => c[k]).map(([k, s, p]) => `${c[k]} ${c[k] === 1 ? s : p}`);
+        elMeta.textContent = parts.join(" · ");
+      };
+      let lastMetaEl = null;
+      for (const item of lista) {
+        const dt = agD(item.data), m = S.diaOrd !== "recente" ? (S.diaOrd === "nota" ? (item.nota ? `${"★".repeat(item.nota)}` : "sem nota") : "a–z") : (dt ? `${MESES_L[dt.getMonth()]} ${dt.getFullYear()}` : "sem data");
+        if (m !== mes) {
+          flushMeta(lastMetaEl, mesLista);
+          mes = m; mesLista = [];
+          lastMetaEl = h("span", { class: "dia-mes-meta" });
+          corpo.push(h("div", { class: "dia-mes-head" }, h("h4", null, m), lastMetaEl));
+          grupo = h("div", { class: "mem-grid" });
+          corpo.push(grupo);
+        }
+        mesLista.push(item);
+        grupo.append(cardMemoria(item, lista));
       }
-      if (!corpo.length) corpo = [h("p", { class: "vazio" }, q ? "Nenhuma ida encontrada para essa busca." : "Nada registrado ainda. Marque “Fui” num evento da agenda, cole um link acima ou clique em “Registrar uma ida”.")];
+      flushMeta(lastMetaEl, mesLista);
+      if (!corpo.length) {
+        corpo = [h("div", { class: "vazio" },
+          q || S.diaFav || S.diaNotaMin > 0 || f.tipo !== "todos"
+            ? "Nenhuma memória encontrada com esses filtros."
+            : "Seu caderno ainda está começando. Marque ✓ Ouvi/Vi/Li em qualquer obra da revista, registre uma ida na Agenda ou importe itens na aba Importar.")];
+      }
+    } else if (vista === "estante") {
+      corpo = vistaEstante(lista);
     } else if (vista === "calendario") {
-      corpo = vistaCalendario(lista);
+      corpo = vistaCalendarioMemorias(lista);
     } else if (vista === "mapa") {
-      corpo = vistaMapa(lista);
+      corpo = vistaMapa(idasLista.length ? idasLista : idasTodasFiltro);
     } else if (vista === "fotos") {
-      corpo = vistaFotos(lista);
-    } else {
-      corpo = vistaNumeros(lista, f.ano === "tudo" ? "desde o início" : `em ${f.ano}`);
+      corpo = vistaFotos(idasLista.length ? idasLista : idasTodasFiltro);
+    } else if (vista === "numeros") {
+      corpo = vistaRetrospectiva(lista, f.ano === "tudo" ? "desde o início" : `em ${f.ano}`);
+    } else if (vista === "importar") {
+      corpo = vistaImportacao();
     }
 
-    const modoFui = S.diaModoLink !== "agenda";
-    const inpLink = h("input", {
-      id: "dia-link", type: "url", inputmode: "url",
-      placeholder: modoFui ? "https://… (link de um show, exposição ou filme em que você já foi)" : "https://… (link de um evento que ainda vai acontecer)",
-      autocomplete: "off", value: S.diaLink,
-      oninput: (e) => { S.diaLink = e.target.value; }
-    });
-    const chavesIdas = new Set(todas.map((i) => i.key || i.eventoId).filter(Boolean));
-    const evRecentes = arr(S.agenda && S.agenda.eventos)
-      .filter((ev) => ev && ev.id && !chavesIdas.has(ev.id))
-      .toSorted((a, b) => str(dataDoEvento(b)).localeCompare(str(dataDoEvento(a))))
-      .slice(0, 20);
-    let selRecEl = null;
-    if (modoFui && evRecentes.length && S.podeMarcar) {
-      selRecEl = h("select", { id: "dia-rec-sel", "aria-label": "Escolher evento da agenda para registrar" },
-        h("option", { value: "" }, "Ou puxe direto de um evento recente da agenda…"),
-        evRecentes.map((ev) => h("option", { value: ev.id }, `${str(ev.titulo)}${ev.local ? ` · ${str(ev.local).split(",")[0]}` : ""}`)));
-    }
-    const entradaLink = h("div", { class: "dia-entrada" },
-      h("div", { class: "dia-entrada-top" },
-        h("h3", null, "registrar ou mandar a partir de um link"),
-        h("div", { class: "dia-seg", role: "group", "aria-label": "Destino do link" },
-          h("button", { type: "button", "aria-pressed": String(modoFui), onclick: () => { S.diaModoLink = "fui"; S.diaLinkMsg = ""; render(); } }, "Já fui (Diário)"),
-          h("button", { type: "button", "aria-pressed": String(!modoFui), onclick: () => { S.diaModoLink = "agenda"; S.diaLinkMsg = ""; render(); } }, "Por vir (Agenda)"))),
-      h("p", null, modoFui
-        ? "Cole o endereço da página do evento para abrir a ficha do diário já preenchida com o título e o link."
-        : "Cole o link de um show, peça ou exposição futura; a ponte do Radar cria o cartão na agenda sem marcar interesse."),
-      h("form", { class: "dia-entrada-row", novalidate: true, onsubmit: (e) => { e.preventDefault(); if (modoFui) abrirLinkNoDiario(); else mandarLinkParaAgenda(); } },
-        inpLink,
-        modoFui
-          ? h("button", { type: "submit", class: "btn pri", disabled: !S.podeMarcar }, "Abrir registro")
-          : h("button", { type: "submit", class: "btn pri", disabled: S.pedBusy ? "" : null }, "Mandar para a agenda")),
-      selRecEl ? h("div", { class: "dia-rec" },
-        selRecEl,
-        h("button", { type: "button", class: "btn", onclick: () => {
-          const evId = selRecEl.value;
-          if (!evId) { selRecEl.focus(); return; }
-          const pre = montarIda(evId);
-          if (pre) abrirEditor(pre, "nova");
-        } }, "Registrar")) : null,
-      S.diaLinkMsg ? h("p", { class: "ob-nota", role: "status" }, S.diaLinkMsg) : null);
+    const bandejaRapidos = (vista === "lista" || vista === "estante") && rapidos.length ? h("div", { class: "dia-pend-tray" },
+      h("div", { class: "dia-pend-head" },
+        h("h3", null, "recém-consumidos para anotar"),
+        h("span", null, `${rapidos.length} aguardando nota ou reflexão`)),
+      h("div", { class: "dia-pend-strip" }, rapidos.map((r) => h("div", { class: "dia-pend-chip" },
+        safeUrl(r.capa) ? h("img", { src: safeUrl(r.capa), alt: "", loading: "lazy" }) : null,
+        h("div", { class: "txt" }, h("b", null, r.titulo), h("small", null, `${_rotMidia(r._midia)} · ${fmtData(r.data)}`)),
+        h("button", { type: "button", class: "btn", onclick: (ev) => abrirEditorMemoria(r, ev.currentTarget) }, "Anotar"))))) : null;
+
+    const barraControles = vista !== "importar" ? h("div", { class: "dia-controles" },
+      h("div", { class: "dia-busca-v2" },
+        h("input", { id: "dia-q", type: "search", placeholder: "Buscar por título, artista, autor, cinema, casa, trecho, pessoa…", value: S.diaQ, oninput: (e) => { S.diaQ = e.target.value; render(); } }),
+        S.diaQ ? h("button", { type: "button", class: "btn", onclick: () => { S.diaQ = ""; render(); document.getElementById("dia-q")?.focus(); } }, "Limpar") : null),
+      h("div", { class: "dia-filtros-grupo" },
+        [["todos", "Tudo"], ["musica", "Música"], ["cinema", "Cinema"], ["livros", "Livros"], ["evento", "Eventos"]].map(([k, r]) =>
+          h("button", { type: "button", class: "dia-chip-m", "data-m": k === "todos" ? null : k, "aria-pressed": String(f.tipo === k), onclick: () => { f.tipo = k; S.diaMes = null; S.diaSel = null; render(); } },
+            k !== "todos" ? h("i", { "aria-hidden": "true" }) : null, r)),
+        h("button", { type: "button", class: "dia-chip-m", "aria-pressed": String(Boolean(S.diaFav)), onclick: () => { S.diaFav = !S.diaFav; render(); } }, "♥ Favoritos"),
+        anos.length > 0 ? h("select", { "aria-label": "Filtrar por ano", onchange: (e) => { f.ano = e.target.value; S.diaMes = null; S.diaSel = null; render(); } },
+          anos.map((a) => h("option", { value: a, selected: f.ano === a ? "" : null }, a)),
+          h("option", { value: "tudo", selected: f.ano === "tudo" ? "" : null }, "Todos os anos")) : null,
+        h("select", { "aria-label": "Ordenar memórias", onchange: (e) => { S.diaOrd = e.target.value; render(); } },
+          [["recente", "Mais recentes"], ["nota", "Maior nota"], ["titulo", "Ordem A–Z"]].map(([k, r]) => h("option", { value: k, selected: S.diaOrd === k ? "" : null }, r))))) : null;
 
     return [h("section", { class: "wrap dia-page", id: "diario" },
-      h("header", { class: "dia-hero" },
+      h("header", { class: "dia-hero-v2" },
         h("div", null,
-          h("div", { class: "kicker mono" }, "Diário · Caderno de campo"),
-          h("h2", null, "diário das idas"),
-          h("p", { class: "lede" }, "Onde ficam seus shows, filmes, concertos e exposições: notas por artista ou obra, impressões da noite, fotos e os lugares marcados no mapa."),
-          h("div", { class: "fo-top" },
-            h("button", { type: "button", class: "btn pri", id: "ag-nova-ida", "data-ida-op": "nova", disabled: !S.podeMarcar, onclick: () => abrirEditor(idaEmBranco(), "nova") }, "Registrar uma ida"),
-            h("button", { type: "button", class: "btn", onclick: () => trocarAba("agenda") }, "Ir para a agenda"),
-            !S.podeMarcar ? h("span", { class: "dica mono", style: "color:var(--muted)" }, "Conecte ou entre para registrar") : null)),
-        h("div", { class: "dia-hero-side" },
-          h("div", { class: "dia-stats" },
-            h("div", { class: "dia-stat" }, h("b", null, String(lista.length)), h("span", null, lista.length === 1 ? "ida" : "idas")),
-            h("div", { class: "dia-stat" }, h("b", null, String(casasSet.size)), h("span", null, "casas")),
-            h("div", { class: "dia-stat" }, h("b", null, mediaN), h("span", null, "nota média")),
-            h("div", { class: "dia-stat" }, h("b", null, String(fotosN)), h("span", null, fotosN === 1 ? "foto" : "fotos"))),
-          tiraFotos.length ? h("div", { class: "dia-tira", "aria-label": "Últimas fotos registradas" },
-            tiraFotos.map((tf) => h("button", { type: "button", "aria-label": `Abrir foto de ${str(tf.ida.titulo)}`, onclick: () => abrirFoto(tf.ida, tf.ix) },
-              h("img", { src: fotoUrl(tf.f), alt: str(tf.ida.titulo), loading: "lazy" })))) : null)),
-      entradaLink,
-      blocoPendentes(),
-      todas.length ? h("div", { class: "dia-busca" },
-        h("input", { id: "dia-q", type: "search", placeholder: "Buscar no diário (banda, filme, casa, pessoa, comentário…)", value: S.diaQ, oninput: (e) => { S.diaQ = e.target.value; render(); } }),
-        S.diaQ ? h("button", { type: "button", class: "btn", onclick: () => { S.diaQ = ""; render(); document.getElementById("dia-q")?.focus(); } }, "Limpar") : null) : null,
-      h("div", { class: "fo-bar" },
-        h("div", { class: "fo-filtros" },
-          h("div", { class: "ag-frow" }, h("span", { class: "mono" }, "Ver"),
-            h("div", { class: "ag-filtros", role: "group", "aria-label": "Vista do diário" }, VISTAS_DIA.map(([k, t]) => chip(vista === k, k === "mapa" ? `${t} (${locaisN})` : t, () => { S.diaVista = k; })))),
-          todas.length ? h("div", { class: "ag-frow" }, h("span", { class: "mono" }, "Ano"),
-            h("div", { class: "ag-filtros", role: "group", "aria-label": "Ano" }, anos.map((a) => chip(f.ano === a, a, () => { f.ano = a; S.diaMes = null; S.diaSel = null; })), chip(f.ano === "tudo", "Tudo", () => { f.ano = "tudo"; S.diaMes = null; S.diaSel = null; }))) : null,
-          todas.length ? h("div", { class: "ag-frow" }, h("span", { class: "mono" }, "O quê"),
-            h("div", { class: "ag-filtros", role: "group", "aria-label": "Tipo de ida" }, chip(f.tipo === "todos", "Tudo", () => { f.tipo = "todos"; S.diaMes = null; S.diaSel = null; }),
-              Object.entries(TIPOS_AG).filter(([k]) => tiposPres.includes(k)).map(([k, t]) => chip(f.tipo === k, t, () => { f.tipo = k; S.diaMes = null; S.diaSel = null; }, k)))) : null)),
+          h("div", { class: "kicker mono" }, "Diário · Caderno de memórias"),
+          h("h2", null, "diário cultural"),
+          h("p", { class: "lede" }, "Um lugar para guardar os discos, filmes, livros e eventos que ficaram com você — com notas, trechos, fotos, mapa e memória de longo prazo."),
+          h("div", { class: "dia-hero-acoes" },
+            h("button", { type: "button", class: "btn pri", id: "ag-nova-ida", disabled: !S.podeMarcar, onclick: (ev) => abrirEditorMemoria(memoriaEmBranco("musica"), ev.currentTarget) }, "+ Registrar memória"),
+            h("button", { type: "button", class: "btn imp", onclick: () => { S.diaVista = "importar"; render(); } }, pendImp ? `↓ Importar (${pendImp} na fila)` : "↓ Importar item"),
+            h("button", { type: "button", class: "btn", onclick: () => trocarAba("agenda") }, "Ir para a agenda"))),
+        h("div", { class: "dia-hero-right" },
+          mosaicoItens.length ? h("div", { class: "dia-mosaico", "aria-label": "Últimas memórias com imagem" },
+            mosaicoItens.map((it) => h("button", { type: "button", class: "dia-mos-item" + (it._midia === "musica" ? " sq" : ""), "data-m": it._midia, "aria-label": `Abrir memória: ${str(it.titulo)}`, onclick: (ev) => abrirDetalheMemoria(it, todas, ev.currentTarget) },
+              h("img", { src: safeUrl(it.capa), alt: str(it.titulo), loading: "lazy" }),
+              h("span", { class: "dia-mos-cap" }, str(it.titulo))))) : null,
+          h("div", { class: "dia-stats-v2" },
+            h("div", { class: "dia-stat-v2" }, h("b", null, String(todas.length)), h("span", null, `${todas.length === 1 ? "memória" : "memórias"}${mediaGeral !== "–" ? ` · ${mediaGeral} ★` : ""}`)),
+            h("div", { class: "dia-stat-v2", "data-m": "musica" }, h("b", null, String(cntM)), h("span", null, cntM === 1 ? "disco" : "discos")),
+            h("div", { class: "dia-stat-v2", "data-m": "cinema" }, h("b", null, String(cntC)), h("span", null, cntC === 1 ? "filme" : "filmes")),
+            h("div", { class: "dia-stat-v2", "data-m": "livros" }, h("b", null, String(cntL)), h("span", null, cntL === 1 ? "livro" : "livros")),
+            h("div", { class: "dia-stat-v2", "data-m": "evento" }, h("b", null, String(cntE)), h("span", null, cntE === 1 ? "evento" : "eventos"))))),
+      h("div", { class: "dia-nav-bar" },
+        h("div", { class: "dia-vistas-tabs", role: "tablist", "aria-label": "Vistas do diário" },
+          VISTAS_DIA.map(([k, r]) => h("button", {
+            type: "button", class: "dia-vtab", role: "tab", "aria-selected": String(vista === k),
+            onclick: () => { S.diaVista = k; render(); }
+          }, r, k === "importar" && pendImp > 0 ? h("span", { class: "dia-badge-n" }, String(pendImp)) : null, k === "lista" ? h("span", { class: "dia-cnt" }, `(${lista.length})`) : null)))),
+      vista !== "importar" ? blocoPendentes() : null,
+      bandejaRapidos,
+      barraControles,
       ...corpo)];
   }
   function cardIda(i) {
@@ -6395,7 +8555,17 @@ dialog.texto.convite-dlg {
           a.recepcao ? h("div", null, h("h4", null, "Recepção"), h("p", { class: "rec" }, str(a.recepcao))) : null,
           ponte ? h("div", null, h("h4", null, "Para quem gosta de"), h("p", { style: "margin:0;font-size:16px" }, str(ponte))) : null,
           (() => { const b = cfg ? badgeAoVivo(a.titulo_original, a.titulo, a.autor) : badgeAoVivo(a.exibir_artista, a.artista); return b ? h("div", null, h("h4", null, "Na agenda"), b) : null; })(),
-          h("div", null, h("h4", null, "Sua fila"), marcas(S.aberto, cfg?.rot)),
+          h("div", null, h("h4", null, "Sua fila"), marcas(S.aberto, cfg?.rot),
+            S.marcas[S.aberto] === "ouvi" && S.podeMarcar ? (() => {
+              const ex = memoriaParaKey(S.aberto);
+              return h("button", { type: "button", class: "btn", style: "margin-top:8px", onclick: () => {
+                if (ex) abrirDetalheMemoria(ex, null, document.activeElement);
+                else {
+                  const ob = _buscarObraPorKey(S.aberto) || { key: S.aberto, tipo: cfg ? (cfg.nome === "livros" ? "livros" : "cinema") : "musica", titulo: str(a.album || a.titulo), autor: str(a.exibir_artista || a.artista || a.autor), ano: str(a.ano || a.data).slice(0, 4), capa: str(a.capa) };
+                  abrirEditorMemoria({ ...memoriaEmBranco(ob.tipo), ...ob, _rapido: true });
+                }
+              } }, ex ? "✓ Ver no diário" : "✎ Anotar no diário");
+            })() : null),
           ouca))),
       (() => {
         const cs = criticasDe(S.aberto, a);
@@ -6417,7 +8587,7 @@ dialog.texto.convite-dlg {
     const foco = guardarFoco();
     // The agenda's search box and comment boxes are rebuilt too: keep the caret where it was.
     const ae = document.activeElement;
-    const caret = ae && /^(ag-|ped-|dia-)/.test(ae.id || "") && /^(INPUT|TEXTAREA)$/.test(ae.tagName) ? { id: ae.id, a: ae.selectionStart, b: ae.selectionEnd } : null;
+    const caret = ae && /^(ag-|ped-|dia-|imp-|mem-)/.test(ae.id || "") && /^(INPUT|TEXTAREA)$/.test(ae.tagName) ? { id: ae.id, a: ae.selectionStart, b: ae.selectionEnd } : null;
     renderTudo();
     restaurarFoco(foco);
     const alvo = caret && document.getElementById(caret.id);
@@ -6482,7 +8652,7 @@ dialog.texto.convite-dlg {
       document.getElementById("edsel-wrap").hidden = true;
       const s = semanaAtual();
       const dd = diaAtual();
-      document.getElementById("edline").textContent = S.aba === "capa" && dd ? `Capa · ${rotuloBoletim(dd)}` : S.aba === "hoje" && dd ? `Boletim de ${rotuloBoletim(dd)}` : S.aba === "melhores" ? "Melhores do Ano · 2026" : S.aba === "agenda" ? "Agenda do Rio" : S.aba === "diario" ? "Diário das idas" : S.aba === "arquivo" ? "Arquivo"
+      document.getElementById("edline").textContent = S.aba === "capa" && dd ? `Capa · ${rotuloBoletim(dd)}` : S.aba === "hoje" && dd ? `Boletim de ${rotuloBoletim(dd)}` : S.aba === "melhores" ? "Melhores do Ano · 2026" : S.aba === "agenda" ? "Agenda do Rio" : S.aba === "diario" ? "Diário · Caderno de memórias" : S.aba === "arquivo" ? "Arquivo"
         : (S.aba === "noticias" || S.aba === "temas") && s ? `Semana de ${fmtPeriodo(s.inicio, s.fim)}` : "Edição do mês";
       const partes = S.aba === "capa" ? blocoCapa() : S.aba === "hoje" ? blocoHoje() : S.aba === "melhores" ? blocoMelhores() : S.aba === "agenda" ? blocoAgenda() : S.aba === "diario" ? blocoDiario() : S.aba === "arquivo" ? blocoArquivo() : S.aba === "noticias" ? blocoNoticias() : S.aba === "temas" ? blocoTemas()
         : S.aba === "filmes" ? blocoRevista(REVISTAS.cinema, () => blocoCultura(["filme", "serie"], "filmes e séries", "Poucos e curtos, para caber na semana.", ["Quero ver", "Vi"]))
@@ -6631,23 +8801,35 @@ dialog.texto.convite-dlg {
     const porId = (l) => Object.fromEntries(arr(l).filter((n) => n && n.id).map((n) => [n.id, n]));
     const notas = mesclarPorData(porId(L.notas_novas), porId(R.notas_novas), (n) => n.em);
     const pedidos = mesclarPorData(porId(L.pedidos_eventos), porId(R.pedidos_eventos), (p) => p.processado_em || p.pedido_em);
+    const importacoes_del = mesclarPorData(objOu(L.importacoes_del), objOu(R.importacoes_del), (t) => t);
+    const impMerged = mesclarPorData(porId(L.importacoes_diario), porId(R.importacoes_diario), (p) => p.processado_em || p.atualizado_em || p.criado_em);
+    const importacoes_diario = Object.values(impMerged).filter((p) => p && !importacoes_del[p.id]).sort((a, b) => str(b.processado_em || b.criado_em).localeCompare(str(a.processado_em || a.criado_em))).slice(0, 300);
     return {
       marcas, marcas_em, noticias_salvas, noticias_salvas_em,
       comentarios: mesclarPorData(objOu(L.comentarios), objOu(R.comentarios), (c) => c && c.em),
       idas_mod: mesclarPorData(objOu(L.idas_mod), objOu(R.idas_mod), (i) => i && (i.atualizadoEm || i.criadoEm)),
       idas_del: mesclarPorData(objOu(L.idas_del), objOu(R.idas_del), (t) => t),
+      diario_mod: mesclarPorData(objOu(L.diario_mod), objOu(R.diario_mod), (i) => i && (i.atualizadoEm || i.criadoEm)),
+      diario_del: mesclarPorData(objOu(L.diario_del), objOu(R.diario_del), (t) => t),
+      importacoes_diario,
+      importacoes_del,
       notas_novas: Object.values(notas).sort((a, b) => str(a.em).localeCompare(str(b.em))),
       pedidos_eventos: Object.values(pedidos).sort((a, b) => str(b.pedido_em).localeCompare(str(a.pedido_em))).slice(0, 30),
     };
   }
   const estadoLocal = () => ({ marcas: S.marcas, marcas_em: S.marcasEm, comentarios: S.comentarios, idas_mod: S.idasMod, idas_del: S.idasDel,
+    diario_mod: S.diarioMod, diario_del: S.diarioDel, importacoes_diario: S.importacoesDiario, importacoes_del: S.importacoesDel,
     notas_novas: S.notasNovas, pedidos_eventos: S.agPedidos, noticias_salvas: S.noticiasSalvas, noticias_salvas_em: S.salvasEm });
   function aplicarEstado(e) {
     S.marcas = e.marcas; S.marcasEm = e.marcas_em; S.comentarios = e.comentarios; S.idasMod = e.idas_mod; S.idasDel = e.idas_del;
+    S.diarioMod = objOu(e.diario_mod); S.diarioDel = objOu(e.diario_del);
+    S.importacoesDiario = arr(e.importacoes_diario); S.importacoesDel = objOu(e.importacoes_del);
     S.notasNovas = e.notas_novas; S.agPedidos = arr(e.pedidos_eventos); S.noticiasSalvas = e.noticias_salvas; S.salvasEm = e.noticias_salvas_em;
     try {
       for (const [k, v] of [["fo-marcas", S.marcas], ["fo-marcas-em", S.marcasEm], ["fo-comentarios", S.comentarios], ["fo-idas-mod", S.idasMod],
-        ["fo-idas-del", S.idasDel], ["fo-notas-novas", S.notasNovas], ["fo-ag-pedidos", S.agPedidos], ["faixa_noticias_salvas", S.noticiasSalvas], ["faixa_noticias_salvas_em", S.salvasEm]])
+        ["fo-idas-del", S.idasDel], ["fo-diario-mod", S.diarioMod], ["fo-diario-del", S.diarioDel],
+        ["fo-importacoes-diario", S.importacoesDiario], ["fo-importacoes-del", S.importacoesDel],
+        ["fo-notas-novas", S.notasNovas], ["fo-ag-pedidos", S.agPedidos], ["faixa_noticias_salvas", S.noticiasSalvas], ["faixa_noticias_salvas_em", S.salvasEm]])
         localStorage.setItem(k, JSON.stringify(v));
     } catch (e) {}
   }
@@ -7297,6 +9479,14 @@ dialog.texto.convite-dlg {
       try { localStorage.setItem("fo-marcas", JSON.stringify(novo)); localStorage.setItem("fo-marcas-em", JSON.stringify(em)); } catch (e) {}
       render();
       agendarSync();
+      if (valor === "ouvi" && !str(key).startsWith("radar:")) {
+        const ob = _buscarObraPorKey(key);
+        const rot = ob && ob.titulo ? `No diário · ${ob.titulo.slice(0, 32)}` : "Adicionado ao Diário";
+        mostrarToast(rot, "Anotar detalhes →", () => {
+          if (ob) abrirEditorMemoria({ ...memoriaEmBranco(ob.tipo), ...ob, _rapido: true });
+          else { trocarAba("diario"); }
+        });
+      }
       return;
     }
     if (!S.db || !S.uid) return;
@@ -7322,7 +9512,9 @@ dialog.texto.convite-dlg {
   // The whole estado doc is written each time, so marks, comments, visits and notes never overwrite each other.
   function gravarEstado() {
     gravando = gravando.then(() => S.db.doc(`data/users/${S.uid}/estado`).set({ marcas: S.marcas, marcas_em: S.marcasEm, comentarios: S.comentarios,
-      idas_mod: S.idasMod, idas_del: S.idasDel, notas_novas: S.notasNovas, pedidos_eventos: S.agPedidos, atualizado: new Date().toISOString() }))
+      idas_mod: S.idasMod, idas_del: S.idasDel, diario_mod: S.diarioMod, diario_del: S.diarioDel,
+      importacoes_diario: S.importacoesDiario, importacoes_del: S.importacoesDel,
+      notas_novas: S.notasNovas, pedidos_eventos: S.agPedidos, atualizado: new Date().toISOString() }))
       .catch((e) => { if (e && e.code === "invalid_argument") { S.podeMarcar = false; render(); } });
   }
 
@@ -7341,6 +9533,24 @@ dialog.texto.convite-dlg {
   try { let hsh = location.hash.slice(1); if (hsh === "temas") hsh = "noticias"; if (ABAS.some(([k]) => k === hsh)) { S.aba = hsh; S.hashLido = true; } } catch (e) {}
   renderAbas();
   document.getElementById("dlg-ida").addEventListener("close", aposFecharEditor);
+  document.getElementById("dlg-memoria")?.addEventListener("close", aposFecharEditorMemoria);
+  document.getElementById("dlg-mem-view")?.addEventListener("close", aposFecharDetalheMemoria);
+  document.getElementById("dlg-mem-view")?.addEventListener("keydown", (e) => {
+    if (!memViewId || !memViewLista.length) return;
+    const idx = memViewLista.findIndex((x) => (x._memId || x.id) === memViewId);
+    if (e.key === "ArrowLeft" && idx > 0) { e.preventDefault(); abrirDetalheMemoria(memViewLista[idx - 1]); }
+    else if (e.key === "ArrowRight" && idx >= 0 && idx < memViewLista.length - 1) { e.preventDefault(); abrirDetalheMemoria(memViewLista[idx + 1]); }
+  });
+  // Light-dismiss fallback for native modal dialogs (#dlg-mem-view)
+  {
+    const mvEl = document.getElementById("dlg-mem-view");
+    if (mvEl) {
+      let fora = false;
+      const ehFora = (e) => { const r = mvEl.getBoundingClientRect(); return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom; };
+      mvEl.addEventListener("pointerdown", (e) => { fora = ehFora(e); });
+      mvEl.addEventListener("pointerup", (e) => { if (fora && ehFora(e)) fecharDetalheMemoria(); });
+    }
+  }
   document.getElementById("dlg-sync").addEventListener("close", () => {
     const d = document.getElementById("dlg-sync");
     if (d) d.replaceChildren();
@@ -7538,6 +9748,18 @@ dialog.texto.convite-dlg {
     checarDeepLinkConvite();
   }
 
+  async function garantirDiario() {
+    if (S.modo !== "site" || S.loaded.diario) return;
+    S.loaded.diario = true;
+    const dj = await _dedupFetchJson("diario", `data/diario.json?v=${_verQuery()}`);
+    if (dj && typeof dj === "object") {
+      S.diarioDados = dj;
+      if (S.aba === "diario") render();
+    } else {
+      S.diarioDados = { catalogo: {}, importacoes_status: {} };
+    }
+  }
+
   function abrirPainelMelhor(it) {
     aplicarLeitorPrefs();
     const t = document.getElementById("texto");
@@ -7582,7 +9804,18 @@ dialog.texto.convite-dlg {
           h("div", { style: "display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px;" }, ...linksConsumo)
         )
       ),
-      h("div", { class: "acts", style: "margin:0 0 16px;" }, marcas(it.id, rotMarcas)),
+      h("div", { class: "acts", style: "margin:0 0 16px;" }, marcas(it.id, rotMarcas),
+        S.marcas[it.id] === "ouvi" && S.podeMarcar ? (() => {
+          const ex = memoriaParaKey(it.id);
+          return h("button", { type: "button", class: "btn", onclick: () => {
+            t.close();
+            if (ex) abrirDetalheMemoria(ex, null, null);
+            else {
+              const tp = isDisco ? "musica" : isFilme ? "cinema" : "livros";
+              abrirEditorMemoria({ ...memoriaEmBranco(tp), key: it.id, titulo: str(it.titulo), autor: str(it.autor), ano: str(it.ano || "2026"), genero: str(it.genero), capa: str(it.capa), _rapido: true });
+            }
+          } }, ex ? "✓ Ver no diário" : "✎ Anotar no diário");
+        })() : null),
 
       h("div", { class: "mel-painel-sec" },
         h("h4", null, "Síntese das críticas (listas de 2026)"),
@@ -8005,7 +10238,8 @@ dialog.texto.convite-dlg {
     if (S.aba === "filmes") return garantirCultura("cinema");
     if (S.aba === "livros") return garantirCultura("livros");
     if (S.aba === "melhores") return garantirMelhores();
-    if (S.aba === "agenda" || S.aba === "diario") return garantirAgenda();
+    if (S.aba === "agenda") return garantirAgenda();
+    if (S.aba === "diario") return Promise.allSettled([garantirAgenda(), garantirDiario(), garantirArquivoIndex(), garantirMelhores()]);
     if (S.aba === "arquivo") return garantirArquivoIndex();
     return Promise.resolve();
   }
@@ -8017,6 +10251,8 @@ dialog.texto.convite-dlg {
       try { S.marcasEm = JSON.parse(localStorage.getItem("fo-marcas-em") || "{}") || {}; } catch (e) { S.marcasEm = {}; }
       const lerLS = (k, vazio) => { try { const v = JSON.parse(localStorage.getItem(k) || "null"); return v && typeof v === "object" && Array.isArray(v) === Array.isArray(vazio) ? v : vazio; } catch (e) { return vazio; } };
       S.idasMod = lerLS("fo-idas-mod", {}); S.idasDel = lerLS("fo-idas-del", {}); S.notasNovas = lerLS("fo-notas-novas", []); S.agPedidos = lerLS("fo-ag-pedidos", []);
+      S.diarioMod = lerLS("fo-diario-mod", {}); S.diarioDel = lerLS("fo-diario-del", {});
+      S.importacoesDiario = lerLS("fo-importacoes-diario", []); S.importacoesDel = lerLS("fo-importacoes-del", {});
       try { S.marcas = JSON.parse(localStorage.getItem("fo-marcas") || "{}") || {}; } catch (e) { S.marcas = {}; }
       S.modo = "site";
       S.podeMarcar = true;
@@ -8092,8 +10328,9 @@ dialog.texto.convite-dlg {
           if (temConvite || !S.hashLido || S.aba !== "hoje") {
             agendarIdle(() => {
               garantirAgenda();
+              garantirDiario();
               garantirArquivoIndex().then(() => {
-                if (S.aba === "agenda" || !S.hashLido) render();
+                if (S.aba === "agenda" || S.aba === "diario" || !S.hashLido) render();
               });
             });
           }
@@ -8139,7 +10376,11 @@ dialog.texto.convite-dlg {
       db.doc(`data/users/${uid}/estado`).onSnapshot((d) => {
         const e = (d.exists && d.data()) || {}, obj = (v) => (v && typeof v === "object" && !Array.isArray(v) ? v : {});
         S.marcas = obj(e.marcas); S.marcasEm = obj(e.marcas_em); S.comentarios = obj(e.comentarios);
-        S.idasMod = obj(e.idas_mod); S.idasDel = obj(e.idas_del); S.notasNovas = Array.isArray(e.notas_novas) ? e.notas_novas : [];
+        S.idasMod = obj(e.idas_mod); S.idasDel = obj(e.idas_del);
+        S.diarioMod = obj(e.diario_mod); S.diarioDel = obj(e.diario_del);
+        S.importacoesDiario = Array.isArray(e.importacoes_diario) ? e.importacoes_diario : [];
+        S.importacoesDel = obj(e.importacoes_del);
+        S.notasNovas = Array.isArray(e.notas_novas) ? e.notas_novas : [];
         render();
       }, () => {});
     }

@@ -84,7 +84,7 @@ editais, compras de laboratório ou notas departamentais (regra 10). Português 
 1. Grave com um script Python: carregue `data/revista.json`, ponha o objeto em `db["dias"][<id>]` (preserve campos `audio*`
    se já existirem) e salve com `ensure_ascii=False, indent=2`. Não altere outras coleções nem outras edições.
 2. Áudio (regras 8 e 15): `python3 tools/gerar_audio_boletim.py --dia <id> --forcar` (timeout 900000 ms).
-3. `python3 tools/otimizar_midias.py`, depois `python3 tools/particionar_dados_v2.py`, depois `python3 tools/validar_edicao.py`.
+3. `python3 tools/otimizar_midias.py`, depois `python3 tools/particionar_dados_v2.py`, depois `python3 tools/auditar_jornais_pdf.py --dia <id> --strict`, depois `python3 tools/validar_edicao.py`. Só grave `jornais.auditoria_subagente = {"status": "aprovado", ...}` após conferência real por subagente contra o índice/PDFs originais (Regra 24 do `AGENTS.md`).
 4. Se a validação reprovar por conteúdo, corrija os blocos ou jornais apontados (mais veículos, textos mais densos,
    reportagens que faltam) e repita o passo 3, até 3 vezes. Se `boot.json` passar de 150 KB, encurte `texto_integral` das
    fontes (1 parágrafo) e repita. Se ainda reprovar, NÃO publique: relate o que falta.

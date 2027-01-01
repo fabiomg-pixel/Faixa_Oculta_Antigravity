@@ -254,12 +254,29 @@ def main():
         consultar_nominatim=not args.sem_nominatim,
     )
 
+    # Processar fila de importações do Diário (música, cinema, livros e eventos)
+    res_imp = {"processados": 0, "revisao": 0, "falhas": 0}
+    try:
+        try:
+            from tools import processar_importacoes_diario as imp_diario
+        except ImportError:
+            import processar_importacoes_diario as imp_diario
+        melhores_path = os.path.join(ROOT_DIR, "data", "melhores_2026.json")
+        melhores_data = {}
+        if os.path.exists(melhores_path):
+            with open(melhores_path, "r", encoding="utf-8") as fm:
+                melhores_data = json.load(fm)
+        res_imp = imp_diario.processar_importacoes(db, est, melhores_data=melhores_data)
+    except Exception as e:
+        print(f"[Ponte] Aviso ao processar importações do Diário: {e}")
+
     with open(REVISTA_PATH, "w", encoding="utf-8") as f:
         json.dump(db, f, ensure_ascii=False)
 
     print(
         f"[Ponte] Sincronização concluída: retornos={res_sync['retornos']}, idas={res_sync['idas']}, "
-        f"pedidos_feitos={res_sync['pedidos']}, locais={len(locais)} (+{novos_geo} geocodificados)."
+        f"pedidos_feitos={res_sync['pedidos']}, importacoes_ok={res_imp.get('processados', 0)}, "
+        f"revisao={res_imp.get('revisao', 0)}, locais={len(locais)} (+{novos_geo} geocodificados)."
     )
 
 

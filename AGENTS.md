@@ -124,6 +124,13 @@ Ao executar tarefas neste repositório, obedeça rigorosamente às diretrizes co
    - **Um Cartão por Evento e Local:** Programas em sequência no mesmo lugar (ciclos, mostras, festivais, noite com várias bandas) ficam em 1 cartão; locais diferentes e shows sem relação em noites diferentes ficam separados, desmembrando agrupamentos antigos e migrando marcações.
    - **Ponte em Todo Boletim da Noite, Mapa, Fotos e "Mandar um evento":** `tools/ponte_radar.py` roda em todo boletim da noite (`--coletar` nas segundas e quintas), processa pedidos de URL (`#ag-pedir` sem marcar `"quero"` nem criar ida), preserva fotos das idas e atualiza coordenadas em `agenda.locais` (Nominatim OSM). Na interface, sessões do dia permanecem visíveis até o horário de término (`ate`/`fim`/`"até Xh"`).
 
+24. **Auditoria Obrigatória por Subagente para Jornais em PDF (Anti-OCR Quebrado & Anti-Fallback):**
+   - A saída automática de `tools/processar_jornais_beeper.py` / `tools/extrator_pdf_layout_v2.py` (especialmente quando `status_curadoria == "rascunho_fallback"` ou `FAIXA_SEM_API_EXTERNA=1`) é **apenas rascunho bruto** e **NUNCA** pode ser publicada diretamente sem revisão.
+   - **Todo turno diário com jornais** DEVE obrigatoriamente:
+     1. Acionar um **subagente de conferência** comparando os textos extraídos com o índice/PDF real (texto vetorial ou imagens das páginas nos PDFs escaneados), eliminando OCR quebrado, glitches Unicode (`Ạ`, `ạ`, `Ị`, `ồ`, `¿`, ligaduras `ﬁ`/`ﬂ`), traduções literais erradas (`Guardian` → `Guardião`, `bread lines` → `arquivos de pão`, `strike` → `greve`, `tenure` → `tortura`, `Al` → `IA`), anúncios/editais/palavras cruzadas/tabelas de preço, títulos truncados ou bylines, duplicações entre `manchete`/`editorial`/`reportagens`/`colunistas`, autores genéricos (`Artigo / Opinião · ...`) e editorias erradas em `destaques`.
+     2. Preencher `panorama_critico` (`>= 120–400` chars), marcar claramente PDFs defasados (`edicao_atrasada_confirmada: true` + `nota_data` quando não houver edição mais nova) e gravar o carimbo `jornais.auditoria_subagente = {"status": "aprovado", "verificado_por": "...", "verificado_em": "...", "notas_revisao": "..."}`.
+     3. Passar em `python3 tools/auditar_jornais_pdf.py --dia <turno_id> --strict` (integrado a `tools/validar_edicao.py`, `tools/preparar_insumos_agente.py --checar-status` e `tools/orquestrador_nuvem.py`) com Exit Code 0 antes de qualquer commit/push.
+
 
 
 

@@ -142,7 +142,8 @@ def main():
         print("\n[6/9] Executando Ponte do Radar Cultural (idas, fotos, locais, pedidos e coleta de eventos)...")
         rodar_script("tools/ponte_radar.py", ponte_args)
     else:
-        print("\n[6/9] Ponte do Radar: fora do boletim da noite e da rotina seg/qui.")
+        print("\n[6/9] Ponte do Radar: fora do boletim da noite e da rotina seg/qui; verificando fila de importações do Diário...")
+        rodar_script("tools/processar_importacoes_diario.py")
 
     # 7. PLAYLISTS DA AGENDA DO RIO (Início da semana [segunda-feira] e início do mês [dia 01])
     if dia_semana == 0 or dia_mes == 1 or forcar:
@@ -178,6 +179,12 @@ def main():
     if not ok_part:
         print("Erro crítico no particionamento de dados v2.1. Abortando.")
         sys.exit(1)
+
+    # 9b. AUDITORIA AUTOMÁTICA DOS JORNAIS PDF (Anti-OCR quebrado, anti-tradução literal, carimbo subagente)
+    print(f"\n[9b/10] Auditando textos extraídos dos jornais ({turno_id})...")
+    ok_aud = rodar_script("tools/auditar_jornais_pdf.py", ["--dia", turno_id, "--strict"])
+    if not ok_aud:
+        print("⚠️ Auditoria dos jornais apontou erros críticos (rode conferência por subagente antes de publicar).")
 
     # 10. QUALITY GATE PRÉ-PUBLICAÇÃO (Valida 100% dos critérios editoriais e estruturais; bloqueia push se reprovado)
     print("\n[10/10] Executando Quality Gate Pré-Publicação (tools/validar_edicao.py)...")

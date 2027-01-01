@@ -327,6 +327,12 @@ def _eh_anuncio_ou_lixo(t):
         "pubusher:", "publisher:", "redator-chefe", "editoras-assistentes",
         "repórteres:", "entre aqui", "vantagens exclusivas", "che new hork",
         "formato ideal para ler no celular", "navegue pelo site", "away from the traffic",
+        "pregão eletrônico", "uasg ", "aviso de edital", "licitação ", "prefeitura municipal",
+        "vendas em banca", "issn ", "palavras cruzadas", "falecimentos", "serviço funerário",
+        "baixe o aplicativo", "renovou a área de jogos", "ajude-nos a descobrir os fatos",
+        "internacionalizar sua empresa", "publicidade pmehub", "diretor-geral (interino)",
+        "índice de empresas citadas", "opiniões e ideias", "opinião do globo", "coluna do estadão",
+        "diário, página ", "chanel j12", "na maior força está a suavidade",
     ]):
         return True
     if re.search(
@@ -354,13 +360,15 @@ def _eh_titulo_valido(t):
         return False
     if re.search(r"\b(new york times|netu hork|financial times|washington post)\b", s, re.I) and len(s) < 35:
         return False
-    if s.isupper() and len(s) >= 20:
+    if s.isupper() and len(s) >= 10:
         return False
     if " _ " in s or s.startswith("_ "):
         return False
+    if re.search(r"(?:,\s*$|\s+-\s*$|\s+:$|\s+(?:e|é|o|a|os|as|um|uma|de|do|da|em|no|na|para|com|que|sen:)$)", s, re.I):
+        return False
     if re.search(r"\b(De Brasília|De São Paulo|Do Rio|De Londres|De Nova York)\s*$", s):
         return False
-    if re.match(r"^(Foto|Crédito|Legenda)\s*:|^Presidente\s+[A-ZÀ-Ý]\w+,\s+em\s+", s):
+    if re.match(r"^(Foto|Crédito|Legenda)\s*:|^Presidente\s+[A-ZÀ-Ý]\w+,\s+em\s+|^Política\s+[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{3,}", s):
         return False
     first = s[0]
     if not (first.isupper() or first.isdigit() or first in "\"'“‘"):
@@ -1750,6 +1758,7 @@ def sintetizar_edicao_completa(veiculo, escopo, pdf_path, img_rel_path="", max_p
     dados_layout = dados_layout_pronto or extrair_layout_pdf_v2(pdf_path, max_pages=max_pages, escopo=escopo)
 
     sintese = chamar_gemini_estruturado_jornal(veiculo, escopo, hoje_iso, dados_layout)
+    gerado_via_gemini = bool(sintese)
     if not sintese:
         sintese = construir_jornal_de_blocos_fallback(veiculo, escopo, dados_layout)
         gemini_client.flush_cache_traducoes()
@@ -1768,6 +1777,8 @@ def sintetizar_edicao_completa(veiculo, escopo, pdf_path, img_rel_path="", max_p
         "pais": PAISES_POR_VEICULO.get(veiculo, "Brasil" if escopo == "nacional" else "Internacional"),
         "escopo": escopo,
         "metodo_extracao": dados_layout.get("metodo"),
+        "gerado_via_gemini": gerado_via_gemini,
+        "status_curadoria": "gemini_ok" if gerado_via_gemini else "rascunho_fallback",
         "total_paginas": dados_layout.get("total_paginas", 0),
         "paginas_analisadas": len(dados_layout.get("paginas", [])),
         "cadernos_lidos": sintese.get("cadernos_lidos", []),
