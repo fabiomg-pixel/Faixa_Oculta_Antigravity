@@ -2,9 +2,9 @@ name: Atualizar Radar Oculto (Remoto sem Beeper)
 
 on:
   schedule:
-    # 07:00 BRT (10:00 UTC) e 19:00 BRT (22:00 UTC)
-    - cron: "0 10 * * *"
-    - cron: "0 22 * * *"
+    # Fallback remoto afastado da automação local: 08:00 BRT (11:00 UTC) e 20:00 BRT (23:00 UTC)
+    - cron: "0 11 * * *"
+    - cron: "0 23 * * *"
   workflow_dispatch:
     inputs:
       forcar:
@@ -35,18 +35,39 @@ jobs:
           ref: main
           fetch-depth: 1
 
+      - name: Verificar se já houve publicação recente no turno
+        id: check_recent
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ github.event.inputs.forcar }}" = "true" ]; then
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          LAST_TS=$(git log -1 --format=%ct)
+          NOW_TS=$(date +%s)
+          AGE=$((NOW_TS - LAST_TS))
+          echo "Último commit há ${AGE}s."
+          if [ "$AGE" -lt 14400 ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "Edição já publicada nas últimas 4h — pulando fallback remoto."
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Configurar Python
+        if: steps.check_recent.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Instalar dependências leves
+        if: steps.check_recent.outputs.skip != 'true'
         run: |
           python -m pip install --upgrade pip
           pip install pillow certifi edge-tts
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg || true
 
       - name: Executar orquestrador remoto (sem Beeper local)
+        if: steps.check_recent.outputs.skip != 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           SEM_BEEPER: "1"
@@ -55,6 +76,7 @@ jobs:
           python tools/orquestrador_nuvem.py --sem-beeper
 
       - name: Publicar alterações no GitHub Pages
+        if: steps.check_recent.outputs.skip != 'true'
         run: |
           git config user.name "faixa-oculta-bot"
           git config user.email "bot@faixaoculta.local"
